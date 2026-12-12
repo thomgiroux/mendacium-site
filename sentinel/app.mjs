@@ -5,6 +5,7 @@ const source = byId('source');
 const file = byId('file');
 const format = byId('format');
 const mode = byId('mode');
+const language = byId('language');
 const status = byId('status');
 const results = byId('results');
 let currentReport = null;
@@ -15,7 +16,7 @@ const getJson = async path => {
   if (!response.ok) throw new Error('Static research asset unavailable.');
   return response.json();
 };
-const assets = Promise.allSettled([getJson('./model.json'), getJson('./evidence.json')]);
+const assets = Promise.allSettled([getJson('./model-v02.json'), getJson('./evidence.json')]);
 
 function el(tag, value) {
   const element = document.createElement(tag);
@@ -50,6 +51,7 @@ function render(doc, result, evidenceAvailable) {
   const surfaced = result.findings.filter(finding => finding.status === 'potential_tactic').length;
   byId('summary').textContent = `${count} candidate${count === 1 ? '' : 's'} · ${surfaced} potential tactic${surfaced === 1 ? '' : 's'} · ${count - surfaced} need review. ` +
     (result.mode === 'local-model' ? 'Local classifier and rules.' : 'Rules-only demonstration. No model inference.') +
+    (result.abstention ? ` ${result.abstention}` : '') +
     (evidenceAvailable ? '' : ' The reference index is unavailable.') +
     (result.omittedCandidates ? ` ${result.omittedCandidates} candidates omitted after the 200-result limit.` : '');
   const stageLabels = { detection: 'Candidates detected', retrieval: 'With references', criticalReview: 'Review notes added', adjudication: 'Candidates assessed' };
@@ -74,8 +76,8 @@ function render(doc, result, evidenceAvailable) {
       el('p', `${finding.status.replaceAll('_', ' ')} · ${finding.uncertainty} uncertainty`),
       el('blockquote', finding.text), el('p', finding.rationale));
     for (const note of finding.review) card.append(el('p', note));
-    if (finding.model) card.append(el('p', `Local lexical score: ${finding.model.score} (${finding.model.matched} weighted terms).`));
-    if (finding.evidence.length) {
+    if (finding.model) card.append(el('p', `Local classifier score: ${finding.model.score} (${finding.model.matched} weighted terms).`));
+    if (finding.evidence.length || finding.competingEvidence?.length) {
       const refs = el('details');
       refs.append(el('summary', 'Reference examples and provenance'));
       refs.append(el('p', 'Examples illustrate the dataset label. Lexical similarity does not establish that the passage uses the same tactic.'));
@@ -85,6 +87,12 @@ function render(doc, result, evidenceAvailable) {
         if (example.sourceUrl) citation.append(' · ', link(example.sourceName, example.sourceUrl));
         refs.append(citation, el('p', `${example.kind} · ${example.sourceLicense ?? example.datasetLicense} · lexical similarity ${example.similarity}`),
           el('blockquote', example.text));
+      }
+      for (const alternative of finding.competingEvidence ?? []) {
+        const note = el('p');
+        note.append('Competing label: ' + alternative.label.replaceAll('_', ' ') + ' · ',
+          link(alternative.dataset + ' · ' + alternative.rowId, alternative.url));
+        refs.append(note, el('blockquote', alternative.text));
       }
       card.append(refs);
     }
@@ -97,6 +105,7 @@ function render(doc, result, evidenceAvailable) {
 source.addEventListener('input', invalidate);
 format.addEventListener('change', invalidate);
 mode.addEventListener('change', invalidate);
+language.addEventListener('change', invalidate);
 file.addEventListener('change', async () => {
   invalidate();
   const ticket = generation;
@@ -120,6 +129,7 @@ byId('sample').addEventListener('click', () => {
   invalidate();
   source.value = 'You are either with us or against us. Everyone already agrees, so sign it now.\n\nThe fire drill announcement said: “There are only two options.” This sentence reports the wording.';
   format.value = 'text';
+  language.value = 'en';
   status.textContent = 'Synthetic example loaded.';
 });
 byId('clear').addEventListener('click', () => {
@@ -143,7 +153,7 @@ byId('analyze').addEventListener('click', async () => {
     const doc = parseInput(source.value, format.value);
     const [model, evidence] = await assets;
     if (ticket !== generation) return;
-    currentReport = analyze(doc, { model: model.value, evidence: evidence.value, mode: mode.value });
+    currentReport = analyze(doc, { model: model.value, evidence: evidence.value, mode: mode.value, language: language.value });
     render(doc, currentReport, evidence.status === 'fulfilled');
     status.textContent = 'Analysis complete.';
   } catch (error) {

@@ -77,3 +77,41 @@ test('missing evidence remains explicit and references do not imply proof', () =
   assert.equal(result.findings[0].uncertainty, 'high');
   assert.match(result.findings[0].interpretation, /do not establish intent/);
 });
+
+test('v0.2 abstains on languages outside its validation scope', async () => {
+  const sparse = await asset('model-v02');
+  const doc = parseInput('You are either with us or against us.');
+  const result = analyze(doc, { language: 'es', model: sparse, evidence });
+  assert.equal(result.schemaVersion, '0.2.0');
+  assert.equal(result.findings.length, 0);
+  assert.match(result.abstention, /no validated detector/);
+});
+
+test('v0.2 scores independent labels and records conditional evidence tools', async () => {
+  const fixture = { kind: 'sparse-tfidf', charFeatures: false, labels: ['loaded_language', 'appeal_to_fear'],
+    biases: [1.4, 1.45], threshold: 1.5, version: 'synthetic-test-model',
+    weights: Object.fromEntries('this entire claim cannot convince anyone since every sentence has issues'.split(' ')
+      .map(word => ['w:' + word, [1, .2, .2]])) };
+  const doc = parseInput('This entire claim cannot convince anyone since every sentence has issues.');
+  const result = analyze(doc, { model: fixture, evidence });
+  assert.equal(result.findings.length, 2);
+  assert.match(result.abstention, /human review/);
+  for (const finding of result.findings) {
+    assert.equal(finding.status, 'needs_review');
+    assert.equal(finding.windowStart, 0);
+    assert.equal(finding.windowEnd, doc.text.length);
+    assert.ok(finding.actions.includes('retrieve_competing_label'));
+    assert.ok(finding.actions.includes('rerank_subwords'));
+    assert.ok(finding.competingEvidence[0].rowSha256);
+  }
+});
+
+test('the actual sparse model computes finite nonconstant logits', async () => {
+  const sparse = await asset('model-v02');
+  const a = infer('The committee minutes record approval of the annual report.', sparse);
+  const b = infer('Your evil plot will cause disaster and harm our children.', sparse);
+  assert.equal(a.length, 5);
+  assert.equal(b.length, 5);
+  assert.ok(a.every(item => Number.isFinite(item.score) && item.matched > 0));
+  assert.notDeepEqual(a, b);
+});

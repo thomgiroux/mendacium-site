@@ -29,7 +29,7 @@
 </header>
 <main id="main" tabindex="-1">
   <header class="intro">
-    <h1>Sentinel <span>v0.1</span></h1>
+    <h1>Sentinel <span>v0.2</span></h1>
     <p>Screen English text for potential influence tactics and review examples from Mendacium’s published datasets.</p>
   </header>
   <noscript><p>Sentinel needs JavaScript to analyze text locally in your browser.</p></noscript>
@@ -41,6 +41,7 @@
     <div class="fields">
       <label>Upload TXT or JSON <input id="file" type="file" accept=".txt,.json,text/plain,application/json" aria-describedby="formats"></label>
       <label>Input format <select id="format"><option value="auto">Detect automatically</option><option value="text">Plain text</option><option value="json">Conversation JSON</option></select></label>
+      <label>Document language <select id="language"><option value="en">English</option><option value="es">Spanish (unvalidated)</option><option value="fr">French (unvalidated)</option><option value="other">Other or mixed</option></select></label>
       <label>Analysis mode <select id="mode"><option value="local-model">Local classifier and rules</option><option value="rules-only">Rules-only demonstration</option></select></label>
     </div>
     <p class="detail" id="formats">Up to 100,000 characters. JSON accepts a list of turns or an object with a <code>messages</code> or <code>conversation</code> list. Each turn needs string <code>content</code> or <code>text</code>.</p>

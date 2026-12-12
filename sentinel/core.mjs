@@ -1,5 +1,7 @@
+import { evidenceIndex, evidenceReview, inferSparse } from './sparse.mjs';
+
 export const MAX_INPUT = 100_000;
-export const VERSION = '0.1.0';
+export const VERSION = '0.2.0';
 
 const patterns = {
   appeal_to_fear: [/\b(?:if (?:you|we) (?:don't|do not|fail to) .{2,90},? (?:you|we|everyone|your family|our children) (?:will|could) .{0,40}(?:die|suffer|lose everything|be destroyed)|(?:act|comply|agree) now or .{0,55}(?:die|disaster|ruin|lose everything))\b/i, 'Uses a threatened consequence to press for agreement or action.'],
@@ -78,6 +80,7 @@ function tokens(text) {
 
 export function infer(text, model, stop = new Set(model?.stopWords), vocabulary = new Set(model?.vocabulary)) {
   if (!model) return [];
+  if (model.kind === 'sparse-tfidf') return inferSparse(text, model);
   const words = [...tokens(text)].filter(word => !stop.has(word) && vocabulary.has(word));
   return Object.entries(model.labels).map(([label, weights]) => {
     let value = 0;
@@ -89,6 +92,62 @@ export function infer(text, model, stop = new Set(model?.stopWords), vocabulary 
     }
     return { label, matched, score: Number((model.biases[label] + value / Math.sqrt(Math.max(1, words.length))).toFixed(3)) };
   }).sort((a, b) => b.score - a.score || a.label.localeCompare(b.label));
+}
+
+function* windows(sentences) {
+  let pending = [];
+  let words = 0;
+  for (const span of sentences) {
+    const count = span.text.match(/[a-z]+/gi)?.length ?? 0;
+    if (pending.length && (pending[0].turn !== span.turn || words + count > 220)) {
+      yield pending;
+      pending = [];
+      words = 0;
+    }
+    pending.push(span);
+    words += count;
+  }
+  if (pending.length) yield pending;
+}
+
+function detectSparse(doc, model) {
+  const sentences = [...segments(doc)];
+  const rules = detect(doc, null, 'rules-only');
+  const candidates = [];
+  for (const group of windows(sentences)) {
+    const windowStart = group[0].start;
+    const windowEnd = group.at(-1).end;
+    const scores = inferSparse(doc.text.slice(windowStart, windowEnd), model);
+    const sentenceScores = new Map();
+    for (const score of scores) {
+      if (score.score < model.threshold || score.matched < 8) continue;
+      const cue = rules.find(rule => rule.label === score.label && rule.start >= windowStart && rule.end <= windowEnd);
+      let span = cue ?? group[0];
+      if (!cue && group.length > 1) {
+        let best = -Infinity;
+        for (const sentence of group) {
+          if (!sentenceScores.has(sentence.start)) sentenceScores.set(sentence.start, inferSparse(sentence.text, model));
+          const value = sentenceScores.get(sentence.start).find(item => item.label === score.label).score;
+          if (value > best) {
+            span = sentence;
+            best = value;
+          }
+        }
+      }
+      const competitor = scores.find(other => other.label !== score.label && other.score >= model.threshold - 0.35
+        && Math.abs(score.score - other.score) <= 0.45);
+      candidates.push({ label: score.label, ...span, cue: cue?.cue ?? null, rule: Boolean(cue),
+        model: score, windowStart, windowEnd, alternativeLabel: competitor?.label ?? null,
+        rationale: cue?.rationale ?? 'A fitted classifier flagged the surrounding passage. The highlight marks its strongest sentence for this label.' });
+    }
+  }
+  for (const rule of rules) {
+    if (!candidates.some(candidate => candidate.label === rule.label &&
+        candidate.windowStart <= rule.start && candidate.windowEnd >= rule.end)) {
+      candidates.push(rule);
+    }
+  }
+  return candidates.sort((a, b) => a.start - b.start || a.end - b.end || a.label.localeCompare(b.label));
 }
 
 function detect(doc, model, mode) {
@@ -154,17 +213,25 @@ function adjudicate(candidate, evidence, reasons) {
     interpretation: 'Screening signal only. Reference examples illustrate the label and do not establish intent, truth, or equivalence.' };
 }
 
-export function analyze(doc, { model, evidence = [], mode = 'local-model' } = {}) {
+export function analyze(doc, { model, evidence = [], mode = 'local-model', language = 'en' } = {}) {
   if (mode !== 'rules-only' && mode !== 'local-model') throw new Error('Unknown analysis mode.');
   if (mode === 'local-model' && !model) throw new Error('The local model is unavailable. Reload to retry, or select the rules-only demonstration.');
+  const sparse = mode === 'local-model' && model.kind === 'sparse-tfidf';
   const index = new Map();
-  for (const example of evidence) {
+  for (const example of sparse ? [] : evidence) {
     const group = index.get(example.label) ?? [];
     group.push({ example, words: tokens(example.text) });
     index.set(example.label, group);
   }
-  const candidates = detect(doc, model, mode);
+  const candidates = language !== 'en' ? [] : sparse ? detectSparse(doc, model) : detect(doc, model, mode);
+  const publicIndex = sparse ? evidenceIndex(evidence) : null;
   const findings = candidates.slice(0, 200).map(candidate => {
+    if (sparse) {
+      const research = evidenceReview(candidate, publicIndex, candidate.alternativeLabel);
+      const reasons = [...review(candidate, doc, research.evidence), ...research.reasons];
+      const finding = adjudicate(candidate, research.evidence, reasons);
+      return { ...finding, competingEvidence: research.competingEvidence, actions: [...research.trace, 'review_context', 'adjudicate'] };
+    }
     const matches = retrieve(candidate, index);
     return adjudicate(candidate, matches, review(candidate, doc, matches));
   });
@@ -177,6 +244,10 @@ export function analyze(doc, { model, evidence = [], mode = 'local-model' } = {}
     stages: { detection: candidates.length, retrieval: findings.filter(f => f.evidence.length).length,
       criticalReview: findings.filter(f => f.review.length).length, adjudication: findings.length },
     findings,
+    language,
+    abstention: language !== 'en' ? 'This language has no validated detector.'
+      : !findings.length ? 'No candidate met the screening threshold.'
+      : findings.every(finding => finding.status === 'needs_review') ? 'Candidates need human review before a tactic can be assigned.' : null,
     omittedCandidates: candidates.length - findings.length,
     limitations: ['English screening only. Model scores are uncalibrated lexical signals, not probabilities.',
       'No finding does not establish that the text is benign. Findings do not establish intent or truth.',
@@ -187,14 +258,17 @@ export function analyze(doc, { model, evidence = [], mode = 'local-model' } = {}
 export function renderReport(result) {
   const lines = ['Mendacium Sentinel research report', `Version: ${result.schemaVersion}`,
     `Mode: ${result.mode}`, `Input: ${result.input.format}; ${result.input.utf16Length} UTF-16 units`];
+  lines.push(`Language: ${result.language}`);
   if (result.model) lines.push(`Model: ${result.model.version}; training data: ${result.model.dataset}@${result.model.revision}`);
   lines.push('', ...Object.entries(result.stages).map(([stage, count]) => `${stage}: ${count}`), '');
+  if (result.abstention) lines.push(`Abstention: ${result.abstention}`);
   if (result.omittedCandidates) lines.push(`${result.omittedCandidates} candidates omitted after the 200-result limit.`);
   if (!result.findings.length) lines.push('No candidates surfaced under the selected mode.');
   for (const finding of result.findings) {
     lines.push(`[${finding.start}, ${finding.end}) ${finding.label} — ${finding.status}; uncertainty: ${finding.uncertainty}`,
       `Passage: ${finding.text}`, finding.rationale, ...finding.review, finding.interpretation);
-    for (const evidence of finding.evidence) {
+    if (finding.actions) lines.push(`Review tools: ${finding.actions.join(', ')}`);
+    for (const evidence of [...finding.evidence, ...(finding.competingEvidence ?? [])]) {
       lines.push(`Reference (${evidence.kind}): ${evidence.dataset} / ${evidence.rowId}; line ${evidence.line}; ${evidence.sourceLicense ?? evidence.datasetLicense}`,
         `Excerpt: ${evidence.text}`, evidence.url, `Row SHA-256: ${evidence.rowSha256}`);
       if (evidence.sourceUrl) lines.push(`Source record: ${evidence.sourceUrl}`);
