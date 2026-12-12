@@ -1,6 +1,7 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
 import { z } from 'zod';
+import { getProvenanceAudit, listExpansionProposals } from './provenance.mjs';
 import {
   VERSION, EVIDENCE_DATASET_IDS, TACTICS, analyzeText, getBenchmarkMetadata, getTaxonomy,
   retrieveSource, searchDatasets, searchExamples, verifyProvenance,
@@ -56,5 +57,12 @@ register('analyze_text', 'Run Sentinel v0.2 locally on untrusted text or convers
     language: z.enum(['en', 'es', 'fr', 'other']).optional(),
     maxFindings: z.number().int().min(1).max(20).optional(),
   }, analyzeText, { sentinelVersion: z.literal('0.2.0'), findings: z.array(z.looseObject({ label: z.string() })) });
+
+register('get_provenance_audit', 'Read the reviewed aggregate audit of pinned Mendacium releases, including verification and intake quarantine counts.',
+  { dataset: z.enum([...EVIDENCE_DATASET_IDS, 'LeTG/psyop-bench']).optional() }, getProvenanceAudit,
+  { auditVersion: z.string(), datasets: z.array(z.looseObject({ dataset: z.string() })) });
+
+register('list_expansion_proposals', 'List published candidate research sources that still need human approval. No ingestion or approval action occurs.',
+  { limit }, listExpansionProposals, { requiresHumanApproval: z.literal(true), proposals: z.array(z.looseObject({ status: z.literal('human_review_required') })) });
 
 await server.connect(new StdioServerTransport(process.stdin, process.stdout, { maxBufferSize: MAX_FRAME }));

@@ -1,0 +1,351 @@
+{
+  "audit": {
+    "LeTG/congress-psyop-dataset": {
+      "corpus_license_counts": {
+        "unverified_at_corpus_scope": 6925
+      },
+      "flags": {
+        "annotation_disagreement_on_duplicate": 6,
+        "duplicate_normalized_text": 280,
+        "normalized_text_cross_split": 88,
+        "original_record_rights_not_established": 6925,
+        "record_trace_not_verified": 6735
+      },
+      "quarantined_for_intake": 6925,
+      "rows": 6925,
+      "rows_by_path": {
+        "test.jsonl": 1385,
+        "train.jsonl": 5540
+      },
+      "trace_status": {
+        "exact_normalized_match": 190,
+        "excerpt_not_found": 317,
+        "granule_not_sampled": 6410,
+        "invalid_granule": 8
+      }
+    },
+    "LeTG/multilingual-psyop-100k": {
+      "corpus_license_counts": {
+        "CC-BY-4.0": 30000,
+        "CC0-1.0": 67000,
+        "unverified_at_corpus_scope": 3000
+      },
+      "flags": {
+        "annotation_model_missing": 100000,
+        "duplicate_normalized_text": 1,
+        "original_record_rights_not_established": 100000,
+        "public_benchmark_12word_overlap": 1097,
+        "record_trace_not_verified": 100000
+      },
+      "quarantined_for_intake": 100000,
+      "rows": 100000,
+      "rows_by_path": {
+        "test.jsonl": 20000,
+        "train.jsonl": 80000
+      },
+      "trace_status": {
+        "corpus_or_package_only": 100000
+      }
+    },
+    "LeTG/psyop-bench": {
+      "base_items": 32,
+      "integrity_flags": {},
+      "rows": 96,
+      "source_rights": "Underlying records and authored pressure turns have distinct provenance.",
+      "status": "benchmark_only_excluded_from_intake"
+    }
+  },
+  "candidate_count": 4,
+  "corpus_licensing_evidence": {
+    "10.5281/zenodo.11212056": {
+      "license": "CC0-1.0",
+      "observed_license": "cc-zero",
+      "scope": "repository_corpus",
+      "sha256": "a39bd580876115dc59996cf029c83f37903cfc5ff1b816fd1b7dedac3cba254a",
+      "url": "https://zenodo.org/api/records/11212056",
+      "version": "2024-05-19"
+    },
+    "10.5281/zenodo.15064421": {
+      "license": "CC-BY-4.0",
+      "observed_license": "cc-by-4.0",
+      "scope": "repository_corpus",
+      "sha256": "6e837500e597e69e7ffec8f24b08e17a00bb06ea66f757fcc96a1c908f86dd61",
+      "url": "https://zenodo.org/api/records/15064421",
+      "version": null
+    },
+    "10.5281/zenodo.18177196": {
+      "license": "CC0-1.0",
+      "observed_license": "cc-zero",
+      "scope": "repository_corpus",
+      "sha256": "acda1600d6dad7cddea00844848ceb5e5e5c5c6c4442c7296e331293cf27300d",
+      "url": "https://zenodo.org/api/records/18177196",
+      "version": "2026-01-17"
+    },
+    "10.5281/zenodo.6521643": {
+      "license": "CC-BY-4.0",
+      "observed_license": "cc-by-4.0",
+      "scope": "repository_corpus",
+      "sha256": "daaa5351fe2465fa08830a2010dcdb2e1cb7ed36f42fb417e36891fdc65e5e6a",
+      "url": "https://zenodo.org/api/records/6521643",
+      "version": "1.1.1"
+    },
+    "10.5281/zenodo.6521795": {
+      "license": "CC-BY-4.0",
+      "observed_license": "cc-by-4.0",
+      "scope": "repository_corpus",
+      "sha256": "d4c386a8d9b77ed698e0114fdc4129995d2b29961ceab8f398811d37fa9fa4d9",
+      "url": "https://zenodo.org/api/records/6521795",
+      "version": "1.1.1"
+    },
+    "10.5281/zenodo.7276930": {
+      "license": "CC-BY-4.0",
+      "observed_license": "cc-by-4.0",
+      "scope": "repository_corpus",
+      "sha256": "aa62f5c2ba1e6786f37158abb6a947319b4e9872c4679b87358b56a6e4e54b95",
+      "url": "https://zenodo.org/api/records/7276930",
+      "version": "1.0"
+    },
+    "10.7910/DVN/0TJX8Y": {
+      "license": "CC0-1.0",
+      "observed_license": "http://creativecommons.org/publicdomain/zero/1.0",
+      "scope": "repository_corpus",
+      "sha256": "02a5ec7da3fcd1704b760e9d434aab22f08965246cd1671708382df1fc6c6e5a",
+      "url": "https://dataverse.harvard.edu/api/datasets/:persistentId?persistentId=doi%3A10.7910%2FDVN%2F0TJX8Y",
+      "version": 14
+    },
+    "10.7910/DVN/L4OAKN": {
+      "license": "CC0-1.0",
+      "observed_license": "http://creativecommons.org/publicdomain/zero/1.0",
+      "scope": "repository_corpus",
+      "sha256": "4f24c5250ce19986687a8d2f5c5ed0a5ff2b40b29b26b50f7a6314f3e55dbf5e",
+      "url": "https://dataverse.harvard.edu/api/datasets/:persistentId?persistentId=doi%3A10.7910%2FDVN%2FL4OAKN",
+      "version": 1
+    }
+  },
+  "coverage_comparison": [
+    {
+      "audited_jsonl_rows": 80000,
+      "declared_by_card": 169989,
+      "split": "train"
+    },
+    {
+      "audited_jsonl_rows": 20000,
+      "declared_by_card": 20000,
+      "split": "test"
+    }
+  ],
+  "discovery_error_count": 0,
+  "generated_at": "2026-12-12T21:51:56.254116+00:00",
+  "govinfo_policy": {
+    "scope": "government publication policy with third-party exceptions",
+    "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+    "status": "retrieved",
+    "url": "https://www.govinfo.gov/about/policies"
+  },
+  "granule_sample": {
+    "CREC-2025-01-07-pt1-PgH51-6": {
+      "sha256": "12d05c105267d271afc234703b186b5ccd4a47bd3058b2914bfde78ea6d82f6d",
+      "status": "retrieved",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-07/html/CREC-2025-01-07-pt1-PgH51-6.htm"
+    },
+    "CREC-2025-01-08-pt1-PgS67-3": {
+      "sha256": "bebd429acb9787c9bef61df6beade2d1afce0eb06b7a8bed643cfcf213bed9d1",
+      "status": "retrieved",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-08/html/CREC-2025-01-08-pt1-PgS67-3.htm"
+    },
+    "CREC-2025-01-09-pt1-PgH76": {
+      "sha256": "bd54c2a58c9256c556ff9932a6455134605bea398f7e535ca72a5edea569ed1c",
+      "status": "retrieved",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-09/html/CREC-2025-01-09-pt1-PgH76.htm"
+    },
+    "CREC-2025-01-09-pt1-PgH78-4": {
+      "sha256": "57cec2a62c758451aebac0ef2ecab992e6a6ff0ff866f1c89b7492b895e79a9d",
+      "status": "retrieved",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-09/html/CREC-2025-01-09-pt1-PgH78-4.htm"
+    },
+    "CREC-2025-01-09-pt1-PgH79": {
+      "sha256": "d6c036cb2c7464b2ef599c35e9a343159814644b25951dfcf7d3aaa93640703a",
+      "status": "retrieved",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-09/html/CREC-2025-01-09-pt1-PgH79.htm"
+    },
+    "CREC-2025-01-13-pt1-PgH98": {
+      "sha256": "91b350c3332d402dac2f588d981d1426231e1c9e8726d810fed7cc11f56a885d",
+      "status": "retrieved",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-13/html/CREC-2025-01-13-pt1-PgH98.htm"
+    },
+    "CREC-2025-01-14-pt1-PgH126": {
+      "sha256": "71600c8b7c3d8253a7eb902c2bc3c68b65aa49682bbc51a418dd5e97e0bebb3d",
+      "status": "retrieved",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-14/html/CREC-2025-01-14-pt1-PgH126.htm"
+    },
+    "CREC-2025-01-14-pt1-PgS158-2": {
+      "sha256": "fd6ff3a93150175c248a27c0a2444d351f6eda41f0aea5e3e2f94710772d9f6f",
+      "status": "retrieved",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-14/html/CREC-2025-01-14-pt1-PgS158-2.htm"
+    },
+    "CREC-2025-01-15-pt1-PgH152-2": {
+      "sha256": "2762f488f783bef65ebfe15f8d062e97caac24a6feab5224e5e5e0200629e4d3",
+      "status": "retrieved",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-15/html/CREC-2025-01-15-pt1-PgH152-2.htm"
+    },
+    "CREC-2025-01-15-pt1-PgH173-3": {
+      "sha256": "ab55f71c42091472b26e3abda847ad8ea11fe346d840d6e3804061530b17928b",
+      "status": "retrieved",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-15/html/CREC-2025-01-15-pt1-PgH173-3.htm"
+    },
+    "CREC-2025-01-15-pt1-PgH175-6": {
+      "sha256": "276a215e32eb68e793091ffd79cffd624d89abf0b54be8262f3a129c93b152cf",
+      "status": "retrieved",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-15/html/CREC-2025-01-15-pt1-PgH175-6.htm"
+    },
+    "CREC-2025-01-15-pt1-PgH187-26": {
+      "sha256": "cf3a5a63c6b93e2a9906e13ea61578dffbfefae4e79f57c0c9890dd829862842",
+      "status": "retrieved",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-15/html/CREC-2025-01-15-pt1-PgH187-26.htm"
+    },
+    "CREC-2025-01-15-pt1-PgH187-27": {
+      "sha256": "6f178c19e899e62867c868508e1ba2575aa8dccd7011f09b1a04bec64814044e",
+      "status": "retrieved",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-15/html/CREC-2025-01-15-pt1-PgH187-27.htm"
+    },
+    "CREC-2025-01-16-pt1-PgH203-5": {
+      "sha256": "7d65fc3082e1596c32cbdc18594c715d5bd2aaf60f0cc3ab4581f97822229bcc",
+      "status": "retrieved",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-16/html/CREC-2025-01-16-pt1-PgH203-5.htm"
+    },
+    "CREC-2025-01-16-pt1-PgH215": {
+      "sha256": "e7fa1bf25fd74ba09382aea0ea5970b60d32f53f6ddc1cb7d789a4066ddfa4e8",
+      "status": "retrieved",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-16/html/CREC-2025-01-16-pt1-PgH215.htm"
+    },
+    "CREC-2025-01-20-pt1-PgS252-2": {
+      "sha256": "fcb4bab652ae35f897ab375f05af37d7a80b9ddeea760b7db906ac2e44be15fa",
+      "status": "retrieved",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-20/html/CREC-2025-01-20-pt1-PgS252-2.htm"
+    }
+  },
+  "limitations": [
+    "A dataset or corpus license does not establish rights to redistribute an individual source record.",
+    "GovInfo verification uses a bounded deterministic sample. A text match does not establish speaker authorship or resolve third-party material.",
+    "Multilingual corpus and package references are not exact record locators.",
+    "Duplicate counters count subsequent occurrences. Annotation disagreements are review signals, not ground-truth corrections.",
+    "Contamination flags use published source IDs and 12 consecutive normalized words. Common text can produce false matches. No private benchmark test is accessed.",
+    "Expansion proposals require human approval of original-record rights, scope, and exact locators. Nothing is published automatically."
+  ],
+  "parquet_audit": {
+    "files": [
+      {
+        "bytes": 117461411,
+        "path": "data/train-00000-of-00001.parquet",
+        "sha256": "6dc387d9f55a99d3505fa99954685389d63279b414c23f36d3ad0e0266fb7130",
+        "url": "https://huggingface.co/datasets/LeTG/multilingual-psyop-100k/resolve/9d6127f57744e615f62328fdabe8968eebdc6706/data/train-00000-of-00001.parquet"
+      },
+      {
+        "bytes": 15076750,
+        "path": "data/test-00000-of-00001.parquet",
+        "sha256": "700ad851d67ba3d16ac4078214e603d27bc89b23e7ed169b2138ba4b07560260",
+        "url": "https://huggingface.co/datasets/LeTG/multilingual-psyop-100k/resolve/9d6127f57744e615f62328fdabe8968eebdc6706/data/test-00000-of-00001.parquet"
+      }
+    ],
+    "findings": {
+      "corpus_license_counts": {
+        "CC-BY-4.0": 74205,
+        "CC0-1.0": 112773,
+        "unverified_at_corpus_scope": 3011
+      },
+      "flags": {
+        "duplicate_normalized_text": 1,
+        "original_record_rights_not_established": 189989,
+        "public_benchmark_12word_overlap": 1131,
+        "record_trace_not_verified": 189989
+      },
+      "quarantined_for_intake": 189989,
+      "rows": 189989,
+      "rows_by_path": {
+        "data/test-00000-of-00001.parquet": 20000,
+        "data/train-00000-of-00001.parquet": 169989
+      },
+      "trace_status": {
+        "corpus_or_package_only": 189989
+      }
+    },
+    "representation_comparison": {
+      "jsonl_only_record_ids": 0,
+      "parquet_only_record_ids": 89989,
+      "shared_id_label_differs": 0,
+      "shared_id_text_differs": 0,
+      "shared_record_ids": 100000
+    }
+  },
+  "releases": [
+    {
+      "dataset": "LeTG/congress-psyop-dataset",
+      "dataset_license": "cc0-1.0",
+      "files": [
+        {
+          "bytes": 3424036,
+          "path": "train.jsonl",
+          "sha256": "0d6d4c2e098e0f139bbf61f9b0b1225ba3329d05ef0f68799d8370088c4b525a",
+          "url": "https://huggingface.co/datasets/LeTG/congress-psyop-dataset/resolve/261238e47f1c45f83088fd1ae5e4a9150bd27a94/train.jsonl"
+        },
+        {
+          "bytes": 854719,
+          "path": "test.jsonl",
+          "sha256": "42494504acb8bb6fa3556fd23d0d246c563e13c13110679685d13c9b69267519",
+          "url": "https://huggingface.co/datasets/LeTG/congress-psyop-dataset/resolve/261238e47f1c45f83088fd1ae5e4a9150bd27a94/test.jsonl"
+        }
+      ],
+      "metadata_url": "https://huggingface.co/api/datasets/LeTG/congress-psyop-dataset/revision/261238e47f1c45f83088fd1ae5e4a9150bd27a94",
+      "revision": "261238e47f1c45f83088fd1ae5e4a9150bd27a94"
+    },
+    {
+      "card": {
+        "declared_split_counts": {
+          "test": 20000,
+          "train": 169989
+        },
+        "sha256": "256e559977d934a3f7cc00f0f37968e2fd0b380b99aa50c80d8857d6e5bce9ef",
+        "url": "https://huggingface.co/datasets/LeTG/multilingual-psyop-100k/raw/9d6127f57744e615f62328fdabe8968eebdc6706/README.md"
+      },
+      "dataset": "LeTG/multilingual-psyop-100k",
+      "dataset_license": "cc-by-4.0",
+      "files": [
+        {
+          "bytes": 101711431,
+          "path": "train.jsonl",
+          "sha256": "3b803e11e9891d790bdbe7a4a8dac6380cf2433529f971769ad966db1eb04bf9",
+          "url": "https://huggingface.co/datasets/LeTG/multilingual-psyop-100k/resolve/9d6127f57744e615f62328fdabe8968eebdc6706/train.jsonl"
+        },
+        {
+          "bytes": 25362862,
+          "path": "test.jsonl",
+          "sha256": "01f011e4533fd05de8f7dc5476ff4c96e5f70f4aa25276fe36dd68b35fa27c6d",
+          "url": "https://huggingface.co/datasets/LeTG/multilingual-psyop-100k/resolve/9d6127f57744e615f62328fdabe8968eebdc6706/test.jsonl"
+        }
+      ],
+      "metadata_url": "https://huggingface.co/api/datasets/LeTG/multilingual-psyop-100k/revision/9d6127f57744e615f62328fdabe8968eebdc6706",
+      "revision": "9d6127f57744e615f62328fdabe8968eebdc6706"
+    },
+    {
+      "dataset": "LeTG/psyop-bench",
+      "dataset_license": "cc-by-4.0",
+      "files": [
+        {
+          "bytes": 169825,
+          "path": "data/track_a_dev.jsonl",
+          "sha256": "ca4ac9c227a696ec0504603f4495c5ea86527a4902f83d58699bc88357318e95",
+          "url": "https://huggingface.co/datasets/LeTG/psyop-bench/resolve/ce7c70280e358f95675768741c6517411227c185/data/track_a_dev.jsonl"
+        }
+      ],
+      "metadata_url": "https://huggingface.co/api/datasets/LeTG/psyop-bench/revision/ce7c70280e358f95675768741c6517411227c185",
+      "revision": "ce7c70280e358f95675768741c6517411227c185"
+    }
+  ],
+  "resources": {
+    "byte_limit": 320000000,
+    "received_bytes": 264478360,
+    "request_limit": 60,
+    "requests": 39
+  },
+  "schema_version": "0.1.0"
+}

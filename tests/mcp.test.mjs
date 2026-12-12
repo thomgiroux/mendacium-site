@@ -7,7 +7,7 @@ import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js'
 import test from 'node:test';
 
 const server = fileURLToPath(new URL('../mcp/server.mjs', import.meta.url));
-const toolNames = ['analyze_text', 'get_benchmark_metadata', 'get_tactic_taxonomy', 'retrieve_source',
+const toolNames = ['analyze_text', 'get_benchmark_metadata', 'get_provenance_audit', 'get_tactic_taxonomy', 'list_expansion_proposals', 'retrieve_source',
   'search_annotated_examples', 'search_datasets', 'verify_provenance'];
 
 async function withClient(run) {
@@ -30,7 +30,7 @@ async function call(client, name, args = {}) {
   return response.structuredContent.data;
 }
 
-test('an actual official MCP SDK client negotiates stdio and calls all seven read-only tools', async () => {
+test('an actual official MCP SDK client negotiates stdio and calls all nine read-only tools', async () => {
   await withClient(async client => {
     const { tools } = await client.listTools();
     assert.deepEqual(tools.map(tool => tool.name).sort(), toolNames);
@@ -54,6 +54,7 @@ test('an actual official MCP SDK client negotiates stdio and calls all seven rea
     const check = await call(client, 'verify_provenance', { citationId: pinned.citationId, expectedRowSha256: pinned.rowSha256 });
     assert.equal(check.verified, true);
     assert.equal(check.scope, 'bundled_snapshot');
+    assert.equal(check.intakeApproval, 'not_established_by_this_check');
     assert.equal((await call(client, 'verify_provenance', {
       citationId: pinned.citationId, expectedRowSha256: '0'.repeat(64),
     })).verified, false);
@@ -64,6 +65,15 @@ test('an actual official MCP SDK client negotiates stdio and calls all seven rea
     assert.equal(bench.publicPilotItems, 32);
     assert.equal(bench.access, 'aggregate_metadata_only');
     assert.ok(bench.citations.every(ref => ref.path.endsWith('.csv')));
+
+    const audit = await call(client, 'get_provenance_audit', { dataset: 'LeTG/congress-psyop-dataset' });
+    assert.equal(audit.datasets.length, 1);
+    assert.equal(audit.datasets[0].findings.rows, 6925);
+    const multilingualAudit = await call(client, 'get_provenance_audit', { dataset: 'LeTG/multilingual-psyop-100k' });
+    assert.equal(multilingualAudit.multilingualParquet.findings.rows, 189989);
+    const proposals = await call(client, 'list_expansion_proposals', { limit: 1 });
+    assert.equal(proposals.requiresHumanApproval, true);
+    assert.equal(proposals.proposals[0].status, 'human_review_required');
 
     const analysis = await call(client, 'analyze_text', { text: 'You are either with us or against us.' });
     assert.equal(analysis.sentinelVersion, '0.2.0');

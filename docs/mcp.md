@@ -20,6 +20,8 @@ without native structured-output support.
 | `verify_provenance` | `citationId`, optional `expectedRowSha256` | Offline integrity check against the exact bundled pinned row bytes |
 | `get_tactic_taxonomy` | None | The 13 Track A draft taxonomy definitions, version and source digest |
 | `get_benchmark_metadata` | None | Public release scope, aggregate metrics and an aggregate leaderboard citation |
+| `get_provenance_audit` | Optional `dataset` | Reviewed release audit and intake quarantine counts |
+| `list_expansion_proposals` | Optional `limit` | Candidate records awaiting human approval |
 | `analyze_text` | `text`, optional `format`, `language`, `maxFindings` | Original Sentinel v0.2 engine with the MCP public-record allowlist |
 
 For example, call `search_annotated_examples` with
@@ -109,7 +111,7 @@ npm audit
 ```
 
 The integration suite launches the executable in a child process using the
-official MCP SDK client. It negotiates the protocol, lists all seven tools,
+official MCP SDK client. It negotiates the protocol, lists all nine tools,
 invokes them, checks license and digest agreement, and exercises rejected paths,
 benchmark requests, size limits, unsupported language and injected instructions.
 The demo uses the same real client transport. It verified Congressional
@@ -121,3 +123,6 @@ For an intentional snapshot update, run `python scripts/build-mcp-snapshot.py`,
 inspect the provenance and dataset diffs, and review the new digest in
 `mcp/research.mjs` before committing. Runtime hash pins are explicit so a
 changed snapshot cannot be silently substituted.
+
+The audit tools serve the checked-in aggregate [Provenance snapshot](provenance.md).
+They perform no source discovery or intake approval during an MCP request.

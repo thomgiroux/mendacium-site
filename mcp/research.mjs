@@ -93,7 +93,8 @@ for (const example of snapshot.examples) {
 }
 
 function citation(example) {
-  return { citationId: byExampleId.get(example.id), ...datasetCite(example.dataset, example.path),
+  return { citationId: byExampleId.get(example.id), intakeApproval: 'not_established',
+    ...datasetCite(example.dataset, example.path),
     url: example.url, line: example.line, rowId: example.rowId, rowSha256: example.rowSha256,
     source: { name: example.sourceName, id: example.sourceId, license: LICENSES.get(example.sourceLicense),
       url: example.sourceUrl ?? null,
@@ -143,7 +144,7 @@ export function verifyProvenance({ citationId, expectedRowSha256 }) {
   const integrityVerified = checkRow(example);
   const expectedDigestMatched = expectedRowSha256 === undefined ? null : expectedRowSha256 === example.rowSha256;
   return { found: true, verified: integrityVerified && expectedDigestMatched !== false, integrityVerified,
-    expectedDigestMatched, scope: 'bundled_snapshot', snapshotSha256, citation: citation(example),
+    expectedDigestMatched, intakeApproval: 'not_established_by_this_check', scope: 'bundled_snapshot', snapshotSha256, citation: citation(example),
     limitations: 'Checks bundled pinned row bytes, indexed text and licensing metadata. No live request or independent source-authenticity determination.' };
 }
 

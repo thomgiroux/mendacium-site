@@ -24,7 +24,11 @@ for (const [path, content] of [
   ['/psyop-bench/', 'qwen2.5-0.5b-instruct-q4-k-m'],
   ['/psyop-bench/run/', 'Reproduce with Inspect AI'],
   ['/psyop-bench/results/qwen2-5-0-5b-instruct-q4-k-m.json', 'transcript_verification'],
-  ['/sitemap.xml', 'https://mendacium.ca/sentinel/'],
+  ['/sitemap.xml', 'https://mendacium.ca/provenance/'],
+  ['/provenance/', 'Mendacium Provenance'],
+  ['/provenance/downloads/manifest.json', 'quarantined_for_intake'],
+  ['/provenance/downloads/proposals.json', 'human_review_required'],
+  ['/provenance/downloads/report.md', 'Mendacium Provenance audit'],
 ]) {
   const result = await read(path);
   assert.equal(result.status, 200, path);
@@ -40,7 +44,7 @@ for (const path of [
   assert.ok((await result.arrayBuffer()).byteLength > 0, path);
 }
 
-for (const path of ['/evals/run.py', '/benchmark/psyop_bench.py', '/package-lock.json', '/mcp/server.mjs', '/mcp/data/snapshot.json', '/nonexistent']) {
+for (const path of ['/evals/run.py', '/benchmark/psyop_bench.py', '/package-lock.json', '/mcp/server.mjs', '/mcp/data/snapshot.json', '/provenance_agent/audit.py', '/provenance/downloads/records.jsonl.gz', '/nonexistent']) {
   assert.equal((await read(path)).status, 404, path);
 }
 assert.equal((await read('/mcp/')).status, existsSync('mcp/index.html') ? 200 : 404);

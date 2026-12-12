@@ -1,0 +1,50 @@
+{
+  "lookup_errors": [],
+  "proposals": [
+    {
+      "candidate_url": "https://www.govinfo.gov/sitemap/CREC_2026_sitemap.xml",
+      "discovery_sha256": "b7ce3afea05906a8f65c9c2c9a595ec3f034eccb3203076190236b24562901ce",
+      "discovery_url": "https://www.govinfo.gov/sitemap/CREC_sitemap_index.xml",
+      "proposed_action": "Sample official granules and document any third-party material and reuse terms.",
+      "rights_evidence_url": "https://www.govinfo.gov/about/policies",
+      "status": "human_review_required",
+      "title": "Congressional Record annual archive 2026"
+    },
+    {
+      "candidate_url": "https://www.govinfo.gov/sitemap/CREC_2025_sitemap.xml",
+      "discovery_sha256": "b7ce3afea05906a8f65c9c2c9a595ec3f034eccb3203076190236b24562901ce",
+      "discovery_url": "https://www.govinfo.gov/sitemap/CREC_sitemap_index.xml",
+      "proposed_action": "Sample official granules and document any third-party material and reuse terms.",
+      "rights_evidence_url": "https://www.govinfo.gov/about/policies",
+      "status": "human_review_required",
+      "title": "Congressional Record annual archive 2025"
+    },
+    {
+      "candidate_url": "https://www.govinfo.gov/sitemap/CREC_2024_sitemap.xml",
+      "discovery_sha256": "b7ce3afea05906a8f65c9c2c9a595ec3f034eccb3203076190236b24562901ce",
+      "discovery_url": "https://www.govinfo.gov/sitemap/CREC_sitemap_index.xml",
+      "proposed_action": "Sample official granules and document any third-party material and reuse terms.",
+      "rights_evidence_url": "https://www.govinfo.gov/about/policies",
+      "status": "human_review_required",
+      "title": "Congressional Record annual archive 2024"
+    },
+    {
+      "candidate_url": "https://doi.org/10.7910/DVN/UXIBNO",
+      "discovery_sha256": "1d144a4534f16834c6397adff9f7ca0f4b2e8544255612b32f534cb828b266a0",
+      "discovery_url": "https://dataverse.harvard.edu/api/search?q=parliamentary&type=dataset&per_page=5",
+      "proposed_action": "Confirm public-record origin, record-level locators, and redistribution rights before an intake proposal is approved.",
+      "rights_evidence": {
+        "license": "CC-BY-4.0",
+        "observed_license": "http://creativecommons.org/licenses/by/4.0",
+        "scope": "repository_corpus",
+        "sha256": "3d957bc3bb0d4e56fd63298192171a324b0d9001621ac3812e8a3971e25c5676",
+        "url": "https://dataverse.harvard.edu/api/datasets/:persistentId?persistentId=doi%3A10.7910%2FDVN%2FUXIBNO",
+        "version": 8
+      },
+      "status": "human_review_required",
+      "title": "Dutch Parliamentary Voting Dataset"
+    }
+  ],
+  "requires_human_approval": true,
+  "schema_version": "0.1.0"
+}

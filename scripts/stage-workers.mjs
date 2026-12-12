@@ -12,6 +12,8 @@ const required = [
   'sentinel/index.html', 'sentinel/app.mjs', 'sentinel/core.mjs', 'sentinel/sparse.mjs',
   'sentinel/sentinel.css', 'sentinel/model-v02.json', 'sentinel/evidence.json',
   'psyop-bench/index.html', 'psyop-bench/run/index.html',
+  'provenance/index.html', 'provenance/downloads/manifest.json', 'provenance/downloads/report.md',
+  'provenance/downloads/proposals.json',
 ];
 const publicExtensions = new Set(['.png', '.jpg', '.jpeg', '.webp', '.ico', '.svg', '.glb', '.css', '.js']);
 const files = new Set(required);
