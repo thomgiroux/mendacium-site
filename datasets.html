@@ -2,8 +2,19 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' blob: data:; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com https://huggingface.co; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Mendacium — Datasets</title>
+<title>Datasets | Mendacium</title>
+<meta name="description" content="Explore Mendacium datasets with source records, licensing details, and annotation methods on Hugging Face.">
+<link rel="canonical" href="https://mendacium.ca/datasets.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Datasets | Mendacium">
+<meta property="og:description" content="Explore Mendacium datasets with source records, licensing details, and annotation methods on Hugging Face.">
+<meta property="og:url" content="https://mendacium.ca/datasets.html">
+<meta property="og:image" content="https://mendacium.ca/assets/mendacium-logo.png">
+<link rel="icon" href="/assets/mendacium-logo-nav.webp" type="image/webp">
+<link rel="stylesheet" href="/assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -129,43 +140,6 @@
     line-height: 1.5;
   }
 
-  /* ───── loading / error states ───── */
-  .state {
-    min-height: 50vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 24px;
-    text-align: center;
-  }
-  .ring {
-    width: 32px; height: 32px;
-    border: 1px solid rgba(232,220,196,0.16);
-    border-top-color: var(--fg-dim);
-    border-radius: 50%;
-    animation: spin360 1.1s linear infinite;
-  }
-  @keyframes spin360 { to { transform: rotate(360deg); } }
-  .state .label {
-    font-size: 11px;
-    letter-spacing: 0.3em;
-    text-transform: uppercase;
-    color: var(--fg-dim);
-  }
-  .state .err-title {
-    font-weight: 300;
-    font-size: 28px;
-    letter-spacing: -0.01em;
-  }
-  .state .err-msg {
-    font-size: 14px;
-    color: var(--fg-dim);
-    max-width: 44ch;
-    line-height: 1.5;
-  }
-  .state.hidden { display: none; }
-
   /* ───── shared meta row (downloads) ───── */
   .meta {
     display: flex;
@@ -175,21 +149,6 @@
     font-weight: 400;
     letter-spacing: 0.04em;
     color: var(--fg-dim);
-  }
-  .meta .stat {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-  }
-  .meta .stat svg {
-    width: 14px; height: 14px;
-    stroke: var(--fg-faint);
-    fill: none;
-    stroke-width: 1.6;
-  }
-  .meta .stat b {
-    color: var(--fg);
-    font-weight: 500;
   }
 
   /* ───── hero card ───── */
@@ -209,14 +168,6 @@
     opacity: 0;
     transform: translateY(16px);
     animation: rise 0.8s cubic-bezier(.2,.7,.2,1) forwards;
-  }
-  .hero-card .tag-rank {
-    position: absolute;
-    top: 28px; right: 32px;
-    font-size: 10px;
-    letter-spacing: 0.26em;
-    text-transform: uppercase;
-    color: var(--fg-faint);
   }
   .hero-card .label {
     font-size: 11px;
@@ -269,16 +220,10 @@
     justify-content: space-between;
     margin-bottom: 24px;
   }
-  .grid-head h3 {
+  .grid-head h2 {
     font-weight: 300;
     font-size: 22px;
     letter-spacing: -0.01em;
-  }
-  .grid-head .count {
-    font-size: 11px;
-    letter-spacing: 0.24em;
-    text-transform: uppercase;
-    color: var(--fg-dim);
   }
 
   .grid {
@@ -311,7 +256,7 @@
     gap: 12px;
     flex: 1;
   }
-  .card h4 {
+  .card h3 {
     font-weight: 500;
     font-size: 19px;
     letter-spacing: -0.01em;
@@ -323,10 +268,6 @@
     font-weight: 300;
     line-height: 1.55;
     color: var(--fg-dim);
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
   }
   .card .tags { display: flex; flex-wrap: wrap; gap: 7px; }
   .card .foot {
@@ -334,6 +275,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 16px;
+    flex-wrap: wrap;
     padding-top: 16px;
     border-top: 1px solid var(--line);
   }
@@ -397,17 +339,6 @@
   }
 
   /* page transition veil — starts opaque, lifts on load */
-  #veil {
-    position: fixed;
-    inset: 0;
-    background: var(--bg);
-    z-index: 999;
-    opacity: 1;
-    pointer-events: none;
-    transition: opacity 0.5s ease;
-  }
-  body.ready #veil { opacity: 0; }
-  body.leaving #veil { opacity: 1; pointer-events: all; }
   /* Original stippled logo, reversed to suit the dark palette. */
   .brand-logo {
     width: 36px; height: 36px; object-fit: contain; flex-shrink: 0;
@@ -426,13 +357,12 @@
 </style>
 </head>
 <body>
-
-  <div id="veil"></div>
+<a href="#main" class="skip-link">Skip to content</a>
 
   <header class="chrome">
-    <a class="brand" href="index.html"><img class="brand-logo" src="assets/mendacium-logo.png" alt="" width="36" height="36" decoding="async" />Mendacium</a>
-    <nav class="nav">
-      <a href="datasets.html">Datasets</a>
+    <a class="brand" href="index.html"><img class="brand-logo" src="assets/mendacium-logo-nav.webp" alt="" width="36" height="36" decoding="async" />Mendacium</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="datasets.html" aria-current="page">Datasets</a>
       <a href="about.html">About</a>
       <a class="back" href="index.html" id="back-home">Home</a>
       <a href="/psyop-bench/">Benchmark</a>
@@ -440,234 +370,54 @@
     </nav>
   </header>
 
-  <div class="wrap">
+  <main class="wrap" id="main" tabindex="-1">
 
     <div class="page-head">
       <div class="eyebrow">Collection</div>
       <h1>Datasets</h1>
-      <p class="sub">A curated index of published corpora, ranked by adoption. Sourced live from the Hugging Face Hub.</p>
+      <p class="sub">Published corpora and benchmark data for research on political influence. Follow each dataset card for sources, reuse terms, and annotation methods.</p>
     </div>
 
-    <!-- loading -->
-    <div class="state" id="loading">
-      <div class="ring"></div>
-      <div class="label">Fetching datasets</div>
-    </div>
+    <article class="hero-card" data-dataset="LeTG/multilingual-psyop-100k">
+      <span class="label">Featured corpus</span>
+      <h2>Multilingual Political Influence-Tactic Dataset</h2>
+      <p class="desc">Annotated chunks of political and institutional speech across 13 languages. The dataset card documents the taxonomy, the source corpora, and evaluation limits.</p>
+      <div class="tags"><span class="tag">CC BY 4.0</span><span class="tag">Multilingual</span></div>
+      <div class="foot">
+        <div class="meta" data-downloads hidden></div>
+        <a class="btn" href="https://huggingface.co/datasets/LeTG/multilingual-psyop-100k"><span class="fill"></span><span>View on Hugging Face</span><span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </article>
 
-    <!-- error -->
-    <div class="state hidden" id="error">
-      <div class="err-title">Unable to load datasets</div>
-      <div class="err-msg" id="error-msg">The Hugging Face API could not be reached. Please check your connection and try again.</div>
-      <button class="btn" onclick="loadDatasets()">
-        <span class="fill"></span>
-        <span>Retry</span>
-        <span class="arrow">↻</span>
-      </button>
-    </div>
-
-    <!-- content -->
-    <main id="content" style="display:none;">
-      <div id="hero-mount"></div>
-
-      <section id="grid-section" style="display:none;">
-        <div class="grid-head">
-          <h3>More datasets</h3>
-          <span class="count" id="grid-count"></span>
-        </div>
-        <div class="grid" id="grid"></div>
-      </section>
-    </main>
-
-  </div>
-
-  <script>
-    const API_URL = 'https://huggingface.co/api/datasets?author=LeTG&sort=downloads&direction=-1&limit=20&full=true';
-    const AUTHOR = 'LeTG';
-
-    const $ = (id) => document.getElementById(id);
-
-    // ─── helpers ──────────────────────────────────────────────
-    function fmt(n) {
-      if (n == null || isNaN(n)) return '0';
-      if (n >= 1e9) return (n / 1e9).toFixed(1).replace(/\.0$/, '') + 'B';
-      if (n >= 1e6) return (n / 1e6).toFixed(1).replace(/\.0$/, '') + 'M';
-      if (n >= 1e3) return (n / 1e3).toFixed(1).replace(/\.0$/, '') + 'K';
-      return String(n);
-    }
-
-    function esc(s) {
-      return String(s == null ? '' : s)
-        .replace(/&/g, '&amp;').replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-    }
-
-    // short name without the "Author/" prefix
-    function shortName(id) {
-      const parts = String(id).split('/');
-      return parts[parts.length - 1];
-    }
-
-    function hfUrl(id) {
-      // id arrives already as "author/name" from the HF API — use as-is
-      return 'https://huggingface.co/datasets/' + id;
-    }
-
-    // pull a usable description from the various places HF may put it
-    function getDescription(d) {
-      let desc = d.description
-        || (d.cardData && (d.cardData.description || (d.cardData.pretty_name && '')))
-        || '';
-      desc = String(desc).trim();
-      // strip markdown headers / images / links lightly
-      desc = desc.replace(/!\[[^\]]*\]\([^)]*\)/g, '')   // images
-                 .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1') // links → text
-                 .replace(/[#*_`>]/g, '')                 // md symbols
-                 .replace(/\s+/g, ' ')
-                 .trim();
-      if (!desc) {
-        const pretty = d.cardData && d.cardData.pretty_name;
-        desc = pretty ? String(pretty) : 'No description provided for this dataset.';
-      }
-      return desc;
-    }
-
-    // meaningful tags only (drop machine prefixes)
-    function getTags(d, max) {
-      const raw = Array.isArray(d.tags) ? d.tags : [];
-      const clean = raw.filter(t =>
-        typeof t === 'string' &&
-        !t.includes(':') &&            // drop "size:", "license:", "modality:" etc.
-        !t.startsWith('arxiv') &&
-        t !== 'croissant' &&
-        t.length <= 22
-      );
-      // de-dup, keep order
-      const seen = new Set();
-      const out = [];
-      for (const t of clean) {
-        if (!seen.has(t)) { seen.add(t); out.push(t); }
-        if (out.length >= max) break;
-      }
-      return out;
-    }
-
-    const ICON_DL = '<svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>';
-
-    function metaRow(d) {
-      return `
-        <div class="meta">
-          <span class="stat">${ICON_DL}<b>${fmt(d.downloads)}</b>&nbsp;downloads</span>
-        </div>`;
-    }
-
-    // ─── render ───────────────────────────────────────────────
-    function renderHero(d) {
-      const name = shortName(d.id);
-      const tags = getTags(d, 6);
-      const tagsHtml = tags.length
-        ? `<div class="tags">${tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>`
-        : '';
-      return `
-        <article class="hero-card">
-          <span class="tag-rank">Most downloaded</span>
-          <span class="label">Featured</span>
-          <h2>${esc(name)}</h2>
-          <p class="desc">${esc(getDescription(d))}</p>
-          ${tagsHtml}
-          <div class="foot">
-            ${metaRow(d)}
-            <a class="btn" href="https://huggingface.co/datasets/${esc(d.id)}" target="_blank" rel="noopener">
-              <span class="fill"></span>
-              <span>View on Hugging Face</span>
-              <span class="arrow">→</span>
-            </a>
-          </div>
-        </article>`;
-    }
-
-    function renderCard(d, i) {
-      const name = shortName(d.id);
-      const tags = getTags(d, 3);
-      const tagsHtml = tags.length
-        ? `<div class="tags">${tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>`
-        : '';
-      const delay = Math.min(i * 60, 480);
-      return `
-        <article class="card" style="animation-delay:${delay}ms">
+    <section>
+      <div class="grid-head"><h2>More datasets</h2></div>
+      <div class="grid">
+        <article class="card" data-dataset="LeTG/psyop-bench">
           <div class="top">
-            <h4>${esc(name)}</h4>
-            <p class="desc">${esc(getDescription(d))}</p>
-            ${tagsHtml}
+            <h3>PSYOP-Bench</h3>
+            <p class="desc">A pilot evaluation built around public-record passages and controlled conversations. The dataset card links the items, scorer, and release results.</p>
+            <div class="tags"><span class="tag">CC BY 4.0</span></div>
           </div>
           <div class="foot">
-            ${metaRow(d)}
-            <a class="btn sm" href="https://huggingface.co/datasets/${esc(d.id)}" target="_blank" rel="noopener">
-              <span class="fill"></span>
-              <span>View</span>
-              <span class="arrow">→</span>
-            </a>
+            <div class="meta" data-downloads hidden></div>
+            <a class="btn sm" href="https://huggingface.co/datasets/LeTG/psyop-bench" aria-label="View PSYOP-Bench on Hugging Face"><span class="fill"></span><span>View</span><span class="arrow" aria-hidden="true">→</span></a>
           </div>
-        </article>`;
-    }
+        </article>
 
-    // ─── fetch ────────────────────────────────────────────────
-    async function loadDatasets() {
-      $('loading').classList.remove('hidden');
-      $('error').classList.add('hidden');
-      $('content').style.display = 'none';
-
-      try {
-        const res = await fetch(API_URL, { headers: { 'Accept': 'application/json' } });
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        const data = await res.json();
-
-        if (!Array.isArray(data) || data.length === 0) {
-          throw new Error('No datasets returned for author "' + AUTHOR + '".');
-        }
-
-        // already sorted by downloads desc from the API, but enforce it
-        data.sort((a, b) => (b.downloads || 0) - (a.downloads || 0));
-
-        const [hero, ...rest] = data;
-
-        $('hero-mount').innerHTML = renderHero(hero);
-
-        if (rest.length) {
-          $('grid').innerHTML = rest.map((d, i) => renderCard(d, i)).join('');
-          $('grid-count').textContent = rest.length + ' total';
-          $('grid-section').style.display = 'block';
-        } else {
-          $('grid-section').style.display = 'none';
-        }
-
-        $('loading').classList.add('hidden');
-        $('content').style.display = 'block';
-      } catch (err) {
-        console.error('[mendacium] dataset fetch failed:', err);
-        $('loading').classList.add('hidden');
-        $('error-msg').textContent =
-          'The Hugging Face API could not be reached (' + (err.message || 'unknown error') +
-          '). Please check your connection and try again.';
-        $('error').classList.remove('hidden');
-      }
-    }
-
-    loadDatasets();
-
-    // ─── seamless page transition (no white flash) ───────────
-    requestAnimationFrame(() => document.body.classList.add('ready'));
-    window.addEventListener('pageshow', () => {
-      document.body.classList.remove('leaving');
-      document.body.classList.add('ready');
-    });
-    [document.getElementById('back-home'), ...document.querySelectorAll('.chrome .brand')].forEach(el => {
-      if (!el) return;
-      el.addEventListener('click', (e) => {
-        e.preventDefault();
-        document.body.classList.add('leaving');
-        setTimeout(() => { window.location.href = el.getAttribute('href'); }, 480);
-      });
-    });
-  </script>
+        <article class="card" data-dataset="LeTG/congress-psyop-dataset">
+          <div class="top">
+            <h3>Congress PSYOP Dataset</h3>
+            <p class="desc">Annotated US congressional floor speech. The dataset card describes collection, label definitions, and splits.</p>
+            <div class="tags"><span class="tag">CC0 1.0</span></div>
+          </div>
+          <div class="foot">
+            <div class="meta" data-downloads hidden></div>
+            <a class="btn sm" href="https://huggingface.co/datasets/LeTG/congress-psyop-dataset" aria-label="View Congress PSYOP Dataset on Hugging Face"><span class="fill"></span><span>View</span><span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="/scripts/datasets.mjs"></script>
 </body>
 </html>

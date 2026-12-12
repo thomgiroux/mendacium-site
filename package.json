@@ -1,0 +1,12 @@
+{
+  "name": "mendacium-site",
+  "private": true,
+  "scripts": {
+    "build": "esbuild scripts/mask.js --bundle --minify --format=esm --legal-comments=eof --outfile=assets/mask.bundle.js",
+    "test": "node --test tests/*.test.mjs && python -m unittest discover -s tests"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.187.0"
+  }
+}
