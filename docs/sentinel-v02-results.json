@@ -1,0 +1,279 @@
+{
+  "frozenCommit": "eed91c9",
+  "modelSha256": "46199dab59e4d5ce8a8869e4156a69e284c319ce439d398c31ef4d37198e7e1f",
+  "sparseFit": [
+    {
+      "chars": false,
+      "development": {
+        "tp": 14,
+        "fp": 6,
+        "fn": 143,
+        "precision": 0.7,
+        "recall": 0.08917197452229299,
+        "f1": 0.15819209039548024,
+        "benign": 131,
+        "falsePositiveControls": 2,
+        "benignFpr": 0.015267175572519083
+      },
+      "commonSample": {
+        "tp": 2,
+        "fp": 6,
+        "fn": 37,
+        "precision": 0.25,
+        "recall": 0.05128205128205128,
+        "f1": 0.0851063829787234,
+        "benign": 34,
+        "falsePositiveControls": 2,
+        "benignFpr": 0.058823529411764705
+      },
+      "latency": {
+        "p50Ms": 0.405,
+        "p95Ms": 1.205
+      },
+      "threshold": 1.7,
+      "trainingRows": 3295,
+      "developmentRows": 232
+    },
+    {
+      "chars": true,
+      "development": {
+        "tp": 36,
+        "fp": 15,
+        "fn": 121,
+        "precision": 0.7058823529411765,
+        "recall": 0.22929936305732485,
+        "f1": 0.34615384615384615,
+        "benign": 131,
+        "falsePositiveControls": 3,
+        "benignFpr": 0.022900763358778626
+      },
+      "commonSample": {
+        "tp": 8,
+        "fp": 3,
+        "fn": 31,
+        "precision": 0.7272727272727273,
+        "recall": 0.20512820512820512,
+        "f1": 0.32,
+        "benign": 34,
+        "falsePositiveControls": 0,
+        "benignFpr": 0.0
+      },
+      "latency": {
+        "p50Ms": 0.752,
+        "p95Ms": 1.35
+      },
+      "threshold": 1.5,
+      "trainingRows": 3295,
+      "developmentRows": 232
+    }
+  ],
+  "runtimeDevelopment": {
+    "development": {
+      "chunks": 232,
+      "v1": {
+        "metrics": {
+          "tp": 20,
+          "fp": 10,
+          "fn": 137,
+          "precision": 0.6666666666666666,
+          "recall": 0.12738853503184713,
+          "f1": 0.21390374331550802,
+          "benign": 131,
+          "falsePositiveControls": 2,
+          "benignFpr": 0.015267175572519083
+        },
+        "latency": {
+          "p50Ms": 0.188,
+          "p95Ms": 0.793
+        }
+      },
+      "v2": {
+        "metrics": {
+          "tp": 36,
+          "fp": 15,
+          "fn": 121,
+          "precision": 0.7058823529411765,
+          "recall": 0.22929936305732485,
+          "f1": 0.34615384615384615,
+          "benign": 131,
+          "falsePositiveControls": 3,
+          "benignFpr": 0.022900763358778626
+        },
+        "latency": {
+          "p50Ms": 0.353,
+          "p95Ms": 1.339
+        }
+      }
+    },
+    "common_sample": {
+      "chunks": 60,
+      "v1": {
+        "metrics": {
+          "tp": 5,
+          "fp": 3,
+          "fn": 34,
+          "precision": 0.625,
+          "recall": 0.1282051282051282,
+          "f1": 0.2127659574468085,
+          "benign": 34,
+          "falsePositiveControls": 1,
+          "benignFpr": 0.029411764705882353
+        },
+        "latency": {
+          "p50Ms": 0.15,
+          "p95Ms": 0.694
+        }
+      },
+      "v2": {
+        "metrics": {
+          "tp": 8,
+          "fp": 3,
+          "fn": 31,
+          "precision": 0.7272727272727273,
+          "recall": 0.20512820512820512,
+          "f1": 0.32,
+          "benign": 34,
+          "falsePositiveControls": 0,
+          "benignFpr": 0.0
+        },
+        "latency": {
+          "p50Ms": 0.394,
+          "p95Ms": 1.676
+        }
+      }
+    }
+  },
+  "runtimeFinal": {
+    "final": {
+      "chunks": 209,
+      "v2": {
+        "metrics": {
+          "tp": 50,
+          "fp": 27,
+          "fn": 135,
+          "precision": 0.6493506493506493,
+          "recall": 0.2702702702702703,
+          "f1": 0.3816793893129771,
+          "benign": 98,
+          "falsePositiveControls": 1,
+          "benignFpr": 0.01020408163265306
+        },
+        "latency": {
+          "p50Ms": 0.345,
+          "p95Ms": 1.543
+        }
+      }
+    }
+  },
+  "quantizedExperiments": [
+    {
+      "experiment": "INT8 DeBERTa NLI",
+      "development": {
+        "tp": 6,
+        "fp": 65,
+        "fn": 33,
+        "precision": 0.08450704225352113,
+        "recall": 0.15384615384615385,
+        "f1": 0.10909090909090909,
+        "benign": 34,
+        "falsePositiveControls": 24,
+        "benignFpr": 0.7058823529411765
+      },
+      "calibrationThreshold": 0.05,
+      "latency": {
+        "p50Ms": 140.391,
+        "p95Ms": 397.169
+      }
+    },
+    {
+      "experiment": "INT8 multilingual MiniLM description similarity",
+      "development": {
+        "tp": 25,
+        "fp": 208,
+        "fn": 14,
+        "precision": 0.1072961373390558,
+        "recall": 0.6410256410256411,
+        "f1": 0.18382352941176472,
+        "benign": 34,
+        "falsePositiveControls": 34,
+        "benignFpr": 1.0
+      },
+      "calibrationThreshold": 0.05,
+      "latency": {
+        "p50Ms": 16.751,
+        "p95Ms": 46.027
+      }
+    },
+    {
+      "experiment": "INT8 multilingual MiniLM supervised centroids",
+      "development": {
+        "tp": 37,
+        "fp": 102,
+        "fn": 2,
+        "precision": 0.26618705035971224,
+        "recall": 0.9487179487179487,
+        "f1": 0.4157303370786517,
+        "benign": 34,
+        "falsePositiveControls": 10,
+        "benignFpr": 0.29411764705882354
+      },
+      "calibrationThreshold": 0.020000000000000018,
+      "latency": {
+        "p50Ms": 14.628,
+        "p95Ms": 42.677
+      },
+      "prototypes": 118
+    },
+    {
+      "experiment": "exploratory transferred centroids",
+      "language": "es",
+      "sample": 60,
+      "machineLabelAgreement": {
+        "tp": 14,
+        "fp": 128,
+        "fn": 10,
+        "precision": 0.09859154929577464,
+        "recall": 0.5833333333333334,
+        "f1": 0.1686746987951807,
+        "benign": 36,
+        "falsePositiveControls": 20,
+        "benignFpr": 0.5555555555555556
+      },
+      "latency": {
+        "p50Ms": 43.78,
+        "p95Ms": 55.034
+      }
+    },
+    {
+      "experiment": "exploratory transferred centroids",
+      "language": "fr",
+      "sample": 60,
+      "machineLabelAgreement": {
+        "tp": 10,
+        "fp": 202,
+        "fn": 3,
+        "precision": 0.04716981132075472,
+        "recall": 0.7692307692307693,
+        "f1": 0.08888888888888889,
+        "benign": 47,
+        "falsePositiveControls": 39,
+        "benignFpr": 0.8297872340425532
+      },
+      "latency": {
+        "p50Ms": 41.769,
+        "p95Ms": 54.721
+      }
+    }
+  ],
+  "browserProbe": {
+    "onnxruntimeWeb": "1.31.1",
+    "initializationMs": 1348.6,
+    "warmP50Ms": 16.7,
+    "warmP95Ms": 80.8,
+    "dimensions": [
+      1,
+      10,
+      384
+    ]
+  }
+}

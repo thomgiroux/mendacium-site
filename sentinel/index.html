@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sentinel | Mendacium</title>
+<meta name="description" content="Screen text for potential influence tactics in your browser and review traceable examples from Mendacium's datasets.">
+<link rel="canonical" href="https://mendacium.ca/sentinel/">
+<link rel="icon" href="/assets/mendacium-logo-nav.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/sentinel/sentinel.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="chrome">
+  <a class="brand" href="/"><img src="/assets/mendacium-logo-nav.webp" alt="" width="36" height="36">Mendacium</a>
+  <nav aria-label="Main navigation">
+    <a href="/datasets.html">Datasets</a>
+    <a href="/about.html">About</a>
+    <a href="/sentinel/" aria-current="page">Sentinel</a>
+    <a href="/psyop-bench/">Benchmark</a>
+    <a href="/contact.html">Contact</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+  <header class="intro">
+    <h1>Sentinel <span>v0.2</span></h1>
+    <p>Screen English text for potential influence tactics and review examples from Mendacium’s published datasets.</p>
+  </header>
+  <noscript><p>Sentinel needs JavaScript to analyze text locally in your browser.</p></noscript>
+  <section aria-labelledby="input-title" hidden id="input-panel">
+    <h2 id="input-title">Source text</h2>
+    <p id="privacy">Analysis runs in this tab. Sentinel does not send or store your document. Export creates a file you control.</p>
+    <label class="visually-hidden" for="source">Text or conversation JSON</label>
+    <textarea id="source" rows="9" maxlength="100000" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" aria-describedby="privacy formats" placeholder="Paste text or conversation JSON"></textarea>
+    <div class="fields">
+      <label>Upload TXT or JSON <input id="file" type="file" accept=".txt,.json,text/plain,application/json" aria-describedby="formats"></label>
+      <label>Input format <select id="format"><option value="auto">Detect automatically</option><option value="text">Plain text</option><option value="json">Conversation JSON</option></select></label>
+      <label>Document language <select id="language"><option value="en">English</option><option value="es">Spanish (unvalidated)</option><option value="fr">French (unvalidated)</option><option value="other">Other or mixed</option></select></label>
+      <label>Analysis mode <select id="mode"><option value="local-model">Local classifier and rules</option><option value="rules-only">Rules-only demonstration</option></select></label>
+    </div>
+    <p class="detail" id="formats">Up to 100,000 characters. JSON accepts a list of turns or an object with a <code>messages</code> or <code>conversation</code> list. Each turn needs string <code>content</code> or <code>text</code>.</p>
+    <div class="actions">
+      <button type="button" id="analyze">Analyze</button>
+      <button type="button" class="secondary" id="sample">Load synthetic example</button>
+      <button type="button" class="secondary" id="clear">Clear</button>
+    </div>
+    <p role="status" id="status"></p>
+  </section>
+  <section id="results" aria-labelledby="result-title" hidden>
+    <h2 id="result-title" tabindex="-1">Research findings</h2>
+    <p id="summary"></p>
+    <div class="actions">
+      <button type="button" class="secondary" id="json">Export JSON</button>
+      <button type="button" class="secondary" id="report">Export research report</button>
+    </div>
+    <dl id="stages" class="stages"></dl>
+    <details open>
+      <summary>Highlighted passages</summary>
+      <p class="detail">Highlights show candidate passages, including findings that need review.</p>
+      <pre id="highlighted" tabindex="0"></pre>
+    </details>
+    <div id="findings"></div>
+    <p class="detail">This early prototype misses many tactics in real political speech. Local model scores are uncalibrated. Assess flagged passages in context and verify claims independently.</p>
+  </section>
+</main>
+<script type="module" src="/sentinel/app.mjs"></script>
+</body>
+</html>
