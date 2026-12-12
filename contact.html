@@ -2,8 +2,19 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' blob: data:; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Mendacium — Contact</title>
+<title>Contact | Mendacium</title>
+<meta name="description" content="Contact Mendacium with research questions, source corrections, and benchmark submissions.">
+<link rel="canonical" href="https://mendacium.ca/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact | Mendacium">
+<meta property="og:description" content="Contact Mendacium with research questions, source corrections, and benchmark submissions.">
+<meta property="og:url" content="https://mendacium.ca/contact.html">
+<meta property="og:image" content="https://mendacium.ca/assets/mendacium-logo.png">
+<link rel="icon" href="/assets/mendacium-logo-nav.webp" type="image/webp">
+<link rel="stylesheet" href="/assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -367,9 +378,10 @@
 </style>
 </head>
 <body>
+<a href="#main" class="skip-link">Skip to content</a>
 <header class="chrome">
-    <a class="brand" href="index.html"><img class="brand-logo" src="assets/mendacium-logo.png" alt="" width="36" height="36" decoding="async" />Mendacium</a>
-    <nav class="nav">
+    <a class="brand" href="index.html"><img class="brand-logo" src="assets/mendacium-logo-nav.webp" alt="" width="36" height="36" decoding="async" />Mendacium</a>
+    <nav class="nav" aria-label="Main navigation">
       <a href="datasets.html">Datasets</a>
       <a href="about.html">About</a>
       <a href="index.html">Home</a>
@@ -377,9 +389,9 @@
       <a href="contact.html" class="active" aria-current="page">Contact</a>
     </nav>
   </header>
-  <main class="wrap">
+  <main class="wrap" id="main" tabindex="-1">
     <div class="page-head"><h1>Contact</h1></div>
-    <p class="contact-copy">For any queries, please send a message to:<br>
+    <p class="contact-copy">For research questions, source corrections, or benchmark submissions, email<br>
       <a href="mailto:contact.mendacium@gmail.com">contact.mendacium@gmail.com</a>
     </p>
   </main>

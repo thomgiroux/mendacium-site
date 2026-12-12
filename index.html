@@ -2,11 +2,19 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' blob: data:; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Mendacium</title>
-<link rel="preload" href="assets/mendacium-logo.png" as="image" fetchpriority="high" />
-<link rel="preload" href="assets/opera-mask.glb" as="fetch" crossorigin />
-<link rel="modulepreload" href="https://unpkg.com/three@0.160.0/build/three.module.js" />
+<title>Mendacium | Provenance-first research on political influence</title>
+<meta name="description" content="Mendacium publishes traceable datasets and benchmarks for studying rhetorical influence in political speech.">
+<link rel="canonical" href="https://mendacium.ca/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mendacium | Provenance-first research on political influence">
+<meta property="og:description" content="Mendacium publishes traceable datasets and benchmarks for studying rhetorical influence in political speech.">
+<meta property="og:url" content="https://mendacium.ca/">
+<meta property="og:image" content="https://mendacium.ca/assets/mendacium-logo.png">
+<link rel="icon" href="/assets/mendacium-logo-nav.webp" type="image/webp">
+<link rel="stylesheet" href="/assets/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -25,12 +33,11 @@
     color: var(--fg);
     font-family: "Space Grotesk", sans-serif;
     -webkit-font-smoothing: antialiased;
-    overflow: hidden;
   }
 
   /* top chrome */
   .chrome {
-    position: fixed;
+    position: absolute;
     top: 0; left: 0; right: 0;
     padding: 28px 40px;
     z-index: 10;
@@ -71,7 +78,8 @@
 
   /* hero */
   .hero {
-    height: 100vh;
+    min-height: 100svh;
+    padding: 105px 16px 24px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -83,7 +91,7 @@
   .mask-stage {
     position: relative;
     width: min(72vh, 92vw);
-    height: min(72vh, 78vh);
+    height: min(65vh, 92vw);
   }
   #mask-canvas {
     width: 100%; height: 100%; display: block;
@@ -103,6 +111,12 @@
   .mask-stage.is-ready .mask-placeholder { opacity: 0; }
   @media (prefers-reduced-motion: reduce) {
     #mask-canvas, .mask-placeholder { transition: none; }
+  }
+
+  #mask-motion {
+    background: transparent; color: var(--fg-dim); border: 0;
+    font: inherit; font-size: .75rem; text-decoration: underline;
+    cursor: pointer; min-height: 24px; margin: -24px 0;
   }
 
   /* button */
@@ -144,18 +158,6 @@
   .btn:hover .fill { transform: translateY(0); }
   .btn:hover .arrow { transform: translateX(5px); }
 
-  /* page transition veil — starts opaque, lifts on load, drops on exit */
-  #veil {
-    position: fixed;
-    inset: 0;
-    background: var(--bg);
-    z-index: 999;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.5s ease;
-  }
-  body.ready #veil { opacity: 0; }
-  body.leaving #veil { opacity: 1; pointer-events: all; }
   /* Original stippled logo, reversed to suit the dark palette. */
   .brand-logo {
     width: 36px; height: 36px; object-fit: contain; flex-shrink: 0;
@@ -174,209 +176,34 @@
 </style>
 </head>
 <body>
+<a href="#main" class="skip-link">Skip to content</a>
 
-  <div id="veil"></div>
-
-  <div class="chrome">
-    <span class="brand"><img class="brand-logo" src="assets/mendacium-logo.png" alt="" width="36" height="36" decoding="async" />Mendacium</span>
-    <nav class="nav">
+  <header class="chrome">
+    <span class="brand"><img class="brand-logo" src="assets/mendacium-logo-nav.webp" alt="" width="36" height="36" decoding="async" />Mendacium</span>
+    <nav class="nav" aria-label="Main navigation">
       <a href="datasets.html" id="nav-datasets">Datasets</a>
       <a href="about.html" id="nav-about">About</a>
       <a href="/psyop-bench/">Benchmark</a>
       <a href="contact.html">Contact</a>
     </nav>
-  </div>
+  </header>
 
-  <section class="hero">
+  <main class="hero" id="main" tabindex="-1">
+    <h1 class="visually-hidden">Mendacium</h1>
     <div class="mask-stage" id="mask-stage">
-      <canvas id="mask-canvas" aria-label="Rotating theatrical mask" role="img"></canvas>
+      <canvas id="mask-canvas" aria-hidden="true" aria-label="Rotating theatrical mask" role="img"></canvas>
       <div class="mask-placeholder" id="mask-placeholder">
-        <img src="assets/mendacium-logo.png" alt="Mendacium theatrical masks" width="1254" height="1254" fetchpriority="high" />
+        <img src="assets/mendacium-logo.webp" alt="Mendacium theatrical masks" width="1254" height="1254" fetchpriority="high" />
       </div>
     </div>
 
-    <a href="datasets.html" class="btn" id="explore">
+    <button type="button" id="mask-motion" hidden>Pause mask animation</button>
+    <a href="datasets.html" class="btn">
       <span class="fill"></span>
       <span>Explore Datasets</span>
       <span class="arrow">→</span>
     </a>
-  </section>
-
-  <script type="importmap">
-  {
-    "imports": {
-      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
-      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
-    }
-  }
-  </script>
-
-  <script type="module">
-    import * as THREE from 'three';
-    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-    import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-
-    // ─── tweakable params ─────────────────────────────────────
-    const GLB_PATH        = 'assets/opera-mask.glb';
-    const ROTATION_SPEED  = 0.5;    // radians/sec — full 360° Y spin
-    const PARALLAX_LERP   = 0.05;   // cursor follow smoothing
-    const PARALLAX_TILT   = 0.28;   // max tilt toward cursor (radians)
-    const FIT_SIZE        = 2.0;    // world units the model's largest dim maps to
-    // ──────────────────────────────────────────────────────────
-
-    const canvas   = document.getElementById('mask-canvas');
-    const stage = document.getElementById('mask-stage');
-    const placeholder = document.getElementById('mask-placeholder');
-    let modelReady = false;
-    let revealed = false;
-
-    // ─── scene / camera / renderer ───────────────────────────
-    const scene = new THREE.Scene();
-    scene.background = null;                 // transparent → page's #000 shows through
-
-    const camera = new THREE.PerspectiveCamera(35, 1, 0.1, 100);
-    camera.position.set(0, 0, 5);
-
-    const renderer = new THREE.WebGLRenderer({
-      canvas, antialias: true, alpha: true,
-      powerPreference: 'high-performance'
-    });
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-    renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.15;
-    renderer.outputColorSpace = THREE.SRGBColorSpace;
-
-    // ─── environment (so PBR metal/roughness doesn't render black) ──
-    const pmrem = new THREE.PMREMGenerator(renderer);
-    const envRT = pmrem.fromScene(new RoomEnvironment(), 0.04);
-    scene.environment = envRT.texture;
-
-    // ─── lighting: ambient + directional, dramatic on dark bg ──
-    const ambient = new THREE.AmbientLight(0xffffff, 0.25);
-    scene.add(ambient);
-
-    // key — strong directional from upper right
-    const key = new THREE.DirectionalLight(0xfff1d6, 2.6);
-    key.position.set(3, 4, 3);
-    scene.add(key);
-
-    // fill — soft, cool, from the left
-    const fill = new THREE.DirectionalLight(0xc6d4e8, 0.7);
-    fill.position.set(-3, 0.5, 2);
-    scene.add(fill);
-
-    // rim — warm backlight to separate the silhouette from black
-    const rim = new THREE.DirectionalLight(0xffd9a8, 0.9);
-    rim.position.set(-1, 1, -3);
-    scene.add(rim);
-
-    // ─── pivot group (so auto-rotation + parallax compose cleanly) ──
-    const pivot = new THREE.Group();
-    scene.add(pivot);
-
-    // ─── load model ──────────────────────────────────────────
-    const loader = new GLTFLoader();
-    loader.load(
-      GLB_PATH,
-      (gltf) => {
-        const model = gltf.scene;
-
-        // center on origin and scale to a consistent size
-        const box = new THREE.Box3().setFromObject(model);
-        const size = new THREE.Vector3();
-        const center = new THREE.Vector3();
-        box.getSize(size);
-        box.getCenter(center);
-
-        const maxDim = Math.max(size.x, size.y, size.z) || 1;
-        const scale = FIT_SIZE / maxDim;
-        model.scale.setScalar(scale);
-
-        // re-evaluate center after scaling and offset so model sits at origin
-        model.position.set(
-          -center.x * scale,
-          -center.y * scale,
-          -center.z * scale
-        );
-
-        pivot.add(model);
-        modelReady = true;
-      },
-      undefined,
-      (err) => {
-        console.error('[mendacium] failed to load GLB:', err);
-        // Keep the logo visible if the model cannot load.
-      }
-    );
-
-    // ─── interaction: smooth cursor parallax ─────────────────
-    const targetTilt  = { x: 0, y: 0 };
-    const currentTilt = { x: 0, y: 0 };
-
-    window.addEventListener('mousemove', (e) => {
-      const nx = (e.clientX / window.innerWidth)  * 2 - 1;
-      const ny = (e.clientY / window.innerHeight) * 2 - 1;
-      targetTilt.y = nx * PARALLAX_TILT;
-      targetTilt.x = -ny * PARALLAX_TILT * 0.5;
-    });
-
-    // ─── render loop ─────────────────────────────────────────
-    const clock = new THREE.Clock();
-
-    function animate() {
-      const dt = Math.min(clock.getDelta(), 0.05);
-
-      // auto-rotate the model itself on Y
-      pivot.rotation.y += ROTATION_SPEED * dt;
-
-      // parallax tilts the whole pivot toward the cursor
-      currentTilt.x += (targetTilt.x - currentTilt.x) * PARALLAX_LERP;
-      currentTilt.y += (targetTilt.y - currentTilt.y) * PARALLAX_LERP;
-      pivot.rotation.x = currentTilt.x;
-      pivot.position.x = currentTilt.y * 0.15;
-
-      renderer.render(scene, camera);
-      // Reveal only after a frame containing the model has been rendered.
-      if (modelReady && !revealed) {
-        revealed = true;
-        requestAnimationFrame(() => {
-          stage.classList.add('is-ready');
-          placeholder.setAttribute('aria-hidden', 'true');
-        });
-      }
-      requestAnimationFrame(animate);
-    }
-
-    // ─── responsive ──────────────────────────────────────────
-    function resize() {
-      const rect = canvas.getBoundingClientRect();
-      const w = rect.width, h = rect.height;
-      renderer.setSize(w, h, false);
-      camera.aspect = w / h;
-      camera.updateProjectionMatrix();
-    }
-    window.addEventListener('resize', resize);
-
-    resize();
-    animate();
-  </script>
-
-  <script>
-    // ─── seamless page transition (no white flash) ───────────
-    requestAnimationFrame(() => document.body.classList.add('ready'));
-    window.addEventListener('pageshow', () => {
-      // handle back/forward cache restore
-      document.body.classList.remove('leaving');
-      document.body.classList.add('ready');
-    });
-    const explore = document.getElementById('explore');
-    if (explore) {
-      explore.addEventListener('click', (e) => {
-        e.preventDefault();
-        document.body.classList.add('leaving');
-        setTimeout(() => { window.location.href = explore.getAttribute('href'); }, 480);
-      });
-    }
-  </script>
+  </main>
+  <script type="module" src="/scripts/home.js"></script>
 </body>
 </html>
