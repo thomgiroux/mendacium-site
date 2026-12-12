@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src https://fonts.googleapis.com https://fonts.gstatic.com; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Connect an MCP client to Mendacium’s pinned research data, citation verification, and local Sentinel analysis.">
+<title>Mendacium MCP</title>
+<link rel="canonical" href="https://mendacium.ca/mcp/">
+<link rel="icon" href="/assets/mendacium-logo-nav.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/sentinel/sentinel.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="chrome">
+  <a class="brand" href="/"><img src="/assets/mendacium-logo-nav.webp" alt="" width="36" height="36">Mendacium</a>
+  <nav aria-label="Main navigation">
+    <a href="/datasets.html">Datasets</a>
+    <a href="/sentinel/">Sentinel</a>
+    <a href="/psyop-bench/">Benchmark</a>
+    <a href="/mcp/" aria-current="page">MCP</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+  <header class="intro">
+    <h1>Mendacium MCP <span>v0.1</span></h1>
+    <p>Connect a Model Context Protocol client to pinned research citations, public-record examples, and Sentinel v0.2.</p>
+  </header>
+  <section aria-labelledby="setup">
+    <h2 id="setup">Install locally</h2>
+    <p>Use Node.js 22 or later and Git. The client launches the server over standard input and output. The website hosts these instructions. A remote MCP endpoint is not available.</p>
+    <pre tabindex="0"><code>git clone https://github.com/thomgiroux/mendacium-site.git
+cd mendacium-site
+npm ci --omit=dev --ignore-scripts
+npm run mcp:demo</code></pre>
+    <p>The demo launches the server using the official MCP SDK client and verifies a real citation.</p>
+
+    <h3>Codex</h3>
+    <pre tabindex="0"><code>codex mcp add mendacium -- node "/absolute/path/mendacium-site/mcp/server.mjs"
+codex mcp get mendacium</code></pre>
+
+    <h3>Claude Code</h3>
+    <pre tabindex="0"><code>claude mcp add --transport stdio --scope user mendacium -- node "/absolute/path/mendacium-site/mcp/server.mjs"
+claude mcp list</code></pre>
+
+    <h3>Claude Desktop and other stdio clients</h3>
+    <p>In Claude Desktop, open Settings, choose Developer, then Edit Config. Add the server to the existing <code>mcpServers</code> object and restart the app. In other local MCP clients, use the same command and arguments.</p>
+    <pre tabindex="0"><code>{
+  "mcpServers": {
+    "mendacium": {
+      "command": "node",
+      "args": ["/absolute/path/mendacium-site/mcp/server.mjs"]
+    }
+  }
+}</code></pre>
+    <p class="detail">Replace the sample path with your checkout path. If your GUI client cannot find Node.js, use the absolute path to the Node executable for <code>command</code>.</p>
+  </section>
+  <section aria-labelledby="examples">
+    <h2 id="examples">Research examples</h2>
+    <ul>
+      <li>“Find Congressional Record excerpts annotated as appeals to fear. Retrieve one and verify its pinned row checksum before citing it.”</li>
+      <li>“Find datasets for political speech and list their reuse terms. Explain which license applies to each dataset and which applies to the original excerpt.”</li>
+      <li>“Run Sentinel on this English transcript. Summarize the flagged passages, review notes, source citations, and uncertainty.”</li>
+      <li>“Summarize PSYOP-Bench’s pilot scope and headline metric using aggregate metadata.”</li>
+    </ul>
+    <p class="detail"><code>search_datasets</code>, <code>search_annotated_examples</code>, <code>retrieve_source</code>, <code>verify_provenance</code>, <code>get_tactic_taxonomy</code>, <code>get_benchmark_metadata</code>, and <code>analyze_text</code> return structured JSON.</p>
+  </section>
+  <section aria-labelledby="limits">
+    <h2 id="limits">Evidence and limits</h2>
+    <p>Verification checks a bundled row from a pinned Hugging Face revision. It does not contact the Hub at runtime. Benchmark tools expose release metadata and taxonomy. The excerpt index contains reviewed public-record rows from the Congress and multilingual datasets.</p>
+    <p>On 209 source-separated English Congressional Record chunks, Sentinel v0.2 measured 64.9% candidate-label precision, 27.0% recall, and 38.2% micro F1. It flagged 1 of 98 benign controls. The results support exploratory research with human review.</p>
+    <p>The local server does not send or store submitted text. Review your client’s data handling before sending sensitive material. Client models may process prompts and tool results outside your device.</p>
+    <p><a href="https://github.com/thomgiroux/mendacium-site">Source and developer documentation</a> · <a href="https://github.com/thomgiroux/mendacium-site/blob/fac5754653b3e310a29fcf1f30d46020113c0e34/docs/sentinel-v02-results.md">Sentinel evaluation</a></p>
+  </section>
+</main>
+</body>
+</html>

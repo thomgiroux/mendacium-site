@@ -159,3 +159,11 @@ transfer. The local scores and uncertainty categories are uncalibrated.
 with pinned local weights or an explicitly selected provider. The evaluation
 produces a private Inspect log and public-safe aggregate reports using the
 original prompts, parser, and pooled metrics.
+## Mendacium MCP v0.1
+
+The local stdio server exposes Mendacium dataset search, annotated examples,
+source verification, taxonomy, benchmark metadata, and Sentinel v0.2. It uses
+only bundled public data and requires no credentials or hosted service.
+
+- [Install with Codex, Claude, or another client](https://mendacium.ca/mcp/)
+- [Protocol, provenance, tests, and hosting investigation](docs/mcp.md)
