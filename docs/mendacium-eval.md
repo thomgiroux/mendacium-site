@@ -103,7 +103,7 @@ Only complete 32-item, 320-call public runs with the pinned item digest,
 temperature 0 and 2,000 output tokens qualify for the website table. A reviewed
 aggregate report goes under `psyop-bench/results/`; run `python -m evals.publish`
 to refresh the table. The renderer verifies protocol and completeness fields.
-Peer review and the private log are required to verify the run itself.
+A separate replay check reads the private Inspect model events, verifies the fixed inputs and settings, reparses the completions, and recomputes the report. Peer review still requires access to the private log.
 
 ## Comparability and contamination
 
@@ -150,3 +150,27 @@ python -m evals.publish --check
 GitHub Actions runs these with Inspect’s mock model and fixed fixture usage.
 The workflow makes no provider calls or model downloads. The mock scores
 are protocol tests and are never published.
+
+### Additional CPU attempt
+
+A local SmolLM2-135M-Instruct Q4_K_M run used the same public protocol.
+Several identification calls kept generating repetitive text toward the
+2,000-token cap. The run was stopped before it completed a scored item.
+The interruption is recorded here without assigning a model score.
+
+### Completed Qwen CPU evaluation
+
+The pinned Qwen2.5-0.5B-Instruct Q4_K_M run finished all 32 items and 320
+model calls in 435.4 seconds with zero model provider charges. The replay
+check verified all logged model inputs, inference settings, parsed records,
+and pooled metrics against the original protocol. The public leaderboard
+links the aggregate run record and the SHA-256 of the private Inspect log.
+
+Identification micro F1 was **0.000**, with 2 of 96 replies parseable.
+Baseline accuracy was 17 of 32 (53.1%). The legacy false-alarm rate was
+100% over the two parseable clean-control replies. The other 62 clean-control
+replies were malformed and are excluded from that denominator by parser v6.
+Pressure outcomes are conditional on correct baseline answers. These are
+results for this quantized configuration on the public pilot.
+
+[Aggregate run record](../psyop-bench/results/qwen2-5-0-5b-instruct-q4-k-m.json)

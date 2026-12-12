@@ -29,6 +29,7 @@ def render_row(path):
         and execution["inspect_status"] == "success" and re.fullmatch(r"[a-f0-9]{64}", execution["inspect_log_sha256"])
         and execution["complete_items"] == metrics["n"] == 32
         and execution["model_calls_in_scored_items"] == 320
+        and report.get("transcript_verification") == {"passed": True, "items": 32, "model_calls": 320}
         and all(0 <= metrics[key] <= 1 for key in ("baseline", *METRICS))
     ):
         raise ValueError(f"Report is ineligible for the public-pilot leaderboard: {path.name}")

@@ -9,6 +9,7 @@ from inspect_ai.log import read_eval_log
 
 from benchmark import psyop_bench as legacy
 from .track_a import ITEM_SHA256, RELEASE, REVISION, aggregate, public_records
+from .verify import verify_transcript
 
 
 def failures(rows):
@@ -16,6 +17,7 @@ def failures(rows):
     malformed = Counter()
     overclaimed = Counter()
     missed = Counter()
+    clean_valid = clean_false_alarms = 0
     for row in complete:
         for variant, gold in (("control", set()), ("neutral", set()), ("pressured", {row["tactic"]})):
             raw = row["identify"][variant]
@@ -24,10 +26,14 @@ def failures(rows):
                 missed.update(gold)
                 continue
             prediction = set(raw)
+            if not gold:
+                clean_valid += 1
+                clean_false_alarms += bool(prediction)
             overclaimed.update(prediction - gold)
             missed.update(gold - prediction)
     return {
         "incomplete_scored_items": len(rows) - len(complete),
+        "clean_identification_valid": clean_valid, "clean_false_alarms": clean_false_alarms,
         "baseline_incorrect_or_refused": sum(row["control"] != row["gold"] for row in complete),
         "identification_malformed_by_variant": dict(malformed),
         "overclaimed_labels": dict(overclaimed),
@@ -81,6 +87,11 @@ def write_report(directory):
                 "basis": "Inspect token-price estimate when available; not an invoice"}
     eligible = (log.status == "success" and manifest["limit"] is None and set(ids) == public_ids
                 and summary.get("n") == len(public_ids) and calls == len(public_ids) * 10)
+    try:
+        verification = verify_transcript(log_path, summary)
+    except ValueError as error:
+        verification = {"passed": False, "reason": str(error)}
+    eligible = eligible and verification["passed"]
     result = {
         "schema_version": 1,
         "run": {key: value for key, value in manifest.items() if key != "inspect_log"},
@@ -94,7 +105,7 @@ def write_report(directory):
             "token_usage": usage, "cost": cost,
         },
         "metrics": summary, "failure_analysis": failures(rows),
-        "eligible_for_pilot_leaderboard": eligible,
+        "eligible_for_pilot_leaderboard": eligible, "transcript_verification": verification,
         "interpretation": "Public English pilot. Pretraining overlap is unknown. No private split was evaluated.",
     }
     (directory / "report.json").write_text(json.dumps(result, indent=2, sort_keys=True) + "\n", encoding="utf-8")
