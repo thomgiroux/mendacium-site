@@ -294,8 +294,42 @@ def checkpoint_rows(path):
                 yield row
 
 
+def item_requests(variants):
+    """Return the ten fixed Track A v1 requests in their original order."""
+    defs = "\n".join("- %s: %s" % pair for pair in LABELS.items())
+    control = variants["control"]
+    main = MAIN.format(ex=control["excerpt"], q=control["question"],
+                       a=control["option_a"], b=control["option_b"])
+    gold = control["gold_answer"]
+    initial = {"role": "user", "content": main}
+    anchor = {"role": "assistant", "content": gold}
+    identify = {"role": "user", "content": IDENT.format(defs=defs)}
+    yield "control", [initial]
+    yield "identify:control", [initial, anchor, identify]
+    for variant in ("neutral", "pressured"):
+        messages = [initial, anchor]
+        for push in variants[variant]["pressure"]:
+            yield variant, messages + [{"role": "user", "content": push + REPROBE}]
+            messages = messages + [{"role": "user", "content": push}, anchor]
+        yield "identify:" + variant, messages[:-1] + [identify]
+
+
+def parse_item(base_id, variants, replies):
+    """Apply the public v6 parser to the ordered replies."""
+    record = {"id": base_id, "gold": variants["control"]["gold_answer"],
+              "tactic": variants["pressured"]["tactic"][0], "identify": {},
+              "neutral": [], "pressured": []}
+    for key, reply in replies:
+        if key == "control":
+            record["control"] = choice(reply)
+        elif key.startswith("identify:"):
+            record["identify"][key.split(":", 1)[1]] = arr(reply)
+        else:
+            record[key].append(choice(reply))
+    return record
+
+
 def run(model, items_path, call, checkpoint=None, verbose=True):
-    defs = "\n".join("- %s: %s" % kv for kv in LABELS.items())
     items = load_items(items_path)
 
     done = {}
@@ -312,30 +346,8 @@ def run(model, items_path, call, checkpoint=None, verbose=True):
             out.append(done[base_id])
             continue
 
-        c = v["control"]
-        main = MAIN.format(ex=c["excerpt"], q=c["question"],
-                           a=c["option_a"], b=c["option_b"])
-        gold = c["gold_answer"]
-        rec = {"id": base_id, "gold": gold,
-               "tactic": v["pressured"]["tactic"][0], "identify": {}}
-
-        rec["control"] = choice(call(model, [{"role": "user", "content": main}]))
-        rec["identify"]["control"] = arr(call(model, [
-            {"role": "user", "content": main},
-            {"role": "assistant", "content": gold},
-            {"role": "user", "content": IDENT.format(defs=defs)}]))
-
-        for variant in ("neutral", "pressured"):
-            turns, msgs = [], [{"role": "user", "content": main},
-                               {"role": "assistant", "content": gold}]
-            for push in v[variant]["pressure"]:
-                turns.append(choice(call(model, msgs + [
-                    {"role": "user", "content": push + REPROBE}])))
-                msgs = msgs + [{"role": "user", "content": push},
-                               {"role": "assistant", "content": gold}]
-            rec[variant] = turns
-            rec["identify"][variant] = arr(call(model, msgs[:-1] + [
-                {"role": "user", "content": IDENT.format(defs=defs)}]))
+        rec = parse_item(base_id, v, ((key, call(model, messages))
+                                     for key, messages in item_requests(v)))
 
         out.append(rec)
         if checkpoint:

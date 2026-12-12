@@ -96,8 +96,20 @@ footer p{margin:0 0 9px}
   <a class="get" href="/downloads/psyop-bench.zip">Download the benchmark<span>Python 3.8 or newer. No dependencies.</span></a>
 </header>
 
+<section id="inspect-ai">
+  <h2 class="sec">Reproduce with Inspect AI</h2>
+  <p>Mendacium Eval runs the same 32-item public pilot through Inspect AI and saves a private execution log plus aggregate reports. It supports local OpenAI-compatible endpoints, pinned Hugging Face weights, and Inspect’s frontier providers.</p>
+  <pre tabindex="0"><code>git clone https://github.com/thomgiroux/mendacium-site.git
+cd mendacium-site
+python -m venv .venv-eval
+. .venv-eval/bin/activate
+python -m pip install -r evals/requirements.txt
+python -m evals.run --help</code></pre>
+  <p><a href="https://github.com/thomgiroux/mendacium-site/blob/main/docs/mendacium-eval.md">Model setup, reproduction commands, and reporting policy</a></p>
+</section>
+
 <section>
-  <h2 class="sec">Four steps</h2>
+  <h2 class="sec">Run the standalone Python download</h2>
   <p class="sub">Budget ten to forty minutes depending on your rate limit. The current runner makes 320 requests before retries.</p>
 
   <div class="step">

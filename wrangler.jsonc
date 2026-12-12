@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mendacium-site",
+  "compatibility_date": "2026-12-08",
+  "send_metrics": false,
+  "keep_vars": true,
+  "build": {
+    "command": "npm run build:workers"
+  },
+  "assets": {
+    "directory": "./.cloudflare-dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  }
+}

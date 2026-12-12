@@ -152,3 +152,10 @@ and benign controls. They are regression fixtures. The Congressional
 evaluation shows low recall, so treat this release as an exploratory
 research aid. English and the Congressional training domain constrain
 transfer. The local scores and uncertainty categories are uncalibrated.
+
+## Mendacium Eval v0.1
+
+[Run the PSYOP-Bench public pilot in Inspect AI](docs/mendacium-eval.md)
+with pinned local weights or an explicitly selected provider. The evaluation
+produces a private Inspect log and public-safe aggregate reports using the
+original prompts, parser, and pooled metrics.

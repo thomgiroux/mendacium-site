@@ -1,2 +1,8 @@
 node_modules/
 __pycache__/
+
+eval-runs/
+.venv-eval/
+
+.cloudflare-dist/
+.wrangler/
