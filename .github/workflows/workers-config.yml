@@ -1,0 +1,32 @@
+name: Workers configuration
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  workers-config:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      WRANGLER_HIDE_BANNER: 'true'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - run: npm run check:workers
+      - run: npm run preview:workers -- --dry-run
+      - name: Verify routes in the local Workers runtime
+        run: |
+          npx --no-install wrangler dev --local --ip 127.0.0.1 --port 8796 > "${RUNNER_TEMP}/worker.log" 2>&1 &
+          worker_pid=$!
+          trap 'kill "$worker_pid" 2>/dev/null || true; cat "${RUNNER_TEMP}/worker.log"' EXIT
+          curl --fail --silent --retry 20 --retry-all-errors --retry-delay 1 --output /dev/null http://127.0.0.1:8796/
+          node scripts/check-workers.mjs

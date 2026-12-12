@@ -1,0 +1,47 @@
+import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
+
+const base = new URL(process.argv[2] ?? 'http://127.0.0.1:8796');
+const read = (path, redirect = 'follow') => fetch(new URL(path, base), { redirect, signal: AbortSignal.timeout(5000) });
+
+for (const [path, canonical] of [
+  ['/about.html', '/about'], ['/datasets.html', '/datasets'], ['/contact.html', '/contact'],
+  ['/sentinel', '/sentinel/'], ['/psyop-bench', '/psyop-bench/'],
+]) {
+  const result = await read(path, 'manual');
+  assert.ok([301, 302, 307, 308].includes(result.status), path);
+  assert.equal(new URL(result.headers.get('location'), base).pathname, canonical, path);
+  assert.equal((await read(path)).status, 200, path);
+}
+
+for (const [path, content] of [
+  ['/', 'Explore Datasets'],
+  ['/sentinel/', 'Sentinel <span>v0.2'],
+  ['/sentinel/app.mjs', './model-v02.json'],
+  ['/sentinel/model-v02.json', 'sentinel-congress-sparse-v2'],
+  ['/sentinel/evidence.json', 'rowSha256'],
+  ['/scripts/datasets.mjs', 'huggingface.co'],
+  ['/psyop-bench/', 'qwen2.5-0.5b-instruct-q4-k-m'],
+  ['/psyop-bench/run/', 'Reproduce with Inspect AI'],
+  ['/psyop-bench/results/qwen2-5-0-5b-instruct-q4-k-m.json', 'transcript_verification'],
+  ['/sitemap.xml', 'https://mendacium.ca/sentinel/'],
+]) {
+  const result = await read(path);
+  assert.equal(result.status, 200, path);
+  assert.ok((await result.text()).includes(content), path);
+}
+
+for (const path of [
+  '/assets/mask.bundle.js', '/assets/opera-mask.glb', '/assets/mendacium-logo-nav.webp',
+  '/downloads/psyop-bench.zip',
+]) {
+  const result = await read(path);
+  assert.equal(result.status, 200, path);
+  assert.ok((await result.arrayBuffer()).byteLength > 0, path);
+}
+
+for (const path of ['/evals/run.py', '/benchmark/psyop_bench.py', '/package-lock.json', '/mcp/server.mjs', '/mcp/data/snapshot.json', '/nonexistent']) {
+  assert.equal((await read(path)).status, 404, path);
+}
+assert.equal((await read('/mcp/')).status, existsSync('mcp/index.html') ? 200 : 404);
+console.log('Worker routes, redirects, assets and restricted paths verified.');
