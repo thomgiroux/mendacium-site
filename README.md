@@ -68,7 +68,16 @@ transport fixes.
   and no paid credentials. The tested pilot path makes 320 requests before
   retries.
 
-## Sentinel v0.1
+## Sentinel v0.2
+
+The live `/sentinel/` interface uses a new English sparse classifier and
+conditional evidence review while keeping documents in the browser. The
+[research report](docs/sentinel-v02-results.md) records its held-out results,
+open-weight comparisons, multilingual transfer failures, and quantized
+browser experiment. The final test did not meet the 70% precision and recall
+target. Consider all candidates exploratory.
+
+## Sentinel v0.1 (historical baseline)
 
 Serve the repository root and open `/sentinel/`. The tool accepts pasted text,
 UTF-8 TXT, and JSON with an array of turns, or a `messages` or `conversation`
