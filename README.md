@@ -152,3 +152,12 @@ and benign controls. They are regression fixtures. The Congressional
 evaluation shows low recall, so treat this release as an exploratory
 research aid. English and the Congressional training domain constrain
 transfer. The local scores and uncertainty categories are uncalibrated.
+
+## Mendacium MCP v0.1
+
+The local stdio server exposes Mendacium dataset search, annotated examples,
+source verification, taxonomy, benchmark metadata, and Sentinel v0.2. It uses
+only bundled public data and requires no credentials or hosted service.
+
+- [Install with Codex, Claude, or another client](https://mendacium.ca/mcp/)
+- [Protocol, provenance, tests, and hosting investigation](docs/mcp.md)
