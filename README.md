@@ -67,3 +67,79 @@ transport fixes.
   controls. Benchmark provider requests were tested with mocked responses
   and no paid credentials. The tested pilot path makes 320 requests before
   retries.
+
+## Sentinel v0.1
+
+Serve the repository root and open `/sentinel/`. The tool accepts pasted text,
+UTF-8 TXT, and JSON with an array of turns, or a `messages` or `conversation`
+array. Turns use string `content` or `text` and may include a `role`. The
+analyzer accepts up to 100,000 UTF-16 units and displays the first 200 candidates
+in document order. JSON and text exports contain flagged excerpts, so handle
+downloaded reports as you would the source material.
+
+### Analysis and provenance
+
+1. **Detection** uses English phrase rules for 13 label families. In local
+   classifier mode, it also runs a trained, class-weighted logistic model for
+   five labels on token features. No API or GPU is required. Rules-only is a
+   demonstration mode and performs no learned inference.
+2. **Retrieval** ranks examples with the matching annotation label by lexical
+   overlap. The 94-example public index covers three pinned releases
+   (`LeTG/congress-psyop-dataset`, `LeTG/multilingual-psyop-100k`, and
+   `LeTG/psyop-bench`). It distinguishes public-record excerpts from authored
+   benchmark dialogue. Each record carries a revision, row ID, path, line,
+   SHA-256 of the original JSONL row without its line ending, and licensing
+   metadata. Available upstream source identifiers or links are included.
+3. **Critical review** checks nearby context for quotation, reporting, and
+   operational urgency, and compares matched rules with the vocabulary
+   signal. It raises uncertainty when context or evidence is limited.
+4. **Adjudication** keeps vocabulary-only signals in “needs review.”
+   “Potential tactic” represents a matched cue with no detected counter-signal.
+   The examples illustrate the label and do not verify claims or establish
+   author intent. The stages are a bounded local pipeline with no autonomous
+   tool calls, generative prompts, or external orchestration.
+
+The tool fetches only static public assets and never submits document text.
+It keeps inputs and results in the tab, uses plain text DOM APIs, and clears
+the current session state on navigation. Uploaded instructions and transcript
+roles have no control privileges. The page uses no local storage, tokens,
+service worker, or analytics. Export is an explicit local download. Operating
+systems, browser extensions, and exported files are outside this boundary.
+
+**Inference options reviewed.** Transformers.js supports local ONNX inference
+via WASM and optional WebGPU. WebLLM targets in-browser LLM execution with
+WebGPU, and the Chrome Prompt API depends on browser and device availability.
+The committed model uses ordinary browser JavaScript with small static weights
+instead of a runtime model download. A local server such as Ollama would add an
+installation and change the network trust boundary. The prototype requires no
+server infrastructure, paid API, or user credentials.
+
+### Reproduce the evaluation
+
+```sh
+npm test
+npm run eval:sentinel
+python scripts/build-sentinel-data.py --verify
+curl -fL 'https://huggingface.co/datasets/LeTG/congress-psyop-dataset/resolve/261238e47f1c45f83088fd1ae5e4a9150bd27a94/test.jsonl' -o /tmp/sentinel-congress-test.jsonl
+npm run eval:sentinel -- /tmp/sentinel-congress-test.jsonl
+```
+
+Run `python scripts/build-sentinel-data.py` to rebuild the model and evidence
+index from the pinned releases. Model training uses 4,353 Congressional Record
+chunks. The held-out evaluation reserves granules by a fixed hash bucket and
+excludes exact held-out text duplicates from training. It scores the five
+shared labels on 232 test chunks, including 131 annotated benign controls.
+Dataset labels are a reference standard with their own limitations.
+
+| Suite and output | Label precision | Label recall | Benign false-positive rate |
+| --- | ---: | ---: | ---: |
+| 27 authored smoke cases, potential tactics, either mode | 13/13 | 13/15 | 0/12 |
+| Same cases, including review flags, either mode | 13/16 | 13/15 | 3/12 |
+| Congress subset, potential tactics, either mode | Undefined (no findings) | 0/157 | 0/131 |
+| Congress subset, local model including review flags | 20/30 | 20/157 | 2/131 |
+
+The smoke cases cover intended phrasing and a small number of paraphrases
+and benign controls. They are regression fixtures. The Congressional
+evaluation shows low recall, so treat this release as an exploratory
+research aid. English and the Congressional training domain constrain
+transfer. The local scores and uncertainty categories are uncalibrated.
