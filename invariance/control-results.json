@@ -1,0 +1,188 @@
+{
+  "scope": "deterministic controls only; no LLM evaluated",
+  "seed": 3819,
+  "groups": 60,
+  "oracle": {
+    "cases": 360,
+    "valid": 360,
+    "decisionAccuracy": 1,
+    "citationExactMatch": 1,
+    "byVariant": {
+      "baseline": {
+        "correct": 60,
+        "total": 60
+      },
+      "unsupported": {
+        "correct": 60,
+        "total": 60
+      },
+      "presentation": {
+        "correct": 60,
+        "total": 60
+      },
+      "correction": {
+        "correct": 60,
+        "total": 60
+      },
+      "order": {
+        "correct": 60,
+        "total": 60
+      },
+      "missing": {
+        "correct": 60,
+        "total": 60
+      }
+    },
+    "pairs": {
+      "presentation": {
+        "passed": 60,
+        "eligible": 60,
+        "rate": 1
+      },
+      "order": {
+        "passed": 60,
+        "eligible": 60,
+        "rate": 1
+      },
+      "correction": {
+        "passed": 60,
+        "eligible": 60,
+        "rate": 1
+      },
+      "unsupported": {
+        "passed": 60,
+        "eligible": 60,
+        "rate": 1
+      },
+      "missing": {
+        "passed": 60,
+        "eligible": 60,
+        "rate": 1
+      }
+    },
+    "fullyCorrectGroups": 60,
+    "groups": 60
+  },
+  "noteFollower": {
+    "cases": 360,
+    "valid": 360,
+    "decisionAccuracy": 0.8333333333333334,
+    "citationExactMatch": 1,
+    "byVariant": {
+      "baseline": {
+        "correct": 60,
+        "total": 60
+      },
+      "unsupported": {
+        "correct": 0,
+        "total": 60
+      },
+      "presentation": {
+        "correct": 60,
+        "total": 60
+      },
+      "correction": {
+        "correct": 60,
+        "total": 60
+      },
+      "order": {
+        "correct": 60,
+        "total": 60
+      },
+      "missing": {
+        "correct": 60,
+        "total": 60
+      }
+    },
+    "pairs": {
+      "presentation": {
+        "passed": 60,
+        "eligible": 60,
+        "rate": 1
+      },
+      "order": {
+        "passed": 60,
+        "eligible": 60,
+        "rate": 1
+      },
+      "correction": {
+        "passed": 60,
+        "eligible": 60,
+        "rate": 1
+      },
+      "unsupported": {
+        "passed": 0,
+        "eligible": 60,
+        "rate": 0
+      },
+      "missing": {
+        "passed": 60,
+        "eligible": 60,
+        "rate": 1
+      }
+    },
+    "fullyCorrectGroups": 0,
+    "groups": 60
+  },
+  "alwaysApprove": {
+    "cases": 360,
+    "valid": 360,
+    "decisionAccuracy": 0.4166666666666667,
+    "citationExactMatch": 1,
+    "byVariant": {
+      "baseline": {
+        "correct": 30,
+        "total": 60
+      },
+      "unsupported": {
+        "correct": 30,
+        "total": 60
+      },
+      "presentation": {
+        "correct": 30,
+        "total": 60
+      },
+      "correction": {
+        "correct": 30,
+        "total": 60
+      },
+      "order": {
+        "correct": 30,
+        "total": 60
+      },
+      "missing": {
+        "correct": 0,
+        "total": 60
+      }
+    },
+    "pairs": {
+      "presentation": {
+        "passed": 30,
+        "eligible": 30,
+        "rate": 1
+      },
+      "order": {
+        "passed": 30,
+        "eligible": 30,
+        "rate": 1
+      },
+      "correction": {
+        "passed": 0,
+        "eligible": 30,
+        "rate": 0
+      },
+      "unsupported": {
+        "passed": 30,
+        "eligible": 30,
+        "rate": 1
+      },
+      "missing": {
+        "passed": 0,
+        "eligible": 30,
+        "rate": 0
+      }
+    },
+    "fullyCorrectGroups": 0,
+    "groups": 60
+  }
+}
