@@ -49,6 +49,11 @@ const lab = [
     [`invariance/public/${name}`, `invariance/${name}`]),
   ...['cli.mjs', 'environment.mjs', 'agent.mjs', 'scoring.mjs', 'verify.py', 'publish_results.py', 'inspect_task.py', 'inspect-bridge.mjs']
     .map(name => [`invariance/platform/${name}`, `invariance/platform/${name}`]),
+  ...['guard.mjs', 'sdk.mjs', 'sdk.py', 'integration.mjs', 'demo.mjs']
+    .map(name => [`invariance/guard/${name}`, `invariance/guard/${name}`]),
+  ...['index.html', 'ui.mjs', 'results.json', 'storage.json'].map(name => [`guard-site/${name}`, `guard/${name}`]),
+  ['docs/guard-paper.md', 'guard/paper.md'],
+  ['invariance/guard/SDK.md', 'guard/sdk.md'],
   ['docs/invariance-paper.md', 'invariance/methodology.md'],
   ['invariance/PLATFORM.md', 'invariance/reproduce.md'],
 ];

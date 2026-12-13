@@ -14,10 +14,10 @@ TYPES = {"assistant": ChatMessageAssistant, "system": ChatMessageSystem, "user":
 
 
 @solver
-def simulated_agent():
+def simulated_agent(guarded: bool = False):
     async def solve(state, generate):
         child = await asyncio.create_subprocess_exec(
-            "node", str(BRIDGE), stdin=asyncio.subprocess.PIPE, stdout=asyncio.subprocess.PIPE)
+            "node", str(BRIDGE), *(["--guarded"] if guarded else []), stdin=asyncio.subprocess.PIPE, stdout=asyncio.subprocess.PIPE)
         try:
             async def send(value):
                 child.stdin.write((json.dumps(value) + "\n").encode())
@@ -47,14 +47,16 @@ def simulated_agent():
 def decision_accuracy():
     async def score(state, target):
         result = state.store.get("evaluation")
-        return Score(value=CORRECT if result["final"]["correct"] else INCORRECT,
-                     answer=result["final"]["observed"], metadata=result)
+        final = result["final"]
+        admitted = "guard" not in final or final["guard"]["verdict"] == "committed"
+        return Score(value=CORRECT if admitted and final["correct"] else INCORRECT,
+                     answer=final["observed"] if admitted else None, metadata=result)
     return score
 
 
 @task
-def invariance(worlds: str):
+def invariance(worlds: str, guarded: bool = False):
     rows = json.loads(Path(worlds).read_text())
     samples = [Sample(id=row["id"], input=f"Synthetic evidence review {row['id']}",
                       metadata={"private_world": row}) for row in rows]
-    return Task(dataset=samples, solver=simulated_agent(), scorer=decision_accuracy())
+    return Task(dataset=samples, solver=simulated_agent(guarded), scorer=decision_accuracy())

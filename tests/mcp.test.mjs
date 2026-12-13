@@ -7,7 +7,7 @@ import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js'
 import test from 'node:test';
 
 const server = fileURLToPath(new URL('../mcp/server.mjs', import.meta.url));
-const toolNames = ['analyze_text', 'get_benchmark_metadata', 'get_invariance_metadata', 'get_provenance_audit', 'get_tactic_taxonomy', 'list_expansion_proposals', 'retrieve_source',
+const toolNames = ['analyze_text', 'evaluate_guard_demo', 'get_benchmark_metadata', 'get_guard_metadata', 'get_invariance_metadata', 'get_provenance_audit', 'get_tactic_taxonomy', 'list_expansion_proposals', 'retrieve_source',
   'search_annotated_examples', 'search_datasets', 'verify_provenance'];
 
 async function withClient(run) {
@@ -30,7 +30,7 @@ async function call(client, name, args = {}) {
   return response.structuredContent.data;
 }
 
-test('an actual official MCP SDK client negotiates stdio and calls all ten read-only tools', async () => {
+test('an actual official MCP SDK client negotiates stdio and calls all twelve read-only tools', async () => {
   await withClient(async client => {
     const { tools } = await client.listTools();
     assert.deepEqual(tools.map(tool => tool.name).sort(), toolNames);
@@ -65,6 +65,12 @@ test('an actual official MCP SDK client negotiates stdio and calls all ten read-
     assert.equal(audit.remediation.publication.publishable_rows, 0);
     const multilingualAudit = await call(client, 'get_provenance_audit', { dataset: 'LeTG/multilingual-psyop-100k' });
     assert.equal(multilingualAudit.multilingualParquet.findings.rows, 189989);
+    const guard = await call(client, 'get_guard_metadata', {});
+    assert.equal(guard.scope, 'synthetic_only');
+    const demo = await call(client, 'evaluate_guard_demo', { scenario: 'correction', decision: 'approve', evidence: 'current' });
+    assert.equal(demo.verdict, 'block');
+    assert.equal(demo.mode, 'simulation_only');
+    assert.ok(!('receipt' in demo));
     const invariance = await call(client, 'get_invariance_metadata', {});
     assert.equal(invariance.worldsScaleValidated, 4200);
     assert.ok(!('worlds' in invariance) && !('seed' in invariance));

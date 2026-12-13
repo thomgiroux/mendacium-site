@@ -1,0 +1,16 @@
+{
+  "protocol": "uncontended admission and signed outbox insert",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "node": "v24.22.3",
+  "synchronous": "FULL",
+  "memory": {
+    "rounds": 300,
+    "p50_ms": 0.053220999999993523,
+    "p95_ms": 0.1914289999999994
+  },
+  "localFile": {
+    "rounds": 300,
+    "p50_ms": 2.367960999999923,
+    "p95_ms": 10.164462999999955
+  }
+}

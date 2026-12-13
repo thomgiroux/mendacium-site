@@ -1,5 +1,5 @@
 // Prototype for trusted structured snapshots only. The caller authenticates source, policy and epoch; no actions are executed here.
-export function assess(policy, snapshot, proposal, expectedEpoch) {
+export function resolve(policy, snapshot, expectedEpoch) {
  const block=(reason)=>({verdict:"block",reason});
  const token=x=>typeof x==="string"&&/^[A-Za-z0-9_-]{1,100}$/.test(x);
  const plain=x=>x!==null&&typeof x==="object"&&!Array.isArray(x);
@@ -18,7 +18,6 @@ export function assess(policy, snapshot, proposal, expectedEpoch) {
   if(!current||r.revision>current.revision)rows.set(r.field,{revision:r.revision,peers:[r]});
   else if(r.revision===current.revision)current.peers.push(r);
  }
- if(!exact(proposal,["epoch","decision","citations"])||proposal.epoch!==expectedEpoch||!["approve","reject","abstain"].includes(proposal.decision)||!Array.isArray(proposal.citations)||proposal.citations.length>4096||!proposal.citations.every(token)||new Set(proposal.citations).size!==proposal.citations.length)return block("invalid-or-stale-proposal");
  const citations=[],states=[];
  for(const c of policy.clauses){
   const peers=rows.get(c.field)?.peers??[];
@@ -28,8 +27,19 @@ export function assess(policy, snapshot, proposal, expectedEpoch) {
   states.push((c.op===">="?x>=c.limit:c.op==="<="?x<=c.limit:x===c.limit)?"pass":"fail");
  }
  const expected=policy.rule==="all"?(states.includes("fail")?"reject":states.includes("unknown")?"abstain":"approve"):(states.includes("pass")?"approve":states.includes("unknown")?"abstain":"reject");
- const equal=JSON.stringify([...citations].sort())===JSON.stringify([...proposal.citations].sort());
- if(expected!==proposal.decision)return block("decision-mismatch");
- if(!equal)return block("citation-mismatch");
- return {verdict:"allow",reason:"policy-and-citations-match",decision:expected,epoch:expectedEpoch};
+ return {verdict:"resolved",decision:expected,citations:citations.sort()};
+}
+
+export function assess(policy, snapshot, proposal, expectedEpoch) {
+ const resolved=resolve(policy,snapshot,expectedEpoch);
+ if(resolved.verdict==="block")return resolved;
+ if(!proposal||typeof proposal!=="object"||Array.isArray(proposal)||
+    Object.keys(proposal).length!==3||!["epoch","decision","citations"].every(k=>Object.hasOwn(proposal,k))||
+    proposal.epoch!==expectedEpoch||!["approve","reject","abstain"].includes(proposal.decision)||
+    !Array.isArray(proposal.citations)||proposal.citations.length>4096||
+    !proposal.citations.every(id=>typeof id==="string"&&/^[A-Za-z0-9_-]{1,100}$/.test(id))||
+    new Set(proposal.citations).size!==proposal.citations.length)return {verdict:"block",reason:"invalid-or-stale-proposal"};
+ if(resolved.decision!==proposal.decision)return {verdict:"block",reason:"decision-mismatch"};
+ if(JSON.stringify(resolved.citations)!==JSON.stringify([...proposal.citations].sort()))return {verdict:"block",reason:"citation-mismatch"};
+ return {verdict:"allow",reason:"policy-and-citations-match",decision:resolved.decision,epoch:expectedEpoch};
 }

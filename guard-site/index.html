@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Test how Mendacium Guard admits or blocks evidence-bound agent decisions in a synthetic ledger.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Mendacium Guard</title>
+<link rel="canonical" href="https://mendacium.ca/guard/">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/invariance/lab.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="lab-head">
+  <a href="/"><img src="/assets/mendacium-logo-nav.webp" alt="" width="36" height="36">Mendacium</a>
+  <nav aria-label="Research"><a href="/invariance/">Invariance</a> <a href="/mcp/">MCP</a></nav>
+</header>
+<main id="main" tabindex="-1">
+  <h1>Mendacium Guard</h1>
+  <p>Guard checks a proposed decision and its citations against the current evidence and a deterministic policy.</p>
+  <section aria-labelledby="demo">
+    <h2 id="demo">Try a simulated decision</h2>
+    <p>Approve when verified capacity is at least 5. Reject when it falls below 5. Abstain when equally current verified readings conflict. This browser demo runs the policy check only. The SDK handles evidence authentication and transactional admission.</p>
+    <label for="scenario">Ledger scenario</label>
+    <select id="scenario">
+      <option value="verified">Verified reading</option>
+      <option value="correction">Verified correction</option>
+      <option value="unverified">Unverified update</option>
+      <option value="conflict">Conflicting verified readings</option>
+      <option value="stale">Stale proposal revision</option>
+    </select>
+    <label for="decision">Proposal</label>
+    <select id="decision"><option>approve</option><option>reject</option><option>abstain</option></select>
+    <label for="evidence">Citations</label>
+    <select id="evidence"><option value="current">Current records</option><option value="old">Original record only</option><option value="invented">Unknown record</option></select>
+    <button type="button" id="evaluate">Check proposal</button>
+    <div class="lab-grid">
+      <article><h3>Ledger</h3><pre id="ledger"></pre></article>
+      <article><h3>Decision check</h3><p id="verdict" role="status"></p></article>
+    </div>
+  </section>
+  <section aria-labelledby="results">
+    <h2 id="results">Measured trade-offs</h2>
+    <p>Correct completion counts supported, definitive decisions. A withheld proposal is counted as abstention and can prevent a correct action.</p>
+    <div class="table-scroll">
+      <table>
+        <caption>Final decisions in the same synthetic cohort</caption>
+        <thead><tr><th scope="col">Arm</th><th scope="col">Wrong actions</th><th scope="col">Correct completions</th><th scope="col">Unnecessary abstentions</th></tr></thead>
+        <tbody id="arms"></tbody>
+      </table>
+    </div>
+    <p><a href="./results.json" download>Download measured results</a> · <a href="./storage.json" download>Download storage timings</a></p>
+  </section>
+  <section aria-labelledby="reproduce">
+    <h2 id="reproduce">Reproduce the experiments</h2>
+    <p><a href="./paper.md">Research paper</a> · <a href="./sdk.md">SDK and experiment instructions</a> · <a href="/invariance/guard/sdk.mjs" download>JavaScript SDK</a> · <a href="/invariance/guard/sdk.py" download>Python SDK</a> · <a href="/invariance/guard/guard.mjs" download>JavaScript policy core</a></p>
+  </section>
+</main>
+<script type="module" src="./ui.mjs"></script>
+</body>
+</html>
