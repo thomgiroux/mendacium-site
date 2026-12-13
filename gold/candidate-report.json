@@ -1,0 +1,59 @@
+{
+  "version": "0.1.0-rc.1",
+  "documents_discovered": 1495,
+  "documents_with_eligible_passages": 1435,
+  "eligible_passages": 8296,
+  "candidate_records": 1000,
+  "duplicates_rejected": {
+    "near": 57,
+    "exact": 9
+  },
+  "benchmark_screen": {
+    "archive_sha256": "aff702625d2e24e42f88b1e1480852ac7b6782524c7eaeaa41ca21a4cca2df15",
+    "public_track_a_items": 96,
+    "passages_withheld": 0
+  },
+  "sampling_seed_sha256": "92f55df5b9570a1ccedbcf647b2ced32a018ed88e793e4440e10cb8e80f4aec2",
+  "rights_evidence": [
+    {
+      "url": "https://www.govinfo.gov/about/policies#copyright",
+      "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c"
+    },
+    {
+      "url": "https://www.govinfo.gov/link/uscode/17/105?link-type=html",
+      "sha256": "be9a8a2918c3f674506e80087565ce9f5479ea358394313daf02e3aa0a1491ba"
+    },
+    {
+      "url": "https://www.govinfo.gov/link/uscode/17/101?link-type=html",
+      "sha256": "30f10a66dfdff2732756c3f02082509fd514fbc04b3c3087089ed7c3727b53ae"
+    }
+  ],
+  "counts": {
+    "train": {
+      "strata": {
+        "Proclamation": 300,
+        "Executive Order": 300
+      },
+      "documents": 318,
+      "sha256": "69327d5e6107140c87859e061f657a5ac312ad9dcbd4518584803bee1550d430"
+    },
+    "validation": {
+      "strata": {
+        "Proclamation": 100,
+        "Executive Order": 100
+      },
+      "documents": 127,
+      "sha256": "9beb59bc6a8edf4d6716f4fc9db1c84c0665d10f821f7f0cde1856c5bc5e2de9"
+    },
+    "test": {
+      "strata": {
+        "Proclamation": 100,
+        "Executive Order": 100
+      },
+      "documents": 158,
+      "sha256": "17cb62ca97437b8752c813a6240c2e4197b225b8809cdb0ec334b8c0142008c2"
+    }
+  },
+  "human_approved": 0,
+  "annotation_status": "pending"
+}

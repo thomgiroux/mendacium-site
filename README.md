@@ -180,3 +180,7 @@ reviewed aggregate snapshot at `/provenance/`.
 [Remediation v0.1.0-rc.1](docs/remediation.md) records the before-and-after
 dataset checks, source review, and publication hold. Active Sentinel uses
 rules-only review and MCP excerpt retrieval is withheld pending clearance.
+
+## Mendacium Gold
+
+[Local candidate build, review, and approval instructions](gold/README.md)
