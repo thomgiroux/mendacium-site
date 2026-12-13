@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Mendacium Gold review</title>
+<link rel="stylesheet" href="review.css">
+<main>
+  <h1>Mendacium Gold review</h1>
+  <p>Local review only. Import one split and export your log before closing this tab. Use the <a href="../guidelines.md">annotation guidelines</a>.</p>
+  <label>Split packet <input id="packet" type="file" accept=".json"></label>
+  <label>Mode <select id="mode"><option value="annotation">Blind annotation</option><option value="decision">Adjudication</option></select></label>
+  <label id="logs-label" hidden>Annotation or decision logs <input id="logs" type="file" multiple accept=".json"></label>
+  <p id="status" role="status">Import a split packet to begin.</p>
+  <section id="editor" hidden>
+    <label>Record <select id="record"></select></label>
+    <p id="passage" class="passage"></p>
+    <p><a id="source" rel="noreferrer" target="_blank">Open official original</a> <span id="locator"></span></p>
+    <p id="rights-evidence" hidden>Verify official authorship and exclude third-party material. See the <a href="https://www.govinfo.gov/about/policies#copyright" target="_blank" rel="noreferrer">GovInfo copyright policy</a>.</p>
+    <pre id="history" hidden></pre>
+    <form id="review">
+      <label>Assigned reviewer ID <input id="reviewer" required pattern="[A-Za-z0-9_\-]{2,40}"></label>
+      <label id="outcome-label" hidden>Decision <select id="outcome"><option value="quarantine">Quarantine</option><option value="approve">Approve record</option></select></label>
+      <label>Label <select id="label"><option value="uncertain">Uncertain</option><option value="benign">Benign</option><option value="confirmed">Tactic present</option></select></label>
+      <label>Tactic <select id="tactic"><option value="">Choose a tactic</option></select></label>
+      <p id="definition"></p>
+      <label>Exact evidence quote <textarea id="quote" rows="2"></textarea></label>
+      <label>Rationale <textarea id="notes" rows="3" maxlength="2000" required></textarea></label>
+      <label id="rights-label" hidden><input id="rights" type="checkbox"> I checked this passage against the original and confirmed reuse rights.</label>
+      <button>Save to session</button>
+    </form>
+    <button type="button" id="export">Export session log</button>
+  </section>
+</main>
+<script type="module" src="app.mjs"></script>
+</html>
