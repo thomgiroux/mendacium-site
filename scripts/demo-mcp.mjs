@@ -14,13 +14,12 @@ async function call(name, args = {}) {
 try {
   const { tools } = await client.listTools();
   const examples = await call('search_annotated_examples', { tactic: 'appeal_to_fear', limit: 1 });
-  const { citationId, rowSha256 } = examples.examples[0].citation;
-  const verification = await call('verify_provenance', { citationId, expectedRowSha256: rowSha256 });
-  if (!verification.verified) throw new Error('Citation could not be verified.');
+  const audit = await call('get_provenance_audit', { dataset: 'LeTG/congress-psyop-dataset' });
   const analysis = await call('analyze_text', { text: 'You are either with us or against us.' });
   console.log(JSON.stringify({
     server: client.getServerVersion(), tools: tools.map(tool => tool.name),
-    verification: { verified: verification.verified, scope: verification.scope, citation: verification.citation },
+    sourceIndex: { status: examples.status, examples: examples.total },
+    publication: audit.remediation.publication,
     analysis: { sentinelVersion: analysis.sentinelVersion, firstLabel: analysis.findings[0]?.label,
       evaluation: analysis.evaluation },
   }, null, 2));

@@ -1,5 +1,7 @@
 # Mendacium MCP v0.1
 
+**Active remediation gate.** Excerpt tools return a withheld status while original-source rights are unresolved. Sentinel runs rules-only. The excerpt and evaluation details below are historical unless indicated. See [remediation](remediation.md).
+
 Mendacium MCP exposes a local, read-only Model Context Protocol server over
 stdio. The [installation page](https://mendacium.ca/mcp/) includes Codex,
 Claude Code, Claude Desktop, and generic stdio client setup. Use Node.js 22+
@@ -15,23 +17,18 @@ without native structured-output support.
 | Tool | Main inputs | Scope |
 | --- | --- | --- |
 | `search_datasets` | Optional `query`, `limit` | Three curated catalog entries with pinned dataset-card citations |
-| `search_annotated_examples` | Optional `query`, `tactic`, `dataset`, `limit` | Lexical search over 62 English public-record annotations. Repository filter excludes PSYOP-Bench |
-| `retrieve_source` | `citationId` | Full approved excerpt and attribution for an opaque citation from search or analysis |
-| `verify_provenance` | `citationId`, optional `expectedRowSha256` | Offline integrity check against the exact bundled pinned row bytes |
+| `search_annotated_examples` | Optional `query`, `tactic`, `dataset`, `limit` | Empty active index pending source clearance |
+| `retrieve_source` | `citationId` | Withheld until the citation is cleared |
+| `verify_provenance` | `citationId`, optional `expectedRowSha256` | Unavailable for historical citations during the rights hold |
 | `get_tactic_taxonomy` | None | The 13 Track A draft taxonomy definitions, version and source digest |
 | `get_benchmark_metadata` | None | Public release scope, aggregate metrics and an aggregate leaderboard citation |
 | `get_provenance_audit` | Optional `dataset` | Reviewed release audit and intake quarantine counts |
 | `list_expansion_proposals` | Optional `limit` | Candidate records awaiting human approval |
-| `analyze_text` | `text`, optional `format`, `language`, `maxFindings` | Original Sentinel v0.2 engine with the MCP public-record allowlist |
+| `analyze_text` | `text`, optional `format`, `language`, `maxFindings` | Rules-only review, without historical examples |
 
-For example, call `search_annotated_examples` with
-`{"tactic":"appeal_to_fear","limit":2}`, then pass a returned `citationId`
-through `retrieve_source` and `verify_provenance`. A result with
-`integrityVerified: true` and `expectedDigestMatched: false` matches the bundled
-row while disagreeing with a caller-supplied digest. An identifier absent from
-the local index returns `found: false`. For analysis, the `format` argument accepts
-`text`, `json`, or `auto`; `json` accepts Sentinel's text-only conversation turn
-structure. English is the default; unsupported selected languages abstain.
+Call `get_provenance_audit` for current findings, before-and-after counts
+and the publication decision. Historical citation handles return
+`found: false` under the active release gate.
 
 ## Provenance and benchmark boundaries
 
@@ -44,7 +41,7 @@ passages to exclude known overlap. The published bundle contains 61 distinct
 source rows for 62 annotation records. The taxonomy snapshot retains the
 upstream draft status. Cross-dataset label definitions can differ.
 
-The server checks the snapshot SHA-256, reconstructs dataset citations from
+The historical implementation checked the snapshot SHA-256, reconstructs dataset citations from
 its own allowlist, validates each indexed annotation against the raw row,
 and verifies the row SHA-256 without the original line terminator. Dataset
 and source licenses are separate fields. Congressional citations point to
@@ -114,9 +111,8 @@ The integration suite launches the executable in a child process using the
 official MCP SDK client. It negotiates the protocol, lists all nine tools,
 invokes them, checks license and digest agreement, and exercises rejected paths,
 benchmark requests, size limits, unsupported language and injected instructions.
-The demo uses the same real client transport. It verified Congressional
-Record row `crec_000625` and returned `false_dichotomy` from Sentinel for a
-synthetic input. Codex CLI and Claude installation syntax is documented; no
+The demo uses the same real client transport. It checks the withheld source index
+and returns a rules-only candidate for synthetic input. Codex CLI and Claude installation syntax is documented; no
 signed-in client or model call is required to run the integration suite.
 
 For an intentional snapshot update, run `python scripts/build-mcp-snapshot.py`,

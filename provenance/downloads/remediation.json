@@ -1,0 +1,451 @@
+{
+  "benchmark_revision": "ce7c70280e358f95675768741c6517411227c185",
+  "created_at": "2026-12-13T01:39:42.544268+00:00",
+  "cross_corpus_screen": {
+    "shared_normalized_groups_after": 0,
+    "shared_normalized_groups_before": 0
+  },
+  "datasets": {
+    "LeTG/congress-psyop-dataset": {
+      "after_structural_screen": {
+        "cross_split_normalized_groups": 0,
+        "cross_split_source_groups": 0,
+        "normalized_duplicate_occurrences": 0,
+        "rows": 1974
+      },
+      "before": {
+        "cross_split_normalized_groups": 69,
+        "cross_split_source_groups": 283,
+        "normalized_duplicate_occurrences": 280,
+        "rows": 6925
+      },
+      "flag_counts": {
+        "conflicting_duplicate_text": 13,
+        "duplicate_removed": 280,
+        "train_source_group_reserved_for_test": 4854
+      },
+      "redistribution_approved": 0,
+      "retained_trace_status": {
+        "exact_normalized_match": 56,
+        "excerpt_not_found": 123,
+        "granule_not_sampled": 1793,
+        "invalid_granule": 2
+      },
+      "review_candidate_receipts": [
+        {
+          "flags": [],
+          "line": 533,
+          "path": "train.jsonl",
+          "record_id": "crec_006104",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "41ec82ad7449440e7d26094c8ac5a9b8d9e3cd1b85a2fa46dcf202655024c324",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "fecabff0720b991e18a50da7ec9311d0e4822ca1ddb7194ed2429c62cf194221",
+          "trace": {
+            "granule_id": "CREC-2025-01-15-pt1-PgH175-4",
+            "normalized_char_end": 1197,
+            "normalized_char_start": 905,
+            "sha256": "f0824ef24720c0f14fa93185c781b49e9647f5281fc681e7d191bbdaea75e2e4",
+            "status": "exact_normalized_match",
+            "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-15/html/CREC-2025-01-15-pt1-PgH175-4.htm"
+          }
+        },
+        {
+          "flags": [],
+          "line": 606,
+          "path": "train.jsonl",
+          "record_id": "crec_006105",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "4b8126cbc41c19e9fa53675c6e6e995a461f7d90086e4e38c4c845d35b7dbbb0",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "fad2ec946b6d7f8dca6f72b781f8156a230a1da24e8edb0aec1340cefb122ab7",
+          "trace": {
+            "granule_id": "CREC-2025-01-15-pt1-PgH175-4",
+            "normalized_char_end": 1316,
+            "normalized_char_start": 1198,
+            "sha256": "f0824ef24720c0f14fa93185c781b49e9647f5281fc681e7d191bbdaea75e2e4",
+            "status": "exact_normalized_match",
+            "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-15/html/CREC-2025-01-15-pt1-PgH175-4.htm"
+          }
+        },
+        {
+          "flags": [],
+          "line": 2440,
+          "path": "train.jsonl",
+          "record_id": "crec_002881",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "d1570ff5809efa6a16fdc41f5d802b7357824a9c4dab7788109076befd842766",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "49191f959cfd42305f8ecfcf8676508132fc4e160bd3c4fbcb15050d0b5e34b1",
+          "trace": {
+            "granule_id": "CREC-2025-01-13-pt1-PgH98",
+            "normalized_char_end": 1268,
+            "normalized_char_start": 861,
+            "sha256": "91b350c3332d402dac2f588d981d1426231e1c9e8726d810fed7cc11f56a885d",
+            "status": "exact_normalized_match",
+            "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-13/html/CREC-2025-01-13-pt1-PgH98.htm"
+          }
+        },
+        {
+          "flags": [],
+          "line": 2454,
+          "path": "train.jsonl",
+          "record_id": "crec_005742",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "ba0ecbe5225ec39cb520dca333cd8677801de2ef63083674dc43e8dc9941fadb",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "b965f09c1ba256dec3f1cab54413d8e04d7f6962ef56de2b8f60eebd8c7fb370",
+          "trace": {
+            "granule_id": "CREC-2025-01-15-pt1-PgH157-2",
+            "normalized_char_end": 2871,
+            "normalized_char_start": 2448,
+            "sha256": "c06f3e54996c0dc314736886d0a09ff74fa84ddff06e80d0f52c91b264235538",
+            "status": "exact_normalized_match",
+            "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-15/html/CREC-2025-01-15-pt1-PgH157-2.htm"
+          }
+        },
+        {
+          "flags": [],
+          "line": 2518,
+          "path": "train.jsonl",
+          "record_id": "crec_002882",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "515480a927ffdc02d837532f7210594dd78165c09e1a6e15a6653346e3f69383",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "06ee1cc6af341abb94940eb8526b8e74e18cdedccda5109917a0f778029ffb6c",
+          "trace": {
+            "granule_id": "CREC-2025-01-13-pt1-PgH98",
+            "normalized_char_end": 1400,
+            "normalized_char_start": 1269,
+            "sha256": "91b350c3332d402dac2f588d981d1426231e1c9e8726d810fed7cc11f56a885d",
+            "status": "exact_normalized_match",
+            "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-13/html/CREC-2025-01-13-pt1-PgH98.htm"
+          }
+        },
+        {
+          "flags": [],
+          "line": 2783,
+          "path": "train.jsonl",
+          "record_id": "crec_001592",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "9d96ee8cdcdfac95279714539ec73a9912241fd4a047e3337d33718a348ab10c",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "0e3479f259b63fdf9c464a063254fa9ade986dd32edda5f3e6477ac0a0507279",
+          "trace": {
+            "granule_id": "CREC-2025-01-09-pt1-PgH76",
+            "normalized_char_end": 550,
+            "normalized_char_start": 462,
+            "sha256": "bd54c2a58c9256c556ff9932a6455134605bea398f7e535ca72a5edea569ed1c",
+            "status": "exact_normalized_match",
+            "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-09/html/CREC-2025-01-09-pt1-PgH76.htm"
+          }
+        },
+        {
+          "flags": [],
+          "line": 4195,
+          "path": "train.jsonl",
+          "record_id": "crec_007124",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "8908dc6c781008332ebce82b1fb3df6e0001021a37a3390755c6ec86791592df",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "1e10d89cfe1a9ea37f56f3545ebe4e9a3d9227d7deb852a94e30bbaeb6333cd7",
+          "trace": {
+            "granule_id": "CREC-2025-01-15-pt1-PgS183",
+            "normalized_char_end": 6669,
+            "normalized_char_start": 6544,
+            "sha256": "1b36335bc1295e735b9d78dfe8e6bbb6d14d965b938aaf92eee4240275d11a05",
+            "status": "exact_normalized_match",
+            "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-15/html/CREC-2025-01-15-pt1-PgS183.htm"
+          }
+        },
+        {
+          "flags": [],
+          "line": 4341,
+          "path": "train.jsonl",
+          "record_id": "crec_006106",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "874f73f22f5cb54515c3ad520ed2cde83f00ed7fd0e695c122694ff7cb3cb63d",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "086a6e6a4ed7b5afeb060db044944216cb281de5f05431a9e44160e29e48c845",
+          "trace": {
+            "granule_id": "CREC-2025-01-15-pt1-PgH175-4",
+            "normalized_char_end": 1383,
+            "normalized_char_start": 1317,
+            "sha256": "f0824ef24720c0f14fa93185c781b49e9647f5281fc681e7d191bbdaea75e2e4",
+            "status": "exact_normalized_match",
+            "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-15/html/CREC-2025-01-15-pt1-PgH175-4.htm"
+          }
+        },
+        {
+          "flags": [],
+          "line": 4442,
+          "path": "train.jsonl",
+          "record_id": "crec_007122",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "4457346fbca04bb4659a114210e39493fad78dfb2f675fd6caf935e73a6202c7",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "bbeef91db2ac0acf29a7b35f3715e0d56aed71c961d56bfe1a5c7d9dafd1f589",
+          "trace": {
+            "granule_id": "CREC-2025-01-15-pt1-PgS183",
+            "normalized_char_end": 6123,
+            "normalized_char_start": 5888,
+            "sha256": "1b36335bc1295e735b9d78dfe8e6bbb6d14d965b938aaf92eee4240275d11a05",
+            "status": "exact_normalized_match",
+            "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-15/html/CREC-2025-01-15-pt1-PgS183.htm"
+          }
+        },
+        {
+          "flags": [],
+          "line": 26,
+          "path": "test.jsonl",
+          "record_id": "crec_001682",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "b976e738acbd57c6435f1b83574b4e67faf3ae75d72a385a6ed8c3ed55e2574b",
+          "split": "test",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "600780ae3d64b9a46ec72dab7dfc747032eefb60d47a964fe619251984978dd7",
+          "trace": {
+            "granule_id": "CREC-2025-01-09-pt1-PgH79",
+            "normalized_char_end": 15463,
+            "normalized_char_start": 15224,
+            "sha256": "d6c036cb2c7464b2ef599c35e9a343159814644b25951dfcf7d3aaa93640703a",
+            "status": "exact_normalized_match",
+            "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-09/html/CREC-2025-01-09-pt1-PgH79.htm"
+          }
+        }
+      ],
+      "review_candidate_splits": {
+        "test": 1360,
+        "train": 614
+      },
+      "trace_status": {
+        "exact_normalized_match": 207,
+        "excerpt_not_found": 431,
+        "granule_not_sampled": 6279,
+        "invalid_granule": 8
+      },
+      "training_eligible": 0
+    },
+    "LeTG/multilingual-psyop-100k": {
+      "after_structural_screen": {
+        "cross_split_normalized_groups": 0,
+        "cross_split_source_groups": 0,
+        "normalized_duplicate_occurrences": 0,
+        "rows": 68600
+      },
+      "before": {
+        "cross_split_normalized_groups": 0,
+        "cross_split_source_groups": 8868,
+        "normalized_duplicate_occurrences": 1,
+        "rows": 189989
+      },
+      "flag_counts": {
+        "duplicate_removed": 1,
+        "source_group_unresolved": 44885,
+        "suspected_public_benchmark_span_overlap": 1131,
+        "train_source_group_reserved_for_test": 76258
+      },
+      "redistribution_approved": 0,
+      "retained_trace_status": {
+        "original_record_locator_unresolved": 68600
+      },
+      "review_candidate_receipts": [
+        {
+          "flags": [],
+          "line": 1,
+          "path": "data/train-00000-of-00001.parquet",
+          "record_id": "217ce763ad50e7c2",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "21842ceb601506d8bffb5e5e6a3811152997ed39d0a476d4450d4b5bc541bc69",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "b242f0a5484e04c967e81216ec31f9e0e06387869015b831455f9bad78c7a716",
+          "trace": {
+            "corpus_or_package": "10.7910/DVN/L4OAKN",
+            "status": "original_record_locator_unresolved"
+          }
+        },
+        {
+          "flags": [],
+          "line": 6,
+          "path": "data/train-00000-of-00001.parquet",
+          "record_id": "e0b79fec119eda48",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "7fd0416227d6d1826b083ec5feb498c4fc345fb5286b796e192c91c34eeadb92",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "114d917135478ed040f0e030ad5ff50be6b3c623e6031f7485d7b41f42b91a21",
+          "trace": {
+            "corpus_or_package": "10.7910/DVN/0TJX8Y",
+            "status": "original_record_locator_unresolved"
+          }
+        },
+        {
+          "flags": [],
+          "line": 9,
+          "path": "data/train-00000-of-00001.parquet",
+          "record_id": "efb2ecff138ce5fb",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "4b198962e1ea16656cdf6f7d6f965821fc3d0c865a2cc3072660b3f110142a6f",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "1ab82faa2c6b4c4e558d7fb5472366079daeb78f7447fc9411a3cb9dd7af93a7",
+          "trace": {
+            "corpus_or_package": "10.7910/DVN/0TJX8Y",
+            "status": "original_record_locator_unresolved"
+          }
+        },
+        {
+          "flags": [],
+          "line": 11,
+          "path": "data/train-00000-of-00001.parquet",
+          "record_id": "348b8faa6797505b",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "30eca1e67aa99d56589c5816948345e02904fd54be5df722a7a7c4471a5f6a65",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "3df37a17ce557a253b6961c8357644d84aec98af516f2cee76c7f7ac5c573c40",
+          "trace": {
+            "corpus_or_package": "10.7910/DVN/L4OAKN",
+            "status": "original_record_locator_unresolved"
+          }
+        },
+        {
+          "flags": [],
+          "line": 12,
+          "path": "data/train-00000-of-00001.parquet",
+          "record_id": "6539f3f8cebcb6d2",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "5ed70f9c8d2d1a19a99a0ecb30e79ae2053b83f2a120237ad80c9cd10f045296",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "e9d283de73b24735738107e6cf858c77ab8d9978969232c465ba4c97d725682d",
+          "trace": {
+            "corpus_or_package": "10.7910/DVN/L4OAKN",
+            "status": "original_record_locator_unresolved"
+          }
+        },
+        {
+          "flags": [],
+          "line": 17,
+          "path": "data/train-00000-of-00001.parquet",
+          "record_id": "fa335ad60e042918",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "426c655e31769d967cb1a2b5de585e718ee2b33c52a98405e1e8573d8a96153c",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "03a10f193d35c2e323305f73f0fc481771e8cbd4aff0001ca9ee65f8d249dd9e",
+          "trace": {
+            "corpus_or_package": "10.7910/DVN/L4OAKN",
+            "status": "original_record_locator_unresolved"
+          }
+        },
+        {
+          "flags": [],
+          "line": 19,
+          "path": "data/train-00000-of-00001.parquet",
+          "record_id": "c7f0becbaf8f3566",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "1043c397d8161cae0660f9a785659f7e88b1b7b69e4be88634af2b22beb5ee04",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "f7ae46bda2c29eb00205837c5b878fa3cb9e7161bcfc990f124a25f04cf411c5",
+          "trace": {
+            "corpus_or_package": "10.7910/DVN/0TJX8Y",
+            "status": "original_record_locator_unresolved"
+          }
+        },
+        {
+          "flags": [],
+          "line": 21,
+          "path": "data/train-00000-of-00001.parquet",
+          "record_id": "30d5102a6203a612",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "47e3e9df331e44d11b885d0861d7d05624275847eb7b6eb985dffbaafb0f2938",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "43fd731a6fab6ac5a4b05e8e8be2a2bbba74de17706e4a89a45e69ce81f21e0e",
+          "trace": {
+            "corpus_or_package": "10.7910/DVN/L4OAKN",
+            "status": "original_record_locator_unresolved"
+          }
+        },
+        {
+          "flags": [],
+          "line": 28,
+          "path": "data/train-00000-of-00001.parquet",
+          "record_id": "8bfa340372511d2e",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "6b6a8db4ca45437f012039699c7ca90faddebb34721b8c95ac40284f2c7a9d35",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "61648a5e399a3ac4027abab678cf0938d5e126e91099c6d123231fb943e697de",
+          "trace": {
+            "corpus_or_package": "10.5281/zenodo.6521643",
+            "status": "original_record_locator_unresolved"
+          }
+        },
+        {
+          "flags": [],
+          "line": 29,
+          "path": "data/train-00000-of-00001.parquet",
+          "record_id": "42a7b03d2f5e331d",
+          "release_version": "0.1.0-rc.1",
+          "row_sha256": "fe1098a41dfa56ea4ebcad3f74f0e6307d668719b3b18c04243d10bc91d6ac5a",
+          "split": "train",
+          "status": "awaits_original_rights_review",
+          "text_sha256": "f9d130695b22d123c633ecba3517885d5c9f49434261d0ae71dce72c463062fa",
+          "trace": {
+            "corpus_or_package": "10.5281/zenodo.6521643",
+            "status": "original_record_locator_unresolved"
+          }
+        }
+      ],
+      "review_candidate_splits": {
+        "test": 16985,
+        "train": 51615
+      },
+      "trace_status": {
+        "original_record_locator_unresolved": 189989
+      },
+      "training_eligible": 0
+    }
+  },
+  "govinfo_granules_sampled": 40,
+  "govinfo_policy": {
+    "sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+    "url": "https://www.govinfo.gov/about/policies"
+  },
+  "input_audit_sha256": "ca092caec5165ccb0e2ccfa4769b541d4b670c0f91dc0a2dff82818d03499610",
+  "publication": {
+    "publishable_rows": 0,
+    "requires_human_approval": true,
+    "state": "blocked_pending_original_rights",
+    "upstream_changes": 0
+  },
+  "reconciliation": {
+    "ambiguous_canonical_split_ids": 0,
+    "annotation_model_verified_from_parquet": 100000,
+    "canonical_unique_split_ids": 189989,
+    "jsonl_rows_before": 100000
+  },
+  "release_candidate_version": "0.1.0-rc.1",
+  "resources": {
+    "received_bytes": 264427123,
+    "requests": 52
+  },
+  "runtime": {
+    "evidence_index_rows": 0,
+    "learned_training_enabled": false
+  },
+  "schema_version": 1
+}

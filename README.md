@@ -70,7 +70,7 @@ transport fixes.
 
 ## Sentinel v0.2
 
-The live `/sentinel/` interface uses a new English sparse classifier and
+The historical v0.2 `/sentinel/` interface used an English sparse classifier and
 conditional evidence review while keeping documents in the browser. The
 [research report](docs/sentinel-v02-results.md) records its held-out results,
 open-weight comparisons, multilingual transfer failures, and quantized
@@ -133,7 +133,7 @@ curl -fL 'https://huggingface.co/datasets/LeTG/congress-psyop-dataset/resolve/26
 npm run eval:sentinel -- /tmp/sentinel-congress-test.jsonl
 ```
 
-Run `python scripts/build-sentinel-data.py` to rebuild the model and evidence
+Run `python scripts/build-sentinel-data.py --historical-reproduction` to rebuild the historical model and evidence
 index from the pinned releases. Model training uses 4,353 Congressional Record
 chunks. The held-out evaluation reserves granules by a fixed hash bucket and
 excludes exact held-out text duplicates from training. It scores the five
@@ -174,3 +174,9 @@ only bundled public data and requires no credentials or hosted service.
 The [provenance guide](docs/provenance.md) documents the bounded audit agent,
 its findings, review workflow, and MCP tools. The public site serves the
 reviewed aggregate snapshot at `/provenance/`.
+
+## Dataset remediation candidate
+
+[Remediation v0.1.0-rc.1](docs/remediation.md) records the before-and-after
+dataset checks, source review, and publication hold. Active Sentinel uses
+rules-only review and MCP excerpt retrieval is withheld pending clearance.

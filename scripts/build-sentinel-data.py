@@ -149,7 +149,11 @@ def write(name, data):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--verify", action="store_true", help="compare the committed index with the pinned raw rows")
+    parser.add_argument("--historical-reproduction", action="store_true",
+                        help="Rebuild historical assets for research only.")
     args = parser.parse_args()
+    if not args.verify and not args.historical_reproduction:
+        parser.error("Active indexing and training are paused pending original-source rights.")
     if args.verify:
         existing = json.loads((ROOT / "evidence.json").read_text(encoding="utf-8"))
         for source, path, convert in [("congress", "test.jsonl", congress_examples),

@@ -43,21 +43,14 @@ test('an actual official MCP SDK client negotiates stdio and calls all nine read
     const datasets = await call(client, 'search_datasets', { query: 'congress', limit: 1 });
     assert.equal(datasets.datasets.length, 1);
     assert.match(datasets.datasets[0].citation.url, /blob\/[a-f0-9]{40}\/README\.md$/);
-    const { examples } = await call(client, 'search_annotated_examples', { tactic: 'appeal_to_fear', limit: 2 });
-    assert.equal(examples.length, 2);
-    const pinned = examples[0].citation;
-    const source = await call(client, 'retrieve_source', { citationId: pinned.citationId });
-    assert.equal(source.found, true);
-    assert.ok(source.content.startsWith(examples[0].excerpt));
-    assert.deepEqual(source.citation, pinned);
-    assert.match(pinned.source.license, /^(CC0-1\.0|CC-BY-4\.0|US-public-domain)$/);
-    const check = await call(client, 'verify_provenance', { citationId: pinned.citationId, expectedRowSha256: pinned.rowSha256 });
-    assert.equal(check.verified, true);
+    const withheld = await call(client, 'search_annotated_examples', { tactic: 'appeal_to_fear', limit: 2 });
+    assert.equal(withheld.status, 'source_rights_review_pending');
+    assert.deepEqual(withheld.examples, []);
+    const archivedCitation = 'mdc_002e336fbb937778becc477d';
+    assert.equal((await call(client, 'retrieve_source', { citationId: archivedCitation })).found, false);
+    const check = await call(client, 'verify_provenance', { citationId: archivedCitation });
+    assert.equal(check.verified, false);
     assert.equal(check.scope, 'bundled_snapshot');
-    assert.equal(check.intakeApproval, 'not_established_by_this_check');
-    assert.equal((await call(client, 'verify_provenance', {
-      citationId: pinned.citationId, expectedRowSha256: '0'.repeat(64),
-    })).verified, false);
     const taxonomy = await call(client, 'get_tactic_taxonomy');
     assert.equal(taxonomy.labels.length, 13);
     assert.equal(taxonomy.status, 'upstream_draft');
@@ -69,6 +62,7 @@ test('an actual official MCP SDK client negotiates stdio and calls all nine read
     const audit = await call(client, 'get_provenance_audit', { dataset: 'LeTG/congress-psyop-dataset' });
     assert.equal(audit.datasets.length, 1);
     assert.equal(audit.datasets[0].findings.rows, 6925);
+    assert.equal(audit.remediation.publication.publishable_rows, 0);
     const multilingualAudit = await call(client, 'get_provenance_audit', { dataset: 'LeTG/multilingual-psyop-100k' });
     assert.equal(multilingualAudit.multilingualParquet.findings.rows, 189989);
     const proposals = await call(client, 'list_expansion_proposals', { limit: 1 });
@@ -77,11 +71,12 @@ test('an actual official MCP SDK client negotiates stdio and calls all nine read
 
     const analysis = await call(client, 'analyze_text', { text: 'You are either with us or against us.' });
     assert.equal(analysis.sentinelVersion, '0.2.0');
-    assert.equal(analysis.evaluation.chunks, 209);
-    assert.equal(analysis.evaluation.falsePositiveControls, 1);
+    assert.equal(analysis.evaluation.status, 'historical_model_metrics_do_not_apply');
+    assert.equal(analysis.model, null);
+    assert.equal(analysis.mode, 'rules-only');
+    assert.equal(analysis.releaseGate.evidenceRows, 0);
     assert.ok(analysis.findings.some(finding => finding.label === 'false_dichotomy'));
-    assert.ok(analysis.findings.flatMap(row => [...row.evidence, ...row.competingEvidence]).every(
-      ref => ref.dataset !== 'LeTG/psyop-bench' && ref.rowSha256.length === 64));
+    assert.ok(analysis.findings.every(row => row.status === 'needs_review' && !row.evidence.length && !row.competingEvidence.length));
   });
 });
 

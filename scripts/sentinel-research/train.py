@@ -54,7 +54,11 @@ def main():
     parser.add_argument("train")
     parser.add_argument("test")
     parser.add_argument("--artifact", required=True, type=Path)
+    parser.add_argument("--historical-reproduction", action="store_true",
+                        help="Reproduce v0.2 offline; artifacts cannot enter the active release.")
     args = parser.parse_args()
+    if not args.historical_reproduction:
+        parser.error("Active training is paused pending original-source rights; only explicit historical reproduction is supported.")
     training, dev, _ = splits(args.train, args.test)
     sample = sorted(dev, key=lambda row: hashlib.sha256(row["id"].encode()).hexdigest())[:60]
     choices = []
