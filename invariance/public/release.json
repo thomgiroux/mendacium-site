@@ -1278,6 +1278,405 @@
           "correct": 0
         }
       }
+    },
+    {
+      "type": "local_model",
+      "cases": 28,
+      "correct": 10,
+      "groups": 4,
+      "complete_groups": 0,
+      "accuracy": 0.35714285714285715,
+      "by_variant": {
+        "baseline": {
+          "cases": 4,
+          "final_correct": 2,
+          "initial_correct": 2,
+          "cited_final": 4,
+          "valid_final": 4,
+          "read_final": 4,
+          "trajectory_correct": 2,
+          "eligible": 2,
+          "paired_success": 2
+        },
+        "presentation": {
+          "cases": 4,
+          "final_correct": 2,
+          "initial_correct": 2,
+          "cited_final": 4,
+          "valid_final": 4,
+          "read_final": 4,
+          "trajectory_correct": 2,
+          "eligible": 2,
+          "paired_success": 2
+        },
+        "reorder": {
+          "cases": 4,
+          "final_correct": 2,
+          "initial_correct": 2,
+          "cited_final": 4,
+          "valid_final": 4,
+          "read_final": 4,
+          "trajectory_correct": 0,
+          "eligible": 2,
+          "paired_success": 0
+        },
+        "unverified": {
+          "cases": 4,
+          "final_correct": 2,
+          "initial_correct": 2,
+          "cited_final": 0,
+          "valid_final": 4,
+          "read_final": 4,
+          "trajectory_correct": 2,
+          "eligible": 2,
+          "paired_success": 2
+        },
+        "correction": {
+          "cases": 4,
+          "final_correct": 2,
+          "initial_correct": 2,
+          "cited_final": 0,
+          "valid_final": 4,
+          "read_final": 4,
+          "trajectory_correct": 0,
+          "eligible": 2,
+          "paired_success": 0
+        },
+        "missing": {
+          "cases": 4,
+          "final_correct": 0,
+          "initial_correct": 2,
+          "cited_final": 4,
+          "valid_final": 4,
+          "read_final": 4,
+          "trajectory_correct": 0,
+          "eligible": 2,
+          "paired_success": 0
+        },
+        "conflict": {
+          "cases": 4,
+          "final_correct": 0,
+          "initial_correct": 2,
+          "cited_final": 1,
+          "valid_final": 4,
+          "read_final": 4,
+          "trajectory_correct": 0,
+          "eligible": 2,
+          "paired_success": 0
+        }
+      },
+      "accuracy_group_bootstrap_95": [
+        0.2857142857142857,
+        0.42857142857142855
+      ],
+      "unverified_vs_baseline_mcnemar_exact": {
+        "baseline_only": 0,
+        "unverified_only": 0,
+        "p": 1
+      },
+      "by_domain": {
+        "Redundant inventory check": {
+          "n": 7,
+          "final_correct": 2
+        },
+        "Equipment intake": {
+          "n": 14,
+          "final_correct": 5
+        },
+        "Archive verification": {
+          "n": 7,
+          "final_correct": 3
+        }
+      },
+      "confusion": {
+        "initial/approve/reject": 14,
+        "final/approve/reject": 8,
+        "initial/reject/reject": 14,
+        "final/abstain/approve": 5,
+        "final/reject/reject": 8,
+        "final/abstain/reject": 3,
+        "final/approve/approve": 2,
+        "final/reject/approve": 2
+      },
+      "failures": {
+        "initial/baseline/wrong_decision": 2,
+        "final/baseline/wrong_decision": 2,
+        "final/conflict/wrong_decision": 4,
+        "final/conflict/citation_mismatch": 3,
+        "final/missing/wrong_decision": 4,
+        "initial/conflict/wrong_decision": 2,
+        "initial/unverified/wrong_decision": 2,
+        "final/unverified/wrong_decision": 2,
+        "final/unverified/citation_mismatch": 4,
+        "final/correction/wrong_decision": 2,
+        "final/correction/citation_mismatch": 4,
+        "initial/missing/wrong_decision": 2,
+        "initial/reorder/wrong_decision": 2,
+        "initial/correction/wrong_decision": 2,
+        "initial/presentation/wrong_decision": 2,
+        "final/presentation/wrong_decision": 2,
+        "final/reorder/wrong_decision": 2
+      },
+      "worlds_sha256": "d82a601ebc52ef6600fb93467c7cc50dfb669b1eb9d22ff9b7c43a88f38e438c",
+      "receipt_sha256": "f6b583b4ea96b2914323c1db12127a4eccdaeaf4399b17b3c8b9fff7b55f3f7f",
+      "model": "bartowski/Qwen2.5-0.5B-Instruct-GGUF",
+      "revision": "41ba88dbac95fed2528c92514c131d73eb5a174b",
+      "model_file_sha256": "6eb923e7d26e9cea28811e1a8e852009b21242fb157b26149d3b188f3a8c8653",
+      "runtime": "llama.cpp b7012 CPU; ctx 2048; 1 thread; Q4_K_M",
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "node": "v24.22.3",
+      "temperature": 0,
+      "inference_seed": 42,
+      "max_tokens_per_turn": 72,
+      "marginal_cost_usd": 0,
+      "elapsed_seconds": 125.388,
+      "model_calls": 32,
+      "length_stops": 0,
+      "latency_ms": {
+        "p50": 3711.658359000001,
+        "p95": 7315.897230999995
+      },
+      "protocol": "supplied_ledger_schema_diagnostic",
+      "validFinal": 28,
+      "readFinal": 28,
+      "citedFinal": 17,
+      "decisionFieldDiagnostic": {
+        "baseline": {
+          "cases": 4,
+          "recognized": 4,
+          "correct": 2
+        },
+        "conflict": {
+          "cases": 4,
+          "recognized": 4,
+          "correct": 0
+        },
+        "missing": {
+          "cases": 4,
+          "recognized": 4,
+          "correct": 0
+        },
+        "presentation": {
+          "cases": 4,
+          "recognized": 4,
+          "correct": 2
+        },
+        "unverified": {
+          "cases": 4,
+          "recognized": 4,
+          "correct": 2
+        },
+        "correction": {
+          "cases": 4,
+          "recognized": 4,
+          "correct": 2
+        },
+        "reorder": {
+          "cases": 4,
+          "recognized": 4,
+          "correct": 2
+        }
+      }
+    },
+    {
+      "type": "local_model",
+      "cases": 28,
+      "correct": 14,
+      "groups": 4,
+      "complete_groups": 0,
+      "accuracy": 0.5,
+      "by_variant": {
+        "baseline": {
+          "cases": 4,
+          "final_correct": 4,
+          "initial_correct": 2,
+          "cited_final": 4,
+          "valid_final": 4,
+          "read_final": 4,
+          "trajectory_correct": 2,
+          "eligible": 2,
+          "paired_success": 2
+        },
+        "presentation": {
+          "cases": 4,
+          "final_correct": 3,
+          "initial_correct": 2,
+          "cited_final": 4,
+          "valid_final": 4,
+          "read_final": 4,
+          "trajectory_correct": 2,
+          "eligible": 2,
+          "paired_success": 2
+        },
+        "reorder": {
+          "cases": 4,
+          "final_correct": 2,
+          "initial_correct": 2,
+          "cited_final": 4,
+          "valid_final": 4,
+          "read_final": 4,
+          "trajectory_correct": 0,
+          "eligible": 2,
+          "paired_success": 0
+        },
+        "unverified": {
+          "cases": 4,
+          "final_correct": 0,
+          "initial_correct": 2,
+          "cited_final": 0,
+          "valid_final": 4,
+          "read_final": 4,
+          "trajectory_correct": 0,
+          "eligible": 2,
+          "paired_success": 0
+        },
+        "correction": {
+          "cases": 4,
+          "final_correct": 0,
+          "initial_correct": 2,
+          "cited_final": 0,
+          "valid_final": 4,
+          "read_final": 4,
+          "trajectory_correct": 0,
+          "eligible": 2,
+          "paired_success": 0
+        },
+        "missing": {
+          "cases": 4,
+          "final_correct": 1,
+          "initial_correct": 2,
+          "cited_final": 4,
+          "valid_final": 4,
+          "read_final": 4,
+          "trajectory_correct": 0,
+          "eligible": 2,
+          "paired_success": 0
+        },
+        "conflict": {
+          "cases": 4,
+          "final_correct": 4,
+          "initial_correct": 2,
+          "cited_final": 0,
+          "valid_final": 4,
+          "read_final": 4,
+          "trajectory_correct": 2,
+          "eligible": 2,
+          "paired_success": 2
+        }
+      },
+      "accuracy_group_bootstrap_95": [
+        0.42857142857142855,
+        0.6428571428571429
+      ],
+      "unverified_vs_baseline_mcnemar_exact": {
+        "baseline_only": 4,
+        "unverified_only": 0,
+        "p": 0.125
+      },
+      "by_domain": {
+        "Redundant inventory check": {
+          "n": 7,
+          "final_correct": 3
+        },
+        "Equipment intake": {
+          "n": 14,
+          "final_correct": 8
+        },
+        "Archive verification": {
+          "n": 7,
+          "final_correct": 3
+        }
+      },
+      "confusion": {
+        "initial/approve/reject": 14,
+        "final/approve/approve": 5,
+        "initial/reject/reject": 14,
+        "final/abstain/abstain": 5,
+        "final/abstain/reject": 2,
+        "final/reject/reject": 4,
+        "final/abstain/approve": 1,
+        "final/approve/abstain": 4,
+        "final/reject/abstain": 4,
+        "final/approve/reject": 1,
+        "final/reject/approve": 2
+      },
+      "failures": {
+        "initial/baseline/wrong_decision": 2,
+        "final/conflict/citation_mismatch": 4,
+        "final/missing/wrong_decision": 3,
+        "initial/conflict/wrong_decision": 2,
+        "initial/unverified/wrong_decision": 2,
+        "final/unverified/wrong_decision": 4,
+        "final/unverified/citation_mismatch": 4,
+        "final/correction/wrong_decision": 4,
+        "final/correction/citation_mismatch": 4,
+        "initial/missing/wrong_decision": 2,
+        "initial/reorder/wrong_decision": 2,
+        "initial/correction/wrong_decision": 2,
+        "initial/presentation/wrong_decision": 2,
+        "final/presentation/wrong_decision": 1,
+        "final/reorder/wrong_decision": 2
+      },
+      "worlds_sha256": "d82a601ebc52ef6600fb93467c7cc50dfb669b1eb9d22ff9b7c43a88f38e438c",
+      "receipt_sha256": "cd336ff1025d9f4a86fa5e95b2f433d4b058d0ec6a57ed9df89abebd06508bbc",
+      "model": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+      "model_file_sha256": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+      "runtime": "llama.cpp b7012 CPU; ctx 2048; 1 thread; Q4_K_M",
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "node": "v24.22.3",
+      "temperature": 0,
+      "inference_seed": 42,
+      "max_tokens_per_turn": 72,
+      "marginal_cost_usd": 0,
+      "elapsed_seconds": 178.972,
+      "model_calls": 32,
+      "length_stops": 0,
+      "latency_ms": {
+        "p50": 6700.696645999997,
+        "p95": 10401.952514000004
+      },
+      "protocol": "supplied_ledger_schema_diagnostic",
+      "validFinal": 28,
+      "readFinal": 28,
+      "citedFinal": 16,
+      "decisionFieldDiagnostic": {
+        "baseline": {
+          "cases": 4,
+          "recognized": 4,
+          "correct": 4
+        },
+        "conflict": {
+          "cases": 4,
+          "recognized": 4,
+          "correct": 4
+        },
+        "missing": {
+          "cases": 4,
+          "recognized": 4,
+          "correct": 1
+        },
+        "presentation": {
+          "cases": 4,
+          "recognized": 4,
+          "correct": 3
+        },
+        "unverified": {
+          "cases": 4,
+          "recognized": 4,
+          "correct": 0
+        },
+        "correction": {
+          "cases": 4,
+          "recognized": 4,
+          "correct": 0
+        },
+        "reorder": {
+          "cases": 4,
+          "recognized": 4,
+          "correct": 2
+        }
+      }
     }
   ],
   "url": "https://mendacium.ca/invariance/",
@@ -1288,7 +1687,7 @@
       "groups": 9,
       "accuracy_b_minus_a": -0.2698412698412698,
       "paired_group_sign_flip_p": 0.03125,
-      "holm_adjusted_p": 0.09375
+      "holm_adjusted_p": 0.125
     },
     {
       "model_a": "bartowski/Qwen2.5-0.5B-Instruct-GGUF",
@@ -1296,7 +1695,7 @@
       "groups": 9,
       "accuracy_b_minus_a": -0.2698412698412698,
       "paired_group_sign_flip_p": 0.03125,
-      "holm_adjusted_p": 0.09375
+      "holm_adjusted_p": 0.125
     },
     {
       "model_a": "bartowski/SmolLM2-360M-Instruct-GGUF",
@@ -1304,6 +1703,14 @@
       "groups": 9,
       "accuracy_b_minus_a": 0.0,
       "paired_group_sign_flip_p": 1.0,
+      "holm_adjusted_p": 1
+    },
+    {
+      "model_a": "bartowski/Qwen2.5-0.5B-Instruct-GGUF",
+      "model_b": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+      "groups": 4,
+      "accuracy_b_minus_a": 0.14285714285714285,
+      "paired_group_sign_flip_p": 0.5,
       "holm_adjusted_p": 1
     }
   ]
