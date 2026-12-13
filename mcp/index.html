@@ -38,7 +38,7 @@
 cd mendacium-site
 npm ci --omit=dev --ignore-scripts
 npm run mcp:demo</code></pre>
-    <p>The demo launches the server using the official MCP SDK client and verifies a real citation.</p>
+    <p>The demo uses the official MCP SDK client to check the active source gate and run a rules-only review.</p>
 
     <h3>Codex</h3>
     <pre tabindex="0"><code>codex mcp add mendacium -- node "/absolute/path/mendacium-site/mcp/server.mjs"
@@ -63,7 +63,7 @@ claude mcp list</code></pre>
   <section aria-labelledby="examples">
     <h2 id="examples">Research examples</h2>
     <ul>
-      <li>“Find Congressional Record excerpts annotated as appeals to fear. Retrieve one and verify its pinned row checksum before citing it.”</li>
+      <li>“Show the Congressional Record remediation checks and identify which decisions still need human review.”</li>
       <li>“Find datasets for political speech and list their reuse terms. Explain which license applies to each dataset and which applies to the original excerpt.”</li>
       <li>“Run Sentinel on this English transcript. Summarize the flagged passages, review notes, source citations, and uncertainty.”</li>
       <li>“Summarize PSYOP-Bench’s pilot scope and headline metric using aggregate metadata.”</li>
@@ -73,8 +73,8 @@ claude mcp list</code></pre>
   </section>
   <section aria-labelledby="limits">
     <h2 id="limits">Evidence and limits</h2>
-    <p>Verification checks a bundled row from a pinned Hugging Face revision. It does not contact the Hub at runtime. Benchmark tools expose release metadata and taxonomy. The excerpt index contains reviewed public-record rows from the Congress and multilingual datasets.</p>
-    <p>On 209 source-separated English Congressional Record chunks, Sentinel v0.2 measured 64.9% candidate-label precision, 27.0% recall, and 38.2% micro F1. It flagged 1 of 98 benign controls. The results support exploratory research with human review.</p>
+    <p>Verification checks a bundled row from a pinned Hugging Face revision. It does not contact the Hub at runtime. Benchmark tools expose release metadata and taxonomy. The active excerpt index is withheld during original-source rights review.</p>
+    <p>The archived learned model measured 64.9% candidate-label precision, 27.0% recall, and 38.2% micro F1. It flagged 1 of 98 benign controls. Those results apply to the archived model. The active release offers rules-only review while source rights are unresolved.</p>
     <p>The local server does not send or store submitted text. Review your client’s data handling before sending sensitive material. Client models may process prompts and tool results outside your device.</p>
     <p><a href="https://github.com/thomgiroux/mendacium-site">Source and developer documentation</a> · <a href="https://github.com/thomgiroux/mendacium-site/blob/fac5754653b3e310a29fcf1f30d46020113c0e34/docs/sentinel-v02-results.md">Sentinel evaluation</a></p>
   </section>

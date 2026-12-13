@@ -17,9 +17,8 @@ for (const [path, canonical] of [
 for (const [path, content] of [
   ['/', 'Explore Datasets'],
   ['/sentinel/', 'Sentinel <span>v0.2'],
-  ['/sentinel/app.mjs', './model-v02.json'],
-  ['/sentinel/model-v02.json', 'sentinel-congress-sparse-v2'],
-  ['/sentinel/evidence.json', 'rowSha256'],
+  ['/sentinel/app.mjs', './review-runtime.mjs'],
+  ['/sentinel/review-runtime.mjs', 'blocked_pending_source_rights'],
   ['/scripts/datasets.mjs', 'huggingface.co'],
   ['/psyop-bench/', 'qwen2.5-0.5b-instruct-q4-k-m'],
   ['/psyop-bench/run/', 'Reproduce with Inspect AI'],
@@ -29,6 +28,7 @@ for (const [path, content] of [
   ['/provenance/downloads/manifest.json', 'quarantined_for_intake'],
   ['/provenance/downloads/proposals.json', 'human_review_required'],
   ['/provenance/downloads/report.md', 'Mendacium Provenance audit'],
+  ['/provenance/downloads/remediation.json', 'blocked_pending_original_rights'],
 ]) {
   const result = await read(path);
   assert.equal(result.status, 200, path);
@@ -44,7 +44,7 @@ for (const path of [
   assert.ok((await result.arrayBuffer()).byteLength > 0, path);
 }
 
-for (const path of ['/evals/run.py', '/benchmark/psyop_bench.py', '/package-lock.json', '/mcp/server.mjs', '/mcp/data/snapshot.json', '/provenance_agent/audit.py', '/provenance/downloads/records.jsonl.gz', '/nonexistent']) {
+for (const path of ['/evals/run.py', '/benchmark/psyop_bench.py', '/package-lock.json', '/mcp/server.mjs', '/mcp/data/snapshot.json', '/provenance_agent/audit.py', '/provenance/downloads/records.jsonl.gz', '/nonexistent', '/sentinel/model.json', '/sentinel/model-v02.json', '/sentinel/evidence.json', '/remediation/candidates/0.1.0-rc.1/approved-records.parquet']) {
   assert.equal((await read(path)).status, 404, path);
 }
 assert.equal((await read('/mcp/')).status, existsSync('mcp/index.html') ? 200 : 404);

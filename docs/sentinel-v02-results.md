@@ -96,7 +96,7 @@ NumPy 2.3.5. Runtime scoring used Node 24.22.3.
 
 ```sh
 npm test
-python scripts/sentinel-research/train.py train.jsonl test.jsonl --artifact /tmp/sentinel-v02.json
+python scripts/sentinel-research/train.py --historical-reproduction train.jsonl test.jsonl --artifact /tmp/sentinel-v02.json
 python scripts/sentinel-research/evaluate.py train.jsonl test.jsonl
 python scripts/sentinel-research/evaluate.py train.jsonl test.jsonl --final
 python scripts/build-sentinel-data.py --verify

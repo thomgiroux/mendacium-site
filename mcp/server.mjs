@@ -40,7 +40,7 @@ register('search_annotated_examples', 'Find annotated public-record excerpts. Us
 register('retrieve_source', 'Read a curated public excerpt by citation ID returned from annotated search or analysis. No arbitrary URL or path lookup.',
   { citationId }, retrieveSource, { found: z.boolean() });
 
-register('verify_provenance', 'Recheck a citation against pinned row bytes and the approved licensing snapshot. Optionally compare an expected digest.',
+register('verify_provenance', 'Check whether a citation is cleared by the active provenance gate.',
   { citationId, expectedRowSha256: z.string().regex(/^[0-9a-f]{64}$/).optional() },
   verifyProvenance, { found: z.boolean(), verified: z.boolean(), scope: z.literal('bundled_snapshot') });
 
@@ -50,7 +50,7 @@ register('get_tactic_taxonomy', 'Read the pinned draft Track A tactic identifier
 register('get_benchmark_metadata', 'Read release-level benchmark metadata and an aggregate results citation. No items, prompts, gold answers or private split.',
   {}, getBenchmarkMetadata, { release: z.string(), access: z.literal('aggregate_metadata_only') });
 
-register('analyze_text', 'Run Sentinel v0.2 locally on untrusted text or conversation JSON. Experimental English screening only.',
+register('analyze_text', 'Flag wording with local Sentinel rules while learned training and source references are under rights review.',
   {
     text: z.string().min(1).max(12_000).refine(value => value.trim().length > 0, 'Provide non-empty text.'),
     format: z.enum(['text', 'json', 'auto']).optional(),

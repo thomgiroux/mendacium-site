@@ -10,10 +10,10 @@ const required = [
   'scripts/home.js', 'scripts/datasets.mjs', 'downloads/psyop-bench.zip',
   'assets/site.css', 'assets/mendacium-logo-nav.webp', 'assets/mask.bundle.js', 'assets/opera-mask.glb',
   'sentinel/index.html', 'sentinel/app.mjs', 'sentinel/core.mjs', 'sentinel/sparse.mjs',
-  'sentinel/sentinel.css', 'sentinel/model-v02.json', 'sentinel/evidence.json',
+  'sentinel/sentinel.css', 'sentinel/review-runtime.mjs',
   'psyop-bench/index.html', 'psyop-bench/run/index.html',
   'provenance/index.html', 'provenance/downloads/manifest.json', 'provenance/downloads/report.md',
-  'provenance/downloads/proposals.json',
+  'provenance/downloads/proposals.json', 'provenance/downloads/remediation.json',
 ];
 const publicExtensions = new Set(['.png', '.jpg', '.jpeg', '.webp', '.ico', '.svg', '.glb', '.css', '.js']);
 const files = new Set(required);
@@ -34,7 +34,6 @@ async function collect(directory, accept, optional = false) {
 for (const directory of ['assets', 'screenshots', 'uploads']) {
   await collect(directory, name => publicExtensions.has(extname(name)));
 }
-await collect('sentinel', name => name === 'model.json');
 await collect('psyop-bench/results', name => /^[a-z0-9-]+\.json$/.test(name), true);
 // Keep the installation page deployable when it lands; the stdio server stays local.
 await collect('mcp', name => name === 'index.html', true);

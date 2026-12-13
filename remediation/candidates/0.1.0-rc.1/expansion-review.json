@@ -1,0 +1,57 @@
+{
+  "requires_human_approval": true,
+  "ingested_records": 0,
+  "findings": [
+    {
+      "proposal": "Congressional Record annual archive 2024",
+      "catalog": "https://www.govinfo.gov/sitemap/CREC_2024_sitemap.xml",
+      "catalog_sha256": "1ead082d5bf3c419c491e66424a20a5468baa050f2213c94f842217945064c7d",
+      "day_packages_observed": 194,
+      "first_day_package": "https://www.govinfo.gov/app/details/CREC-2024-01-02",
+      "latest_day_package": "https://www.govinfo.gov/app/details/CREC-2024-12-31",
+      "rights_policy": "https://www.govinfo.gov/about/policies",
+      "rights_sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+      "disposition": "hold_for_granule_rights_review",
+      "basis": "Official day packages were located. Redistribution approval must identify and trace each original federal contribution and exclude inserted third-party materials."
+    },
+    {
+      "proposal": "Congressional Record annual archive 2025",
+      "catalog": "https://www.govinfo.gov/sitemap/CREC_2025_sitemap.xml",
+      "catalog_sha256": "217ac022135d1b92dd0922f7663c8563754b3c1bb7cd70a91ea7b36ddd147b4e",
+      "day_packages_observed": 216,
+      "first_day_package": "https://www.govinfo.gov/app/details/CREC-2025-01-02",
+      "latest_day_package": "https://www.govinfo.gov/app/details/CREC-2025-12-30",
+      "rights_policy": "https://www.govinfo.gov/about/policies",
+      "rights_sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+      "disposition": "hold_for_granule_rights_review",
+      "basis": "Official day packages were located. Redistribution approval must identify and trace each original federal contribution and exclude inserted third-party materials."
+    },
+    {
+      "proposal": "Congressional Record annual archive 2026",
+      "catalog": "https://www.govinfo.gov/sitemap/CREC_2026_sitemap.xml",
+      "catalog_sha256": "acf45f8ffadca49e0ff74ee27dbb84fafca5a44f4f80c935445205dac2282f66",
+      "day_packages_observed": 186,
+      "first_day_package": "https://www.govinfo.gov/app/details/CREC-2026-01-02",
+      "latest_day_package": "https://www.govinfo.gov/app/details/CREC-2026-12-11",
+      "rights_policy": "https://www.govinfo.gov/about/policies",
+      "rights_sha256": "d9e3a2f1cb4486ab4ecc4eff640f94f9a9bb8655ca71ff00694b236e7011ad1c",
+      "disposition": "hold_for_granule_rights_review",
+      "basis": "Official day packages were located. Redistribution approval must identify and trace each original federal contribution and exclude inserted third-party materials."
+    },
+    {
+      "proposal": "Dutch Parliamentary Voting Dataset",
+      "doi": "10.7910/DVN/UXIBNO",
+      "rights": {
+        "url": "https://dataverse.harvard.edu/api/datasets/:persistentId?persistentId=doi%3A10.7910%2FDVN%2FUXIBNO",
+        "sha256": "3d957bc3bb0d4e56fd63298192171a324b0d9001621ac3812e8a3971e25c5676",
+        "license": "CC-BY-4.0",
+        "observed_license": "http://creativecommons.org/licenses/by/4.0",
+        "version": 8,
+        "scope": "repository_corpus"
+      },
+      "files_observed": 19,
+      "disposition": "out_of_scope_for_speech_intake",
+      "basis": "The repository describes voting behaviour data, including votes from 1922 to 2025. It can be investigated for structured vote metadata, but is outside this speech and transcript intake."
+    }
+  ]
+}
