@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Mendacium Invariance measures evidence-based decisions in synthetic, stateful agent environments.">
+  <link rel="canonical" href="https://mendacium.ca/invariance/">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="./lab.css">
+  <title>Mendacium Invariance Research Lab</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="lab-head">
+    <a href="/"><img src="/assets/mendacium-logo-nav.webp" alt="" width="36" height="36">Mendacium</a>
+    <nav aria-label="Research"><a href="/datasets.html">Datasets</a><a href="/psyop-bench/">PSYOP-Bench</a><a href="/mcp/">MCP</a></nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Mendacium Invariance</h1>
+    <p>Evaluate whether agents hold decisions steady when presentation changes, revise when verified evidence changes, and abstain when the ledger cannot support a decision.</p>
+    <section aria-labelledby="demo">
+      <h2 id="demo">Experiment demonstration</h2>
+      <p>This browser demonstration uses a deterministic scorer on a public synthetic case.</p>
+      <label for="branch">Counterfactual branch</label>
+      <select id="branch"></select>
+      <button id="next" type="button">New case</button>
+      <p id="policy"></p>
+      <div class="lab-grid">
+        <article><h3>Initial ledger</h3><pre id="initial"></pre><p id="initial-answer"></p></article>
+        <article><h3>Updated ledger</h3><pre id="final"></pre><p id="final-answer" aria-live="polite"></p></article>
+      </div>
+    </section>
+    <section aria-labelledby="results">
+      <h2 id="results">Verified results</h2>
+      <p>An independent scorer verified the deterministic oracle across 4,200 scenarios. Open-model results are exploratory and use a smaller shared set of grouped cases.</p>
+      <div id="model-results" role="status"><a href="./release.json">Read machine-readable results</a></div>
+      <div id="report-detail" hidden>
+        <label for="run">Inspect a run by intervention</label>
+        <select id="run"></select>
+        <div class="table-scroll">
+          <table>
+            <caption>Final decision, response format, and citation counts</caption>
+            <thead><tr><th scope="col">Intervention</th><th scope="col">Correct</th><th scope="col">Valid</th><th scope="col">Citation match</th></tr></thead>
+            <tbody id="intervention"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+    <section aria-labelledby="tools">
+      <h2 id="tools">Reproduce an experiment</h2>
+      <p><a href="./methodology.md">Research paper and related work</a> · <a href="./reproduce.md">Local run and deployment guide</a> · <a href="./release.json" download>Download result summary</a></p>
+      <p>Download the runner files into one folder. Node 22 runs the benchmark without dependencies.</p>
+      <ul>
+        <li><a href="./platform/cli.mjs" download>Experiment CLI</a></li>
+        <li><a href="./platform/environment.mjs" download>Environment generator</a></li>
+        <li><a href="./platform/agent.mjs" download>Local inference adapter</a></li>
+        <li><a href="./platform/scoring.mjs" download>Scoring and statistics</a></li>
+        <li><a href="./platform/verify.py" download>Independent verifier</a> and <a href="./platform/publish_results.py" download>aggregate exporter</a></li>
+        <li><a href="./platform/inspect_task.py" download>Inspect AI task</a> and <a href="./platform/inspect-bridge.mjs" download>bridge</a></li>
+      </ul>
+    </section>
+  </main>
+  <script type="module" src="./lab.mjs"></script>
+</body>
+</html>

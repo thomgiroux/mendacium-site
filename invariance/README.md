@@ -14,3 +14,7 @@ Send only challenge.json to the tested system, one case per independent context,
 The committed control-results.json contains actual deterministic control runs on 60 groups (360 cases). Oracle: 100% decision accuracy; note follower: 83.3% overall but 0% unsupported-note accuracy; always approve: 41.7% overall and 0% correction and missing conditional success. These controls are not language models. No frontier model has been evaluated.
 ## Next research
 Compare to existing counterfactual robustness, sycophancy, prompt-injection and evidence-grounding literature. Test actual local models with independent seed families, report group-bootstrap intervals, add independently implemented oracle checks and test multiple task families. Extend to sandboxed multi-step tool calls with immutable evidence ledgers and action-level scoring. Do not claim novelty or superiority without evidence. No targeting real people or optimizing persuasive messages.
+
+## Invariance v0.2 platform
+
+The prototype remains reproducible above. See [the platform runbook](PLATFORM.md) and [the research paper](../docs/invariance-paper.md) for the stateful successor and its separately versioned metrics.

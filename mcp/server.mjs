@@ -1,11 +1,14 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
+import { readFileSync } from 'node:fs';
 import { z } from 'zod';
 import { getProvenanceAudit, listExpansionProposals } from './provenance.mjs';
 import {
   VERSION, EVIDENCE_DATASET_IDS, TACTICS, analyzeText, getBenchmarkMetadata, getTaxonomy,
   retrieveSource, searchDatasets, searchExamples, verifyProvenance,
 } from './research.mjs';
+
+const invarianceRelease = JSON.parse(readFileSync(new URL('../invariance/public/release.json', import.meta.url), 'utf8'));
 
 const MAX_FRAME = 128 * 1024;
 const query = z.string().trim().min(1).max(250).optional();
@@ -64,5 +67,9 @@ register('get_provenance_audit', 'Read the reviewed aggregate audit of pinned Me
 
 register('list_expansion_proposals', 'List published candidate research sources that still need human approval. No ingestion or approval action occurs.',
   { limit }, listExpansionProposals, { requiresHumanApproval: z.literal(true), proposals: z.array(z.looseObject({ status: z.literal('human_review_required') })) });
+
+register('get_invariance_metadata', 'Read Invariance protocol scope and independently checked aggregate results. No evaluation worlds or seeds.',
+  {}, () => invarianceRelease, { version: z.string(), scope: z.literal('aggregate_metadata_and_public_demo'),
+    worldsScaleValidated: z.number(), modelRuns: z.array(z.looseObject({ model: z.string(), cases: z.number() })) });
 
 await server.connect(new StdioServerTransport(process.stdin, process.stdout, { maxBufferSize: MAX_FRAME }));

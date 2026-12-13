@@ -44,4 +44,17 @@ for (const file of [...files].sort()) {
   await mkdir(dirname(target), { recursive: true });
   await copyFile(join(root, file), target);
 }
-console.log(`Staged ${files.size} public assets in .cloudflare-dist.`);
+const lab = [
+  ...['index.html', 'lab.css', 'lab.mjs', 'release.json'].map(name =>
+    [`invariance/public/${name}`, `invariance/${name}`]),
+  ...['cli.mjs', 'environment.mjs', 'agent.mjs', 'scoring.mjs', 'verify.py', 'publish_results.py', 'inspect_task.py', 'inspect-bridge.mjs']
+    .map(name => [`invariance/platform/${name}`, `invariance/platform/${name}`]),
+  ['docs/invariance-paper.md', 'invariance/methodology.md'],
+  ['invariance/PLATFORM.md', 'invariance/reproduce.md'],
+];
+for (const [source, destination] of lab) {
+  const target = join(output, destination);
+  await mkdir(dirname(target), { recursive: true });
+  await copyFile(join(root, source), target);
+}
+console.log(`Staged ${files.size + lab.length} public assets in .cloudflare-dist.`);
