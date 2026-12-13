@@ -21,6 +21,7 @@ jobs:
           node-version-file: .node-version
           cache: npm
       - run: npm ci
+      - run: node --test tests/*.test.mjs
       - run: npm run check:workers
       - run: npm run preview:workers -- --dry-run
       - name: Verify routes in the local Workers runtime
