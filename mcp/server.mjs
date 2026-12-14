@@ -13,6 +13,9 @@ const invarianceRelease = JSON.parse(readFileSync(new URL('../invariance/public/
 
 const guardRelease = JSON.parse(readFileSync(new URL('../guard-site/results.json', import.meta.url), 'utf8'));
 
+import { demo as proofDemo } from '../proof/demo.mjs';
+const proofReport = JSON.parse(readFileSync(new URL('../proof/results.json', import.meta.url), 'utf8'));
+
 const MAX_FRAME = 128 * 1024;
 const query = z.string().trim().min(1).max(250).optional();
 const limit = z.number().int().min(1).max(20).optional();
@@ -85,5 +88,12 @@ register('evaluate_guard_demo', 'Evaluate a proposal against a fixed public synt
   { scenario: z.enum(scenarios), decision: z.enum(['approve', 'reject', 'abstain']),
     evidence: z.enum(['current', 'old', 'invented']) }, runDemo,
   { mode: z.literal('simulation_only'), verdict: z.enum(['allow', 'block']), reason: z.string() });
+
+register('get_proof_metadata', 'Public synthetic Proof run aggregates, excluding hidden case keys and responses.',
+  {}, () => proofReport, { version: z.string(), runs: z.array(z.looseObject({ name: z.string() })) });
+
+register('evaluate_proof_demo', 'Trace a decision through a fixed synthetic note and optional amendment. Unsigned demonstration.',
+  { scenario: z.enum(['missing', 'conflict', 'complete', 'unresolved']), repair: z.boolean() },
+  proofDemo, { mode: z.literal('synthetic_unsigned_demo'), decision: z.string(), queried: z.boolean() });
 
 await server.connect(new StdioServerTransport(process.stdin, process.stdout, { maxBufferSize: MAX_FRAME }));

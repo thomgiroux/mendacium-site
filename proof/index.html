@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'">
+<title>Mendacium Proof</title>
+<link rel="canonical" href="https://mendacium.ca/proof/">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/invariance/lab.css">
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="lab-head"><a href="/"><img alt="" src="/assets/mendacium-logo-nav.webp" width="36" height="36">Mendacium</a>
+<nav><a href="/guard/">Guard</a><a href="/invariance/">Invariance</a><a href="/mcp/">MCP</a></nav></header>
+<main id="main">
+<h1>Mendacium Proof</h1>
+<p>Trace a decision to the exact sentences that support it. The simulated policy requires at least 10 units of stock and at most two defects.</p>
+<section>
+<h2>Inspect a case</h2>
+<label for="scenario">Evidence</label>
+<select id="scenario"><option value="conflict">Conflicting reports</option><option value="missing">Missing reading</option><option value="complete">Complete report</option><option value="unresolved">No amendment available</option></select>
+<label><input type="checkbox" id="repair"> Look up a trusted amendment</label>
+<div class="lab-grid"><article><h3>Original note</h3><ol id="lines"></ol></article>
+<article><h3>Evidence check</h3><p id="status" role="status"></p><ul id="quotes"></ul></article></div>
+<p>This unsigned browser simulation uses a fixed sentence grammar and deterministic policy. The local SDK adds Ed25519 verification.</p>
+</section>
+<section><h2>Held-out evaluation</h2>
+<p>Each model saw 24 primary documents. Only the recovery arms could request amendments. Invalid model output counts as an error.</p>
+<label for="model">Inference run</label><select id="model"></select>
+<div class="table-scroll"><table><caption>Counts out of 24 cases, with 16 definitive tasks</caption>
+<thead><tr><th>Method</th><th>Correct</th><th>Completed</th><th>Abstained</th><th>Exact extraction</th></tr></thead>
+<tbody id="metrics"></tbody></table></div><p>The deterministic recovery baseline matched Proof. All 24 out-of-grammar paraphrases were rejected in a separate stress test.</p></section>
+<p><a href="./paper.md">Research paper</a> · <a href="./results.json" download>Results</a> · <a href="./proof.zip" download>Download SDK and experiments</a> · <a href="./README.md">SDK guide</a> · <a href="./example.json" download>Signed example</a> · <a href="./sdk.mjs" download>Node SDK</a> · <a href="./verify.py" download>Python verifier</a></p>
+</main><script type="module" src="./ui.mjs"></script></body></html>

@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process';
 // Stage the public static site for both production and preview Workers builds.
 import { copyFile, mkdir, readdir, rm } from 'node:fs/promises';
 import { dirname, extname, join } from 'node:path';
@@ -45,6 +46,8 @@ for (const file of [...files].sort()) {
   await copyFile(join(root, file), target);
 }
 const lab = [
+  ...['index.html', 'ui.mjs', 'core.mjs', 'demo.mjs', 'sdk.mjs', 'example.json', 'verify.py', 'results.json', 'README.md', 'paper.md']
+    .map(name => [`proof/${name}`, `proof/${name}`]),
   ...['index.html', 'lab.css', 'lab.mjs', 'release.json'].map(name =>
     [`invariance/public/${name}`, `invariance/${name}`]),
   ...['cli.mjs', 'environment.mjs', 'agent.mjs', 'scoring.mjs', 'verify.py', 'publish_results.py', 'inspect_task.py', 'inspect-bridge.mjs']
@@ -62,4 +65,5 @@ for (const [source, destination] of lab) {
   await mkdir(dirname(target), { recursive: true });
   await copyFile(join(root, source), target);
 }
-console.log(`Staged ${files.size + lab.length} public assets in .cloudflare-dist.`);
+execFileSync('python3', [join(root, 'scripts/package-proof.py')]);
+console.log(`Staged ${files.size + lab.length + 1} public assets in .cloudflare-dist.`);

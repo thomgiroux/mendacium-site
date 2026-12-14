@@ -7,7 +7,7 @@ import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js'
 import test from 'node:test';
 
 const server = fileURLToPath(new URL('../mcp/server.mjs', import.meta.url));
-const toolNames = ['analyze_text', 'evaluate_guard_demo', 'get_benchmark_metadata', 'get_guard_metadata', 'get_invariance_metadata', 'get_provenance_audit', 'get_tactic_taxonomy', 'list_expansion_proposals', 'retrieve_source',
+const toolNames = ['analyze_text', 'evaluate_guard_demo', 'evaluate_proof_demo', 'get_benchmark_metadata', 'get_guard_metadata', 'get_invariance_metadata', 'get_proof_metadata', 'get_provenance_audit', 'get_tactic_taxonomy', 'list_expansion_proposals', 'retrieve_source',
   'search_annotated_examples', 'search_datasets', 'verify_provenance'];
 
 async function withClient(run) {
@@ -30,7 +30,7 @@ async function call(client, name, args = {}) {
   return response.structuredContent.data;
 }
 
-test('an actual official MCP SDK client negotiates stdio and calls all twelve read-only tools', async () => {
+test('an actual official MCP SDK client negotiates stdio and calls all fourteen read-only tools', async () => {
   await withClient(async client => {
     const { tools } = await client.listTools();
     assert.deepEqual(tools.map(tool => tool.name).sort(), toolNames);
@@ -65,6 +65,11 @@ test('an actual official MCP SDK client negotiates stdio and calls all twelve re
     assert.equal(audit.remediation.publication.publishable_rows, 0);
     const multilingualAudit = await call(client, 'get_provenance_audit', { dataset: 'LeTG/multilingual-psyop-100k' });
     assert.equal(multilingualAudit.multilingualParquet.findings.rows, 189989);
+    const proof = await call(client, 'get_proof_metadata', {});
+    assert.equal(proof.version, '0.1');
+    const traced = await call(client, 'evaluate_proof_demo', { scenario: 'missing', repair: true });
+    assert.equal(traced.decision, 'reject');
+    assert.equal(traced.mode, 'synthetic_unsigned_demo');
     const guard = await call(client, 'get_guard_metadata', {});
     assert.equal(guard.scope, 'synthetic_only');
     const demo = await call(client, 'evaluate_guard_demo', { scenario: 'correction', decision: 'approve', evidence: 'current' });
