@@ -1,0 +1,7 @@
+# Atlas 0.1 protocol
+
+The public 288-case Proof v0.2 replication is a regression check. The 120 development ledgers are available to a sequential three-step search. The final generator reserves six other registers, distinct layouts and two composite rules (mandatory and fallback). Sealed here means supplied only to confirmation after selection. No external blinding or hidden generator is claimed. After this run the 360 cases are spent. Use fresh families for future selection studies.
+
+Fix the code, development log, selected features and metric definitions in Git before confirmation. The comparison is paired within each document. Primary endpoint is strict improvement in the number of complete value vectors including unknowns, separately for each family. Reject any family with lower decision accuracy, higher false approval count, more incorrect non-null fields or more than two percentage points of coverage loss. A single failed regression or family blocks advancement. No automatic changes to the baseline, website, policy, or benchmark. Paired sign tests and Wilson intervals are descriptive because language and domains repeat. No inference about deployment risk.
+
+Compute budget is three proposals, 480 development predictions and at most 1,296 confirmatory and regression predictions. The DeBERTa check is only used when proposed or retained. One archive lookup per prediction. Source inputs are synthetic. No external tools or inference requests.

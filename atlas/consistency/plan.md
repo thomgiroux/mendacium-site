@@ -1,0 +1,3 @@
+# Final follow-up
+
+All four wrong scoped assertions in the public regression occurred on disputes or peer conflicts with a revision. Combine the two development-selected features with the filing rewrite for consistent noun-phrase linking, preserving peer conflict handling and archive retrieval. Compare unchanged v0.2 and a lexical-only ablation with context and scope. The focus feature acts only on embeddings. Primary comparator is unchanged v0.2. Original gates are binding on the public regression and each new family. No automatic promotion and no further search. Use 240 new records with two previously unused veto policies and six new registers. Some lexical concepts recur. Run 1,584 predictions. No reuse of either preceding policy holdout.

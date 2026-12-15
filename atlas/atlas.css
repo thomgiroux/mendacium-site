@@ -1,0 +1,13 @@
+.label { text-transform: uppercase; font-size: .8rem; letter-spacing: .1em; }
+.lead { font-size: clamp(1.2rem, 3vw, 1.65rem); max-width: 42ch; }
+main p, main li { max-width: 78ch; }
+main li { margin-bottom: .75rem; }
+main section { border-top: 1px solid #777; }
+table { font-variant-numeric: tabular-nums; }
+th[scope=row] { font-weight: normal; }
+#status { font-weight: bold; }
+@media(max-width: 46rem) {
+  .lab-head { align-items: flex-start; flex-direction: column; }
+  select { display: block; margin: .5rem 0; }
+  table { font-size: .9rem; }
+}
