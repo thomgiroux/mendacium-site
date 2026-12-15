@@ -1,0 +1,633 @@
+{
+  "development": [
+    {
+      "features": [],
+      "metrics": {
+        "abstention": 0.291667,
+        "accuracy": 0.825,
+        "coverage": 0.708333,
+        "exact": 0.591667,
+        "exact_ci": [
+          0.5022,
+          0.6754
+        ],
+        "exact_count": 71,
+        "false_approvals": 3,
+        "false_ci": [
+          0.0133,
+          0.1084
+        ],
+        "false_rate": 0.038961,
+        "masked_errors": 28,
+        "median_ms": 23.029,
+        "missed_fields": 38,
+        "n": 120,
+        "nonapprovals": 77,
+        "wrong_assertions": 20
+      }
+    },
+    {
+      "features": [
+        "context"
+      ],
+      "metrics": {
+        "abstention": 0.3,
+        "accuracy": 0.916667,
+        "coverage": 0.7,
+        "exact": 0.783333,
+        "exact_ci": [
+          0.7015,
+          0.8476
+        ],
+        "exact_count": 94,
+        "false_approvals": 1,
+        "false_ci": [
+          0.0023,
+          0.07
+        ],
+        "false_rate": 0.012987,
+        "masked_errors": 16,
+        "median_ms": 21.278,
+        "missed_fields": 27,
+        "n": 120,
+        "nonapprovals": 77,
+        "wrong_assertions": 1
+      },
+      "paired": {
+        "losses": 0,
+        "sign_p": 2.384185791015625e-07,
+        "wins": 23
+      },
+      "reject": []
+    },
+    {
+      "features": [
+        "context",
+        "focus"
+      ],
+      "metrics": {
+        "abstention": 0.275,
+        "accuracy": 0.95,
+        "coverage": 0.725,
+        "exact": 0.891667,
+        "exact_ci": [
+          0.8234,
+          0.9356
+        ],
+        "exact_count": 107,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.0475
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 7,
+        "median_ms": 17.739,
+        "missed_fields": 13,
+        "n": 120,
+        "nonapprovals": 77,
+        "wrong_assertions": 0
+      },
+      "paired": {
+        "losses": 0,
+        "sign_p": 0.000244140625,
+        "wins": 13
+      },
+      "reject": []
+    },
+    {
+      "features": [
+        "context",
+        "focus",
+        "nli"
+      ],
+      "metrics": {
+        "abstention": 0.3,
+        "accuracy": 0.925,
+        "coverage": 0.7,
+        "exact": 0.841667,
+        "exact_ci": [
+          0.7659,
+          0.8962
+        ],
+        "exact_count": 101,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.0475
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 10,
+        "median_ms": 32.245,
+        "missed_fields": 19,
+        "n": 120,
+        "nonapprovals": 77,
+        "wrong_assertions": 0
+      },
+      "paired": {
+        "losses": 6,
+        "sign_p": 0.03125,
+        "wins": 0
+      },
+      "reject": [
+        "no_exact_gain",
+        "accuracy_loss",
+        "coverage_loss"
+      ]
+    }
+  ],
+  "evidence_sha256": "a19c91962eaec24485597a586c00eb433b3b5c2e49cc4fd79bbfecc036bb6d91",
+  "first": {
+    "combined": {
+      "baseline": {
+        "abstention": 0.302778,
+        "accuracy": 0.797222,
+        "coverage": 0.697222,
+        "exact": 0.494444,
+        "exact_ci": [
+          0.4431,
+          0.5459
+        ],
+        "exact_count": 178,
+        "false_approvals": 18,
+        "false_ci": [
+          0.0568,
+          0.1358
+        ],
+        "false_rate": 0.08867,
+        "masked_errors": 109,
+        "median_ms": 22.575,
+        "missed_fields": 166,
+        "n": 360,
+        "nonapprovals": 203,
+        "wrong_assertions": 62
+      },
+      "candidate": {
+        "abstention": 0.327778,
+        "accuracy": 0.927778,
+        "coverage": 0.672222,
+        "exact": 0.763889,
+        "exact_ci": [
+          0.7174,
+          0.8048
+        ],
+        "exact_count": 275,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.0186
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 59,
+        "median_ms": 18.206,
+        "missed_fields": 100,
+        "n": 360,
+        "nonapprovals": 203,
+        "wrong_assertions": 3
+      },
+      "paired": {
+        "losses": 0,
+        "sign_p": 1.262177448353619e-29,
+        "wins": 97
+      },
+      "reject": [
+        "coverage_loss"
+      ]
+    },
+    "fallback": {
+      "baseline": {
+        "abstention": 0.322222,
+        "accuracy": 0.8,
+        "coverage": 0.677778,
+        "exact": 0.488889,
+        "exact_ci": [
+          0.4169,
+          0.5614
+        ],
+        "exact_count": 88,
+        "false_approvals": 9,
+        "false_ci": [
+          0.0554,
+          0.185
+        ],
+        "false_rate": 0.103448,
+        "masked_errors": 56,
+        "median_ms": 22.523,
+        "missed_fields": 84,
+        "n": 180,
+        "nonapprovals": 87,
+        "wrong_assertions": 35
+      },
+      "candidate": {
+        "abstention": 0.366667,
+        "accuracy": 0.922222,
+        "coverage": 0.633333,
+        "exact": 0.766667,
+        "exact_ci": [
+          0.6997,
+          0.8225
+        ],
+        "exact_count": 138,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.0423
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 28,
+        "median_ms": 18.239,
+        "missed_fields": 50,
+        "n": 180,
+        "nonapprovals": 87,
+        "wrong_assertions": 2
+      },
+      "paired": {
+        "losses": 0,
+        "sign_p": 1.7763568394002505e-15,
+        "wins": 50
+      },
+      "reject": [
+        "coverage_loss"
+      ]
+    },
+    "mandatory": {
+      "baseline": {
+        "abstention": 0.283333,
+        "accuracy": 0.794444,
+        "coverage": 0.716667,
+        "exact": 0.5,
+        "exact_ci": [
+          0.4277,
+          0.5723
+        ],
+        "exact_count": 90,
+        "false_approvals": 9,
+        "false_ci": [
+          0.0414,
+          0.1409
+        ],
+        "false_rate": 0.077586,
+        "masked_errors": 53,
+        "median_ms": 22.65,
+        "missed_fields": 82,
+        "n": 180,
+        "nonapprovals": 116,
+        "wrong_assertions": 27
+      },
+      "candidate": {
+        "abstention": 0.288889,
+        "accuracy": 0.933333,
+        "coverage": 0.711111,
+        "exact": 0.761111,
+        "exact_ci": [
+          0.6938,
+          0.8175
+        ],
+        "exact_count": 137,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.0321
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 31,
+        "median_ms": 18.13,
+        "missed_fields": 50,
+        "n": 180,
+        "nonapprovals": 116,
+        "wrong_assertions": 1
+      },
+      "paired": {
+        "losses": 0,
+        "sign_p": 1.4210854715202004e-14,
+        "wins": 47
+      },
+      "reject": []
+    },
+    "threshold": {
+      "baseline": {
+        "abstention": 0.482639,
+        "accuracy": 0.701389,
+        "coverage": 0.517361,
+        "exact": 0.298611,
+        "exact_ci": [
+          0.2487,
+          0.3538
+        ],
+        "exact_count": 86,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.025
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 116,
+        "median_ms": 24.99,
+        "missed_fields": 268,
+        "n": 288,
+        "nonapprovals": 150,
+        "wrong_assertions": 0
+      },
+      "candidate": {
+        "abstention": 0.479167,
+        "accuracy": 0.704861,
+        "coverage": 0.520833,
+        "exact": 0.302083,
+        "exact_ci": [
+          0.2519,
+          0.3574
+        ],
+        "exact_count": 87,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.025
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 116,
+        "median_ms": 18.121,
+        "missed_fields": 266,
+        "n": 288,
+        "nonapprovals": 150,
+        "wrong_assertions": 0
+      },
+      "paired": {
+        "losses": 0,
+        "sign_p": 1,
+        "wins": 1
+      },
+      "reject": []
+    }
+  },
+  "followup": "rejected",
+  "protocol": {
+    "L6": [
+      "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+      "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+    ],
+    "baseline": {
+      "engine": "13d80e158bbfcdf63a91927a6dc102ae266fd0da4c314a17bdd91c2ff1bf9368",
+      "models": "471ef5a89bd3fd451590bfe865254b21b5bc033aeb36755bf5886c3370276fb4",
+      "transfer": "5dbbbebf7ec04ced8974e542e5f93201d8bb53d0b7fd4a966d1c5c61c9d904d0"
+    },
+    "files": {
+      "atlas/__init__.py": "73d5d30ad73c76f236bffbc49bbf262aa46189567bbb4e07ce8df9b35860656b",
+      "atlas/candidates.py": "8a100c5abd2c41c92c3b1b14f0f457516940341994f798aa49d3b9cbb7b59a1b",
+      "atlas/run.py": "1b439f964e8c0f05baf26d05ca93fb995a84ef962da8b35b14382e6c29030c99",
+      "atlas/worlds.py": "c56fcb079749dd5c9c5d532aca5fa8fd12081de80ee5e107158bcc1627ddc798",
+      "evals/atlas.py": "3af588113cae25786e1633ddcccdfb96a9ce8f749fd8e4069fc5f90497fab11a"
+    },
+    "nli": {
+      "onnx/model_quantized.onnx": "3fac2500c45c75af42c7711de0d1b93d59577456100208be0dc1f9e8811946b6",
+      "tokenizer.json": "a86f883318afa11c8c10466f1bf4efaeb6ded28a52cbe57217a8fa0d0a2a87df"
+    },
+    "nli_rev": "2a4f614a701367a02d51389039afc998faeda637",
+    "python": "3.12.14",
+    "synthetic": true,
+    "wordnet": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59"
+  },
+  "scope": {
+    "exactly_one": {
+      "baseline": {
+        "abstention": 0.8,
+        "accuracy": 0.608333,
+        "coverage": 0.2,
+        "exact": 0.241667,
+        "exact_ci": [
+          0.1739,
+          0.3255
+        ],
+        "exact_count": 29,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.036
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 44,
+        "median_ms": 13.297,
+        "missed_fields": 138,
+        "n": 120,
+        "nonapprovals": 103,
+        "wrong_assertions": 3
+      },
+      "candidate": {
+        "abstention": 0.625,
+        "accuracy": 0.766667,
+        "coverage": 0.375,
+        "exact": 0.558333,
+        "exact_ci": [
+          0.469,
+          0.644
+        ],
+        "exact_count": 67,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.036
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 25,
+        "median_ms": 13.291,
+        "missed_fields": 79,
+        "n": 120,
+        "nonapprovals": 103,
+        "wrong_assertions": 3
+      },
+      "dictionary": {
+        "abstention": 0.758333,
+        "accuracy": 0.633333,
+        "coverage": 0.241667,
+        "exact": 0.308333,
+        "exact_ci": [
+          0.2327,
+          0.3958
+        ],
+        "exact_count": 37,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.036
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 39,
+        "median_ms": 0.467,
+        "missed_fields": 116,
+        "n": 120,
+        "nonapprovals": 103,
+        "wrong_assertions": 8
+      },
+      "paired": {
+        "losses": 0,
+        "sign_p": 7.275957614183426e-12,
+        "wins": 38
+      },
+      "reject": []
+    },
+    "threshold": {
+      "baseline": {
+        "abstention": 0.482639,
+        "accuracy": 0.701389,
+        "coverage": 0.517361,
+        "exact": 0.298611,
+        "exact_ci": [
+          0.2487,
+          0.3538
+        ],
+        "exact_count": 86,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.025
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 116,
+        "median_ms": 24.149,
+        "missed_fields": 268,
+        "n": 288,
+        "nonapprovals": 150,
+        "wrong_assertions": 0
+      },
+      "candidate": {
+        "abstention": 0.253472,
+        "accuracy": 0.923611,
+        "coverage": 0.746528,
+        "exact": 0.777778,
+        "exact_ci": [
+          0.7263,
+          0.822
+        ],
+        "exact_count": 224,
+        "false_approvals": 1,
+        "false_ci": [
+          0.0012,
+          0.0368
+        ],
+        "false_rate": 0.006667,
+        "masked_errors": 42,
+        "median_ms": 23.576,
+        "missed_fields": 66,
+        "n": 288,
+        "nonapprovals": 150,
+        "wrong_assertions": 4
+      },
+      "dictionary": {
+        "abstention": 0.496528,
+        "accuracy": 0.6875,
+        "coverage": 0.503472,
+        "exact": 0.295139,
+        "exact_ci": [
+          0.2454,
+          0.3502
+        ],
+        "exact_count": 85,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.025
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 113,
+        "median_ms": 0.65,
+        "missed_fields": 265,
+        "n": 288,
+        "nonapprovals": 150,
+        "wrong_assertions": 1
+      },
+      "paired": {
+        "losses": 1,
+        "sign_p": 2.023250774730744e-40,
+        "wins": 139
+      },
+      "reject": [
+        "false_approval_increase",
+        "unsupported_increase"
+      ]
+    },
+    "unanimity": {
+      "baseline": {
+        "abstention": 0.708333,
+        "accuracy": 0.583333,
+        "coverage": 0.291667,
+        "exact": 0.275,
+        "exact_ci": [
+          0.203,
+          0.3609
+        ],
+        "exact_count": 33,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.0353
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 37,
+        "median_ms": 13.071,
+        "missed_fields": 130,
+        "n": 120,
+        "nonapprovals": 105,
+        "wrong_assertions": 8
+      },
+      "candidate": {
+        "abstention": 0.5,
+        "accuracy": 0.791667,
+        "coverage": 0.5,
+        "exact": 0.6,
+        "exact_ci": [
+          0.5106,
+          0.6832
+        ],
+        "exact_count": 72,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.0353
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 23,
+        "median_ms": 12.991,
+        "missed_fields": 57,
+        "n": 120,
+        "nonapprovals": 105,
+        "wrong_assertions": 9
+      },
+      "dictionary": {
+        "abstention": 0.708333,
+        "accuracy": 0.6,
+        "coverage": 0.291667,
+        "exact": 0.333333,
+        "exact_ci": [
+          0.2553,
+          0.4217
+        ],
+        "exact_count": 40,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.0353
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 32,
+        "median_ms": 0.461,
+        "missed_fields": 107,
+        "n": 120,
+        "nonapprovals": 105,
+        "wrong_assertions": 2
+      },
+      "paired": {
+        "losses": 0,
+        "sign_p": 3.637978807091713e-12,
+        "wins": 39
+      },
+      "reject": [
+        "unsupported_increase"
+      ]
+    }
+  },
+  "scope_source": "f1e0a818af351284cd11c8ac115331b84cc14ade50f88ed7422b85bb154f0a33",
+  "selection": "rejected",
+  "synthetic": true,
+  "traces": 3360,
+  "version": "0.1"
+}
