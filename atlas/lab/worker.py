@@ -73,6 +73,16 @@ def execute(code, x):
     return round(stack[0], 7)
 
 
+def canonical(code):
+    if type(code) is int:
+        return str(code)
+    op, a, b = code
+    children = [canonical(a), canonical(b)]
+    if op != "-":
+        children.sort()
+    return op + "(" + ",".join(children) + ")"
+
+
 def propose(data):
     # Induce a discriminating subtree on the currently misranked feature pairs.
     n = data["width"]
@@ -102,6 +112,7 @@ def propose(data):
 
     ranked = sorted(((rank(e), e) for e in pool), key=lambda z: -z[0])
     proposals = []
+    known = {canonical(x) for x in data["seen"]}
     parent = data["parent"]
     for score, expr in ranked:
         if score <= 0:
@@ -111,7 +122,8 @@ def propose(data):
             if parent is None
             else [["+", parent, expr], ["+", parent, ["*", expr, expr]], expr]
         ):
-            if program not in data["seen"] and program not in [p[0] for p in proposals]:
+            if canonical(program) not in known:
+                known.add(canonical(program))
                 proposals.append([program, gain(expr), expr])
                 if len(proposals) == 6:
                     return proposals
