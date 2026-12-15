@@ -138,7 +138,18 @@ def evolve(train, valid, out, cycles=5):
                 validation=metrics(valid, predict(3, valid), judge),
             )
         )
-    seen = [a["code"] for a in archive]
+    pilot = Path(__file__).parent / "archive/pilot/memory.jsonl"
+    seen = [a["code"] for a in archive] + [
+        json.loads(line)["code"] for line in pilot.read_text().splitlines()
+    ]
+    controls = []
+    for item in train[::4]:
+        for t, j in zip(item["terms"], item["key"]["fields"]):
+            start = item["groups"].index(t) * 4
+            controls.append(
+                [item["features"][start + j], item["features"][start + (j + 1) % 4]]
+            )
+
     for cycle in range(1, cycles + 1):
         if any(a["cycle"] == cycle for a in archive):
             continue
@@ -148,7 +159,11 @@ def evolve(train, valid, out, cycles=5):
         )
         errors = contrasts(train, predict(parent["code"], train))
         proposals = isolated(
-            parent=parent["code"], width=len(NAMES), seen=seen, errors=errors
+            parent=parent["code"],
+            width=len(NAMES),
+            seen=seen,
+            errors=errors,
+            controls=controls[::4],
         )
         if not proposals:
             break

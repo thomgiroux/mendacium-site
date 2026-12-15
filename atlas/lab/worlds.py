@@ -4,6 +4,12 @@ from random import Random
 from itertools import product
 
 TRAIN = [
+    "income spending savings debt|money received,money paid,money retained,money owed",
+    "admissions discharges transfers capacity|new patients,patients leaving,patients moved,available beds",
+    "assets liabilities equity turnover|owned resources,amounts owed,owner stake,sales",
+    "rent mortgage insurance taxes|monthly lease,home loan,coverage premium,public levies",
+    "imports exports shipments tariffs|goods bought overseas,goods sold abroad,consignments,duties",
+    "hires resignations promotions layoffs|starters,voluntary exits,advancements,job cuts",
     "temperature humidity wind sunlight|air heat,moisture,gust speed,solar exposure",
     "salary vacation overtime seniority|annual pay,leave,extra hours,years served",
     "distance speed fuel passengers|mileage,velocity,petrol,travellers",
@@ -14,6 +20,10 @@ TRAIN = [
     "length height weight price|horizontal span,vertical extent,mass,cost",
 ]
 VALID = [
+    "loans grants donations fees|borrowed funds,awards,gifts,charges",
+    "births deaths immigration emigration|newborns,lives lost,people moving in,people moving out",
+    "revenue costs margin refunds|sales proceeds,operating outlay,profit ratio,customer repayments",
+    "reservations cancellations attendance capacity|bookings,withdrawn bookings,turnout,maximum occupancy",
     "bedrooms bathrooms rent residents|sleeping rooms,washrooms,lease payment,occupants",
     "sugar protein calories sodium|sweetener,dietary protein,food energy,salt",
     "wins losses draws penalties|victories,defeats,ties,fouls",
@@ -103,7 +113,7 @@ def pair(i, domain, seed, allowed, layout):
 
 
 def development(split):
-    domains, seed, n = (TRAIN, 730000, 96) if split == "train" else (VALID, 740000, 72)
+    domains, seed, n = (TRAIN, 730000, 168) if split == "train" else (VALID, 740000, 96)
     for i in range(n):
         allowed = [bits for bits in product([0, 1], repeat=3) if sum(bits) >= 2]
         yield from pair(

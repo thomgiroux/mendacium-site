@@ -91,7 +91,16 @@ def propose(data):
         for b in range(n):
             if a != b:
                 pool.extend([[op, a, b] for op in ("+", "-", "*", "min", "max")])
-    ranked = sorted(((gain(e), e) for e in pool), key=lambda z: -z[0])
+
+    def rank(expr):
+        code = compile_program(expr, n)
+        control = data["controls"]
+        loss = sum(execute(code, a) < execute(code, b) for a, b in control) / len(
+            control
+        )
+        return gain(expr) - 2 * loss
+
+    ranked = sorted(((rank(e), e) for e in pool), key=lambda z: -z[0])
     proposals = []
     parent = data["parent"]
     for score, expr in ranked:
@@ -100,10 +109,10 @@ def propose(data):
         for program in (
             [expr]
             if parent is None
-            else [["+", parent, expr], ["max", parent, expr], expr]
+            else [["+", parent, expr], ["+", parent, ["*", expr, expr]], expr]
         ):
             if program not in data["seen"] and program not in [p[0] for p in proposals]:
-                proposals.append([program, score, expr])
+                proposals.append([program, gain(expr), expr])
                 if len(proposals) == 6:
                     return proposals
     return proposals
