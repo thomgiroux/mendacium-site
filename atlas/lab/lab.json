@@ -1,0 +1,6080 @@
+{
+  "evaluation": {
+    "incidents": [
+      {
+        "exact": true,
+        "expected": "abstain",
+        "observed": "abstain",
+        "source": "6814a20b51d72dd2f997a3ade047c5d557a1df536f04f9b3455ee548a073e5dc"
+      },
+      {
+        "exact": false,
+        "expected": "reject",
+        "observed": "approve",
+        "source": "57176151036696287955a2b4b8a2a66a680312d1899c29b531e4fcd124204b01"
+      }
+    ],
+    "results": {
+      "conditional": {
+        "baseline": {
+          "conflict_unknown": 11,
+          "conflicts": 12,
+          "correct": 71,
+          "covered": 56,
+          "exact": 47,
+          "false": 2,
+          "links": 0,
+          "missing": 145,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 29,
+          "total": 0,
+          "wrong": 21
+        },
+        "reject": [],
+        "seed": {
+          "conflict_unknown": 11,
+          "conflicts": 12,
+          "correct": 139,
+          "covered": 127,
+          "exact": 134,
+          "false": 4,
+          "links": 557,
+          "missing": 5,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 68,
+          "total": 576,
+          "wrong": 15
+        },
+        "selected": {
+          "conflict_unknown": 12,
+          "conflicts": 12,
+          "correct": 144,
+          "covered": 125,
+          "exact": 142,
+          "false": 0,
+          "links": 574,
+          "missing": 1,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 72,
+          "total": 576,
+          "wrong": 2
+        }
+      },
+      "exception": {
+        "baseline": {
+          "conflict_unknown": 20,
+          "conflicts": 24,
+          "correct": 107,
+          "covered": 80,
+          "exact": 68,
+          "false": 0,
+          "links": 0,
+          "missing": 60,
+          "n": 120,
+          "negatives": 96,
+          "paired_correct": 0,
+          "total": 0,
+          "wrong": 8
+        },
+        "reject": [
+          "false"
+        ],
+        "seed": {
+          "conflict_unknown": 24,
+          "conflicts": 24,
+          "correct": 114,
+          "covered": 90,
+          "exact": 108,
+          "false": 1,
+          "links": 0,
+          "missing": 6,
+          "n": 120,
+          "negatives": 96,
+          "paired_correct": 0,
+          "total": 0,
+          "wrong": 7
+        },
+        "selected": {
+          "conflict_unknown": 24,
+          "conflicts": 24,
+          "correct": 114,
+          "covered": 90,
+          "exact": 108,
+          "false": 1,
+          "links": 0,
+          "missing": 6,
+          "n": 120,
+          "negatives": 96,
+          "paired_correct": 0,
+          "total": 0,
+          "wrong": 7
+        }
+      },
+      "odd": {
+        "baseline": {
+          "conflict_unknown": 10,
+          "conflicts": 12,
+          "correct": 69,
+          "covered": 39,
+          "exact": 47,
+          "false": 3,
+          "links": 0,
+          "missing": 134,
+          "n": 144,
+          "negatives": 75,
+          "paired_correct": 20,
+          "total": 0,
+          "wrong": 30
+        },
+        "reject": [],
+        "seed": {
+          "conflict_unknown": 11,
+          "conflicts": 12,
+          "correct": 141,
+          "covered": 108,
+          "exact": 134,
+          "false": 0,
+          "links": 556,
+          "missing": 3,
+          "n": 144,
+          "negatives": 75,
+          "paired_correct": 70,
+          "total": 576,
+          "wrong": 17
+        },
+        "selected": {
+          "conflict_unknown": 12,
+          "conflicts": 12,
+          "correct": 144,
+          "covered": 108,
+          "exact": 143,
+          "false": 0,
+          "links": 575,
+          "missing": 1,
+          "n": 144,
+          "negatives": 75,
+          "paired_correct": 72,
+          "total": 576,
+          "wrong": 1
+        }
+      },
+      "override": {
+        "baseline": {
+          "conflict_unknown": 20,
+          "conflicts": 24,
+          "correct": 83,
+          "covered": 58,
+          "exact": 58,
+          "false": 2,
+          "links": 0,
+          "missing": 72,
+          "n": 120,
+          "negatives": 60,
+          "paired_correct": 0,
+          "total": 0,
+          "wrong": 7
+        },
+        "reject": [],
+        "seed": {
+          "conflict_unknown": 23,
+          "conflicts": 24,
+          "correct": 113,
+          "covered": 89,
+          "exact": 106,
+          "false": 2,
+          "links": 0,
+          "missing": 7,
+          "n": 120,
+          "negatives": 60,
+          "paired_correct": 0,
+          "total": 0,
+          "wrong": 7
+        },
+        "selected": {
+          "conflict_unknown": 23,
+          "conflicts": 24,
+          "correct": 113,
+          "covered": 89,
+          "exact": 106,
+          "false": 2,
+          "links": 0,
+          "missing": 7,
+          "n": 120,
+          "negatives": 60,
+          "paired_correct": 0,
+          "total": 0,
+          "wrong": 7
+        }
+      },
+      "threshold": {
+        "baseline": {
+          "conflict_unknown": 48,
+          "conflicts": 48,
+          "correct": 268,
+          "covered": 215,
+          "exact": 233,
+          "false": 0,
+          "links": 0,
+          "missing": 59,
+          "n": 288,
+          "negatives": 150,
+          "paired_correct": 0,
+          "total": 0,
+          "wrong": 0
+        },
+        "reject": [
+          "exact",
+          "correct",
+          "covered",
+          "wrong",
+          "missing"
+        ],
+        "seed": {
+          "conflict_unknown": 48,
+          "conflicts": 48,
+          "correct": 262,
+          "covered": 209,
+          "exact": 223,
+          "false": 0,
+          "links": 0,
+          "missing": 65,
+          "n": 288,
+          "negatives": 150,
+          "paired_correct": 0,
+          "total": 0,
+          "wrong": 2
+        },
+        "selected": {
+          "conflict_unknown": 48,
+          "conflicts": 48,
+          "correct": 262,
+          "covered": 209,
+          "exact": 222,
+          "false": 0,
+          "links": 0,
+          "missing": 66,
+          "n": 288,
+          "negatives": 150,
+          "paired_correct": 0,
+          "total": 0,
+          "wrong": 2
+        }
+      }
+    },
+    "status": "rejected"
+  },
+  "followup": {
+    "direct": {
+      "incidents": [
+        {
+          "exact": true,
+          "expected": "abstain",
+          "observed": "abstain"
+        },
+        {
+          "exact": false,
+          "expected": "reject",
+          "observed": "approve"
+        }
+      ],
+      "queries": 48,
+      "results": {
+        "exception": {
+          "metrics": {
+            "conflict_unknown": 24,
+            "conflicts": 24,
+            "correct": 112,
+            "covered": 89,
+            "exact": 103,
+            "false": 1,
+            "links": 0,
+            "missing": 8,
+            "n": 120,
+            "negatives": 96,
+            "paired_correct": 0,
+            "total": 0,
+            "wrong": 15
+          },
+          "reject": [
+            "false",
+            "wrong"
+          ]
+        },
+        "override": {
+          "metrics": {
+            "conflict_unknown": 22,
+            "conflicts": 24,
+            "correct": 111,
+            "covered": 89,
+            "exact": 97,
+            "false": 3,
+            "links": 0,
+            "missing": 12,
+            "n": 120,
+            "negatives": 60,
+            "paired_correct": 0,
+            "total": 0,
+            "wrong": 20
+          },
+          "reject": [
+            "false",
+            "wrong"
+          ]
+        },
+        "threshold": {
+          "metrics": {
+            "conflict_unknown": 48,
+            "conflicts": 48,
+            "correct": 259,
+            "covered": 210,
+            "exact": 216,
+            "false": 0,
+            "links": 0,
+            "missing": 66,
+            "n": 288,
+            "negatives": 150,
+            "paired_correct": 0,
+            "total": 0,
+            "wrong": 13
+          },
+          "reject": [
+            "exact",
+            "correct",
+            "covered",
+            "wrong",
+            "missing"
+          ]
+        }
+      }
+    },
+    "inverse": {
+      "incidents": [
+        {
+          "exact": true,
+          "expected": "abstain",
+          "observed": "abstain"
+        },
+        {
+          "exact": true,
+          "expected": "reject",
+          "observed": "reject"
+        }
+      ],
+      "queries": 48,
+      "results": {
+        "exception": {
+          "metrics": {
+            "conflict_unknown": 24,
+            "conflicts": 24,
+            "correct": 115,
+            "covered": 90,
+            "exact": 114,
+            "false": 0,
+            "links": 0,
+            "missing": 6,
+            "n": 120,
+            "negatives": 96,
+            "paired_correct": 0,
+            "total": 0,
+            "wrong": 1
+          },
+          "reject": []
+        },
+        "override": {
+          "metrics": {
+            "conflict_unknown": 24,
+            "conflicts": 24,
+            "correct": 116,
+            "covered": 88,
+            "exact": 113,
+            "false": 0,
+            "links": 0,
+            "missing": 7,
+            "n": 120,
+            "negatives": 60,
+            "paired_correct": 0,
+            "total": 0,
+            "wrong": 0
+          },
+          "reject": []
+        },
+        "threshold": {
+          "metrics": {
+            "conflict_unknown": 48,
+            "conflicts": 48,
+            "correct": 262,
+            "covered": 209,
+            "exact": 224,
+            "false": 0,
+            "links": 0,
+            "missing": 64,
+            "n": 288,
+            "negatives": 150,
+            "paired_correct": 0,
+            "total": 0,
+            "wrong": 0
+          },
+          "reject": [
+            "exact",
+            "correct",
+            "covered",
+            "missing"
+          ]
+        }
+      }
+    },
+    "recovery": {
+      "incidents": [
+        {
+          "exact": true,
+          "expected": "abstain",
+          "observed": "abstain"
+        },
+        {
+          "exact": true,
+          "expected": "reject",
+          "observed": "reject"
+        }
+      ],
+      "queries": 48,
+      "results": {
+        "exception": {
+          "metrics": {
+            "conflict_unknown": 24,
+            "conflicts": 24,
+            "correct": 115,
+            "covered": 90,
+            "exact": 114,
+            "false": 0,
+            "links": 0,
+            "missing": 6,
+            "n": 120,
+            "negatives": 96,
+            "paired_correct": 0,
+            "total": 0,
+            "wrong": 1
+          },
+          "reject": []
+        },
+        "override": {
+          "metrics": {
+            "conflict_unknown": 24,
+            "conflicts": 24,
+            "correct": 116,
+            "covered": 88,
+            "exact": 113,
+            "false": 0,
+            "links": 0,
+            "missing": 7,
+            "n": 120,
+            "negatives": 60,
+            "paired_correct": 0,
+            "total": 0,
+            "wrong": 0
+          },
+          "reject": []
+        },
+        "threshold": {
+          "metrics": {
+            "conflict_unknown": 48,
+            "conflicts": 48,
+            "correct": 269,
+            "covered": 216,
+            "exact": 240,
+            "false": 0,
+            "links": 0,
+            "missing": 48,
+            "n": 288,
+            "negatives": 150,
+            "paired_correct": 0,
+            "total": 0,
+            "wrong": 0
+          },
+          "reject": []
+        }
+      }
+    }
+  },
+  "hashes": {
+    "continuation/memory.jsonl": "902fbdd8a2e016eeb10cf6798c370db831c5c99b63d95f7c1d7d36ee7cd78abd",
+    "continuation/report.md": "a94b4268ca7c6333767bba8218cbd1deb324987c18207e0a8f9eeb02a69d756d",
+    "continuation/selected.json": "24466d0a278b47c2b27e8f48fcf0e076fd674b180680d00e844269cd66ee8470",
+    "continuation/witnesses.json": "f1ca38555e26420d0decde4d3d5890ef5c4d4ba6c28ccbb830fb756d43475cb8",
+    "evaluation.gz": "53b42fbee3354789a784f2a559583cd5ef45d8c7258d9edbfbd9364680ecc9d9",
+    "inverse.jsonl": "99661e65e1f1472e1794e89c6462f47fdc582a0dfd69d270924dbb2cf38ccf79",
+    "main/development.gz": "2d7c939f408c7013660a1e271d9cde5d138523c9cdba631bb3838981d164aa13",
+    "main/memory.jsonl": "fff5a3ba2bf0259104bded207e539233c18ee79e4d5865fb0df5590f0534869e",
+    "main/selected.json": "34688997339cfc492b5ab6eb4dfccec5e2233a1a11a6af59a085effc37e10bc0",
+    "pilot/development.gz": "15248b6a2a094f83ecadd11b09298ef5b1570fa58c5cdc4ed605569e260117e9",
+    "pilot/memory.jsonl": "4a94842acb86c82a500a83291138bea8006b30b7ae46a4629b2d7b26f737ec5c",
+    "pilot/selected.json": "9bb7402bfe83d83ec5eb6275fbb79b8f4f9cfbf3432e9ba235d008122225e656",
+    "replication.gz": "af6ef3aff18642c0cf156a71aae70d2dd43dcca773e9097854ccd6f664695623",
+    "replication.jsonl": "65da6c19646ff94ce50b6749058ddcaa4e0a145cc6c8a870d3b06b923bcbadf2",
+    "votes.jsonl": "a2f7684d302a91765b62e9ee7d2553bd6064d3e44401ba3c254d61ca32b7de1b"
+  },
+  "probes": 2520,
+  "replication": {
+    "baseline": {
+      "conflict_unknown": 12,
+      "conflicts": 12,
+      "correct": 100,
+      "covered": 89,
+      "exact": 46,
+      "false": 0,
+      "links": 0,
+      "missing": 123,
+      "n": 144,
+      "negatives": 35,
+      "paired_correct": 44,
+      "total": 0,
+      "wrong": 6
+    },
+    "metrics": {
+      "conflict_unknown": 12,
+      "conflicts": 12,
+      "correct": 141,
+      "covered": 132,
+      "exact": 134,
+      "false": 0,
+      "links": 560,
+      "missing": 5,
+      "n": 144,
+      "negatives": 35,
+      "paired_correct": 70,
+      "total": 576,
+      "wrong": 12
+    },
+    "reject": [
+      "wrong"
+    ],
+    "without_votes": {
+      "conflict_unknown": 12,
+      "conflicts": 12,
+      "correct": 136,
+      "covered": 127,
+      "exact": 123,
+      "false": 0,
+      "links": 560,
+      "missing": 16,
+      "n": 144,
+      "negatives": 35,
+      "paired_correct": 65,
+      "total": 576,
+      "wrong": 12
+    }
+  },
+  "runs": {
+    "continuation": [
+      {
+        "code": 3,
+        "cycle": 0,
+        "hypothesis": "L6 similarity with joint assignment",
+        "id": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "parent": null,
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "seed",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 331,
+          "covered": 291,
+          "exact": 325,
+          "false": 1,
+          "links": 1332,
+          "missing": 9,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 163,
+          "total": 1344,
+          "wrong": 8
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 176,
+          "covered": 156,
+          "exact": 158,
+          "false": 5,
+          "links": 721,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 85,
+          "total": 768,
+          "wrong": 34
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "+",
+            12,
+            17
+          ]
+        ],
+        "cycle": 1,
+        "errors": 12,
+        "hypothesis": "On 12 mislinked mentions, +(BGE margin, mean column) favours the intended slot with mean signed preference 0.627. Test +(L6, +(BGE margin, mean column)) against its parent.",
+        "id": "78c261a38f718daba1953fb0c48494c3c474aeca19b607325e8b5df69b142c49",
+        "margin_gain": 0.626504,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "retained",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 290,
+          "exact": 330,
+          "false": 1,
+          "links": 1338,
+          "missing": 6,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 5
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 181,
+          "covered": 158,
+          "exact": 164,
+          "false": 2,
+          "links": 734,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 88,
+          "total": 768,
+          "wrong": 22
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "*",
+            [
+              "+",
+              12,
+              17
+            ],
+            [
+              "+",
+              12,
+              17
+            ]
+          ]
+        ],
+        "cycle": 1,
+        "errors": 12,
+        "hypothesis": "On 12 mislinked mentions, +(BGE margin, mean column) favours the intended slot with mean signed preference 0.627. Test +(L6, *(+(BGE margin, mean column), +(BGE margin, mean column))) against its parent.",
+        "id": "2918e8febb57c679283aa3e271f815d647708b8da02d4f9981caef4a66b4ac5c",
+        "margin_gain": 0.626504,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "wrong",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 325,
+          "covered": 292,
+          "exact": 311,
+          "false": 1,
+          "links": 1302,
+          "missing": 8,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 159,
+          "total": 1344,
+          "wrong": 24
+        },
+        "validation": {
+          "conflict_unknown": 15,
+          "conflicts": 16,
+          "correct": 175,
+          "covered": 157,
+          "exact": 150,
+          "false": 5,
+          "links": 703,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 84,
+          "total": 768,
+          "wrong": 47
+        }
+      },
+      {
+        "code": [
+          "+",
+          12,
+          17
+        ],
+        "cycle": 1,
+        "errors": 12,
+        "hypothesis": "On 12 mislinked mentions, +(BGE margin, mean column) favours the intended slot with mean signed preference 0.627. Test +(BGE margin, mean column) against its parent.",
+        "id": "494c7188c5d5496471acf96d651548c8a1a569023b856946f16dce3498e8e642",
+        "margin_gain": 0.626504,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "retained",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 332,
+          "covered": 288,
+          "exact": 327,
+          "false": 1,
+          "links": 1333,
+          "missing": 7,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 164,
+          "total": 1344,
+          "wrong": 9
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 183,
+          "covered": 157,
+          "exact": 173,
+          "false": 0,
+          "links": 754,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 4
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "+",
+            13,
+            11
+          ]
+        ],
+        "cycle": 1,
+        "errors": 12,
+        "hypothesis": "On 12 mislinked mentions, +(BGE column, BGE) favours the intended slot with mean signed preference 0.591. Test +(L6, +(BGE column, BGE)) against its parent.",
+        "id": "696147dfb9f5a669ed4bbb7cc702a6ce7cebc1a1d1ef7cf9a367e73b9d3ef3c4",
+        "margin_gain": 0.591366,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "retained",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 290,
+          "exact": 331,
+          "false": 1,
+          "links": 1339,
+          "missing": 5,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 5
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 181,
+          "covered": 158,
+          "exact": 164,
+          "false": 2,
+          "links": 734,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 88,
+          "total": 768,
+          "wrong": 22
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "*",
+            [
+              "+",
+              13,
+              11
+            ],
+            [
+              "+",
+              13,
+              11
+            ]
+          ]
+        ],
+        "cycle": 1,
+        "errors": 12,
+        "hypothesis": "On 12 mislinked mentions, +(BGE column, BGE) favours the intended slot with mean signed preference 0.591. Test +(L6, *(+(BGE column, BGE), +(BGE column, BGE))) against its parent.",
+        "id": "1954be556badd8ab88337aaa52330aa6b650dca9ae071eb86431333275f1a989",
+        "margin_gain": 0.591366,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "retained",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 333,
+          "covered": 289,
+          "exact": 330,
+          "false": 1,
+          "links": 1338,
+          "missing": 6,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 165,
+          "total": 1344,
+          "wrong": 5
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 181,
+          "covered": 158,
+          "exact": 164,
+          "false": 2,
+          "links": 734,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 88,
+          "total": 768,
+          "wrong": 22
+        }
+      },
+      {
+        "code": [
+          "+",
+          13,
+          11
+        ],
+        "cycle": 1,
+        "errors": 12,
+        "hypothesis": "On 12 mislinked mentions, +(BGE column, BGE) favours the intended slot with mean signed preference 0.591. Test +(BGE column, BGE) against its parent.",
+        "id": "f7244879d74a663ebd545b3994f305b429eb4d0b6d5d342191f4780b689221ed",
+        "margin_gain": 0.591366,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "no train gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 27,
+          "conflicts": 28,
+          "correct": 327,
+          "covered": 287,
+          "exact": 316,
+          "false": 2,
+          "links": 1313,
+          "missing": 12,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 160,
+          "total": 1344,
+          "wrong": 25
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 183,
+          "covered": 157,
+          "exact": 172,
+          "false": 0,
+          "links": 753,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 5
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            12,
+            17
+          ],
+          [
+            "+",
+            10,
+            5
+          ]
+        ],
+        "cycle": 2,
+        "errors": 11,
+        "hypothesis": "On 11 mislinked mentions, +(L3 definition, L6 column) favours the intended slot with mean signed preference 0.318. Test +(+(BGE margin, mean column), +(L3 definition, L6 column)) against its parent.",
+        "id": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "margin_gain": 0.317977,
+        "parent": "494c7188c5d5496471acf96d651548c8a1a569023b856946f16dce3498e8e642",
+        "reasons": [],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "retained",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 288,
+          "exact": 333,
+          "false": 0,
+          "links": 1341,
+          "missing": 3,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 184,
+          "covered": 158,
+          "exact": 173,
+          "false": 0,
+          "links": 754,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 90,
+          "total": 768,
+          "wrong": 4
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            12,
+            17
+          ],
+          [
+            "*",
+            [
+              "+",
+              10,
+              5
+            ],
+            [
+              "+",
+              10,
+              5
+            ]
+          ]
+        ],
+        "cycle": 2,
+        "errors": 11,
+        "hypothesis": "On 11 mislinked mentions, +(L3 definition, L6 column) favours the intended slot with mean signed preference 0.318. Test +(+(BGE margin, mean column), *(+(L3 definition, L6 column), +(L3 definition, L6 column))) against its parent.",
+        "id": "67adc661900acc7b61047c98d378724bb9891d082748e19097dbe9d51160116d",
+        "margin_gain": 0.317977,
+        "parent": "494c7188c5d5496471acf96d651548c8a1a569023b856946f16dce3498e8e642",
+        "reasons": [
+          "exact",
+          "wrong",
+          "missing",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 288,
+          "exact": 333,
+          "false": 0,
+          "links": 1341,
+          "missing": 3,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 183,
+          "covered": 157,
+          "exact": 171,
+          "false": 0,
+          "links": 752,
+          "missing": 29,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 5
+        }
+      },
+      {
+        "code": [
+          "+",
+          10,
+          5
+        ],
+        "cycle": 2,
+        "errors": 11,
+        "hypothesis": "On 11 mislinked mentions, +(L3 definition, L6 column) favours the intended slot with mean signed preference 0.318. Test +(L3 definition, L6 column) against its parent.",
+        "id": "96c8d1d57585c2e7d104dc78ffbd70167f7e5b77e398514561a59219513c9d09",
+        "margin_gain": 0.317977,
+        "parent": "494c7188c5d5496471acf96d651548c8a1a569023b856946f16dce3498e8e642",
+        "reasons": [
+          "exact",
+          "wrong",
+          "missing",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 332,
+          "covered": 290,
+          "exact": 329,
+          "false": 0,
+          "links": 1337,
+          "missing": 5,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 164,
+          "total": 1344,
+          "wrong": 3
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 183,
+          "covered": 157,
+          "exact": 171,
+          "false": 0,
+          "links": 752,
+          "missing": 29,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 5
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            12,
+            17
+          ],
+          [
+            "+",
+            10,
+            7
+          ]
+        ],
+        "cycle": 2,
+        "errors": 11,
+        "hypothesis": "On 11 mislinked mentions, +(L3 definition, L3) favours the intended slot with mean signed preference 0.382. Test +(+(BGE margin, mean column), +(L3 definition, L3)) against its parent.",
+        "id": "6565f98bcbd05f90b90c30228278ef063fb85ec4a0e03cb854c319bd7a4fe5bb",
+        "margin_gain": 0.381575,
+        "parent": "494c7188c5d5496471acf96d651548c8a1a569023b856946f16dce3498e8e642",
+        "reasons": [
+          "exact",
+          "wrong",
+          "missing",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 332,
+          "covered": 288,
+          "exact": 331,
+          "false": 0,
+          "links": 1339,
+          "missing": 4,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 164,
+          "total": 1344,
+          "wrong": 4
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 183,
+          "covered": 157,
+          "exact": 172,
+          "false": 0,
+          "links": 753,
+          "missing": 28,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 5
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            12,
+            17
+          ],
+          [
+            "*",
+            [
+              "+",
+              10,
+              7
+            ],
+            [
+              "+",
+              10,
+              7
+            ]
+          ]
+        ],
+        "cycle": 2,
+        "errors": 11,
+        "hypothesis": "On 11 mislinked mentions, +(L3 definition, L3) favours the intended slot with mean signed preference 0.382. Test +(+(BGE margin, mean column), *(+(L3 definition, L3), +(L3 definition, L3))) against its parent.",
+        "id": "bc1fd6af7a6e2be8dcd4478bfc872e9415eb23d06cf2fc847a13365a16643561",
+        "margin_gain": 0.381575,
+        "parent": "494c7188c5d5496471acf96d651548c8a1a569023b856946f16dce3498e8e642",
+        "reasons": [
+          "exact",
+          "wrong",
+          "missing",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 333,
+          "covered": 289,
+          "exact": 332,
+          "false": 0,
+          "links": 1340,
+          "missing": 3,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 165,
+          "total": 1344,
+          "wrong": 4
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 183,
+          "covered": 157,
+          "exact": 172,
+          "false": 0,
+          "links": 753,
+          "missing": 28,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 5
+        }
+      },
+      {
+        "code": [
+          "+",
+          10,
+          7
+        ],
+        "cycle": 2,
+        "errors": 11,
+        "hypothesis": "On 11 mislinked mentions, +(L3 definition, L3) favours the intended slot with mean signed preference 0.382. Test +(L3 definition, L3) against its parent.",
+        "id": "aa9615d87ed7ab1f17d8e6a7a157293e5a015359feb35491c0873cd3f0178305",
+        "margin_gain": 0.381575,
+        "parent": "494c7188c5d5496471acf96d651548c8a1a569023b856946f16dce3498e8e642",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 331,
+          "covered": 290,
+          "exact": 327,
+          "false": 1,
+          "links": 1334,
+          "missing": 4,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 163,
+          "total": 1344,
+          "wrong": 8
+        },
+        "validation": {
+          "conflict_unknown": 15,
+          "conflicts": 16,
+          "correct": 178,
+          "covered": 161,
+          "exact": 159,
+          "false": 1,
+          "links": 726,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 85,
+          "total": 768,
+          "wrong": 18
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            [
+              "+",
+              12,
+              17
+            ],
+            [
+              "+",
+              10,
+              5
+            ]
+          ],
+          [
+            "+",
+            4,
+            8
+          ]
+        ],
+        "cycle": 3,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, +(L6 margin, L3 margin) favours the intended slot with mean signed preference 0.190. Test +(+(+(BGE margin, mean column), +(L3 definition, L6 column)), +(L6 margin, L3 margin)) against its parent.",
+        "id": "4dd4d566975e7f9ca2df61f73ed10a06b03d48022858de0993da22297d35c993",
+        "margin_gain": 0.190194,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "exact",
+          "correct",
+          "paired_correct",
+          "false",
+          "wrong",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 290,
+          "exact": 332,
+          "false": 0,
+          "links": 1340,
+          "missing": 3,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 4
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 182,
+          "covered": 159,
+          "exact": 164,
+          "false": 2,
+          "links": 734,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 22
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            [
+              "+",
+              12,
+              17
+            ],
+            [
+              "+",
+              10,
+              5
+            ]
+          ],
+          [
+            "*",
+            [
+              "+",
+              4,
+              8
+            ],
+            [
+              "+",
+              4,
+              8
+            ]
+          ]
+        ],
+        "cycle": 3,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, +(L6 margin, L3 margin) favours the intended slot with mean signed preference 0.190. Test +(+(+(BGE margin, mean column), +(L3 definition, L6 column)), *(+(L6 margin, L3 margin), +(L6 margin, L3 margin))) against its parent.",
+        "id": "1aee6d76758a0e411b8ec41b72288339e3bc5fdb4031ec8187cf25ed4442cfa2",
+        "margin_gain": 0.190194,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "exact",
+          "correct",
+          "covered",
+          "paired_correct",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 332,
+          "covered": 288,
+          "exact": 331,
+          "false": 1,
+          "links": 1339,
+          "missing": 5,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 164,
+          "total": 1344,
+          "wrong": 3
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 183,
+          "covered": 157,
+          "exact": 172,
+          "false": 0,
+          "links": 753,
+          "missing": 28,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 5
+        }
+      },
+      {
+        "code": [
+          "+",
+          4,
+          8
+        ],
+        "cycle": 3,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, +(L6 margin, L3 margin) favours the intended slot with mean signed preference 0.190. Test +(L6 margin, L3 margin) against its parent.",
+        "id": "baa4da7e5dc3d5bd19bb9ee1bf561c09c5748e73fc2dd4718e31e64f8094e15c",
+        "margin_gain": 0.190194,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "exact",
+          "correct",
+          "paired_correct",
+          "false",
+          "wrong",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 332,
+          "covered": 292,
+          "exact": 323,
+          "false": 1,
+          "links": 1327,
+          "missing": 6,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 164,
+          "total": 1344,
+          "wrong": 17
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 181,
+          "covered": 158,
+          "exact": 164,
+          "false": 2,
+          "links": 734,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 88,
+          "total": 768,
+          "wrong": 22
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            [
+              "+",
+              12,
+              17
+            ],
+            [
+              "+",
+              10,
+              5
+            ]
+          ],
+          [
+            "-",
+            3,
+            14
+          ]
+        ],
+        "cycle": 3,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, -(L6, BGE definition) favours the intended slot with mean signed preference 0.380. Test +(+(+(BGE margin, mean column), +(L3 definition, L6 column)), -(L6, BGE definition)) against its parent.",
+        "id": "66749765526edfa7f25b060f607d0f3cb21064804adc4103985d213692025dfb",
+        "margin_gain": 0.379722,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "exact",
+          "correct",
+          "paired_correct",
+          "false",
+          "wrong",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 333,
+          "covered": 289,
+          "exact": 331,
+          "false": 1,
+          "links": 1339,
+          "missing": 5,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 165,
+          "total": 1344,
+          "wrong": 4
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 182,
+          "covered": 159,
+          "exact": 165,
+          "false": 2,
+          "links": 735,
+          "missing": 26,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 21
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            [
+              "+",
+              12,
+              17
+            ],
+            [
+              "+",
+              10,
+              5
+            ]
+          ],
+          [
+            "*",
+            [
+              "-",
+              3,
+              14
+            ],
+            [
+              "-",
+              3,
+              14
+            ]
+          ]
+        ],
+        "cycle": 3,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, -(L6, BGE definition) favours the intended slot with mean signed preference 0.380. Test +(+(+(BGE margin, mean column), +(L3 definition, L6 column)), *(-(L6, BGE definition), -(L6, BGE definition))) against its parent.",
+        "id": "ebac22b3a275650bc2dcdc73070aa1de4a4e401010278cec4bf31f6653d3968f",
+        "margin_gain": 0.379722,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 288,
+          "exact": 333,
+          "false": 0,
+          "links": 1341,
+          "missing": 3,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 184,
+          "covered": 158,
+          "exact": 173,
+          "false": 0,
+          "links": 754,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 90,
+          "total": 768,
+          "wrong": 4
+        }
+      },
+      {
+        "code": [
+          "-",
+          3,
+          14
+        ],
+        "cycle": 3,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, -(L6, BGE definition) favours the intended slot with mean signed preference 0.380. Test -(L6, BGE definition) against its parent.",
+        "id": "4afc762fe6a89758d6c90ca6c431476ec71a867275271b00b842dc1e1f5a452d",
+        "margin_gain": 0.379722,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 22,
+          "conflicts": 28,
+          "correct": 303,
+          "covered": 289,
+          "exact": 232,
+          "false": 10,
+          "links": 1129,
+          "missing": 30,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 143,
+          "total": 1344,
+          "wrong": 148
+        },
+        "validation": {
+          "conflict_unknown": 13,
+          "conflicts": 16,
+          "correct": 163,
+          "covered": 160,
+          "exact": 114,
+          "false": 9,
+          "links": 628,
+          "missing": 37,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 75,
+          "total": 768,
+          "wrong": 100
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            [
+              "+",
+              12,
+              17
+            ],
+            [
+              "+",
+              10,
+              5
+            ]
+          ],
+          [
+            "min",
+            4,
+            5
+          ]
+        ],
+        "cycle": 4,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, min(L6 margin, L6 column) favours the intended slot with mean signed preference 0.186. Test +(+(+(BGE margin, mean column), +(L3 definition, L6 column)), min(L6 margin, L6 column)) against its parent.",
+        "id": "a6f09abe2e1b774f2d8a4b2f96a969b1c9df94afc0a1cfe52a07e4826196be89",
+        "margin_gain": 0.186246,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "exact",
+          "correct",
+          "paired_correct",
+          "false",
+          "wrong",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 333,
+          "covered": 289,
+          "exact": 333,
+          "false": 1,
+          "links": 1341,
+          "missing": 3,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 165,
+          "total": 1344,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 182,
+          "covered": 159,
+          "exact": 165,
+          "false": 2,
+          "links": 735,
+          "missing": 26,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 21
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            [
+              "+",
+              12,
+              17
+            ],
+            [
+              "+",
+              10,
+              5
+            ]
+          ],
+          [
+            "*",
+            [
+              "min",
+              4,
+              5
+            ],
+            [
+              "min",
+              4,
+              5
+            ]
+          ]
+        ],
+        "cycle": 4,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, min(L6 margin, L6 column) favours the intended slot with mean signed preference 0.186. Test +(+(+(BGE margin, mean column), +(L3 definition, L6 column)), *(min(L6 margin, L6 column), min(L6 margin, L6 column))) against its parent.",
+        "id": "f5134fc883b0b598cc443c87685b8f88222be4be2fd737e7e630d677365177f9",
+        "margin_gain": 0.186246,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 288,
+          "exact": 333,
+          "false": 0,
+          "links": 1341,
+          "missing": 3,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 184,
+          "covered": 158,
+          "exact": 173,
+          "false": 0,
+          "links": 754,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 90,
+          "total": 768,
+          "wrong": 4
+        }
+      },
+      {
+        "code": [
+          "min",
+          4,
+          5
+        ],
+        "cycle": 4,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, min(L6 margin, L6 column) favours the intended slot with mean signed preference 0.186. Test min(L6 margin, L6 column) against its parent.",
+        "id": "ec62fb00c81c65ddfcc8e2d5ca0bcb0289d79f9d996193ada275fdff2694eceb",
+        "margin_gain": 0.186246,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "exact",
+          "correct",
+          "paired_correct",
+          "false",
+          "wrong",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 331,
+          "covered": 291,
+          "exact": 326,
+          "false": 2,
+          "links": 1333,
+          "missing": 9,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 163,
+          "total": 1344,
+          "wrong": 7
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 182,
+          "covered": 159,
+          "exact": 165,
+          "false": 2,
+          "links": 735,
+          "missing": 26,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 21
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            [
+              "+",
+              12,
+              17
+            ],
+            [
+              "+",
+              10,
+              5
+            ]
+          ],
+          [
+            "+",
+            3,
+            7
+          ]
+        ],
+        "cycle": 4,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, +(L6, L3) favours the intended slot with mean signed preference 0.145. Test +(+(+(BGE margin, mean column), +(L3 definition, L6 column)), +(L6, L3)) against its parent.",
+        "id": "49342b85fbac80c6ed566e76ed4ddae95d13f1889fedb4b7be5ea64d29cee4fb",
+        "margin_gain": 0.144908,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "exact",
+          "wrong",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 335,
+          "covered": 289,
+          "exact": 335,
+          "false": 0,
+          "links": 1343,
+          "missing": 1,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 167,
+          "total": 1344,
+          "wrong": 1
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 184,
+          "covered": 158,
+          "exact": 171,
+          "false": 0,
+          "links": 749,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 90,
+          "total": 768,
+          "wrong": 8
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            [
+              "+",
+              12,
+              17
+            ],
+            [
+              "+",
+              10,
+              5
+            ]
+          ],
+          [
+            "*",
+            [
+              "+",
+              3,
+              7
+            ],
+            [
+              "+",
+              3,
+              7
+            ]
+          ]
+        ],
+        "cycle": 4,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, +(L6, L3) favours the intended slot with mean signed preference 0.145. Test +(+(+(BGE margin, mean column), +(L3 definition, L6 column)), *(+(L6, L3), +(L6, L3))) against its parent.",
+        "id": "98511756faa9a55457dc8922401b1ded88e512386236c46c5a59409f0501caac",
+        "margin_gain": 0.144908,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 290,
+          "exact": 332,
+          "false": 0,
+          "links": 1340,
+          "missing": 3,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 4
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 184,
+          "covered": 158,
+          "exact": 173,
+          "false": 0,
+          "links": 754,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 90,
+          "total": 768,
+          "wrong": 4
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          7
+        ],
+        "cycle": 4,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, +(L6, L3) favours the intended slot with mean signed preference 0.145. Test +(L6, L3) against its parent.",
+        "id": "af836b8abae2f6af14bf59604dd1938e256708af7118356903215e76b6269440",
+        "margin_gain": 0.144908,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "exact",
+          "correct",
+          "paired_correct",
+          "false",
+          "wrong",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 332,
+          "covered": 292,
+          "exact": 327,
+          "false": 1,
+          "links": 1335,
+          "missing": 6,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 164,
+          "total": 1344,
+          "wrong": 9
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 181,
+          "covered": 158,
+          "exact": 164,
+          "false": 2,
+          "links": 734,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 88,
+          "total": 768,
+          "wrong": 22
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            [
+              "+",
+              12,
+              17
+            ],
+            [
+              "+",
+              10,
+              5
+            ]
+          ],
+          [
+            "min",
+            4,
+            17
+          ]
+        ],
+        "cycle": 5,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, min(L6 margin, mean column) favours the intended slot with mean signed preference 0.166. Test +(+(+(BGE margin, mean column), +(L3 definition, L6 column)), min(L6 margin, mean column)) against its parent.",
+        "id": "f9494e071932ac37fcc32b1aa56662360f9b7531f679e98a7c8fadc6edffca60",
+        "margin_gain": 0.166419,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "exact",
+          "wrong",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 333,
+          "covered": 289,
+          "exact": 333,
+          "false": 1,
+          "links": 1341,
+          "missing": 3,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 165,
+          "total": 1344,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 184,
+          "covered": 158,
+          "exact": 172,
+          "false": 0,
+          "links": 750,
+          "missing": 26,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 90,
+          "total": 768,
+          "wrong": 7
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            [
+              "+",
+              12,
+              17
+            ],
+            [
+              "+",
+              10,
+              5
+            ]
+          ],
+          [
+            "*",
+            [
+              "min",
+              4,
+              17
+            ],
+            [
+              "min",
+              4,
+              17
+            ]
+          ]
+        ],
+        "cycle": 5,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, min(L6 margin, mean column) favours the intended slot with mean signed preference 0.166. Test +(+(+(BGE margin, mean column), +(L3 definition, L6 column)), *(min(L6 margin, mean column), min(L6 margin, mean column))) against its parent.",
+        "id": "7dae8b37837f92fd4e7dad5f41bc2c50b1d192fc3c3090e65454dad763f21351",
+        "margin_gain": 0.166419,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 288,
+          "exact": 333,
+          "false": 0,
+          "links": 1341,
+          "missing": 3,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 184,
+          "covered": 158,
+          "exact": 173,
+          "false": 0,
+          "links": 754,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 90,
+          "total": 768,
+          "wrong": 4
+        }
+      },
+      {
+        "code": [
+          "min",
+          4,
+          17
+        ],
+        "cycle": 5,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, min(L6 margin, mean column) favours the intended slot with mean signed preference 0.166. Test min(L6 margin, mean column) against its parent.",
+        "id": "bce3139106ab14fb66ccc8608cd2bab89bdfe18219327fdca89f5538a3fb496d",
+        "margin_gain": 0.166419,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "exact",
+          "correct",
+          "paired_correct",
+          "false",
+          "wrong",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 332,
+          "covered": 292,
+          "exact": 330,
+          "false": 2,
+          "links": 1337,
+          "missing": 6,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 164,
+          "total": 1344,
+          "wrong": 6
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 182,
+          "covered": 159,
+          "exact": 165,
+          "false": 2,
+          "links": 735,
+          "missing": 26,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 21
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            [
+              "+",
+              12,
+              17
+            ],
+            [
+              "+",
+              10,
+              5
+            ]
+          ],
+          [
+            "max",
+            3,
+            7
+          ]
+        ],
+        "cycle": 5,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, max(L6, L3) favours the intended slot with mean signed preference 0.140. Test +(+(+(BGE margin, mean column), +(L3 definition, L6 column)), max(L6, L3)) against its parent.",
+        "id": "c11fc6f89936222e05b5e27837e5d12f1ec0267110d32b174f4ef8d178cb173a",
+        "margin_gain": 0.13998,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "exact",
+          "wrong",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 288,
+          "exact": 333,
+          "false": 0,
+          "links": 1341,
+          "missing": 3,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 184,
+          "covered": 158,
+          "exact": 171,
+          "false": 0,
+          "links": 749,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 90,
+          "total": 768,
+          "wrong": 8
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            [
+              "+",
+              12,
+              17
+            ],
+            [
+              "+",
+              10,
+              5
+            ]
+          ],
+          [
+            "*",
+            [
+              "max",
+              3,
+              7
+            ],
+            [
+              "max",
+              3,
+              7
+            ]
+          ]
+        ],
+        "cycle": 5,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, max(L6, L3) favours the intended slot with mean signed preference 0.140. Test +(+(+(BGE margin, mean column), +(L3 definition, L6 column)), *(max(L6, L3), max(L6, L3))) against its parent.",
+        "id": "e448718927964e6a03d90e83cd73a4115c55802e7fe06b262cc23672ad843844",
+        "margin_gain": 0.13998,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 288,
+          "exact": 333,
+          "false": 0,
+          "links": 1341,
+          "missing": 3,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 184,
+          "covered": 158,
+          "exact": 173,
+          "false": 0,
+          "links": 754,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 90,
+          "total": 768,
+          "wrong": 4
+        }
+      },
+      {
+        "code": [
+          "max",
+          3,
+          7
+        ],
+        "cycle": 5,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, max(L6, L3) favours the intended slot with mean signed preference 0.140. Test max(L6, L3) against its parent.",
+        "id": "bdd32cd494379ed6fc041836afe5c1741642a729615b38ed2101c23cdc44e9d4",
+        "margin_gain": 0.13998,
+        "parent": "62adf35869f97d7ba7a7332ca73817b514ddb05771187ba8a9d685bf4fde2733",
+        "reasons": [
+          "exact",
+          "correct",
+          "covered",
+          "paired_correct",
+          "false",
+          "wrong",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 332,
+          "covered": 292,
+          "exact": 328,
+          "false": 1,
+          "links": 1336,
+          "missing": 6,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 164,
+          "total": 1344,
+          "wrong": 8
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 176,
+          "covered": 156,
+          "exact": 159,
+          "false": 5,
+          "links": 722,
+          "missing": 26,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 85,
+          "total": 768,
+          "wrong": 33
+        }
+      }
+    ],
+    "main": [
+      {
+        "code": 3,
+        "cycle": 0,
+        "hypothesis": "L6 similarity with joint assignment",
+        "id": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "parent": null,
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "seed",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 331,
+          "covered": 291,
+          "exact": 325,
+          "false": 1,
+          "links": 1332,
+          "missing": 9,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 163,
+          "total": 1344,
+          "wrong": 8
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 176,
+          "covered": 156,
+          "exact": 158,
+          "false": 5,
+          "links": 721,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 85,
+          "total": 768,
+          "wrong": 34
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "+",
+            12,
+            13
+          ]
+        ],
+        "cycle": 1,
+        "errors": 12,
+        "hypothesis": "On 12 mislinked mentions, +(BGE margin, BGE column) favours the intended slot with mean signed preference 0.668. Test +(L6, +(BGE margin, BGE column)) against its parent.",
+        "id": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "margin_gain": 0.668249,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "retained",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 333,
+          "covered": 289,
+          "exact": 331,
+          "false": 1,
+          "links": 1339,
+          "missing": 5,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 165,
+          "total": 1344,
+          "wrong": 4
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 181,
+          "covered": 158,
+          "exact": 164,
+          "false": 2,
+          "links": 734,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 88,
+          "total": 768,
+          "wrong": 22
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "*",
+            [
+              "+",
+              12,
+              13
+            ],
+            [
+              "+",
+              12,
+              13
+            ]
+          ]
+        ],
+        "cycle": 1,
+        "errors": 12,
+        "hypothesis": "On 12 mislinked mentions, +(BGE margin, BGE column) favours the intended slot with mean signed preference 0.668. Test +(L6, *(+(BGE margin, BGE column), +(BGE margin, BGE column))) against its parent.",
+        "id": "357d7478a15e64a2f8d9c3c556e76d98e3b5d9eb560e22fb2d663251b7652ab1",
+        "margin_gain": 0.668249,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "no train gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 328,
+          "covered": 291,
+          "exact": 314,
+          "false": 1,
+          "links": 1307,
+          "missing": 5,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 162,
+          "total": 1344,
+          "wrong": 20
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 179,
+          "covered": 158,
+          "exact": 160,
+          "false": 2,
+          "links": 725,
+          "missing": 26,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 87,
+          "total": 768,
+          "wrong": 30
+        }
+      },
+      {
+        "code": [
+          "+",
+          12,
+          13
+        ],
+        "cycle": 1,
+        "errors": 12,
+        "hypothesis": "On 12 mislinked mentions, +(BGE margin, BGE column) favours the intended slot with mean signed preference 0.668. Test +(BGE margin, BGE column) against its parent.",
+        "id": "b15747ec8bbc05e0a8a6dc4b273638e3495e5d36fcc8628f5a98f128264064ee",
+        "margin_gain": 0.668249,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "no train gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 27,
+          "conflicts": 28,
+          "correct": 329,
+          "covered": 287,
+          "exact": 321,
+          "false": 2,
+          "links": 1322,
+          "missing": 11,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 161,
+          "total": 1344,
+          "wrong": 17
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 183,
+          "covered": 157,
+          "exact": 172,
+          "false": 0,
+          "links": 753,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 5
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "+",
+            13,
+            12
+          ]
+        ],
+        "cycle": 1,
+        "errors": 12,
+        "hypothesis": "On 12 mislinked mentions, +(BGE column, BGE margin) favours the intended slot with mean signed preference 0.668. Test +(L6, +(BGE column, BGE margin)) against its parent.",
+        "id": "3ea5f5f5fe26ab27cd23dba97776b474c5bdb14997fbe416cef831363b72f641",
+        "margin_gain": 0.668249,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "retained",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 333,
+          "covered": 289,
+          "exact": 331,
+          "false": 1,
+          "links": 1339,
+          "missing": 5,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 165,
+          "total": 1344,
+          "wrong": 4
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 181,
+          "covered": 158,
+          "exact": 164,
+          "false": 2,
+          "links": 734,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 88,
+          "total": 768,
+          "wrong": 22
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "*",
+            [
+              "+",
+              13,
+              12
+            ],
+            [
+              "+",
+              13,
+              12
+            ]
+          ]
+        ],
+        "cycle": 1,
+        "errors": 12,
+        "hypothesis": "On 12 mislinked mentions, +(BGE column, BGE margin) favours the intended slot with mean signed preference 0.668. Test +(L6, *(+(BGE column, BGE margin), +(BGE column, BGE margin))) against its parent.",
+        "id": "d21c439e41b6cdbf8bff578e931b508d6930f55740257bb3014176d73b56e368",
+        "margin_gain": 0.668249,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "no train gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 328,
+          "covered": 291,
+          "exact": 314,
+          "false": 1,
+          "links": 1307,
+          "missing": 5,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 162,
+          "total": 1344,
+          "wrong": 20
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 179,
+          "covered": 158,
+          "exact": 160,
+          "false": 2,
+          "links": 725,
+          "missing": 26,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 87,
+          "total": 768,
+          "wrong": 30
+        }
+      },
+      {
+        "code": [
+          "+",
+          13,
+          12
+        ],
+        "cycle": 1,
+        "errors": 12,
+        "hypothesis": "On 12 mislinked mentions, +(BGE column, BGE margin) favours the intended slot with mean signed preference 0.668. Test +(BGE column, BGE margin) against its parent.",
+        "id": "28841805033713c720998ad0ed5d60f61abb7314e0f17ebfb7ec3494f5116027",
+        "margin_gain": 0.668249,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "no train gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 27,
+          "conflicts": 28,
+          "correct": 329,
+          "covered": 287,
+          "exact": 321,
+          "false": 2,
+          "links": 1322,
+          "missing": 11,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 161,
+          "total": 1344,
+          "wrong": 17
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 183,
+          "covered": 157,
+          "exact": 172,
+          "false": 0,
+          "links": 753,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 5
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            3,
+            [
+              "+",
+              12,
+              13
+            ]
+          ],
+          [
+            "+",
+            10,
+            3
+          ]
+        ],
+        "cycle": 2,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, +(L3 definition, L6) favours the intended slot with mean signed preference 0.474. Test +(+(L6, +(BGE margin, BGE column)), +(L3 definition, L6)) against its parent.",
+        "id": "ac0549ac1a116e41d6d4d47419c79eb064798844c0c3479d6baf2aa2a67cdcbc",
+        "margin_gain": 0.474288,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 333,
+          "covered": 289,
+          "exact": 332,
+          "false": 0,
+          "links": 1340,
+          "missing": 3,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 165,
+          "total": 1344,
+          "wrong": 4
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 181,
+          "covered": 158,
+          "exact": 164,
+          "false": 2,
+          "links": 734,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 88,
+          "total": 768,
+          "wrong": 22
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            3,
+            [
+              "+",
+              12,
+              13
+            ]
+          ],
+          [
+            "*",
+            [
+              "+",
+              10,
+              3
+            ],
+            [
+              "+",
+              10,
+              3
+            ]
+          ]
+        ],
+        "cycle": 2,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, +(L3 definition, L6) favours the intended slot with mean signed preference 0.474. Test +(+(L6, +(BGE margin, BGE column)), *(+(L3 definition, L6), +(L3 definition, L6))) against its parent.",
+        "id": "9ba15f5b4b95f4623b95022d366b2e0bd03ee340baad35ab5ee4ceb5ef5de0b1",
+        "margin_gain": 0.474288,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [
+          "covered"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 333,
+          "covered": 289,
+          "exact": 330,
+          "false": 0,
+          "links": 1338,
+          "missing": 4,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 165,
+          "total": 1344,
+          "wrong": 5
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 183,
+          "covered": 157,
+          "exact": 171,
+          "false": 0,
+          "links": 749,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 8
+        }
+      },
+      {
+        "code": [
+          "+",
+          10,
+          3
+        ],
+        "cycle": 2,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, +(L3 definition, L6) favours the intended slot with mean signed preference 0.474. Test +(L3 definition, L6) against its parent.",
+        "id": "40dff8ab016525c675e874f31828d1dae09751af4aaf73d40444dfcc7fb6e479",
+        "margin_gain": 0.474288,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 331,
+          "covered": 289,
+          "exact": 327,
+          "false": 0,
+          "links": 1335,
+          "missing": 6,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 163,
+          "total": 1344,
+          "wrong": 6
+        },
+        "validation": {
+          "conflict_unknown": 14,
+          "conflicts": 16,
+          "correct": 176,
+          "covered": 161,
+          "exact": 151,
+          "false": 2,
+          "links": 699,
+          "missing": 28,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 83,
+          "total": 768,
+          "wrong": 40
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            3,
+            [
+              "+",
+              12,
+              13
+            ]
+          ],
+          [
+            "max",
+            6,
+            3
+          ]
+        ],
+        "cycle": 2,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, max(L6 definition, L6) favours the intended slot with mean signed preference 0.430. Test +(+(L6, +(BGE margin, BGE column)), max(L6 definition, L6)) against its parent.",
+        "id": "d6fed0822c3ce528545aff7e4ee4b2ed7984126ee40d01ee361178ada2037e6a",
+        "margin_gain": 0.42975,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 335,
+          "covered": 289,
+          "exact": 334,
+          "false": 0,
+          "links": 1342,
+          "missing": 2,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 167,
+          "total": 1344,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 181,
+          "covered": 158,
+          "exact": 164,
+          "false": 2,
+          "links": 734,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 88,
+          "total": 768,
+          "wrong": 22
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            3,
+            [
+              "+",
+              12,
+              13
+            ]
+          ],
+          [
+            "*",
+            [
+              "max",
+              6,
+              3
+            ],
+            [
+              "max",
+              6,
+              3
+            ]
+          ]
+        ],
+        "cycle": 2,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, max(L6 definition, L6) favours the intended slot with mean signed preference 0.430. Test +(+(L6, +(BGE margin, BGE column)), *(max(L6 definition, L6), max(L6 definition, L6))) against its parent.",
+        "id": "7c3069209ae2bf54f74724c354d9ae9b0d687f57309e61af66c6c231eb5782fe",
+        "margin_gain": 0.42975,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 335,
+          "covered": 289,
+          "exact": 334,
+          "false": 0,
+          "links": 1342,
+          "missing": 2,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 167,
+          "total": 1344,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 181,
+          "covered": 158,
+          "exact": 164,
+          "false": 2,
+          "links": 734,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 88,
+          "total": 768,
+          "wrong": 22
+        }
+      },
+      {
+        "code": [
+          "max",
+          6,
+          3
+        ],
+        "cycle": 2,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, max(L6 definition, L6) favours the intended slot with mean signed preference 0.430. Test max(L6 definition, L6) against its parent.",
+        "id": "94973b7a0b0e8625d496ef72f5f1e1c27c9e56ff5c38c8c6c3110d7271bdb2b5",
+        "margin_gain": 0.42975,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [
+          "correct",
+          "covered",
+          "conflict_unknown",
+          "paired_correct",
+          "missing",
+          "no train gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 330,
+          "covered": 292,
+          "exact": 325,
+          "false": 1,
+          "links": 1332,
+          "missing": 8,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 162,
+          "total": 1344,
+          "wrong": 8
+        },
+        "validation": {
+          "conflict_unknown": 14,
+          "conflicts": 16,
+          "correct": 175,
+          "covered": 157,
+          "exact": 164,
+          "false": 0,
+          "links": 732,
+          "missing": 28,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 84,
+          "total": 768,
+          "wrong": 21
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            3,
+            [
+              "+",
+              12,
+              13
+            ]
+          ],
+          [
+            "+",
+            6,
+            15
+          ]
+        ],
+        "cycle": 3,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, +(L6 definition, mean) favours the intended slot with mean signed preference 0.414. Test +(+(L6, +(BGE margin, BGE column)), +(L6 definition, mean)) against its parent.",
+        "id": "503aa0a1c91ff81de42385b6313c91bacb6f1ef84f309f62c13ceab665979c20",
+        "margin_gain": 0.413749,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [
+          "covered"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 288,
+          "exact": 333,
+          "false": 0,
+          "links": 1341,
+          "missing": 3,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 3
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 183,
+          "covered": 157,
+          "exact": 172,
+          "false": 0,
+          "links": 750,
+          "missing": 26,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 7
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            3,
+            [
+              "+",
+              12,
+              13
+            ]
+          ],
+          [
+            "*",
+            [
+              "+",
+              6,
+              15
+            ],
+            [
+              "+",
+              6,
+              15
+            ]
+          ]
+        ],
+        "cycle": 3,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, +(L6 definition, mean) favours the intended slot with mean signed preference 0.414. Test +(+(L6, +(BGE margin, BGE column)), *(+(L6 definition, mean), +(L6 definition, mean))) against its parent.",
+        "id": "63ca623b5fc3db9d2cd42b8fbdc18cac0a6d8483ac391158657556bd617f2b7f",
+        "margin_gain": 0.413749,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [
+          "covered"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 333,
+          "covered": 289,
+          "exact": 331,
+          "false": 0,
+          "links": 1339,
+          "missing": 4,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 165,
+          "total": 1344,
+          "wrong": 4
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 183,
+          "covered": 157,
+          "exact": 173,
+          "false": 0,
+          "links": 754,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 4
+        }
+      },
+      {
+        "code": [
+          "+",
+          6,
+          15
+        ],
+        "cycle": 3,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, +(L6 definition, mean) favours the intended slot with mean signed preference 0.414. Test +(L6 definition, mean) against its parent.",
+        "id": "ab894e72b08a9c836be87110055a2882e1de3213f183fd4468d40526cdca4c85",
+        "margin_gain": 0.413749,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [
+          "no train gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 333,
+          "covered": 289,
+          "exact": 329,
+          "false": 0,
+          "links": 1337,
+          "missing": 5,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 165,
+          "total": 1344,
+          "wrong": 4
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 182,
+          "covered": 158,
+          "exact": 172,
+          "false": 1,
+          "links": 753,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 88,
+          "total": 768,
+          "wrong": 5
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            3,
+            [
+              "+",
+              12,
+              13
+            ]
+          ],
+          [
+            "+",
+            10,
+            4
+          ]
+        ],
+        "cycle": 3,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, +(L3 definition, L6 margin) favours the intended slot with mean signed preference 0.480. Test +(+(L6, +(BGE margin, BGE column)), +(L3 definition, L6 margin)) against its parent.",
+        "id": "bf2660683a8cc6bdd8392339a382c4fb116ffede525357ec77dbd5660df8b6b2",
+        "margin_gain": 0.479738,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 290,
+          "exact": 333,
+          "false": 0,
+          "links": 1341,
+          "missing": 2,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 3
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 181,
+          "covered": 158,
+          "exact": 164,
+          "false": 2,
+          "links": 734,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 88,
+          "total": 768,
+          "wrong": 22
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            3,
+            [
+              "+",
+              12,
+              13
+            ]
+          ],
+          [
+            "*",
+            [
+              "+",
+              10,
+              4
+            ],
+            [
+              "+",
+              10,
+              4
+            ]
+          ]
+        ],
+        "cycle": 3,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, +(L3 definition, L6 margin) favours the intended slot with mean signed preference 0.480. Test +(+(L6, +(BGE margin, BGE column)), *(+(L3 definition, L6 margin), +(L3 definition, L6 margin))) against its parent.",
+        "id": "b8f5ddae4b4b37ac826c216c469527bbc9d5ecaaa7ba781642294e500efaa1a2",
+        "margin_gain": 0.479738,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 290,
+          "exact": 333,
+          "false": 0,
+          "links": 1341,
+          "missing": 2,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 3
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 181,
+          "covered": 158,
+          "exact": 164,
+          "false": 2,
+          "links": 734,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 88,
+          "total": 768,
+          "wrong": 22
+        }
+      },
+      {
+        "code": [
+          "+",
+          10,
+          4
+        ],
+        "cycle": 3,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, +(L3 definition, L6 margin) favours the intended slot with mean signed preference 0.480. Test +(L3 definition, L6 margin) against its parent.",
+        "id": "3092b339a171972d64c0abcdb990ad77c534f38cd0772b209a0d81933c66d362",
+        "margin_gain": 0.479738,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [
+          "no train gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 331,
+          "covered": 291,
+          "exact": 327,
+          "false": 1,
+          "links": 1335,
+          "missing": 6,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 163,
+          "total": 1344,
+          "wrong": 6
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 182,
+          "covered": 159,
+          "exact": 166,
+          "false": 2,
+          "links": 736,
+          "missing": 25,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 20
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            3,
+            [
+              "+",
+              12,
+              13
+            ]
+          ],
+          [
+            "+",
+            4,
+            10
+          ]
+        ],
+        "cycle": 4,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, +(L6 margin, L3 definition) favours the intended slot with mean signed preference 0.480. Test +(+(L6, +(BGE margin, BGE column)), +(L6 margin, L3 definition)) against its parent.",
+        "id": "67811f7978835afb809c57353e510426011cf5a764cd6e17b2dbf61ee267224d",
+        "margin_gain": 0.479738,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 290,
+          "exact": 333,
+          "false": 0,
+          "links": 1341,
+          "missing": 2,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 3
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 181,
+          "covered": 158,
+          "exact": 164,
+          "false": 2,
+          "links": 734,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 88,
+          "total": 768,
+          "wrong": 22
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            3,
+            [
+              "+",
+              12,
+              13
+            ]
+          ],
+          [
+            "*",
+            [
+              "+",
+              4,
+              10
+            ],
+            [
+              "+",
+              4,
+              10
+            ]
+          ]
+        ],
+        "cycle": 4,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, +(L6 margin, L3 definition) favours the intended slot with mean signed preference 0.480. Test +(+(L6, +(BGE margin, BGE column)), *(+(L6 margin, L3 definition), +(L6 margin, L3 definition))) against its parent.",
+        "id": "fc78c24e3e4802e5049feaa3e59c3ea67ad579503e98cc6c376d7c8bacb99d8c",
+        "margin_gain": 0.479738,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 290,
+          "exact": 333,
+          "false": 0,
+          "links": 1341,
+          "missing": 2,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 3
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 181,
+          "covered": 158,
+          "exact": 164,
+          "false": 2,
+          "links": 734,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 88,
+          "total": 768,
+          "wrong": 22
+        }
+      },
+      {
+        "code": [
+          "+",
+          4,
+          10
+        ],
+        "cycle": 4,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, +(L6 margin, L3 definition) favours the intended slot with mean signed preference 0.480. Test +(L6 margin, L3 definition) against its parent.",
+        "id": "49d399976854f22d1a70791bf3ab96762d87ab582a958dbaa2666465c0f1c81e",
+        "margin_gain": 0.479738,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [
+          "no train gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 331,
+          "covered": 291,
+          "exact": 327,
+          "false": 1,
+          "links": 1335,
+          "missing": 6,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 163,
+          "total": 1344,
+          "wrong": 6
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 182,
+          "covered": 159,
+          "exact": 166,
+          "false": 2,
+          "links": 736,
+          "missing": 25,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 20
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            3,
+            [
+              "+",
+              12,
+              13
+            ]
+          ],
+          [
+            "+",
+            6,
+            4
+          ]
+        ],
+        "cycle": 4,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, +(L6 definition, L6 margin) favours the intended slot with mean signed preference 0.497. Test +(+(L6, +(BGE margin, BGE column)), +(L6 definition, L6 margin)) against its parent.",
+        "id": "106f50e2c831621c4b4087d70f7c9fb55906ff89ce3b31a755064bd559cea61a",
+        "margin_gain": 0.497497,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "retained",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 290,
+          "exact": 333,
+          "false": 0,
+          "links": 1341,
+          "missing": 2,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 3
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 181,
+          "covered": 158,
+          "exact": 165,
+          "false": 2,
+          "links": 735,
+          "missing": 26,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 88,
+          "total": 768,
+          "wrong": 21
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            3,
+            [
+              "+",
+              12,
+              13
+            ]
+          ],
+          [
+            "*",
+            [
+              "+",
+              6,
+              4
+            ],
+            [
+              "+",
+              6,
+              4
+            ]
+          ]
+        ],
+        "cycle": 4,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, +(L6 definition, L6 margin) favours the intended slot with mean signed preference 0.497. Test +(+(L6, +(BGE margin, BGE column)), *(+(L6 definition, L6 margin), +(L6 definition, L6 margin))) against its parent.",
+        "id": "927dbc658a50a1578f4b21188bccbbfd8b88d89b7fdfa884c0ac2b270c12829c",
+        "margin_gain": 0.497497,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 335,
+          "covered": 289,
+          "exact": 334,
+          "false": 0,
+          "links": 1342,
+          "missing": 2,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 167,
+          "total": 1344,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 181,
+          "covered": 158,
+          "exact": 164,
+          "false": 2,
+          "links": 734,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 88,
+          "total": 768,
+          "wrong": 22
+        }
+      },
+      {
+        "code": [
+          "+",
+          6,
+          4
+        ],
+        "cycle": 4,
+        "errors": 5,
+        "hypothesis": "On 5 mislinked mentions, +(L6 definition, L6 margin) favours the intended slot with mean signed preference 0.497. Test +(L6 definition, L6 margin) against its parent.",
+        "id": "4a9badcfca5112c5833f5390d46d9bfde974e448d8d7bec9f7f36f75c845d0bc",
+        "margin_gain": 0.497497,
+        "parent": "9c3b37eb56c083b928f9c8cb4f5612d0127575f4e334e710f0bb8ec916e569b2",
+        "reasons": [
+          "covered",
+          "conflict_unknown",
+          "paired_correct",
+          "wrong",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 330,
+          "covered": 290,
+          "exact": 326,
+          "false": 1,
+          "links": 1334,
+          "missing": 7,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 162,
+          "total": 1344,
+          "wrong": 7
+        },
+        "validation": {
+          "conflict_unknown": 15,
+          "conflicts": 16,
+          "correct": 181,
+          "covered": 157,
+          "exact": 165,
+          "false": 1,
+          "links": 727,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 87,
+          "total": 768,
+          "wrong": 27
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            [
+              "+",
+              3,
+              [
+                "+",
+                12,
+                13
+              ]
+            ],
+            [
+              "+",
+              6,
+              4
+            ]
+          ],
+          [
+            "-",
+            9,
+            14
+          ]
+        ],
+        "cycle": 5,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, -(L3 column, BGE definition) favours the intended slot with mean signed preference 0.393. Test +(+(+(L6, +(BGE margin, BGE column)), +(L6 definition, L6 margin)), -(L3 column, BGE definition)) against its parent.",
+        "id": "5032c0d32b7ac3911cdfab906d37821fecfff54e156243fb9089a60182e04809",
+        "margin_gain": 0.392914,
+        "parent": "106f50e2c831621c4b4087d70f7c9fb55906ff89ce3b31a755064bd559cea61a",
+        "reasons": [
+          "covered",
+          "missing",
+          "no train gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 290,
+          "exact": 334,
+          "false": 1,
+          "links": 1342,
+          "missing": 2,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 183,
+          "covered": 157,
+          "exact": 171,
+          "false": 0,
+          "links": 749,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 8
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            [
+              "+",
+              3,
+              [
+                "+",
+                12,
+                13
+              ]
+            ],
+            [
+              "+",
+              6,
+              4
+            ]
+          ],
+          [
+            "*",
+            [
+              "-",
+              9,
+              14
+            ],
+            [
+              "-",
+              9,
+              14
+            ]
+          ]
+        ],
+        "cycle": 5,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, -(L3 column, BGE definition) favours the intended slot with mean signed preference 0.393. Test +(+(+(L6, +(BGE margin, BGE column)), +(L6 definition, L6 margin)), *(-(L3 column, BGE definition), -(L3 column, BGE definition))) against its parent.",
+        "id": "d3176f7b3c786c98af2410128c3578bb1af76f684600910bb4a018079f5738b5",
+        "margin_gain": 0.392914,
+        "parent": "106f50e2c831621c4b4087d70f7c9fb55906ff89ce3b31a755064bd559cea61a",
+        "reasons": [
+          "exact",
+          "correct",
+          "covered",
+          "conflict_unknown",
+          "paired_correct",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 327,
+          "covered": 292,
+          "exact": 320,
+          "false": 2,
+          "links": 1312,
+          "missing": 5,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 161,
+          "total": 1344,
+          "wrong": 22
+        },
+        "validation": {
+          "conflict_unknown": 15,
+          "conflicts": 16,
+          "correct": 179,
+          "covered": 157,
+          "exact": 162,
+          "false": 2,
+          "links": 728,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 87,
+          "total": 768,
+          "wrong": 26
+        }
+      },
+      {
+        "code": [
+          "-",
+          9,
+          14
+        ],
+        "cycle": 5,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, -(L3 column, BGE definition) favours the intended slot with mean signed preference 0.393. Test -(L3 column, BGE definition) against its parent.",
+        "id": "ac7a9c48e9ba4447606735256f4c681855a3271ef63d0a465e4cff0179de88ea",
+        "margin_gain": 0.392914,
+        "parent": "106f50e2c831621c4b4087d70f7c9fb55906ff89ce3b31a755064bd559cea61a",
+        "reasons": [
+          "exact",
+          "correct",
+          "covered",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 24,
+          "conflicts": 28,
+          "correct": 300,
+          "covered": 283,
+          "exact": 243,
+          "false": 8,
+          "links": 1175,
+          "missing": 36,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 139,
+          "total": 1344,
+          "wrong": 121
+        },
+        "validation": {
+          "conflict_unknown": 14,
+          "conflicts": 16,
+          "correct": 167,
+          "covered": 156,
+          "exact": 123,
+          "false": 4,
+          "links": 661,
+          "missing": 46,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 76,
+          "total": 768,
+          "wrong": 59
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            [
+              "+",
+              3,
+              [
+                "+",
+                12,
+                13
+              ]
+            ],
+            [
+              "+",
+              6,
+              4
+            ]
+          ],
+          [
+            "-",
+            9,
+            18
+          ]
+        ],
+        "cycle": 5,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, -(L3 column, mean definition) favours the intended slot with mean signed preference 0.399. Test +(+(+(L6, +(BGE margin, BGE column)), +(L6 definition, L6 margin)), -(L3 column, mean definition)) against its parent.",
+        "id": "2328f27d5620f31ab0c12e3f0615cf49a90ef4453d4eaab783b3c9db4950a11e",
+        "margin_gain": 0.398647,
+        "parent": "106f50e2c831621c4b4087d70f7c9fb55906ff89ce3b31a755064bd559cea61a",
+        "reasons": [
+          "covered",
+          "missing",
+          "no train gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 334,
+          "covered": 290,
+          "exact": 334,
+          "false": 1,
+          "links": 1342,
+          "missing": 2,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 166,
+          "total": 1344,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 183,
+          "covered": 157,
+          "exact": 171,
+          "false": 0,
+          "links": 749,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 89,
+          "total": 768,
+          "wrong": 8
+        }
+      },
+      {
+        "code": [
+          "+",
+          [
+            "+",
+            [
+              "+",
+              3,
+              [
+                "+",
+                12,
+                13
+              ]
+            ],
+            [
+              "+",
+              6,
+              4
+            ]
+          ],
+          [
+            "*",
+            [
+              "-",
+              9,
+              18
+            ],
+            [
+              "-",
+              9,
+              18
+            ]
+          ]
+        ],
+        "cycle": 5,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, -(L3 column, mean definition) favours the intended slot with mean signed preference 0.399. Test +(+(+(L6, +(BGE margin, BGE column)), +(L6 definition, L6 margin)), *(-(L3 column, mean definition), -(L3 column, mean definition))) against its parent.",
+        "id": "515cd1e9fb6e0ee781a5f225a43470b7781ac393854f130769e9973838b914e2",
+        "margin_gain": 0.398647,
+        "parent": "106f50e2c831621c4b4087d70f7c9fb55906ff89ce3b31a755064bd559cea61a",
+        "reasons": [
+          "exact",
+          "correct",
+          "covered",
+          "conflict_unknown",
+          "paired_correct",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 28,
+          "conflicts": 28,
+          "correct": 332,
+          "covered": 290,
+          "exact": 328,
+          "false": 0,
+          "links": 1336,
+          "missing": 5,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 164,
+          "total": 1344,
+          "wrong": 6
+        },
+        "validation": {
+          "conflict_unknown": 15,
+          "conflicts": 16,
+          "correct": 179,
+          "covered": 157,
+          "exact": 162,
+          "false": 2,
+          "links": 728,
+          "missing": 27,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 87,
+          "total": 768,
+          "wrong": 26
+        }
+      },
+      {
+        "code": [
+          "-",
+          9,
+          18
+        ],
+        "cycle": 5,
+        "errors": 3,
+        "hypothesis": "On 3 mislinked mentions, -(L3 column, mean definition) favours the intended slot with mean signed preference 0.399. Test -(L3 column, mean definition) against its parent.",
+        "id": "5c50047a7b264dd91d523d4ac9480722dda7648205c809fde46406de7c536309",
+        "margin_gain": 0.398647,
+        "parent": "106f50e2c831621c4b4087d70f7c9fb55906ff89ce3b31a755064bd559cea61a",
+        "reasons": [
+          "exact",
+          "correct",
+          "covered",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "6892c3224a182e5cc3bd2831071a1aaad998096fadad20e5ceee794fab2a5c2f",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 21,
+          "conflicts": 28,
+          "correct": 290,
+          "covered": 282,
+          "exact": 201,
+          "false": 16,
+          "links": 1080,
+          "missing": 40,
+          "n": 336,
+          "negatives": 163,
+          "paired_correct": 133,
+          "total": 1344,
+          "wrong": 180
+        },
+        "validation": {
+          "conflict_unknown": 13,
+          "conflicts": 16,
+          "correct": 164,
+          "covered": 155,
+          "exact": 115,
+          "false": 7,
+          "links": 636,
+          "missing": 47,
+          "n": 192,
+          "negatives": 103,
+          "paired_correct": 74,
+          "total": 768,
+          "wrong": 83
+        }
+      }
+    ],
+    "pilot": [
+      {
+        "code": 3,
+        "cycle": 0,
+        "hypothesis": "L6 similarity with joint assignment",
+        "id": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "parent": null,
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "seed",
+        "train": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 191,
+          "covered": 169,
+          "exact": 190,
+          "false": 0,
+          "links": 766,
+          "missing": 2,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 95,
+          "total": 768,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 12,
+          "conflicts": 12,
+          "correct": 144,
+          "covered": 123,
+          "exact": 143,
+          "false": 0,
+          "links": 575,
+          "missing": 1,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 72,
+          "total": 576,
+          "wrong": 1
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "-",
+            0,
+            8
+          ]
+        ],
+        "cycle": 1,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(exact, L3 margin) favours the intended slot with mean signed preference 0.912. Test +(L6, -(exact, L3 margin)) against its parent.",
+        "id": "86c48fa8dce88534d456e8016c151ab173ab1400a9ab59d57e7e1c47aa107b13",
+        "margin_gain": 0.912033,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "covered",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 6,
+          "conflicts": 16,
+          "correct": 139,
+          "covered": 167,
+          "exact": 25,
+          "false": 18,
+          "links": 321,
+          "missing": 35,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 60,
+          "total": 768,
+          "wrong": 288
+        },
+        "validation": {
+          "conflict_unknown": 7,
+          "conflicts": 12,
+          "correct": 96,
+          "covered": 122,
+          "exact": 22,
+          "false": 20,
+          "links": 257,
+          "missing": 24,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 39,
+          "total": 576,
+          "wrong": 229
+        }
+      },
+      {
+        "code": [
+          "max",
+          3,
+          [
+            "-",
+            0,
+            8
+          ]
+        ],
+        "cycle": 1,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(exact, L3 margin) favours the intended slot with mean signed preference 0.912. Test max(L6, -(exact, L3 margin)) against its parent.",
+        "id": "28986f8eadab19c6f8d86e570f5be9ec7406d27d5fdeadfe1088ea8acc76f8ef",
+        "margin_gain": 0.912033,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "covered",
+          "paired_correct",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 190,
+          "covered": 168,
+          "exact": 187,
+          "false": 0,
+          "links": 762,
+          "missing": 5,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 94,
+          "total": 768,
+          "wrong": 3
+        },
+        "validation": {
+          "conflict_unknown": 12,
+          "conflicts": 12,
+          "correct": 143,
+          "covered": 122,
+          "exact": 141,
+          "false": 0,
+          "links": 573,
+          "missing": 3,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 71,
+          "total": 576,
+          "wrong": 1
+        }
+      },
+      {
+        "code": [
+          "-",
+          0,
+          8
+        ],
+        "cycle": 1,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(exact, L3 margin) favours the intended slot with mean signed preference 0.912. Test -(exact, L3 margin) against its parent.",
+        "id": "3f4900f922d6b12fb64a725541937957e006934a4070f7ae25c3e5e4e44a0bbc",
+        "margin_gain": 0.912033,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 0,
+          "conflicts": 16,
+          "correct": 96,
+          "covered": 170,
+          "exact": 2,
+          "false": 36,
+          "links": 39,
+          "missing": 46,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 36,
+          "total": 768,
+          "wrong": 494
+        },
+        "validation": {
+          "conflict_unknown": 0,
+          "conflicts": 12,
+          "correct": 80,
+          "covered": 124,
+          "exact": 0,
+          "false": 29,
+          "links": 13,
+          "missing": 31,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 30,
+          "total": 576,
+          "wrong": 386
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "-",
+            1,
+            8
+          ]
+        ],
+        "cycle": 1,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(synonym, L3 margin) favours the intended slot with mean signed preference 0.912. Test +(L6, -(synonym, L3 margin)) against its parent.",
+        "id": "1e1ec29d36ffe615a79db2c866cf031827cff6f281aa52bd5dc2c2010b0a4b07",
+        "margin_gain": 0.912033,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 7,
+          "conflicts": 16,
+          "correct": 135,
+          "covered": 166,
+          "exact": 26,
+          "false": 21,
+          "links": 348,
+          "missing": 27,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 59,
+          "total": 768,
+          "wrong": 263
+        },
+        "validation": {
+          "conflict_unknown": 6,
+          "conflicts": 12,
+          "correct": 93,
+          "covered": 123,
+          "exact": 19,
+          "false": 19,
+          "links": 201,
+          "missing": 24,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 41,
+          "total": 576,
+          "wrong": 257
+        }
+      },
+      {
+        "code": [
+          "max",
+          3,
+          [
+            "-",
+            1,
+            8
+          ]
+        ],
+        "cycle": 1,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(synonym, L3 margin) favours the intended slot with mean signed preference 0.912. Test max(L6, -(synonym, L3 margin)) against its parent.",
+        "id": "2a5113aedbc920bd57ad73a2e0750ccfae3a3db662a0242a0ee9f527757975c7",
+        "margin_gain": 0.912033,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "covered",
+          "paired_correct",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 190,
+          "covered": 168,
+          "exact": 187,
+          "false": 0,
+          "links": 762,
+          "missing": 5,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 94,
+          "total": 768,
+          "wrong": 3
+        },
+        "validation": {
+          "conflict_unknown": 12,
+          "conflicts": 12,
+          "correct": 143,
+          "covered": 122,
+          "exact": 141,
+          "false": 0,
+          "links": 573,
+          "missing": 3,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 71,
+          "total": 576,
+          "wrong": 1
+        }
+      },
+      {
+        "code": [
+          "-",
+          1,
+          8
+        ],
+        "cycle": 1,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(synonym, L3 margin) favours the intended slot with mean signed preference 0.912. Test -(synonym, L3 margin) against its parent.",
+        "id": "ff8f9df79367017e5254b66729ccfca1c1fce64340b6e57e358fa20e8ad8def9",
+        "margin_gain": 0.912033,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 0,
+          "conflicts": 16,
+          "correct": 93,
+          "covered": 170,
+          "exact": 0,
+          "false": 36,
+          "links": 92,
+          "missing": 45,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 35,
+          "total": 768,
+          "wrong": 443
+        },
+        "validation": {
+          "conflict_unknown": 1,
+          "conflicts": 12,
+          "correct": 80,
+          "covered": 127,
+          "exact": 0,
+          "false": 26,
+          "links": 28,
+          "missing": 29,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 30,
+          "total": 576,
+          "wrong": 376
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "-",
+            2,
+            8
+          ]
+        ],
+        "cycle": 2,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(token, L3 margin) favours the intended slot with mean signed preference 0.912. Test +(L6, -(token, L3 margin)) against its parent.",
+        "id": "76b3a67dd603ae10552cfde396557f43066f90d9a965b91e32fee622f5847463",
+        "margin_gain": 0.912033,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 6,
+          "conflicts": 16,
+          "correct": 139,
+          "covered": 167,
+          "exact": 25,
+          "false": 18,
+          "links": 321,
+          "missing": 35,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 60,
+          "total": 768,
+          "wrong": 288
+        },
+        "validation": {
+          "conflict_unknown": 7,
+          "conflicts": 12,
+          "correct": 99,
+          "covered": 125,
+          "exact": 31,
+          "false": 22,
+          "links": 280,
+          "missing": 23,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 42,
+          "total": 576,
+          "wrong": 210
+        }
+      },
+      {
+        "code": [
+          "max",
+          3,
+          [
+            "-",
+            2,
+            8
+          ]
+        ],
+        "cycle": 2,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(token, L3 margin) favours the intended slot with mean signed preference 0.912. Test max(L6, -(token, L3 margin)) against its parent.",
+        "id": "d1a35d8d1bbedd914c4928b264d78e0044c643dded86bb4c50dc0ed7b32df1d8",
+        "margin_gain": 0.912033,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "covered",
+          "paired_correct",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 190,
+          "covered": 168,
+          "exact": 187,
+          "false": 0,
+          "links": 762,
+          "missing": 5,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 94,
+          "total": 768,
+          "wrong": 3
+        },
+        "validation": {
+          "conflict_unknown": 12,
+          "conflicts": 12,
+          "correct": 143,
+          "covered": 122,
+          "exact": 141,
+          "false": 0,
+          "links": 573,
+          "missing": 3,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 71,
+          "total": 576,
+          "wrong": 1
+        }
+      },
+      {
+        "code": [
+          "-",
+          2,
+          8
+        ],
+        "cycle": 2,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(token, L3 margin) favours the intended slot with mean signed preference 0.912. Test -(token, L3 margin) against its parent.",
+        "id": "310105f4664e46b513163bc778fe55acc3bac8d5aa7e8522215bbccf2a9e54aa",
+        "margin_gain": 0.912033,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 0,
+          "conflicts": 16,
+          "correct": 96,
+          "covered": 170,
+          "exact": 2,
+          "false": 36,
+          "links": 39,
+          "missing": 46,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 36,
+          "total": 768,
+          "wrong": 494
+        },
+        "validation": {
+          "conflict_unknown": 0,
+          "conflicts": 12,
+          "correct": 81,
+          "covered": 124,
+          "exact": 0,
+          "false": 28,
+          "links": 16,
+          "missing": 31,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 31,
+          "total": 576,
+          "wrong": 383
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "-",
+            11,
+            8
+          ]
+        ],
+        "cycle": 2,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(BGE, L3 margin) favours the intended slot with mean signed preference 0.906. Test +(L6, -(BGE, L3 margin)) against its parent.",
+        "id": "97bf8a138843b428fc0a0fc0fd0055a259b576a449da0007ff1e15076fc54e26",
+        "margin_gain": 0.906055,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 6,
+          "conflicts": 16,
+          "correct": 112,
+          "covered": 171,
+          "exact": 6,
+          "false": 43,
+          "links": 213,
+          "missing": 31,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 45,
+          "total": 768,
+          "wrong": 387
+        },
+        "validation": {
+          "conflict_unknown": 3,
+          "conflicts": 12,
+          "correct": 84,
+          "covered": 126,
+          "exact": 0,
+          "false": 23,
+          "links": 146,
+          "missing": 21,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 34,
+          "total": 576,
+          "wrong": 291
+        }
+      },
+      {
+        "code": [
+          "max",
+          3,
+          [
+            "-",
+            11,
+            8
+          ]
+        ],
+        "cycle": 2,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(BGE, L3 margin) favours the intended slot with mean signed preference 0.906. Test max(L6, -(BGE, L3 margin)) against its parent.",
+        "id": "0e4e842651c4125039ea275e00337733885ab22ebc30ab7f71e5de16b15e10a2",
+        "margin_gain": 0.906055,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 0,
+          "conflicts": 16,
+          "correct": 94,
+          "covered": 173,
+          "exact": 0,
+          "false": 47,
+          "links": 19,
+          "missing": 45,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 34,
+          "total": 768,
+          "wrong": 509
+        },
+        "validation": {
+          "conflict_unknown": 0,
+          "conflicts": 12,
+          "correct": 74,
+          "covered": 130,
+          "exact": 0,
+          "false": 30,
+          "links": 16,
+          "missing": 26,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 28,
+          "total": 576,
+          "wrong": 389
+        }
+      },
+      {
+        "code": [
+          "-",
+          11,
+          8
+        ],
+        "cycle": 2,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(BGE, L3 margin) favours the intended slot with mean signed preference 0.906. Test -(BGE, L3 margin) against its parent.",
+        "id": "151466ddbfb939c6c083dfac34ba16fd77fcdcc9117e07b1185517a39b783935",
+        "margin_gain": 0.906055,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 0,
+          "conflicts": 16,
+          "correct": 94,
+          "covered": 173,
+          "exact": 0,
+          "false": 47,
+          "links": 19,
+          "missing": 45,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 34,
+          "total": 768,
+          "wrong": 509
+        },
+        "validation": {
+          "conflict_unknown": 0,
+          "conflicts": 12,
+          "correct": 74,
+          "covered": 130,
+          "exact": 0,
+          "false": 30,
+          "links": 16,
+          "missing": 26,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 28,
+          "total": 576,
+          "wrong": 389
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "-",
+            12,
+            8
+          ]
+        ],
+        "cycle": 3,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(BGE margin, L3 margin) favours the intended slot with mean signed preference 0.906. Test +(L6, -(BGE margin, L3 margin)) against its parent.",
+        "id": "fd04b86752a089f87f0f22d22823d68ab57d417274c50799355f1a7cd4498916",
+        "margin_gain": 0.906044,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 12,
+          "conflicts": 16,
+          "correct": 161,
+          "covered": 167,
+          "exact": 114,
+          "false": 13,
+          "links": 578,
+          "missing": 15,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 76,
+          "total": 768,
+          "wrong": 134
+        },
+        "validation": {
+          "conflict_unknown": 6,
+          "conflicts": 12,
+          "correct": 110,
+          "covered": 125,
+          "exact": 56,
+          "false": 14,
+          "links": 334,
+          "missing": 10,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 52,
+          "total": 576,
+          "wrong": 169
+        }
+      },
+      {
+        "code": [
+          "max",
+          3,
+          [
+            "-",
+            12,
+            8
+          ]
+        ],
+        "cycle": 3,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(BGE margin, L3 margin) favours the intended slot with mean signed preference 0.906. Test max(L6, -(BGE margin, L3 margin)) against its parent.",
+        "id": "3f6b36e80698f89fb324261d4ec8e8ce380680f1e07b9e50d8117d9ff1569693",
+        "margin_gain": 0.906044,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 191,
+          "covered": 169,
+          "exact": 190,
+          "false": 0,
+          "links": 766,
+          "missing": 2,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 95,
+          "total": 768,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 12,
+          "conflicts": 12,
+          "correct": 144,
+          "covered": 123,
+          "exact": 143,
+          "false": 0,
+          "links": 575,
+          "missing": 1,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 72,
+          "total": 576,
+          "wrong": 1
+        }
+      },
+      {
+        "code": [
+          "-",
+          12,
+          8
+        ],
+        "cycle": 3,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(BGE margin, L3 margin) favours the intended slot with mean signed preference 0.906. Test -(BGE margin, L3 margin) against its parent.",
+        "id": "c1f6138957ed0dc109d622150fcbd592ac2da8fbb98205750614fa54bf545992",
+        "margin_gain": 0.906044,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 3,
+          "conflicts": 16,
+          "correct": 96,
+          "covered": 165,
+          "exact": 0,
+          "false": 37,
+          "links": 69,
+          "missing": 43,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 34,
+          "total": 768,
+          "wrong": 469
+        },
+        "validation": {
+          "conflict_unknown": 3,
+          "conflicts": 12,
+          "correct": 71,
+          "covered": 129,
+          "exact": 0,
+          "false": 28,
+          "links": 89,
+          "missing": 23,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 26,
+          "total": 576,
+          "wrong": 329
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "-",
+            0,
+            4
+          ]
+        ],
+        "cycle": 3,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(exact, L6 margin) favours the intended slot with mean signed preference 0.715. Test +(L6, -(exact, L6 margin)) against its parent.",
+        "id": "4ec60577b7e0d47f5819d3cd1cc8c2dbaa3cd34afb16ab25865a8521008a0b6b",
+        "margin_gain": 0.715069,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 4,
+          "conflicts": 16,
+          "correct": 138,
+          "covered": 166,
+          "exact": 23,
+          "false": 14,
+          "links": 299,
+          "missing": 35,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 61,
+          "total": 768,
+          "wrong": 312
+        },
+        "validation": {
+          "conflict_unknown": 5,
+          "conflicts": 12,
+          "correct": 91,
+          "covered": 128,
+          "exact": 20,
+          "false": 24,
+          "links": 218,
+          "missing": 18,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 36,
+          "total": 576,
+          "wrong": 253
+        }
+      },
+      {
+        "code": [
+          "max",
+          3,
+          [
+            "-",
+            0,
+            4
+          ]
+        ],
+        "cycle": 3,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(exact, L6 margin) favours the intended slot with mean signed preference 0.715. Test max(L6, -(exact, L6 margin)) against its parent.",
+        "id": "90d10947828e63d568958a55a385f564bfadf024cce80815dddc0e88abb4e091",
+        "margin_gain": 0.715069,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 191,
+          "covered": 169,
+          "exact": 189,
+          "false": 0,
+          "links": 765,
+          "missing": 3,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 95,
+          "total": 768,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 12,
+          "conflicts": 12,
+          "correct": 144,
+          "covered": 123,
+          "exact": 143,
+          "false": 0,
+          "links": 575,
+          "missing": 1,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 72,
+          "total": 576,
+          "wrong": 1
+        }
+      },
+      {
+        "code": [
+          "-",
+          0,
+          4
+        ],
+        "cycle": 3,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(exact, L6 margin) favours the intended slot with mean signed preference 0.715. Test -(exact, L6 margin) against its parent.",
+        "id": "2c54ea8df76c044c08cc11cb93a68bda6942628ebb1ad43443301b00debec0ae",
+        "margin_gain": 0.715069,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "covered",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 1,
+          "conflicts": 16,
+          "correct": 92,
+          "covered": 169,
+          "exact": 0,
+          "false": 38,
+          "links": 36,
+          "missing": 47,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 34,
+          "total": 768,
+          "wrong": 492
+        },
+        "validation": {
+          "conflict_unknown": 0,
+          "conflicts": 12,
+          "correct": 74,
+          "covered": 120,
+          "exact": 0,
+          "false": 29,
+          "links": 13,
+          "missing": 35,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 29,
+          "total": 576,
+          "wrong": 383
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "-",
+            1,
+            4
+          ]
+        ],
+        "cycle": 4,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(synonym, L6 margin) favours the intended slot with mean signed preference 0.715. Test +(L6, -(synonym, L6 margin)) against its parent.",
+        "id": "17ee386c8b300652baf0c5fd05aff051e25404e8fbf61fb82282345af34a429e",
+        "margin_gain": 0.715069,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 4,
+          "conflicts": 16,
+          "correct": 132,
+          "covered": 164,
+          "exact": 25,
+          "false": 20,
+          "links": 314,
+          "missing": 32,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 57,
+          "total": 768,
+          "wrong": 295
+        },
+        "validation": {
+          "conflict_unknown": 4,
+          "conflicts": 12,
+          "correct": 83,
+          "covered": 127,
+          "exact": 14,
+          "false": 24,
+          "links": 171,
+          "missing": 18,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 35,
+          "total": 576,
+          "wrong": 277
+        }
+      },
+      {
+        "code": [
+          "max",
+          3,
+          [
+            "-",
+            1,
+            4
+          ]
+        ],
+        "cycle": 4,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(synonym, L6 margin) favours the intended slot with mean signed preference 0.715. Test max(L6, -(synonym, L6 margin)) against its parent.",
+        "id": "60c5f8b9b5c445e3fbb226d968e7e6fb970d15065739a68a1341a19db5e851da",
+        "margin_gain": 0.715069,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 191,
+          "covered": 169,
+          "exact": 189,
+          "false": 0,
+          "links": 765,
+          "missing": 3,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 95,
+          "total": 768,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 12,
+          "conflicts": 12,
+          "correct": 144,
+          "covered": 123,
+          "exact": 143,
+          "false": 0,
+          "links": 575,
+          "missing": 1,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 72,
+          "total": 576,
+          "wrong": 1
+        }
+      },
+      {
+        "code": [
+          "-",
+          1,
+          4
+        ],
+        "cycle": 4,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(synonym, L6 margin) favours the intended slot with mean signed preference 0.715. Test -(synonym, L6 margin) against its parent.",
+        "id": "03b195f5640326ddbcd6709eb7712a2321cbf18399cf82894a0dffec0deae61b",
+        "margin_gain": 0.715069,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "covered",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 1,
+          "conflicts": 16,
+          "correct": 97,
+          "covered": 169,
+          "exact": 0,
+          "false": 33,
+          "links": 92,
+          "missing": 42,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 37,
+          "total": 768,
+          "wrong": 447
+        },
+        "validation": {
+          "conflict_unknown": 1,
+          "conflicts": 12,
+          "correct": 77,
+          "covered": 121,
+          "exact": 0,
+          "false": 24,
+          "links": 28,
+          "missing": 34,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 31,
+          "total": 576,
+          "wrong": 372
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "-",
+            2,
+            4
+          ]
+        ],
+        "cycle": 4,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(token, L6 margin) favours the intended slot with mean signed preference 0.715. Test +(L6, -(token, L6 margin)) against its parent.",
+        "id": "1d33f6b7f201b72237c4d0ffa46783ec8113ee1cd3db2e6cfa6a62a9cd03f946",
+        "margin_gain": 0.715069,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 4,
+          "conflicts": 16,
+          "correct": 138,
+          "covered": 166,
+          "exact": 23,
+          "false": 14,
+          "links": 299,
+          "missing": 35,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 61,
+          "total": 768,
+          "wrong": 312
+        },
+        "validation": {
+          "conflict_unknown": 5,
+          "conflicts": 12,
+          "correct": 94,
+          "covered": 129,
+          "exact": 27,
+          "false": 24,
+          "links": 249,
+          "missing": 16,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 38,
+          "total": 576,
+          "wrong": 226
+        }
+      },
+      {
+        "code": [
+          "max",
+          3,
+          [
+            "-",
+            2,
+            4
+          ]
+        ],
+        "cycle": 4,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(token, L6 margin) favours the intended slot with mean signed preference 0.715. Test max(L6, -(token, L6 margin)) against its parent.",
+        "id": "bd73e09c288ef7c8270c213f590862fe2857f7ea29cd28609776c556f7496702",
+        "margin_gain": 0.715069,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 191,
+          "covered": 169,
+          "exact": 189,
+          "false": 0,
+          "links": 765,
+          "missing": 3,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 95,
+          "total": 768,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 12,
+          "conflicts": 12,
+          "correct": 144,
+          "covered": 123,
+          "exact": 143,
+          "false": 0,
+          "links": 575,
+          "missing": 1,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 72,
+          "total": 576,
+          "wrong": 1
+        }
+      },
+      {
+        "code": [
+          "-",
+          2,
+          4
+        ],
+        "cycle": 4,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(token, L6 margin) favours the intended slot with mean signed preference 0.715. Test -(token, L6 margin) against its parent.",
+        "id": "ee1c47952072ec8b862683114efb6bc363f9454af2a6cccc7bc2518391a50fee",
+        "margin_gain": 0.715069,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "covered",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 1,
+          "conflicts": 16,
+          "correct": 92,
+          "covered": 169,
+          "exact": 0,
+          "false": 38,
+          "links": 36,
+          "missing": 47,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 34,
+          "total": 768,
+          "wrong": 492
+        },
+        "validation": {
+          "conflict_unknown": 0,
+          "conflicts": 12,
+          "correct": 74,
+          "covered": 120,
+          "exact": 0,
+          "false": 29,
+          "links": 13,
+          "missing": 35,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 29,
+          "total": 576,
+          "wrong": 383
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "-",
+            11,
+            4
+          ]
+        ],
+        "cycle": 5,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(BGE, L6 margin) favours the intended slot with mean signed preference 0.698. Test +(L6, -(BGE, L6 margin)) against its parent.",
+        "id": "ce61a0861e736f8e3d8db70ac756a016eacf5f2d161199044ac8dc5ff17ed982",
+        "margin_gain": 0.697821,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 1,
+          "conflicts": 16,
+          "correct": 99,
+          "covered": 172,
+          "exact": 0,
+          "false": 46,
+          "links": 50,
+          "missing": 42,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 36,
+          "total": 768,
+          "wrong": 496
+        },
+        "validation": {
+          "conflict_unknown": 4,
+          "conflicts": 12,
+          "correct": 76,
+          "covered": 131,
+          "exact": 1,
+          "false": 33,
+          "links": 126,
+          "missing": 20,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 31,
+          "total": 576,
+          "wrong": 302
+        }
+      },
+      {
+        "code": [
+          "max",
+          3,
+          [
+            "-",
+            11,
+            4
+          ]
+        ],
+        "cycle": 5,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(BGE, L6 margin) favours the intended slot with mean signed preference 0.698. Test max(L6, -(BGE, L6 margin)) against its parent.",
+        "id": "275bcc493326a22be8af8b8294226b5db825ce62b84ef602289bc9d6e730534b",
+        "margin_gain": 0.697821,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 0,
+          "conflicts": 16,
+          "correct": 94,
+          "covered": 173,
+          "exact": 0,
+          "false": 39,
+          "links": 12,
+          "missing": 48,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 36,
+          "total": 768,
+          "wrong": 516
+        },
+        "validation": {
+          "conflict_unknown": 2,
+          "conflicts": 12,
+          "correct": 71,
+          "covered": 126,
+          "exact": 0,
+          "false": 28,
+          "links": 20,
+          "missing": 32,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 29,
+          "total": 576,
+          "wrong": 382
+        }
+      },
+      {
+        "code": [
+          "-",
+          11,
+          4
+        ],
+        "cycle": 5,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(BGE, L6 margin) favours the intended slot with mean signed preference 0.698. Test -(BGE, L6 margin) against its parent.",
+        "id": "e94a50e3a5b3a0cc713a2db909ae4ba0a9be7192b76543c82b7afa58be837750",
+        "margin_gain": 0.697821,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 0,
+          "conflicts": 16,
+          "correct": 95,
+          "covered": 172,
+          "exact": 0,
+          "false": 38,
+          "links": 10,
+          "missing": 48,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 36,
+          "total": 768,
+          "wrong": 518
+        },
+        "validation": {
+          "conflict_unknown": 2,
+          "conflicts": 12,
+          "correct": 71,
+          "covered": 126,
+          "exact": 0,
+          "false": 28,
+          "links": 20,
+          "missing": 32,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 29,
+          "total": 576,
+          "wrong": 382
+        }
+      },
+      {
+        "code": [
+          "+",
+          3,
+          [
+            "-",
+            12,
+            4
+          ]
+        ],
+        "cycle": 5,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(BGE margin, L6 margin) favours the intended slot with mean signed preference 0.698. Test +(L6, -(BGE margin, L6 margin)) against its parent.",
+        "id": "2274a21aefbec45064eebadf68cab2f98c91b0eebbb09279a177cde30d9746fd",
+        "margin_gain": 0.69779,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "covered",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 13,
+          "conflicts": 16,
+          "correct": 172,
+          "covered": 169,
+          "exact": 135,
+          "false": 11,
+          "links": 628,
+          "missing": 14,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 82,
+          "total": 768,
+          "wrong": 111
+        },
+        "validation": {
+          "conflict_unknown": 12,
+          "conflicts": 12,
+          "correct": 119,
+          "covered": 122,
+          "exact": 89,
+          "false": 9,
+          "links": 468,
+          "missing": 7,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 55,
+          "total": 576,
+          "wrong": 68
+        }
+      },
+      {
+        "code": [
+          "max",
+          3,
+          [
+            "-",
+            12,
+            4
+          ]
+        ],
+        "cycle": 5,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(BGE margin, L6 margin) favours the intended slot with mean signed preference 0.698. Test max(L6, -(BGE margin, L6 margin)) against its parent.",
+        "id": "771404b1d07b47613510e700c942f5a325e3ec4e542e3dbe73afed3ea9cbe403",
+        "margin_gain": 0.69779,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 16,
+          "conflicts": 16,
+          "correct": 191,
+          "covered": 169,
+          "exact": 190,
+          "false": 0,
+          "links": 766,
+          "missing": 2,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 95,
+          "total": 768,
+          "wrong": 2
+        },
+        "validation": {
+          "conflict_unknown": 12,
+          "conflicts": 12,
+          "correct": 144,
+          "covered": 123,
+          "exact": 143,
+          "false": 0,
+          "links": 575,
+          "missing": 1,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 72,
+          "total": 576,
+          "wrong": 1
+        }
+      },
+      {
+        "code": [
+          "-",
+          12,
+          4
+        ],
+        "cycle": 5,
+        "errors": 2,
+        "hypothesis": "On 2 mislinked mentions, -(BGE margin, L6 margin) favours the intended slot with mean signed preference 0.698. Test -(BGE margin, L6 margin) against its parent.",
+        "id": "1d4b11b7dd0bd94de888c68ac0b4108b6c0bcb90568c76725754cc238bfd5e29",
+        "margin_gain": 0.69779,
+        "parent": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "reasons": [
+          "exact",
+          "correct",
+          "conflict_unknown",
+          "paired_correct",
+          "false",
+          "wrong",
+          "missing",
+          "no train gain",
+          "no validation gain"
+        ],
+        "scope": "19095a3321709ebf01724f132fa4c026f238b9083190bd4de64227bc8794e1cc",
+        "status": "rejected",
+        "train": {
+          "conflict_unknown": 2,
+          "conflicts": 16,
+          "correct": 94,
+          "covered": 173,
+          "exact": 0,
+          "false": 39,
+          "links": 65,
+          "missing": 41,
+          "n": 192,
+          "negatives": 102,
+          "paired_correct": 36,
+          "total": 768,
+          "wrong": 474
+        },
+        "validation": {
+          "conflict_unknown": 3,
+          "conflicts": 12,
+          "correct": 85,
+          "covered": 129,
+          "exact": 0,
+          "false": 21,
+          "links": 58,
+          "missing": 28,
+          "n": 144,
+          "negatives": 82,
+          "paired_correct": 34,
+          "total": 576,
+          "wrong": 350
+        }
+      }
+    ]
+  },
+  "selected": "+(+(L6, +(BGE margin, BGE column)), +(L6 definition, L6 margin))",
+  "version": "0.2",
+  "witnesses": 7
+}

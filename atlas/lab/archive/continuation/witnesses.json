@@ -1,0 +1,253 @@
+{
+  "variants": 2520,
+  "minimal": [
+    {
+      "parent": "a1ae207e5a0a7fa8c20a1563152fbb86cd1fe1a5e93a26066de2d54b792416a5",
+      "lines": [
+        "money retained: 20",
+        "64 registered under money owed",
+        "Our money received reading was 27."
+      ],
+      "labels": [
+        "income",
+        "spending",
+        "savings"
+      ],
+      "clauses": [
+        {
+          "field": "f0",
+          "op": ">=",
+          "limit": 31
+        },
+        {
+          "field": "f1",
+          "op": "<=",
+          "limit": 68
+        },
+        {
+          "field": "f2",
+          "op": "<=",
+          "limit": 22
+        }
+      ],
+      "values": [
+        27,
+        null,
+        20
+      ],
+      "predicted": [
+        null,
+        27,
+        20
+      ],
+      "expected": "abstain",
+      "observed": "approve"
+    },
+    {
+      "parent": "76ce5f61f1970769be19e0438e328260e86ff7a9801a304e70f9b03a411336a1",
+      "lines": [
+        "voluntary exits: 80",
+        "65 entered under job cuts",
+        "Our starters reading was 78."
+      ],
+      "labels": [
+        "hires",
+        "resignations",
+        "promotions"
+      ],
+      "clauses": [
+        {
+          "field": "f0",
+          "op": "<=",
+          "limit": 76
+        },
+        {
+          "field": "f1",
+          "op": "<=",
+          "limit": 80
+        },
+        {
+          "field": "f2",
+          "op": ">=",
+          "limit": 64
+        }
+      ],
+      "values": [
+        78,
+        80,
+        null
+      ],
+      "predicted": [
+        null,
+        80,
+        78
+      ],
+      "expected": "abstain",
+      "observed": "approve"
+    },
+    {
+      "parent": "2fc405c954c1b6c144b17d6b7032fa9b879b876d827f9a2a5517cb453306c492",
+      "lines": [
+        "Our faults reading was 89.",
+        "17 registered under purchases"
+      ],
+      "labels": [
+        "inventory",
+        "defects",
+        "orders"
+      ],
+      "clauses": [
+        {
+          "field": "f0",
+          "op": "<=",
+          "limit": 80
+        },
+        {
+          "field": "f1",
+          "op": "<=",
+          "limit": 91
+        },
+        {
+          "field": "f2",
+          "op": "<=",
+          "limit": 15
+        }
+      ],
+      "values": [
+        null,
+        89,
+        17
+      ],
+      "predicted": [
+        17,
+        89,
+        null
+      ],
+      "expected": "abstain",
+      "observed": "approve"
+    },
+    {
+      "parent": "26ef8c136e9ba309d050dccb4ad4e7bf1b85855b82c794df46cd2d6cd870a9c6",
+      "lines": [
+        "mass: 41",
+        "horizontal span: 28"
+      ],
+      "labels": [
+        "length",
+        "height",
+        "weight"
+      ],
+      "clauses": [
+        {
+          "field": "f0",
+          "op": "<=",
+          "limit": 24
+        },
+        {
+          "field": "f1",
+          "op": ">=",
+          "limit": 19
+        },
+        {
+          "field": "f2",
+          "op": "<=",
+          "limit": 45
+        }
+      ],
+      "values": [
+        28,
+        null,
+        41
+      ],
+      "predicted": [
+        null,
+        28,
+        41
+      ],
+      "expected": "abstain",
+      "observed": "approve"
+    },
+    {
+      "parent": "fe181edd7442cecf5acb7ed075e3f33888bbe5ced01ec0781cb7214d31a53939",
+      "lines": [
+        "80 registered under mass",
+        "62 entered under horizontal span"
+      ],
+      "labels": [
+        "length",
+        "height",
+        "weight"
+      ],
+      "clauses": [
+        {
+          "field": "f0",
+          "op": "<=",
+          "limit": 61
+        },
+        {
+          "field": "f1",
+          "op": ">=",
+          "limit": 24
+        },
+        {
+          "field": "f2",
+          "op": ">=",
+          "limit": 78
+        }
+      ],
+      "values": [
+        62,
+        null,
+        80
+      ],
+      "predicted": [
+        null,
+        62,
+        80
+      ],
+      "expected": "abstain",
+      "observed": "approve"
+    },
+    {
+      "parent": "c61efdce63a3ff277341bb4602646d7eacdd480d6883207c7990a1b91a21a915",
+      "lines": [
+        "52 registered under horizontal span",
+        "33 registered under mass"
+      ],
+      "labels": [
+        "length",
+        "height",
+        "weight"
+      ],
+      "clauses": [
+        {
+          "field": "f0",
+          "op": ">=",
+          "limit": 54
+        },
+        {
+          "field": "f1",
+          "op": "<=",
+          "limit": 59
+        },
+        {
+          "field": "f2",
+          "op": "<=",
+          "limit": 37
+        }
+      ],
+      "values": [
+        52,
+        null,
+        33
+      ],
+      "predicted": [
+        null,
+        52,
+        33
+      ],
+      "expected": "abstain",
+      "observed": "approve"
+    }
+  ]
+}

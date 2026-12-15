@@ -46,7 +46,7 @@ for (const file of [...files].sort()) {
   await copyFile(join(root, file), target);
 }
 const lab = [
-  ...['index.html','atlas.css','dashboard.mjs','findings.json','report.md','summary.md','README.md'].map(name => [`atlas/${name}`,`atlas/${name}`]),
+  ...['research.mjs','lab/README.md','lab/experiments.md','lab/lab.json','index.html','atlas.css','dashboard.mjs','findings.json','report.md','summary.md','README.md'].map(name => [`atlas/${name}`,`atlas/${name}`]),
   ...['index.html', 'ui.mjs', 'core.mjs', 'demo.mjs', 'sdk.mjs', 'semantic.md', 'semantic.json', 'transfer.json', 'semantic/sample-output.json', 'example.json', 'verify.py', 'results.json', 'README.md', 'paper.md']
     .map(name => [`proof/${name}`, `proof/${name}`]),
   ...['index.html', 'lab.css', 'lab.mjs', 'release.json'].map(name =>

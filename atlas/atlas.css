@@ -11,3 +11,9 @@ th[scope=row] { font-weight: normal; }
   select { display: block; margin: .5rem 0; }
   table { font-size: .9rem; }
 }
+#lineage { margin: 1.5rem 0; }
+#lineage div { display: grid; grid-template-columns: 5em repeat(6,minmax(0,1fr)); align-items: center; }
+#lineage button { margin: .15rem; border: 1px solid #777; background: transparent; color: inherit; padding: .35rem 0; cursor: pointer; }
+#lineage button:not([data-status=rejected]), #lineage button:hover { background: #e8dcc4; color: #0c0b09; }
+#hypothesis { overflow-wrap: anywhere; }
+@media(max-width: 32rem) { #lineage { font-size: .8rem; } }

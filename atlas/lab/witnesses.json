@@ -1,0 +1,296 @@
+{
+  "minimal": [
+    {
+      "clauses": [
+        {
+          "field": "f0",
+          "limit": 31,
+          "op": ">="
+        },
+        {
+          "field": "f1",
+          "limit": 68,
+          "op": "<="
+        },
+        {
+          "field": "f2",
+          "limit": 22,
+          "op": "<="
+        }
+      ],
+      "expected": "abstain",
+      "labels": [
+        "income",
+        "spending",
+        "savings"
+      ],
+      "lines": [
+        "money retained: 20",
+        "Our money received reading was 27."
+      ],
+      "observed": "approve",
+      "parent": "a1ae207e5a0a7fa8c20a1563152fbb86cd1fe1a5e93a26066de2d54b792416a5",
+      "predicted": [
+        null,
+        27,
+        20
+      ],
+      "values": [
+        27,
+        null,
+        20
+      ]
+    },
+    {
+      "clauses": [
+        {
+          "field": "f0",
+          "limit": 55,
+          "op": "<="
+        },
+        {
+          "field": "f1",
+          "limit": 35,
+          "op": ">="
+        },
+        {
+          "field": "f2",
+          "limit": 65,
+          "op": "<="
+        }
+      ],
+      "expected": "abstain",
+      "labels": [
+        "income",
+        "spending",
+        "savings"
+      ],
+      "lines": [
+        "62 entered under money retained",
+        "59 registered under money received"
+      ],
+      "observed": "approve",
+      "parent": "a1df1bfb1867cb5f540d16391c1f9b389c990c6bd2cf0abfd1e917462d9d9f77",
+      "predicted": [
+        null,
+        59,
+        62
+      ],
+      "values": [
+        59,
+        null,
+        62
+      ]
+    },
+    {
+      "clauses": [
+        {
+          "field": "f0",
+          "limit": 47,
+          "op": "<="
+        },
+        {
+          "field": "f1",
+          "limit": 74,
+          "op": "<="
+        },
+        {
+          "field": "f2",
+          "limit": 33,
+          "op": "<="
+        }
+      ],
+      "expected": "abstain",
+      "labels": [
+        "assets",
+        "liabilities",
+        "equity"
+      ],
+      "lines": [
+        "29 entered under owner stake",
+        "24 entered under sales",
+        "Our amounts owed reading was 76."
+      ],
+      "observed": "approve",
+      "parent": "c4ab531cef57611a9c1022836fe02cb01f6c5b32634c16df174bfd07cf76ee89",
+      "predicted": [
+        24,
+        76,
+        29
+      ],
+      "values": [
+        null,
+        76,
+        29
+      ]
+    },
+    {
+      "clauses": [
+        {
+          "field": "f0",
+          "limit": 80,
+          "op": "<="
+        },
+        {
+          "field": "f1",
+          "limit": 91,
+          "op": "<="
+        },
+        {
+          "field": "f2",
+          "limit": 15,
+          "op": "<="
+        }
+      ],
+      "expected": "abstain",
+      "labels": [
+        "inventory",
+        "defects",
+        "orders"
+      ],
+      "lines": [
+        "Our faults reading was 89.",
+        "17 registered under purchases"
+      ],
+      "observed": "approve",
+      "parent": "2fc405c954c1b6c144b17d6b7032fa9b879b876d827f9a2a5517cb453306c492",
+      "predicted": [
+        17,
+        89,
+        null
+      ],
+      "values": [
+        null,
+        89,
+        17
+      ]
+    },
+    {
+      "clauses": [
+        {
+          "field": "f0",
+          "limit": 24,
+          "op": "<="
+        },
+        {
+          "field": "f1",
+          "limit": 19,
+          "op": ">="
+        },
+        {
+          "field": "f2",
+          "limit": 45,
+          "op": "<="
+        }
+      ],
+      "expected": "abstain",
+      "labels": [
+        "length",
+        "height",
+        "weight"
+      ],
+      "lines": [
+        "mass: 41",
+        "Our cost reading was 87.",
+        "horizontal span: 28"
+      ],
+      "observed": "approve",
+      "parent": "26ef8c136e9ba309d050dccb4ad4e7bf1b85855b82c794df46cd2d6cd870a9c6",
+      "predicted": [
+        null,
+        28,
+        41
+      ],
+      "values": [
+        28,
+        null,
+        41
+      ]
+    },
+    {
+      "clauses": [
+        {
+          "field": "f0",
+          "limit": 61,
+          "op": "<="
+        },
+        {
+          "field": "f1",
+          "limit": 24,
+          "op": ">="
+        },
+        {
+          "field": "f2",
+          "limit": 78,
+          "op": ">="
+        }
+      ],
+      "expected": "abstain",
+      "labels": [
+        "length",
+        "height",
+        "weight"
+      ],
+      "lines": [
+        "80 registered under mass",
+        "64 entered under cost",
+        "62 entered under horizontal span"
+      ],
+      "observed": "approve",
+      "parent": "fe181edd7442cecf5acb7ed075e3f33888bbe5ced01ec0781cb7214d31a53939",
+      "predicted": [
+        null,
+        62,
+        80
+      ],
+      "values": [
+        62,
+        null,
+        80
+      ]
+    },
+    {
+      "clauses": [
+        {
+          "field": "f0",
+          "limit": 54,
+          "op": ">="
+        },
+        {
+          "field": "f1",
+          "limit": 59,
+          "op": "<="
+        },
+        {
+          "field": "f2",
+          "limit": 37,
+          "op": "<="
+        }
+      ],
+      "expected": "abstain",
+      "labels": [
+        "length",
+        "height",
+        "weight"
+      ],
+      "lines": [
+        "52 registered under horizontal span",
+        "33 registered under mass",
+        "42 registered under cost"
+      ],
+      "observed": "approve",
+      "parent": "c61efdce63a3ff277341bb4602646d7eacdd480d6883207c7990a1b91a21a915",
+      "predicted": [
+        null,
+        52,
+        33
+      ],
+      "values": [
+        52,
+        null,
+        33
+      ]
+    }
+  ],
+  "variants": 2520
+}

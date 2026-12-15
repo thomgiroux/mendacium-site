@@ -16,10 +16,36 @@
 <header class="lab-head"><a href="/"><img src="/assets/mendacium-logo-nav.webp" alt="" width="36" height="36">Mendacium</a>
 <nav aria-label="Research"><a href="/proof/">Proof</a><a href="/guard/">Guard</a><a href="/invariance/">Invariance</a><a href="/provenance/">Provenance</a><a href="/psyop-bench/">Eval</a></nav></header>
 <main id="main">
-<p class="label">Decision integrity &nbsp; / &nbsp; v0.1 &nbsp; / &nbsp; Synthetic study</p>
+<p class="label">Decision integrity &nbsp; / &nbsp; v0.2 &nbsp; / &nbsp; Research laboratory</p>
 <h1>Mendacium Atlas</h1>
 <p class="lead">Can a system recover more evidence without approving unsupported decisions?</p>
-<p>Atlas tested three proposals. Each failed at least one safeguard. Proof v0.2 remains the baseline.</p>
+<section aria-labelledby="headline">
+<h2 id="headline">Two corrected decisions, one failed replication</h2>
+<p>On the published override cases, adding a local language model and an amendment lookup corrected both false approvals. Coverage rose from 58 to 88 of 120 decisions. On a fresh policy, incorrect field assertions doubled from 6 to 12. No candidate advanced.</p>
+<div class="lab-grid">
+<article><h3>Conflicting departures</h3><p>Two records reported 67 and 70 outbound trips. Grouping the readings exposed the contradiction.</p><strong>Approval → Abstention</strong></article>
+<article><h3>Balance or deposit?</h3><p>The original system counted 20 in remaining funds as a deposit. The follow-up linked the deposit to 84, above the allowed 83.</p><strong>Approval → Rejection</strong></article>
+</div>
+</section>
+<section aria-labelledby="evolution">
+<h2 id="evolution">Architecture evolution</h2>
+<p>Explore the archived programs from three five-cycle searches. Each step tests six proposals. The chart measures complete field vectors on development validation cases.</p>
+<label for="run">Search</label> <select id="run"><option value="main">Main · 192 validation cases</option><option value="pilot">Pilot · 144 validation cases</option><option value="continuation">Continuation · development only</option></select>
+<div id="lineage"></div>
+<label for="proposal">Program</label> <select id="proposal"></select>
+<div id="hypothesis" role="status"></div>
+</section>
+<section aria-labelledby="outcomes">
+<h2 id="outcomes">Independent comparisons</h2>
+<p>The first two tests compare the generated scoring program with its starting model. The last test evaluates the language-model follow-up on a separate set. Each contains 72 pairs of documents.</p>
+<label for="policy">Reserved policy</label>
+<select id="policy"><option value="equivalence">Equivalence · follow-up</option><option value="odd">Odd parity · generated program</option><option value="conditional">Conditional · generated program</option></select>
+<div class="table-scroll"><table><caption id="trial-caption">Recorded results</caption><thead id="arms"></thead><tbody id="outcomes-body"></tbody></table></div>
+<p id="interpret" role="status"></p>
+<p><a href="./lab/README.md">Methods and reproduction</a> · <a href="./lab/experiments.md">Generated report</a> · <a href="./lab/lab.json" download>Experiment archive JSON</a></p>
+</section>
+<h2>Atlas v0.1 archive</h2>
+<p>The earlier three proposals each failed at least one safeguard. Proof v0.2 remains the baseline.</p>
 <section aria-labelledby="comparison">
 <h2 id="comparison">Compare the evidence</h2>
 <label for="study">Study</label>
@@ -41,4 +67,4 @@
 <p><a href="./report.md">Research report</a> · <a href="./summary.md">All comparisons</a> · <a href="./findings.json" download>Findings JSON</a> · <a href="./README.md">Local instructions</a></p>
 </section>
 </main><script type="module" src="./dashboard.mjs"></script>
-</body></html>
+<script type="module" src="./research.mjs"></script></body></html>
