@@ -1,4 +1,8 @@
-# Mendacium Proof v0.1
+# Mendacium Proof
+
+For v0.2 local semantic extraction, matched trials and certificate verification, see [the research report and commands](./semantic.md).
+
+## Original v0.1 experiment
 
 Use Node 24 and Python 3.12. The independent checker requires cryptography, tested with 50.0.0. Clone the [repository](https://github.com/thomgiroux/mendacium-site) for the full Invariance and Guard tree. The downloadable ZIP includes the complete Proof runner and Guard core. The Node SDK imports core.mjs, which imports the sibling Invariance Guard core. The Python verifier stands alone.
 

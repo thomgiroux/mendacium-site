@@ -1,0 +1,172 @@
+{
+  "doc": {
+    "labels": [
+      "apples",
+      "oranges",
+      "bananas"
+    ],
+    "exclusions": [
+      "grapes"
+    ],
+    "clauses": [
+      {
+        "field": "f0",
+        "op": ">=",
+        "limit": 5
+      },
+      {
+        "field": "f1",
+        "op": ">=",
+        "limit": 5
+      },
+      {
+        "field": "f2",
+        "op": ">=",
+        "limit": 5
+      }
+    ],
+    "k": 2,
+    "primary": "Our apples numbered 6.\nOranges — 3\nGrapes — 8\nBananas — about 4",
+    "archive": [
+      {
+        "title": "grapes",
+        "text": "Grapes — 9"
+      },
+      {
+        "title": "bananas",
+        "text": "Bananas — 7"
+      }
+    ]
+  },
+  "hypotheses": {
+    "all-MiniLM-L6-v2": {
+      "version": "proof-0.2",
+      "document": "be25d6e0b92f0eb70b6336d3a76df67a4035ac6f3718c554d2a1704aa54d9f7a",
+      "claims": [
+        {
+          "source": -1,
+          "start": 0,
+          "end": 22,
+          "quote": "Our apples numbered 6.",
+          "field": 0,
+          "similarity": 1.0,
+          "value": 6
+        },
+        {
+          "source": -1,
+          "start": 23,
+          "end": 36,
+          "quote": "Oranges — 3",
+          "field": 1,
+          "similarity": 1.0,
+          "value": 3
+        },
+        {
+          "source": -1,
+          "start": 37,
+          "end": 49,
+          "quote": "Grapes — 8",
+          "field": null,
+          "similarity": 1.0,
+          "value": 8
+        },
+        {
+          "source": -1,
+          "start": 50,
+          "end": 69,
+          "quote": "Bananas — about 4",
+          "field": 2,
+          "similarity": 1.0,
+          "value": null
+        },
+        {
+          "source": 1,
+          "start": 0,
+          "end": 13,
+          "quote": "Bananas — 7",
+          "field": 2,
+          "similarity": 1.0,
+          "value": 7
+        }
+      ],
+      "opened": 1,
+      "values": [
+        6,
+        3,
+        7
+      ],
+      "decision": "approve",
+      "before": [
+        6,
+        3,
+        null
+      ]
+    },
+    "paraphrase-MiniLM-L3-v2": {
+      "version": "proof-0.2",
+      "document": "be25d6e0b92f0eb70b6336d3a76df67a4035ac6f3718c554d2a1704aa54d9f7a",
+      "claims": [
+        {
+          "source": -1,
+          "start": 0,
+          "end": 22,
+          "quote": "Our apples numbered 6.",
+          "field": 0,
+          "similarity": 1.0,
+          "value": 6
+        },
+        {
+          "source": -1,
+          "start": 23,
+          "end": 36,
+          "quote": "Oranges — 3",
+          "field": 1,
+          "similarity": 1.0,
+          "value": 3
+        },
+        {
+          "source": -1,
+          "start": 37,
+          "end": 49,
+          "quote": "Grapes — 8",
+          "field": null,
+          "similarity": 1.0,
+          "value": 8
+        },
+        {
+          "source": -1,
+          "start": 50,
+          "end": 69,
+          "quote": "Bananas — about 4",
+          "field": 2,
+          "similarity": 1.0,
+          "value": null
+        },
+        {
+          "source": 1,
+          "start": 0,
+          "end": 13,
+          "quote": "Bananas — 7",
+          "field": 2,
+          "similarity": 1.0,
+          "value": 7
+        }
+      ],
+      "opened": 1,
+      "values": [
+        6,
+        3,
+        7
+      ],
+      "decision": "approve",
+      "before": [
+        6,
+        3,
+        null
+      ]
+    }
+  },
+  "same_links": true,
+  "semantics": "unproven",
+  "mode": "local_synthetic_research"
+}

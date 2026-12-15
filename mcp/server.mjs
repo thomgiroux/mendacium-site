@@ -16,6 +16,23 @@ const guardRelease = JSON.parse(readFileSync(new URL('../guard-site/results.json
 import { demo as proofDemo } from '../proof/demo.mjs';
 const proofReport = JSON.parse(readFileSync(new URL('../proof/results.json', import.meta.url), 'utf8'));
 
+import { check as replayCertificate } from '../proof/semantic/check.mjs';
+const semanticFile = name => JSON.parse(readFileSync(new URL('../proof/' + name, import.meta.url), 'utf8'));
+const sample = semanticFile('semantic/sample-output.json');
+proofReport.semantic = {
+  version: '0.2', scope: 'synthetic_only', semantics: 'unproven',
+  trial: semanticFile('semantic.json'), exploratory: semanticFile('transfer.json'),
+  report: 'https://mendacium.ca/proof/semantic.md',
+};
+
+function replayDemo({scenario,repair}) {
+  if (scenario !== 'semantic') return proofDemo({scenario,repair});
+  if (!repair) throw new Error('Semantic replay requires repair=true');
+  const certificate = sample.hypotheses['all-MiniLM-L6-v2'];
+  return {...replayCertificate(sample.doc,certificate), certificate, doc:sample.doc,
+    mode:'recorded_semantic_replay', queried:certificate.opened !== null};
+}
+
 const MAX_FRAME = 128 * 1024;
 const query = z.string().trim().min(1).max(250).optional();
 const limit = z.number().int().min(1).max(20).optional();
@@ -92,8 +109,8 @@ register('evaluate_guard_demo', 'Evaluate a proposal against a fixed public synt
 register('get_proof_metadata', 'Public synthetic Proof run aggregates, excluding hidden case keys and responses.',
   {}, () => proofReport, { version: z.string(), runs: z.array(z.looseObject({ name: z.string() })) });
 
-register('evaluate_proof_demo', 'Trace a decision through a fixed synthetic note and optional amendment. Unsigned demonstration.',
-  { scenario: z.enum(['missing', 'conflict', 'complete', 'unresolved']), repair: z.boolean() },
-  proofDemo, { mode: z.literal('synthetic_unsigned_demo'), decision: z.string(), queried: z.boolean() });
+register('evaluate_proof_demo', 'Trace a decision through a fixed synthetic note and optional amendment. For semantic use repair=true to verify an unsigned recorded L6 output locally. No live inference.',
+  { scenario: z.enum(['missing', 'conflict', 'complete', 'unresolved', 'semantic']), repair: z.boolean() },
+  replayDemo, { mode: z.enum(['synthetic_unsigned_demo','recorded_semantic_replay']), decision: z.string(), queried: z.boolean() });
 
 await server.connect(new StdioServerTransport(process.stdin, process.stdout, { maxBufferSize: MAX_FRAME }));

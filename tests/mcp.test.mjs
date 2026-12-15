@@ -67,6 +67,11 @@ test('an actual official MCP SDK client negotiates stdio and calls all fourteen 
     assert.equal(multilingualAudit.multilingualParquet.findings.rows, 189989);
     const proof = await call(client, 'get_proof_metadata', {});
     assert.equal(proof.version, '0.1');
+    assert.equal(proof.semantic.trial.systems.lexical.shift.joint.n, 240);
+    const replay = await call(client, 'evaluate_proof_demo', {scenario:'semantic',repair:true});
+    assert.equal(replay.mode, 'recorded_semantic_replay');
+    assert.equal(replay.semantics, 'unproven');
+    assert.equal(replay.decision, 'approve');
     const traced = await call(client, 'evaluate_proof_demo', { scenario: 'missing', repair: true });
     assert.equal(traced.decision, 'reject');
     assert.equal(traced.mode, 'synthetic_unsigned_demo');

@@ -1,0 +1,1 @@
+{"labels":["apples","oranges","bananas"],"exclusions":["grapes"],"clauses":[{"field":"f0","op":">=","limit":5},{"field":"f1","op":">=","limit":5},{"field":"f2","op":">=","limit":5}],"k":2,"primary":"Our apples numbered 6.\nOranges — 3\nGrapes — 8\nBananas — about 4","archive":[{"title":"grapes","text":"Grapes — 9"},{"title":"bananas","text":"Bananas — 7"}]}
