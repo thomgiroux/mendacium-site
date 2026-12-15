@@ -24,7 +24,7 @@ for (const [path, content] of [
   ['/psyop-bench/run/', 'Reproduce with Inspect AI'],
   ['/psyop-bench/results/qwen2-5-0-5b-instruct-q4-k-m.json', 'transcript_verification'],
   ['/sitemap.xml', 'https://mendacium.ca/provenance/'],
-  ['/atlas/', 'Mendacium Atlas'], ['/atlas/findings.json','evidence_sha256'], ['/atlas/dashboard.mjs','paired'],
+  ['/atlas/lab/lab.json','incidents'], ['/atlas/research.mjs','lineage'], ['/atlas/', 'Mendacium Atlas'], ['/atlas/findings.json','evidence_sha256'], ['/atlas/dashboard.mjs','paired'],
   ['/proof/', 'Inspect a case'],
   ['/proof/semantic.json', 'paired_joint'],
   ['/proof/transfer.json', 'wordnet-L6'],
@@ -55,7 +55,7 @@ for (const path of [
   assert.ok((await result.arrayBuffer()).byteLength > 0, path);
 }
 
-for (const path of ['/atlas/frozen/ledger.json.gz','/atlas/run.py','/proof/semantic/traces.jsonl', '/proof/held-keys.json', '/proof/receipts.json', '/guard/guard.sqlite', '/guard/receipts.json', '/invariance/platform/worlds.json', '/invariance/platform/receipts.json', '/invariance/platform/offline.mjs', '/evals/run.py', '/benchmark/psyop_bench.py', '/package-lock.json', '/mcp/server.mjs', '/mcp/data/snapshot.json', '/provenance_agent/audit.py', '/provenance/downloads/records.jsonl.gz', '/nonexistent', '/sentinel/model.json', '/sentinel/model-v02.json', '/sentinel/evidence.json', '/remediation/candidates/0.1.0-rc.1/approved-records.parquet']) {
+for (const path of ['/atlas/lab/worker.py','/atlas/lab/archive/evaluation.gz','/atlas/frozen/ledger.json.gz','/atlas/run.py','/proof/semantic/traces.jsonl', '/proof/held-keys.json', '/proof/receipts.json', '/guard/guard.sqlite', '/guard/receipts.json', '/invariance/platform/worlds.json', '/invariance/platform/receipts.json', '/invariance/platform/offline.mjs', '/evals/run.py', '/benchmark/psyop_bench.py', '/package-lock.json', '/mcp/server.mjs', '/mcp/data/snapshot.json', '/provenance_agent/audit.py', '/provenance/downloads/records.jsonl.gz', '/nonexistent', '/sentinel/model.json', '/sentinel/model-v02.json', '/sentinel/evidence.json', '/remediation/candidates/0.1.0-rc.1/approved-records.parquet']) {
   assert.equal((await read(path)).status, 404, path);
 }
 assert.equal((await read('/mcp/')).status, existsSync('mcp/index.html') ? 200 : 404);
