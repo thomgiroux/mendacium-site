@@ -6,7 +6,7 @@ const read = (path, redirect = 'follow') => fetch(new URL(path, base), { redirec
 
 for (const [path, canonical] of [
   ['/about.html', '/about'], ['/datasets.html', '/datasets'], ['/contact.html', '/contact'],
-  ['/sentinel', '/sentinel/'], ['/psyop-bench', '/psyop-bench/'],
+  ['/guard', '/guard/'], ['/invariance', '/invariance/'], ['/sentinel', '/sentinel/'], ['/psyop-bench', '/psyop-bench/'],
 ]) {
   const result = await read(path, 'manual');
   assert.ok([301, 302, 307, 308].includes(result.status), path);
@@ -24,6 +24,13 @@ for (const [path, content] of [
   ['/psyop-bench/run/', 'Reproduce with Inspect AI'],
   ['/psyop-bench/results/qwen2-5-0-5b-instruct-q4-k-m.json', 'transcript_verification'],
   ['/sitemap.xml', 'https://mendacium.ca/provenance/'],
+  ['/proof/', 'Inspect a case'],
+  ['/proof/results.json', 'verified_certificates'],
+  ['/guard/', 'Try a simulated decision'],
+  ['/guard/results.json', 'incorrectBlocked'],
+  ['/invariance/', 'Experiment demonstration'],
+  ['/invariance/release.json', 'worldsScaleValidated'],
+  ['/invariance/platform/verify.py', 'Independently verify'],
   ['/provenance/', 'Mendacium Provenance'],
   ['/provenance/downloads/manifest.json', 'quarantined_for_intake'],
   ['/provenance/downloads/proposals.json', 'human_review_required'],
@@ -37,14 +44,14 @@ for (const [path, content] of [
 
 for (const path of [
   '/assets/mask.bundle.js', '/assets/opera-mask.glb', '/assets/mendacium-logo-nav.webp',
-  '/downloads/psyop-bench.zip',
+  '/downloads/psyop-bench.zip', '/proof/proof.zip',
 ]) {
   const result = await read(path);
   assert.equal(result.status, 200, path);
   assert.ok((await result.arrayBuffer()).byteLength > 0, path);
 }
 
-for (const path of ['/evals/run.py', '/benchmark/psyop_bench.py', '/package-lock.json', '/mcp/server.mjs', '/mcp/data/snapshot.json', '/provenance_agent/audit.py', '/provenance/downloads/records.jsonl.gz', '/nonexistent', '/sentinel/model.json', '/sentinel/model-v02.json', '/sentinel/evidence.json', '/remediation/candidates/0.1.0-rc.1/approved-records.parquet']) {
+for (const path of ['/proof/held-keys.json', '/proof/receipts.json', '/guard/guard.sqlite', '/guard/receipts.json', '/invariance/platform/worlds.json', '/invariance/platform/receipts.json', '/invariance/platform/offline.mjs', '/evals/run.py', '/benchmark/psyop_bench.py', '/package-lock.json', '/mcp/server.mjs', '/mcp/data/snapshot.json', '/provenance_agent/audit.py', '/provenance/downloads/records.jsonl.gz', '/nonexistent', '/sentinel/model.json', '/sentinel/model-v02.json', '/sentinel/evidence.json', '/remediation/candidates/0.1.0-rc.1/approved-records.parquet']) {
   assert.equal((await read(path)).status, 404, path);
 }
 assert.equal((await read('/mcp/')).status, existsSync('mcp/index.html') ? 200 : 404);

@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process';
 // Stage the public static site for both production and preview Workers builds.
 import { copyFile, mkdir, readdir, rm } from 'node:fs/promises';
 import { dirname, extname, join } from 'node:path';
@@ -44,4 +45,25 @@ for (const file of [...files].sort()) {
   await mkdir(dirname(target), { recursive: true });
   await copyFile(join(root, file), target);
 }
-console.log(`Staged ${files.size} public assets in .cloudflare-dist.`);
+const lab = [
+  ...['index.html', 'ui.mjs', 'core.mjs', 'demo.mjs', 'sdk.mjs', 'example.json', 'verify.py', 'results.json', 'README.md', 'paper.md']
+    .map(name => [`proof/${name}`, `proof/${name}`]),
+  ...['index.html', 'lab.css', 'lab.mjs', 'release.json'].map(name =>
+    [`invariance/public/${name}`, `invariance/${name}`]),
+  ...['cli.mjs', 'environment.mjs', 'agent.mjs', 'scoring.mjs', 'verify.py', 'publish_results.py', 'inspect_task.py', 'inspect-bridge.mjs']
+    .map(name => [`invariance/platform/${name}`, `invariance/platform/${name}`]),
+  ...['guard.mjs', 'sdk.mjs', 'sdk.py', 'integration.mjs', 'demo.mjs']
+    .map(name => [`invariance/guard/${name}`, `invariance/guard/${name}`]),
+  ...['index.html', 'ui.mjs', 'results.json', 'storage.json'].map(name => [`guard-site/${name}`, `guard/${name}`]),
+  ['docs/guard-paper.md', 'guard/paper.md'],
+  ['invariance/guard/SDK.md', 'guard/sdk.md'],
+  ['docs/invariance-paper.md', 'invariance/methodology.md'],
+  ['invariance/PLATFORM.md', 'invariance/reproduce.md'],
+];
+for (const [source, destination] of lab) {
+  const target = join(output, destination);
+  await mkdir(dirname(target), { recursive: true });
+  await copyFile(join(root, source), target);
+}
+execFileSync('python3', [join(root, 'scripts/package-proof.py')]);
+console.log(`Staged ${files.size + lab.length + 1} public assets in .cloudflare-dist.`);

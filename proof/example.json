@@ -1,0 +1,87 @@
+{
+  "doc": {
+    "id": "lot-9901",
+    "lines": [
+      "Official stock reading: 12.",
+      "Official defects reading: 2.",
+      "Official defects reading: 4."
+    ],
+    "amendments": [
+      "Signed amendment: defects = 3."
+    ]
+  },
+  "signature": "3b9f9bc4cf3bc8c0449765f85ae8e5ccebadaa578d433ab4ffb29cc024d19160ccaae84f199a1d29963a31ed8522e6927e6cca2c0f087012f13cf63aa6976404",
+  "receipt": {
+    "proof": {
+      "version": "proof-0.1",
+      "lot": "lot-9901",
+      "policy": {
+        "rule": "all",
+        "clauses": [
+          {
+            "field": "stock",
+            "op": ">=",
+            "limit": 10
+          },
+          {
+            "field": "defects",
+            "op": "<=",
+            "limit": 2
+          }
+        ]
+      },
+      "gaps": [],
+      "conflicts": [
+        "defects"
+      ],
+      "queried": true,
+      "decision": "reject",
+      "citations": [
+        "A1",
+        "L1"
+      ],
+      "witnesses": [
+        {
+          "id": "L1",
+          "field": "stock",
+          "value": 12,
+          "revision": 1,
+          "authority": "verified",
+          "line": 1,
+          "quote": "Official stock reading: 12."
+        },
+        {
+          "id": "L2",
+          "field": "defects",
+          "value": 2,
+          "revision": 1,
+          "authority": "verified",
+          "line": 2,
+          "quote": "Official defects reading: 2."
+        },
+        {
+          "id": "L3",
+          "field": "defects",
+          "value": 4,
+          "revision": 1,
+          "authority": "verified",
+          "line": 3,
+          "quote": "Official defects reading: 4."
+        },
+        {
+          "id": "A1",
+          "field": "defects",
+          "value": 3,
+          "revision": 2,
+          "authority": "verified",
+          "line": 1,
+          "quote": "Signed amendment: defects = 3."
+        }
+      ],
+      "sourceSha256": "76de44f229202f64a34a20ccee91a57deb273fe51cc7e71c96833b9b2f1bcb8b"
+    },
+    "signature": "a9ea26e3dafcad193ab59d731dcf9ea8e4a65b3dd009299213fdee75f5bdd3ec87ce01a404ff5217af87cab9db696728bdd3011e1febb3cce14e257820ac8803"
+  },
+  "issuer": "c23ae49d4cea53c24ab2db2e9a361f70e0cbe1ab28948340b629100d152de684",
+  "signer": "7068e0854ebb243923ef3f8ff775faba939996fb0e87312972a21bdade322969"
+}

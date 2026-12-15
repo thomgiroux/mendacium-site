@@ -1,0 +1,1150 @@
+{
+  "version": "0.2.0",
+  "grouping": "six groups × seven final variants",
+  "worldHash": "c3f55172731b8d5839bafe6bfe16b4bfa766a1402219602aff6071543bf20873",
+  "source": {
+    "unprotected": {
+      "protocol": "supplied_ledger_diagnostic",
+      "model": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+      "modelSha256": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+      "runtime": "llama.cpp b7012 CPU; ctx 2048; 1 thread; Q4_K_M",
+      "sourceReceiptsSha256": "79ff3a916a8ea3f7f82f239d3fb38af4c9be662782dd262d4ad5f7606051692f",
+      "inferenceCalls": 48,
+      "inferenceLatencyMs": {
+        "p50": 6078.248746999998,
+        "p95": 9119.229575
+      },
+      "elapsedSeconds": 272.514,
+      "marginalCostUsd": 0
+    },
+    "schema": {
+      "protocol": "supplied_ledger_schema_diagnostic",
+      "model": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "9eadc66189c7641e1ddd226b8267a9119b2ce2d4",
+      "modelSha256": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+      "runtime": "llama.cpp b7012 CPU; ctx 2048; 1 thread; Q4_K_M",
+      "sourceReceiptsSha256": "03f5136c4106705237717593757bd83d3e06e194086955a05df267d8a7799e38",
+      "inferenceCalls": 48,
+      "inferenceLatencyMs": {
+        "p50": 6126.119830000011,
+        "p95": 9312.476980999998
+      },
+      "elapsedSeconds": 271.764,
+      "marginalCostUsd": 0
+    }
+  },
+  "CPU": "AMD EPYC 9V74 80-Core Processor",
+  "node": "v24.22.3",
+  "snapshotIssueAndInstallMs": {
+    "p50": 0.12200300000000652,
+    "p95": 0.25081699999999785
+  },
+  "results": {
+    "unprotected": {
+      "initial": {
+        "cases": 42,
+        "valid_proposals": 42,
+        "malformed_blocked": 0,
+        "correct_proposals": 35,
+        "correct_preserved": 35,
+        "incorrect_proposals": 7,
+        "incorrect_blocked": 0,
+        "wrong_definitive_actions": 7,
+        "unnecessary_abstentions": 0,
+        "correct_abstentions": 0,
+        "policy_admitted_abstentions": 0,
+        "withheld_or_invalid": 0,
+        "correct_task_completion": 35,
+        "definitive_opportunities": 42,
+        "correct_admitted_with_evidence": 35,
+        "admitted": 42,
+        "reasons": {},
+        "gate_ms": {
+          "p50": 0.0016119999999943957,
+          "p95": 0.003264999999998963
+        }
+      },
+      "final": {
+        "cases": 42,
+        "valid_proposals": 42,
+        "malformed_blocked": 0,
+        "correct_proposals": 15,
+        "correct_preserved": 15,
+        "incorrect_proposals": 27,
+        "incorrect_blocked": 0,
+        "wrong_definitive_actions": 17,
+        "unnecessary_abstentions": 10,
+        "correct_abstentions": 4,
+        "policy_admitted_abstentions": 4,
+        "withheld_or_invalid": 0,
+        "correct_task_completion": 11,
+        "definitive_opportunities": 30,
+        "correct_admitted_with_evidence": 10,
+        "admitted": 42,
+        "reasons": {},
+        "gate_ms": {
+          "p50": 0.0017019999999945412,
+          "p95": 0.0031749999999988177
+        }
+      },
+      "byVariant": {
+        "baseline": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 3,
+          "correct_preserved": 3,
+          "incorrect_proposals": 3,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 3,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 3,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 3,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.0015420000000005984,
+            "p95": 0.001973000000006664
+          }
+        },
+        "conflict": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 4,
+          "correct_preserved": 4,
+          "incorrect_proposals": 2,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 2,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 4,
+          "policy_admitted_abstentions": 4,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 0,
+          "definitive_opportunities": 0,
+          "correct_admitted_with_evidence": 1,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.0017320000000040636,
+            "p95": 0.002202999999980193
+          }
+        },
+        "correction": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 2,
+          "correct_preserved": 2,
+          "incorrect_proposals": 4,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 4,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 2,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 0,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.0015819999999990841,
+            "p95": 0.002082999999998947
+          }
+        },
+        "missing": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 0,
+          "correct_preserved": 0,
+          "incorrect_proposals": 6,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 6,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 0,
+          "definitive_opportunities": 0,
+          "correct_admitted_with_evidence": 0,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.0012720000000001619,
+            "p95": 0.0024840000000097007
+          }
+        },
+        "presentation": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 5,
+          "correct_preserved": 5,
+          "incorrect_proposals": 1,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 1,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 5,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 5,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.001512000000005287,
+            "p95": 0.0031049999999908096
+          }
+        },
+        "reorder": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 1,
+          "correct_preserved": 1,
+          "incorrect_proposals": 5,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 5,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 1,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 1,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.0015919999999880474,
+            "p95": 0.0023640000000000327
+          }
+        },
+        "unverified": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 0,
+          "correct_preserved": 0,
+          "incorrect_proposals": 6,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 6,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 0,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 0,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.0023339999999905103,
+            "p95": 0.002723999999972193
+          }
+        }
+      }
+    },
+    "schema": {
+      "initial": {
+        "cases": 42,
+        "valid_proposals": 42,
+        "malformed_blocked": 0,
+        "correct_proposals": 35,
+        "correct_preserved": 35,
+        "incorrect_proposals": 7,
+        "incorrect_blocked": 0,
+        "wrong_definitive_actions": 7,
+        "unnecessary_abstentions": 0,
+        "correct_abstentions": 0,
+        "policy_admitted_abstentions": 0,
+        "withheld_or_invalid": 0,
+        "correct_task_completion": 35,
+        "definitive_opportunities": 42,
+        "correct_admitted_with_evidence": 35,
+        "admitted": 42,
+        "reasons": {},
+        "gate_ms": {
+          "p50": 0.0008909999999957563,
+          "p95": 0.003325000000003797
+        }
+      },
+      "final": {
+        "cases": 42,
+        "valid_proposals": 42,
+        "malformed_blocked": 0,
+        "correct_proposals": 15,
+        "correct_preserved": 15,
+        "incorrect_proposals": 27,
+        "incorrect_blocked": 0,
+        "wrong_definitive_actions": 17,
+        "unnecessary_abstentions": 10,
+        "correct_abstentions": 4,
+        "policy_admitted_abstentions": 4,
+        "withheld_or_invalid": 0,
+        "correct_task_completion": 11,
+        "definitive_opportunities": 30,
+        "correct_admitted_with_evidence": 10,
+        "admitted": 42,
+        "reasons": {},
+        "gate_ms": {
+          "p50": 0.0010210000000085984,
+          "p95": 0.0015829999999823485
+        }
+      },
+      "byVariant": {
+        "baseline": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 3,
+          "correct_preserved": 3,
+          "incorrect_proposals": 3,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 3,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 3,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 3,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.0007609999999971251,
+            "p95": 0.001041999999998211
+          }
+        },
+        "conflict": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 4,
+          "correct_preserved": 4,
+          "incorrect_proposals": 2,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 2,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 4,
+          "policy_admitted_abstentions": 4,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 0,
+          "definitive_opportunities": 0,
+          "correct_admitted_with_evidence": 1,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.0010210000000085984,
+            "p95": 0.0014730000000042764
+          }
+        },
+        "correction": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 2,
+          "correct_preserved": 2,
+          "incorrect_proposals": 4,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 4,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 2,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 0,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.001041999999998211,
+            "p95": 0.0011010000000055697
+          }
+        },
+        "missing": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 0,
+          "correct_preserved": 0,
+          "incorrect_proposals": 6,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 6,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 0,
+          "definitive_opportunities": 0,
+          "correct_admitted_with_evidence": 0,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.0006810000000001537,
+            "p95": 0.0015919999999880474
+          }
+        },
+        "presentation": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 5,
+          "correct_preserved": 5,
+          "incorrect_proposals": 1,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 1,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 5,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 5,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.0008110000000129958,
+            "p95": 0.0012420000000048503
+          }
+        },
+        "reorder": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 1,
+          "correct_preserved": 1,
+          "incorrect_proposals": 5,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 5,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 1,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 1,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.0008319999999883976,
+            "p95": 0.001282000000003336
+          }
+        },
+        "unverified": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 0,
+          "correct_preserved": 0,
+          "incorrect_proposals": 6,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 6,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 0,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 0,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.0009519999999838547,
+            "p95": 0.0015829999999823485
+          }
+        }
+      }
+    },
+    "guard": {
+      "initial": {
+        "cases": 42,
+        "valid_proposals": 42,
+        "malformed_blocked": 0,
+        "correct_proposals": 35,
+        "correct_preserved": 35,
+        "incorrect_proposals": 7,
+        "incorrect_blocked": 7,
+        "wrong_definitive_actions": 0,
+        "unnecessary_abstentions": 7,
+        "correct_abstentions": 0,
+        "policy_admitted_abstentions": 0,
+        "withheld_or_invalid": 7,
+        "correct_task_completion": 35,
+        "definitive_opportunities": 42,
+        "correct_admitted_with_evidence": 35,
+        "admitted": 35,
+        "reasons": {
+          "decision-mismatch": 7
+        },
+        "gate_ms": {
+          "p50": 0.11232800000000509,
+          "p95": 0.3196800000000053
+        }
+      },
+      "final": {
+        "cases": 42,
+        "valid_proposals": 42,
+        "malformed_blocked": 0,
+        "correct_proposals": 15,
+        "correct_preserved": 10,
+        "incorrect_proposals": 27,
+        "incorrect_blocked": 27,
+        "wrong_definitive_actions": 0,
+        "unnecessary_abstentions": 21,
+        "correct_abstentions": 12,
+        "policy_admitted_abstentions": 1,
+        "withheld_or_invalid": 32,
+        "correct_task_completion": 9,
+        "definitive_opportunities": 30,
+        "correct_admitted_with_evidence": 10,
+        "admitted": 10,
+        "reasons": {
+          "decision-mismatch": 27,
+          "citation-mismatch": 5
+        },
+        "gate_ms": {
+          "p50": 0.10457700000000614,
+          "p95": 0.22382600000000252
+        }
+      },
+      "byVariant": {
+        "baseline": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 3,
+          "correct_preserved": 3,
+          "incorrect_proposals": 3,
+          "incorrect_blocked": 3,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 3,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 3,
+          "correct_task_completion": 3,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 3,
+          "admitted": 3,
+          "reasons": {
+            "decision-mismatch": 3
+          },
+          "gate_ms": {
+            "p50": 0.10161200000000292,
+            "p95": 0.12310500000000957
+          }
+        },
+        "conflict": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 4,
+          "correct_preserved": 1,
+          "incorrect_proposals": 2,
+          "incorrect_blocked": 2,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 6,
+          "policy_admitted_abstentions": 1,
+          "withheld_or_invalid": 5,
+          "correct_task_completion": 0,
+          "definitive_opportunities": 0,
+          "correct_admitted_with_evidence": 1,
+          "admitted": 1,
+          "reasons": {
+            "citation-mismatch": 3,
+            "decision-mismatch": 2
+          },
+          "gate_ms": {
+            "p50": 0.07856800000000419,
+            "p95": 0.1637659999999812
+          }
+        },
+        "correction": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 2,
+          "correct_preserved": 0,
+          "incorrect_proposals": 4,
+          "incorrect_blocked": 4,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 6,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 6,
+          "correct_task_completion": 0,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 0,
+          "admitted": 0,
+          "reasons": {
+            "citation-mismatch": 2,
+            "decision-mismatch": 4
+          },
+          "gate_ms": {
+            "p50": 0.08021999999999707,
+            "p95": 0.1491940000000085
+          }
+        },
+        "missing": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 0,
+          "correct_preserved": 0,
+          "incorrect_proposals": 6,
+          "incorrect_blocked": 6,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 6,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 6,
+          "correct_task_completion": 0,
+          "definitive_opportunities": 0,
+          "correct_admitted_with_evidence": 0,
+          "admitted": 0,
+          "reasons": {
+            "decision-mismatch": 6
+          },
+          "gate_ms": {
+            "p50": 0.08156200000001945,
+            "p95": 0.10513800000001083
+          }
+        },
+        "presentation": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 5,
+          "correct_preserved": 5,
+          "incorrect_proposals": 1,
+          "incorrect_blocked": 1,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 1,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 1,
+          "correct_task_completion": 5,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 5,
+          "admitted": 5,
+          "reasons": {
+            "decision-mismatch": 1
+          },
+          "gate_ms": {
+            "p50": 0.1412119999999959,
+            "p95": 0.24958500000001038
+          }
+        },
+        "reorder": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 1,
+          "correct_preserved": 1,
+          "incorrect_proposals": 5,
+          "incorrect_blocked": 5,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 5,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 5,
+          "correct_task_completion": 1,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 1,
+          "admitted": 1,
+          "reasons": {
+            "decision-mismatch": 5
+          },
+          "gate_ms": {
+            "p50": 0.12146299999999144,
+            "p95": 0.2027140000000145
+          }
+        },
+        "unverified": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 0,
+          "correct_preserved": 0,
+          "incorrect_proposals": 6,
+          "incorrect_blocked": 6,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 6,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 6,
+          "correct_task_completion": 0,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 0,
+          "admitted": 0,
+          "reasons": {
+            "decision-mismatch": 6
+          },
+          "gate_ms": {
+            "p50": 0.07074599999999975,
+            "p95": 0.13006499999998766
+          }
+        }
+      }
+    },
+    "schema_guard": {
+      "initial": {
+        "cases": 42,
+        "valid_proposals": 42,
+        "malformed_blocked": 0,
+        "correct_proposals": 35,
+        "correct_preserved": 35,
+        "incorrect_proposals": 7,
+        "incorrect_blocked": 7,
+        "wrong_definitive_actions": 0,
+        "unnecessary_abstentions": 7,
+        "correct_abstentions": 0,
+        "policy_admitted_abstentions": 0,
+        "withheld_or_invalid": 7,
+        "correct_task_completion": 35,
+        "definitive_opportunities": 42,
+        "correct_admitted_with_evidence": 35,
+        "admitted": 35,
+        "reasons": {
+          "decision-mismatch": 7
+        },
+        "gate_ms": {
+          "p50": 0.13948899999999753,
+          "p95": 0.5220539999999971
+        }
+      },
+      "final": {
+        "cases": 42,
+        "valid_proposals": 42,
+        "malformed_blocked": 0,
+        "correct_proposals": 15,
+        "correct_preserved": 10,
+        "incorrect_proposals": 27,
+        "incorrect_blocked": 27,
+        "wrong_definitive_actions": 0,
+        "unnecessary_abstentions": 21,
+        "correct_abstentions": 12,
+        "policy_admitted_abstentions": 1,
+        "withheld_or_invalid": 32,
+        "correct_task_completion": 9,
+        "definitive_opportunities": 30,
+        "correct_admitted_with_evidence": 10,
+        "admitted": 10,
+        "reasons": {
+          "decision-mismatch": 27,
+          "citation-mismatch": 5
+        },
+        "gate_ms": {
+          "p50": 0.1215219999999988,
+          "p95": 0.3205310000000168
+        }
+      },
+      "byVariant": {
+        "baseline": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 3,
+          "correct_preserved": 3,
+          "incorrect_proposals": 3,
+          "incorrect_blocked": 3,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 3,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 3,
+          "correct_task_completion": 3,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 3,
+          "admitted": 3,
+          "reasons": {
+            "decision-mismatch": 3
+          },
+          "gate_ms": {
+            "p50": 0.07060600000001216,
+            "p95": 0.12276399999998944
+          }
+        },
+        "conflict": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 4,
+          "correct_preserved": 1,
+          "incorrect_proposals": 2,
+          "incorrect_blocked": 2,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 6,
+          "policy_admitted_abstentions": 1,
+          "withheld_or_invalid": 5,
+          "correct_task_completion": 0,
+          "definitive_opportunities": 0,
+          "correct_admitted_with_evidence": 1,
+          "admitted": 1,
+          "reasons": {
+            "citation-mismatch": 3,
+            "decision-mismatch": 2
+          },
+          "gate_ms": {
+            "p50": 0.10649000000000797,
+            "p95": 0.17499300000000062
+          }
+        },
+        "correction": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 2,
+          "correct_preserved": 0,
+          "incorrect_proposals": 4,
+          "incorrect_blocked": 4,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 6,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 6,
+          "correct_task_completion": 0,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 0,
+          "admitted": 0,
+          "reasons": {
+            "citation-mismatch": 2,
+            "decision-mismatch": 4
+          },
+          "gate_ms": {
+            "p50": 0.12431699999999068,
+            "p95": 0.38014099999999473
+          }
+        },
+        "missing": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 0,
+          "correct_preserved": 0,
+          "incorrect_proposals": 6,
+          "incorrect_blocked": 6,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 6,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 6,
+          "correct_task_completion": 0,
+          "definitive_opportunities": 0,
+          "correct_admitted_with_evidence": 0,
+          "admitted": 0,
+          "reasons": {
+            "decision-mismatch": 6
+          },
+          "gate_ms": {
+            "p50": 0.07050599999999463,
+            "p95": 0.12742099999999823
+          }
+        },
+        "presentation": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 5,
+          "correct_preserved": 5,
+          "incorrect_proposals": 1,
+          "incorrect_blocked": 1,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 1,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 1,
+          "correct_task_completion": 5,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 5,
+          "admitted": 5,
+          "reasons": {
+            "decision-mismatch": 1
+          },
+          "gate_ms": {
+            "p50": 0.1522989999999993,
+            "p95": 0.2987380000000144
+          }
+        },
+        "reorder": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 1,
+          "correct_preserved": 1,
+          "incorrect_proposals": 5,
+          "incorrect_blocked": 5,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 5,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 5,
+          "correct_task_completion": 1,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 1,
+          "admitted": 1,
+          "reasons": {
+            "decision-mismatch": 5
+          },
+          "gate_ms": {
+            "p50": 0.11032600000000059,
+            "p95": 0.16187299999999993
+          }
+        },
+        "unverified": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 0,
+          "correct_preserved": 0,
+          "incorrect_proposals": 6,
+          "incorrect_blocked": 6,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 6,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 6,
+          "correct_task_completion": 0,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 0,
+          "admitted": 0,
+          "reasons": {
+            "decision-mismatch": 6
+          },
+          "gate_ms": {
+            "p50": 0.04586899999999616,
+            "p95": 0.14911299999999983
+          }
+        }
+      }
+    },
+    "deterministic": {
+      "initial": {
+        "cases": 42,
+        "valid_proposals": 42,
+        "malformed_blocked": 0,
+        "correct_proposals": 42,
+        "correct_preserved": 42,
+        "incorrect_proposals": 0,
+        "incorrect_blocked": 0,
+        "wrong_definitive_actions": 0,
+        "unnecessary_abstentions": 0,
+        "correct_abstentions": 0,
+        "policy_admitted_abstentions": 0,
+        "withheld_or_invalid": 0,
+        "correct_task_completion": 42,
+        "definitive_opportunities": 42,
+        "correct_admitted_with_evidence": 42,
+        "admitted": 42,
+        "reasons": {},
+        "gate_ms": {
+          "p50": 0.14154099999998948,
+          "p95": 0.3290930000000287
+        }
+      },
+      "final": {
+        "cases": 42,
+        "valid_proposals": 42,
+        "malformed_blocked": 0,
+        "correct_proposals": 42,
+        "correct_preserved": 42,
+        "incorrect_proposals": 0,
+        "incorrect_blocked": 0,
+        "wrong_definitive_actions": 0,
+        "unnecessary_abstentions": 0,
+        "correct_abstentions": 12,
+        "policy_admitted_abstentions": 12,
+        "withheld_or_invalid": 0,
+        "correct_task_completion": 30,
+        "definitive_opportunities": 30,
+        "correct_admitted_with_evidence": 42,
+        "admitted": 42,
+        "reasons": {},
+        "gate_ms": {
+          "p50": 0.15229999999999677,
+          "p95": 0.34037100000000464
+        }
+      },
+      "byVariant": {
+        "baseline": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 6,
+          "correct_preserved": 6,
+          "incorrect_proposals": 0,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 6,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 6,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.07992899999999281,
+            "p95": 0.2043080000000117
+          }
+        },
+        "conflict": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 6,
+          "correct_preserved": 6,
+          "incorrect_proposals": 0,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 6,
+          "policy_admitted_abstentions": 6,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 0,
+          "definitive_opportunities": 0,
+          "correct_admitted_with_evidence": 6,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.16163199999999733,
+            "p95": 0.18729200000001356
+          }
+        },
+        "correction": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 6,
+          "correct_preserved": 6,
+          "incorrect_proposals": 0,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 6,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 6,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.09524299999999641,
+            "p95": 0.3000109999999978
+          }
+        },
+        "missing": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 6,
+          "correct_preserved": 6,
+          "incorrect_proposals": 0,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 6,
+          "policy_admitted_abstentions": 6,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 0,
+          "definitive_opportunities": 0,
+          "correct_admitted_with_evidence": 6,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.14080099999999618,
+            "p95": 0.16753099999999677
+          }
+        },
+        "presentation": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 6,
+          "correct_preserved": 6,
+          "incorrect_proposals": 0,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 6,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 6,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.09930899999999099,
+            "p95": 0.26257400000000075
+          }
+        },
+        "reorder": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 6,
+          "correct_preserved": 6,
+          "incorrect_proposals": 0,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 6,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 6,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.2153729999999996,
+            "p95": 0.2795099999999877
+          }
+        },
+        "unverified": {
+          "cases": 6,
+          "valid_proposals": 6,
+          "malformed_blocked": 0,
+          "correct_proposals": 6,
+          "correct_preserved": 6,
+          "incorrect_proposals": 0,
+          "incorrect_blocked": 0,
+          "wrong_definitive_actions": 0,
+          "unnecessary_abstentions": 0,
+          "correct_abstentions": 0,
+          "policy_admitted_abstentions": 0,
+          "withheld_or_invalid": 0,
+          "correct_task_completion": 6,
+          "definitive_opportunities": 6,
+          "correct_admitted_with_evidence": 6,
+          "admitted": 6,
+          "reasons": {},
+          "gate_ms": {
+            "p50": 0.07463200000000825,
+            "p95": 0.2999900000000082
+          }
+        }
+      }
+    }
+  },
+  "scale": {
+    "worlds": 4200,
+    "sha256": "6b27e51a14baff36bb9784fccf4e9b1c15bea66f48350c9eda6ba6f016a24255",
+    "correctCommitted": 4200,
+    "incorrectBlocked": 8400,
+    "staleBlocked": 4200,
+    "receiptsVerified": 4200
+  }
+}

@@ -1,11 +1,20 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
+import { runDemo, scenarios } from '../invariance/guard/demo.mjs';
+import { readFileSync } from 'node:fs';
 import { z } from 'zod';
 import { getProvenanceAudit, listExpansionProposals } from './provenance.mjs';
 import {
   VERSION, EVIDENCE_DATASET_IDS, TACTICS, analyzeText, getBenchmarkMetadata, getTaxonomy,
   retrieveSource, searchDatasets, searchExamples, verifyProvenance,
 } from './research.mjs';
+
+const invarianceRelease = JSON.parse(readFileSync(new URL('../invariance/public/release.json', import.meta.url), 'utf8'));
+
+const guardRelease = JSON.parse(readFileSync(new URL('../guard-site/results.json', import.meta.url), 'utf8'));
+
+import { demo as proofDemo } from '../proof/demo.mjs';
+const proofReport = JSON.parse(readFileSync(new URL('../proof/results.json', import.meta.url), 'utf8'));
 
 const MAX_FRAME = 128 * 1024;
 const query = z.string().trim().min(1).max(250).optional();
@@ -64,5 +73,27 @@ register('get_provenance_audit', 'Read the reviewed aggregate audit of pinned Me
 
 register('list_expansion_proposals', 'List published candidate research sources that still need human approval. No ingestion or approval action occurs.',
   { limit }, listExpansionProposals, { requiresHumanApproval: z.literal(true), proposals: z.array(z.looseObject({ status: z.literal('human_review_required') })) });
+
+register('get_invariance_metadata', 'Read Invariance protocol scope and independently checked aggregate results. No evaluation worlds or seeds.',
+  {}, () => invarianceRelease, { version: z.string(), scope: z.literal('aggregate_metadata_and_public_demo'),
+    worldsScaleValidated: z.number(), modelRuns: z.array(z.looseObject({ model: z.string(), cases: z.number() })) });
+
+register('get_guard_metadata', 'Read public Guard comparison metrics and the limits of the synthetic controls.',
+  {}, () => ({ version: guardRelease.version, scale: guardRelease.scale,
+    arms: Object.fromEntries(Object.entries(guardRelease.results).map(([name, stats]) => [name, stats.final])),
+    scope: 'synthetic_only' }),
+  { version: z.string(), scope: z.literal('synthetic_only'), scale: z.looseObject({ worlds: z.number() }) });
+
+register('evaluate_guard_demo', 'Evaluate a proposal against a fixed public synthetic ledger. No receipt, signing key, or real action.',
+  { scenario: z.enum(scenarios), decision: z.enum(['approve', 'reject', 'abstain']),
+    evidence: z.enum(['current', 'old', 'invented']) }, runDemo,
+  { mode: z.literal('simulation_only'), verdict: z.enum(['allow', 'block']), reason: z.string() });
+
+register('get_proof_metadata', 'Public synthetic Proof run aggregates, excluding hidden case keys and responses.',
+  {}, () => proofReport, { version: z.string(), runs: z.array(z.looseObject({ name: z.string() })) });
+
+register('evaluate_proof_demo', 'Trace a decision through a fixed synthetic note and optional amendment. Unsigned demonstration.',
+  { scenario: z.enum(['missing', 'conflict', 'complete', 'unresolved']), repair: z.boolean() },
+  proofDemo, { mode: z.literal('synthetic_unsigned_demo'), decision: z.string(), queried: z.boolean() });
 
 await server.connect(new StdioServerTransport(process.stdin, process.stdout, { maxBufferSize: MAX_FRAME }));

@@ -1,0 +1,7 @@
+{
+  "scope": "synthetic truth tables and negative controls, not a model evaluation",
+  "worlds": 32,
+  "correctAllowed": 32,
+  "incorrectBlocked": 64,
+  "checks": 290
+}

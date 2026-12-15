@@ -21,6 +21,11 @@ without native structured-output support.
 | `retrieve_source` | `citationId` | Withheld until the citation is cleared |
 | `verify_provenance` | `citationId`, optional `expectedRowSha256` | Unavailable for historical citations during the rights hold |
 | `get_tactic_taxonomy` | None | The 13 Track A draft taxonomy definitions, version and source digest |
+| `get_proof_metadata` | None | Public synthetic extraction and verification results |
+| `evaluate_proof_demo` | Scenario and repair flag | Unsigned synthetic evidence trace |
+| `get_guard_metadata` | None | Public synthetic Guard comparison with aggregate metrics |
+| `evaluate_guard_demo` | Scenario, decision, evidence | Pure policy check on a fixed synthetic ledger |
+| `get_invariance_metadata` | None | Synthetic Invariance protocol and verified aggregate results |
 | `get_benchmark_metadata` | None | Public release scope, aggregate metrics and an aggregate leaderboard citation |
 | `get_provenance_audit` | Optional `dataset` | Reviewed release audit and intake quarantine counts |
 | `list_expansion_proposals` | Optional `limit` | Candidate records awaiting human approval |
@@ -108,7 +113,7 @@ npm audit
 ```
 
 The integration suite launches the executable in a child process using the
-official MCP SDK client. It negotiates the protocol, lists all nine tools,
+official MCP SDK client. It negotiates the protocol, lists all fourteen tools,
 invokes them, checks license and digest agreement, and exercises rejected paths,
 benchmark requests, size limits, unsupported language and injected instructions.
 The demo uses the same real client transport. It checks the withheld source index

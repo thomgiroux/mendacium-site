@@ -1,0 +1,19 @@
+body { min-height: 100vh; margin: 0; background: #0c0b09; color: #e8dcc4; font-family: system-ui, sans-serif; }
+a { color: #e8dcc4; }
+.lab-head > a { display: flex; align-items: center; gap: .5rem; text-decoration: none; }
+.lab-head, main { width: min(68rem, 92%); margin-inline: auto; }
+.lab-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.2rem; }
+.lab-head nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+main { padding-block: 2rem; line-height: 1.6; }
+main h1 { font-size: clamp(2rem, 5vw, 4rem); line-height: 1.15; }
+main section { margin-block: 2.5rem; }
+.lab-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }
+.lab-grid article { border: 1px solid #777; padding: 1rem; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+button, select { font: inherit; padding: .35rem; margin: .3rem; }
+a:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.table-scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; }
+caption { text-align: left; }
+th, td { border-bottom: 1px solid #777; padding: .35rem; text-align: left; }
+select { max-width: calc(100% - .6rem); }
