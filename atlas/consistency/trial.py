@@ -11,7 +11,9 @@ import sys, os, json, time
 def consistent(doc, aliases, encoder):
     # Preserve negation and numbers. Link the same noun phrase consistently across wrappers.
     view = {**doc, "primary": "\n".join(map(scope, doc["primary"].splitlines()))}
-    pred = infer(view, ["context", "focus"], aliases, encoder)
+    pred = infer(
+        view, ["context", "focus"] if encoder else ["context"], aliases, encoder
+    )
     for item, source in zip(pred["claims"], doc["primary"].splitlines()):
         item["original"] = source
     return pred
