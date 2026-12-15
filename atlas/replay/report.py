@@ -1,7 +1,7 @@
 """Offline replay. Never deploy, train, modify a baseline or write to public routes."""
 
 from pathlib import Path
-from itertools import islice
+from atlas.consistency.trial import stream as consistency_cases
 import json, gzip, subprocess, sys
 from atlas.run import ROOT, manifest, sha, digest, dataset, row, propose
 from atlas.candidates import rewrite
@@ -32,7 +32,7 @@ def collect(ledger):
         view = {
             **doc,
             "primary": "\n".join(
-                scope(t) if "scope" in features else rewrite(t, features)
+                rewrite(scope(t) if "scope" in features else t, features)
                 for t in doc["primary"].splitlines()
             ),
         }
@@ -41,7 +41,31 @@ def collect(ledger):
         )
         if second:
             data["family"] = key["family"]
-            answer = score(doc, p["values"], key["family"])
+            if key["family"] in ("exception", "override"):
+                v = [
+                    None
+                    if x is None
+                    else x >= c["limit"]
+                    if c["op"] == ">="
+                    else x <= c["limit"]
+                    for x, c in zip(p["values"], doc["clauses"])
+                ]
+
+                def rule(bit):
+                    a, b, c = [bit if j is None else j for j in v[:2]] + [
+                        not bit if v[2] is None else v[2]
+                    ]
+                    return (
+                        ((a and not c) or (b and not c))
+                        if key["family"] == "exception"
+                        else ((a or b) and (a or not c))
+                    )
+
+                answer = (
+                    "approve" if rule(False) else "abstain" if rule(True) else "reject"
+                )
+            else:
+                answer = score(doc, p["values"], key["family"])
             data.update(
                 decision=answer,
                 covered=answer != "abstain",
@@ -130,6 +154,26 @@ def collect(ledger):
             ]
             second[name] = {**group(x, y), "dictionary": measure(z)}
     require(next(iterator, None) is None)
+    third = {}
+    iterator = iter(ledger["three"])
+    arms = {name: [] for name in ("baseline", "consistent", "lexical")}
+    for doc, key in consistency_cases():
+        for arm, rows in arms.items():
+            entry = next(iterator)
+            require(arm == entry["arm"])
+            rows.append(
+                replay(
+                    doc,
+                    key,
+                    entry,
+                    [] if arm == "baseline" else ["scope", "context"],
+                    True,
+                )
+            )
+    require(next(iterator, None) is None)
+    for name in sorted({r["family"] for r in arms["baseline"]}):
+        x, y, z = [[r for r in rows if r["family"] == name] for rows in arms.values()]
+        third[name] = {**group(x, y), "dictionary": measure(z)}
     subprocess.run(
         ["node", str(HERE / "replay/review.mjs")],
         input="\n".join(stream),
@@ -151,6 +195,9 @@ def collect(ledger):
         development=dev,
         first=first,
         scope=second,
+        consistency=third,
+        final=status(third),
+        consistency_source=sha((HERE / "consistency/trial.py").read_bytes()),
         selection=status(first),
         followup=status(second),
         protocol=lock["protocol"],
@@ -163,12 +210,12 @@ def markdown(r):
     lines = [
         "# Atlas v0.1 synthetic run",
         "",
-        f"First proposal **{r['selection']}**. Scope follow-up **{r['followup']}**. Human review required.",
+        f"First proposal **{r['selection']}**. Scope follow-up **{r['followup']}**. Consistency **{r['final']}**. Human review required.",
         "",
         "|Study and family|Exact baseline → proposal|Decision accuracy|Coverage|False approvals|Gate|",
         "|---|---|---|---|---|---|",
     ]
-    for study in ("first", "scope"):
+    for study in ("first", "scope", "consistency"):
         for family, g in r[study].items():
             if family == "combined":
                 continue
@@ -193,10 +240,14 @@ def markdown(r):
 
 def export(folder):
     ledger = {"lock": json.loads((folder / "one/lock.json").read_text())}
-    for f in [*sorted((folder / "one").glob("*.jsonl")), folder / "two/scope.jsonl"]:
+    for f in [
+        *sorted((folder / "one").glob("*.jsonl")),
+        folder / "two/scope.jsonl",
+        folder / "three.jsonl",
+    ]:
         ledger[f.stem] = [json.loads(line) for line in f.read_text().splitlines()]
     report = collect(ledger)
-    dest = folder / "review"
+    dest = folder / "review-all"
     dest.mkdir()
     (dest / "ledger.json.gz").write_bytes(
         gzip.compress(json.dumps(ledger, separators=(",", ":")).encode(), mtime=0)

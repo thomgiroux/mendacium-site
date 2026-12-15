@@ -16,7 +16,7 @@ function decide(doc, values, family) {
   const answers = new Set();
   for (const a of atoms[0]) for (const b of atoms[1]) for (const c of atoms[2]) {
     const n = Number(a)+Number(b)+Number(c);
-    const result = {fallback:a||(b&&c),mandatory:a&&(b||c),exactly_one:n===1,unanimity:n===0||n===3}[family];
+    const result = {exception:(a||b)&&!c,override:a||(b&&!c),fallback:a||(b&&c),mandatory:a&&(b||c),exactly_one:n===1,unanimity:n===0||n===3}[family];
     assert.equal(typeof result,'boolean');
     answers.add(result ? 'approve':'reject');
   }
@@ -51,5 +51,5 @@ for await (const line of createInterface({input:process.stdin})) {
   assert.equal(decide(doc,kept,key.family),decision);
   count++;
 }
-assert.equal(count,3360);
+assert.equal(count,4944);
 console.log(count,'traces checked with Proof, Guard and Invariance');

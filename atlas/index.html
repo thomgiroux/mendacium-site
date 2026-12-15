@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'">
+<title>Atlas · Mendacium decision integrity research</title>
+<meta name="description" content="Compare synthetic evidence extraction, coverage and false approvals across six reserved policy families. Reproduce the Atlas studies locally.">
+<link rel="canonical" href="https://mendacium.ca/atlas/">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/invariance/lab.css">
+<link rel="stylesheet" href="./atlas.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="lab-head"><a href="/"><img src="/assets/mendacium-logo-nav.webp" alt="" width="36" height="36">Mendacium</a>
+<nav aria-label="Research"><a href="/proof/">Proof</a><a href="/guard/">Guard</a><a href="/invariance/">Invariance</a><a href="/provenance/">Provenance</a><a href="/psyop-bench/">Eval</a></nav></header>
+<main id="main">
+<p class="label">Decision integrity &nbsp; / &nbsp; v0.1 &nbsp; / &nbsp; Synthetic study</p>
+<h1>Mendacium Atlas</h1>
+<p class="lead">Can a system recover more evidence without approving unsupported decisions?</p>
+<p>Atlas tested three proposals. Each failed at least one safeguard. Proof v0.2 remains the baseline.</p>
+<section aria-labelledby="comparison">
+<h2 id="comparison">Compare the evidence</h2>
+<label for="study">Study</label>
+<select id="study"><option value="consistency">03 · Consistent field linking</option><option value="scope">02 · Filing labels</option><option value="first">01 · Context and focus</option></select>
+<label for="family">Policy</label> <select id="family"></select>
+<p id="status" role="status">Loading the recorded trial…</p>
+<div class="table-scroll"><table><caption id="caption">Baseline and candidate</caption><thead><tr><th scope="col">Measure</th><th scope="col">Proof v0.2</th><th scope="col">Proposal</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<p id="pair"></p>
+<p>Exact extraction requires all three values, including unknowns. Accuracy counts correct abstentions. Coverage counts decisions. False approvals use all cases where approval was unsupported. Intervals are descriptive 95% Wilson intervals. The same language recurs across cases.</p>
+</section>
+<section><h2>Why the proposals stopped</h2>
+<ol>
+<li>Filtering tentative readings and focusing on field names reduced false approvals. Coverage fell too far under the fallback rule.</li>
+<li>Distinguishing “entered under” from a numerical bound recovered many readings. One public case gained a false approval.</li>
+<li>Combining both changes improved exact extraction on the public regression from 29.9% to 80.9%. The new override policy exposed two false approvals among 60 non-approvals.</li>
+</ol></section>
+<section><h2>Reproduce this snapshot</h2>
+<p>Each run uses local models. The scheduled check replays stored predictions and verifies the policy outcomes. A valid replay cannot establish semantic truth.</p>
+<p><a href="./report.md">Research report</a> · <a href="./summary.md">All comparisons</a> · <a href="./findings.json" download>Findings JSON</a> · <a href="./README.md">Local instructions</a></p>
+</section>
+</main><script type="module" src="./dashboard.mjs"></script>
+</body></html>

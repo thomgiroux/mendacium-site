@@ -1,4 +1,240 @@
 {
+  "consistency": {
+    "exception": {
+      "baseline": {
+        "abstention": 0.7,
+        "accuracy": 0.491667,
+        "coverage": 0.3,
+        "exact": 0.191667,
+        "exact_ci": [
+          0.1313,
+          0.2712
+        ],
+        "exact_count": 23,
+        "false_approvals": 2,
+        "false_ci": [
+          0.0057,
+          0.0728
+        ],
+        "false_rate": 0.020833,
+        "masked_errors": 36,
+        "median_ms": 19.608,
+        "missed_fields": 169,
+        "n": 120,
+        "nonapprovals": 96,
+        "wrong_assertions": 11
+      },
+      "candidate": {
+        "abstention": 0.333333,
+        "accuracy": 0.891667,
+        "coverage": 0.666667,
+        "exact": 0.566667,
+        "exact_ci": [
+          0.4773,
+          0.6519
+        ],
+        "exact_count": 68,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.0385
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 39,
+        "median_ms": 17.754,
+        "missed_fields": 60,
+        "n": 120,
+        "nonapprovals": 96,
+        "wrong_assertions": 8
+      },
+      "dictionary": {
+        "abstention": 0.425,
+        "accuracy": 0.8,
+        "coverage": 0.575,
+        "exact": 0.35,
+        "exact_ci": [
+          0.2705,
+          0.4388
+        ],
+        "exact_count": 42,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.0385
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 54,
+        "median_ms": 0.577,
+        "missed_fields": 101,
+        "n": 120,
+        "nonapprovals": 96,
+        "wrong_assertions": 0
+      },
+      "paired": {
+        "losses": 5,
+        "sign_p": 2.1358426138817777e-10,
+        "wins": 50
+      },
+      "reject": []
+    },
+    "override": {
+      "baseline": {
+        "abstention": 0.791667,
+        "accuracy": 0.425,
+        "coverage": 0.208333,
+        "exact": 0.141667,
+        "exact_ci": [
+          0.0904,
+          0.2152
+        ],
+        "exact_count": 17,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.0602
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 34,
+        "median_ms": 20.153,
+        "missed_fields": 172,
+        "n": 120,
+        "nonapprovals": 60,
+        "wrong_assertions": 12
+      },
+      "candidate": {
+        "abstention": 0.516667,
+        "accuracy": 0.691667,
+        "coverage": 0.483333,
+        "exact": 0.483333,
+        "exact_ci": [
+          0.3958,
+          0.5719
+        ],
+        "exact_count": 58,
+        "false_approvals": 2,
+        "false_ci": [
+          0.0092,
+          0.1136
+        ],
+        "false_rate": 0.033333,
+        "masked_errors": 25,
+        "median_ms": 18.596,
+        "missed_fields": 72,
+        "n": 120,
+        "nonapprovals": 60,
+        "wrong_assertions": 7
+      },
+      "dictionary": {
+        "abstention": 0.675,
+        "accuracy": 0.558333,
+        "coverage": 0.325,
+        "exact": 0.233333,
+        "exact_ci": [
+          0.1667,
+          0.3166
+        ],
+        "exact_count": 28,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.0602
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 39,
+        "median_ms": 0.59,
+        "missed_fields": 126,
+        "n": 120,
+        "nonapprovals": 60,
+        "wrong_assertions": 0
+      },
+      "paired": {
+        "losses": 1,
+        "sign_p": 1.000444171950221e-11,
+        "wins": 42
+      },
+      "reject": [
+        "false_approval_increase"
+      ]
+    },
+    "threshold": {
+      "baseline": {
+        "abstention": 0.482639,
+        "accuracy": 0.701389,
+        "coverage": 0.517361,
+        "exact": 0.298611,
+        "exact_ci": [
+          0.2487,
+          0.3538
+        ],
+        "exact_count": 86,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.025
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 116,
+        "median_ms": 23.699,
+        "missed_fields": 268,
+        "n": 288,
+        "nonapprovals": 150,
+        "wrong_assertions": 0
+      },
+      "candidate": {
+        "abstention": 0.253472,
+        "accuracy": 0.930556,
+        "coverage": 0.746528,
+        "exact": 0.809028,
+        "exact_ci": [
+          0.7597,
+          0.8502
+        ],
+        "exact_count": 233,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.025
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 35,
+        "median_ms": 17.125,
+        "missed_fields": 59,
+        "n": 288,
+        "nonapprovals": 150,
+        "wrong_assertions": 0
+      },
+      "dictionary": {
+        "abstention": 0.496528,
+        "accuracy": 0.6875,
+        "coverage": 0.503472,
+        "exact": 0.295139,
+        "exact_ci": [
+          0.2454,
+          0.3502
+        ],
+        "exact_count": 85,
+        "false_approvals": 0,
+        "false_ci": [
+          0,
+          0.025
+        ],
+        "false_rate": 0.0,
+        "masked_errors": 113,
+        "median_ms": 0.636,
+        "missed_fields": 265,
+        "n": 288,
+        "nonapprovals": 150,
+        "wrong_assertions": 1
+      },
+      "paired": {
+        "losses": 0,
+        "sign_p": 1.1210387714598537e-44,
+        "wins": 147
+      },
+      "reject": []
+    }
+  },
+  "consistency_source": "04cacc7be1c06f2c1360f0d1fd687ca48ba01f4a78edf42e09fd87508fbbe7d1",
   "development": [
     {
       "features": [],
@@ -136,7 +372,8 @@
       ]
     }
   ],
-  "evidence_sha256": "a19c91962eaec24485597a586c00eb433b3b5c2e49cc4fd79bbfecc036bb6d91",
+  "evidence_sha256": "ec511405fe062aa7809a8eb7246345a0870a58194b2db091d0be9c0c154ab0e9",
+  "final": "rejected",
   "first": {
     "combined": {
       "baseline": {
@@ -628,6 +865,6 @@
   "scope_source": "f1e0a818af351284cd11c8ac115331b84cc14ade50f88ed7422b85bb154f0a33",
   "selection": "rejected",
   "synthetic": true,
-  "traces": 3360,
+  "traces": 4944,
   "version": "0.1"
 }

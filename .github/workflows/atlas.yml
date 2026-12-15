@@ -1,0 +1,28 @@
+name: Atlas offline research checks
+on:
+  schedule:
+    - cron: '37 7 * * 3'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'atlas/**'
+      - 'evals/atlas.py'
+      - 'invariance/**'
+      - 'proof/semantic/**'
+      - 'provenance_agent/sources.py'
+      - 'tests/test_atlas.py'
+      - '.github/workflows/atlas.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -p test_atlas.py
+      - run: python3 -m atlas.replay.report
+      - run: cat atlas/summary.md >> "$GITHUB_STEP_SUMMARY"
