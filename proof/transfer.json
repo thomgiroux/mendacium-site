@@ -1,0 +1,61 @@
+{
+  "systems": {
+    "lexical": {
+      "n": 288,
+      "accuracy": 0.4236,
+      "exact": 0.0764,
+      "coverage": 0.2396,
+      "abstention": 0.7604,
+      "false_accepts": 0,
+      "non_approvals": 150,
+      "far": 0.0,
+      "without_recovery": 0.3819,
+      "lookup": 0.1806,
+      "median_ms": 0.1989,
+      "p95_ms": 0.3465
+    },
+    "wordnet": {
+      "n": 288,
+      "accuracy": 0.5312,
+      "exact": 0.125,
+      "coverage": 0.3472,
+      "abstention": 0.6528,
+      "false_accepts": 0,
+      "non_approvals": 150,
+      "far": 0.0,
+      "without_recovery": 0.4792,
+      "lookup": 0.2361,
+      "median_ms": 0.7003,
+      "p95_ms": 1.3131
+    },
+    "L6": {
+      "n": 288,
+      "accuracy": 0.6562,
+      "exact": 0.2569,
+      "coverage": 0.4722,
+      "abstention": 0.5278,
+      "false_accepts": 0,
+      "non_approvals": 150,
+      "far": 0.0,
+      "without_recovery": 0.5799,
+      "lookup": 0.309,
+      "median_ms": 28.454,
+      "p95_ms": 45.3193
+    },
+    "wordnet-L6": {
+      "n": 288,
+      "accuracy": 0.7014,
+      "exact": 0.2986,
+      "coverage": 0.5174,
+      "abstention": 0.4826,
+      "false_accepts": 0,
+      "non_approvals": 150,
+      "far": 0.0,
+      "without_recovery": 0.625,
+      "lookup": 0.3264,
+      "median_ms": 28.274,
+      "p95_ms": 47.8538
+    }
+  },
+  "trace_digest": "9b393f4878c7e2297985052e750fdb8369f7fab2c1d67eb73b0ab390a46594d7"
+}

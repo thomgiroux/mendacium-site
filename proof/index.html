@@ -14,8 +14,14 @@
 <main id="main">
 <h1>Mendacium Proof</h1>
 <p>Trace a decision to the exact sentences that support it. The simulated policy requires at least 10 units of stock and at most two defects.</p>
+<section id="semantic">
+<h2>Proof v0.2 · Semantic extraction</h2>
+<p>Can an encoder link unfamiliar wording to a policy field? In 240 cases with new terminology, layouts and voting rules, MiniLM L6 with lexical matching made 191 correct decisions. The lexical baseline abstained throughout, including 64 correct abstentions.</p>
+<p>In 288 additional cases across six new domains, adding MiniLM to WordNet improved decision accuracy from 53.1% to 70.1%. Only 29.9% of hybrid cases had every field correct. A missed contradiction caused a false approval in the separate terminology test.</p>
+<p><a href="./semantic.md">Methods and reproduction</a> · <a href="./semantic.json">Main results</a> · <a href="./transfer.json">Six-domain results</a> · <a href="./semantic/sample-output.json">Inspect model claims</a> · <a href="./proof.zip">Download local SDK</a></p>
+</section>
 <section>
-<h2>Inspect a case</h2>
+<h2>Inspect a case · v0.1</h2>
 <label for="scenario">Evidence</label>
 <select id="scenario"><option value="conflict">Conflicting reports</option><option value="missing">Missing reading</option><option value="complete">Complete report</option><option value="unresolved">No amendment available</option></select>
 <label><input type="checkbox" id="repair"> Look up a trusted amendment</label>
@@ -23,7 +29,7 @@
 <article><h3>Evidence check</h3><p id="status" role="status"></p><ul id="quotes"></ul></article></div>
 <p>This unsigned browser simulation uses a fixed sentence grammar and deterministic policy. The local SDK adds Ed25519 verification.</p>
 </section>
-<section><h2>Held-out evaluation</h2>
+<section><h2>Held-out evaluation · v0.1</h2>
 <p>Each model saw 24 primary documents. Only the recovery arms could request amendments. Invalid model output counts as an error.</p>
 <label for="model">Inference run</label><select id="model"></select>
 <div class="table-scroll"><table><caption>Counts out of 24 cases, with 16 definitive tasks</caption>
