@@ -1,0 +1,137 @@
+[
+  {
+    "features": [],
+    "metrics": {
+      "abstention": 0.291667,
+      "accuracy": 0.825,
+      "coverage": 0.708333,
+      "exact": 0.591667,
+      "exact_ci": [
+        0.5022,
+        0.6754
+      ],
+      "exact_count": 71,
+      "false_approvals": 3,
+      "false_ci": [
+        0.0133,
+        0.1084
+      ],
+      "false_rate": 0.038961,
+      "masked_errors": 28,
+      "median_ms": 23.029,
+      "missed_fields": 38,
+      "n": 120,
+      "nonapprovals": 77,
+      "wrong_assertions": 20
+    }
+  },
+  {
+    "features": [
+      "context"
+    ],
+    "metrics": {
+      "abstention": 0.3,
+      "accuracy": 0.916667,
+      "coverage": 0.7,
+      "exact": 0.783333,
+      "exact_ci": [
+        0.7015,
+        0.8476
+      ],
+      "exact_count": 94,
+      "false_approvals": 1,
+      "false_ci": [
+        0.0023,
+        0.07
+      ],
+      "false_rate": 0.012987,
+      "masked_errors": 16,
+      "median_ms": 21.278,
+      "missed_fields": 27,
+      "n": 120,
+      "nonapprovals": 77,
+      "wrong_assertions": 1
+    },
+    "paired": {
+      "losses": 0,
+      "sign_p": 2.384185791015625e-07,
+      "wins": 23
+    },
+    "reject": []
+  },
+  {
+    "features": [
+      "context",
+      "focus"
+    ],
+    "metrics": {
+      "abstention": 0.275,
+      "accuracy": 0.95,
+      "coverage": 0.725,
+      "exact": 0.891667,
+      "exact_ci": [
+        0.8234,
+        0.9356
+      ],
+      "exact_count": 107,
+      "false_approvals": 0,
+      "false_ci": [
+        0,
+        0.0475
+      ],
+      "false_rate": 0.0,
+      "masked_errors": 7,
+      "median_ms": 17.739,
+      "missed_fields": 13,
+      "n": 120,
+      "nonapprovals": 77,
+      "wrong_assertions": 0
+    },
+    "paired": {
+      "losses": 0,
+      "sign_p": 0.000244140625,
+      "wins": 13
+    },
+    "reject": []
+  },
+  {
+    "features": [
+      "context",
+      "focus",
+      "nli"
+    ],
+    "metrics": {
+      "abstention": 0.3,
+      "accuracy": 0.925,
+      "coverage": 0.7,
+      "exact": 0.841667,
+      "exact_ci": [
+        0.7659,
+        0.8962
+      ],
+      "exact_count": 101,
+      "false_approvals": 0,
+      "false_ci": [
+        0,
+        0.0475
+      ],
+      "false_rate": 0.0,
+      "masked_errors": 10,
+      "median_ms": 32.245,
+      "missed_fields": 19,
+      "n": 120,
+      "nonapprovals": 77,
+      "wrong_assertions": 0
+    },
+    "paired": {
+      "losses": 6,
+      "sign_p": 0.03125,
+      "wins": 0
+    },
+    "reject": [
+      "no_exact_gain",
+      "accuracy_loss",
+      "coverage_loss"
+    ]
+  }
+]

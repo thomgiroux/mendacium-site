@@ -1,0 +1,34 @@
+{
+  "dev": "710ea24e9d37014e1051f832af0ff1e01ad3302349669f16051f8b305ad38734",
+  "protocol": {
+    "L6": [
+      "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+      "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+    ],
+    "baseline": {
+      "engine": "13d80e158bbfcdf63a91927a6dc102ae266fd0da4c314a17bdd91c2ff1bf9368",
+      "models": "471ef5a89bd3fd451590bfe865254b21b5bc033aeb36755bf5886c3370276fb4",
+      "transfer": "5dbbbebf7ec04ced8974e542e5f93201d8bb53d0b7fd4a966d1c5c61c9d904d0"
+    },
+    "files": {
+      "atlas/__init__.py": "73d5d30ad73c76f236bffbc49bbf262aa46189567bbb4e07ce8df9b35860656b",
+      "atlas/candidates.py": "8a100c5abd2c41c92c3b1b14f0f457516940341994f798aa49d3b9cbb7b59a1b",
+      "atlas/run.py": "1b439f964e8c0f05baf26d05ca93fb995a84ef962da8b35b14382e6c29030c99",
+      "atlas/worlds.py": "c56fcb079749dd5c9c5d532aca5fa8fd12081de80ee5e107158bcc1627ddc798",
+      "evals/atlas.py": "3af588113cae25786e1633ddcccdfb96a9ce8f749fd8e4069fc5f90497fab11a"
+    },
+    "nli": {
+      "onnx/model_quantized.onnx": "3fac2500c45c75af42c7711de0d1b93d59577456100208be0dc1f9e8811946b6",
+      "tokenizer.json": "a86f883318afa11c8c10466f1bf4efaeb6ded28a52cbe57217a8fa0d0a2a87df"
+    },
+    "nli_rev": "2a4f614a701367a02d51389039afc998faeda637",
+    "python": "3.12.14",
+    "synthetic": true,
+    "wordnet": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59"
+  },
+  "selected": [
+    "context",
+    "focus"
+  ]
+}
