@@ -107,7 +107,7 @@ def contrasts(batch, preds):
     return errors
 
 
-def evolve(train, valid, out, cycles=5):
+def evolve(train, valid, out, cycles=5, historical=False):
     if not isolated(probe=True):
         raise RuntimeError("sandbox")
     memory = out / "memory.jsonl"
@@ -142,6 +142,13 @@ def evolve(train, valid, out, cycles=5):
     seen = [a["code"] for a in archive] + [
         json.loads(line)["code"] for line in pilot.read_text().splitlines()
     ]
+    if not historical:
+        seen.extend(
+            json.loads(line)["code"]
+            for line in (pilot.parents[1] / "main/memory.jsonl")
+            .read_text()
+            .splitlines()
+        )
     controls = []
     for item in train[::4]:
         for t, j in zip(item["terms"], item["key"]["fields"]):
@@ -164,6 +171,7 @@ def evolve(train, valid, out, cycles=5):
             seen=seen,
             errors=errors,
             controls=controls[::4],
+            historical=historical,
         )
         if not proposals:
             break

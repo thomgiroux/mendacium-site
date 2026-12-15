@@ -112,7 +112,8 @@ def propose(data):
 
     ranked = sorted(((rank(e), e) for e in pool), key=lambda z: -z[0])
     proposals = []
-    known = {canonical(x) for x in data["seen"]}
+    key = str if data.get("historical") else canonical
+    known = {key(x) for x in data["seen"]}
     parent = data["parent"]
     for score, expr in ranked:
         if score <= 0:
@@ -122,8 +123,8 @@ def propose(data):
             if parent is None
             else [["+", parent, expr], ["+", parent, ["*", expr, expr]], expr]
         ):
-            if canonical(program) not in known:
-                known.add(canonical(program))
+            if key(program) not in known:
+                known.add(key(program))
                 proposals.append([program, gain(expr), expr])
                 if len(proposals) == 6:
                     return proposals
