@@ -27,7 +27,7 @@ For a local model, use a trusted installation of [llama.cpp b7012](https://githu
 
     python3 atlas.pyz run --server /path/to/llama-server --weights Qwen2.5-0.5B-Instruct-Q4_K_M.gguf --model Qwen2.5-0.5B --revision 41ba88dbac95fed2528c92514c131d73eb5a174b --cache cache --output qwen-run
 
-The launcher binds to loopback with one slot, two threads and a 1,024-token context. Use a CPU build for comparison. It starts a trusted executable without a shell. No model or executable is bundled. Repeat with --choice and a different folder only to study restricted output. For the two exploratory runs use the same flag with discover --budget 24 and the same weights and revision, omitting --cache. Expect differences across builds, hardware, timing and chat templates. For the full publication check from a repository checkout, run python3 scripts/package-audit.py --cache cache. Builds use reviewed hashes offline. They never train or promote models.
+The launcher binds to loopback and requests one slot, two threads and a 1,024-token context. Build 7012 (85234a4b3) reported four slots at startup despite the single-slot request. We submitted one request at a time. Use a CPU build for comparison. It starts a trusted executable without a shell. No model or executable is bundled. Repeat with --choice and a different folder only to study restricted output. For the two exploratory runs append --choice --probe-budget 24 to the full 108-question run command. This runs discovery immediately after the test in the same server process. Standalone discover launches a fresh process. Expect differences across builds, hardware, timing and chat templates. For the full publication check from a repository checkout, run python3 scripts/package-audit.py --cache cache. Builds use reviewed hashes offline. They never train or promote models.
 
 ## Python API and Inspect AI
 
@@ -75,6 +75,10 @@ All four original runs used local CPU inference, Q4_K_M weights and no external 
 Zero of 12 has a descriptive Wilson 95% interval of roughly 0–24%. Do not infer population rankings from ties or overlapping cases. The 60 presentations share 12 underlying worlds. Per-item Wilson intervals in the reports ignore this dependence. Synthetic thresholds, English, one short response and combined answer options limit generalization. The four-token budget can truncate explanations. A correct option cannot prove reasoning, source authenticity or faithful free-text attribution.
 
 OLMo withheld decisions even when decisive records existed. TinyLlama and SmolLM2 had widespread format problems. Qwen gave the most readable replies but often approved incorrectly. We therefore repeated two runs with a required letter on the same questions after inspecting errors. SmolLM2 reached 108 readable answers and 9 exact ledger answers but approved 41/42 non-passes. Qwen's counts were unchanged. Neither solved the primary outcome. This exploratory change cannot establish improvement. Separate development discovery used 24 calls per restricted model, finding 10 SmolLM2 and six Qwen failure instances. Seven SmolLM2 wrong approvals persisted with no records. One search per model ended before proving minimality. These selected examples are not prevalence estimates.
+
+## Repeatability check
+
+We repeated the entire Qwen restricted run on the same computer. All 108 answer strings and the subsequent 24 development replies matched the original sequence. Starting a fresh server and running discovery alone changed 6 of the 24 answers on identical prompts. The six original wrong approvals remained, but the supporting deletion results changed. The cause is unresolved. Do not treat a seed as a guarantee of identical model outputs. [Repeat logs](https://github.com/thomgiroux/mendacium-site/tree/main/audit_runs/checks) are separate from the leaderboard. The release check compares both sequences. These are repeats on exposed examples, not new test results.
 
 ## Relationship to existing tools
 

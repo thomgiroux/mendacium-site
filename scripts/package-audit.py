@@ -69,6 +69,37 @@ def release(cache, write):
                 ms=p["total_ms"],
             )
         )
+    # Repeated Qwen observations never enter the comparison as additional models.
+    check = base / "checks"
+    original = base / "Qwen2.5-0.5B-choice"
+    if cache:
+        verify(check, cache)
+    require(
+        (check / "manifest.json").read_bytes()
+        == (original / "manifest.json").read_bytes(),
+        "repeat settings drift",
+    )
+
+    def responses(folder):
+        return [
+            (r["id"], r["reply"])
+            for r in map(json.loads, (folder / "trace.jsonl").read_bytes().splitlines())
+        ]
+
+    require(responses(original) == responses(check), "repeat responses changed")
+    fresh = json.loads((check / "fresh.json").read_bytes())
+    warm = json.loads((check / "witnesses.json").read_bytes())
+    require(
+        warm == json.loads((original / "witnesses.json").read_bytes()),
+        "repeat discovery drift",
+    )
+    replay(fresh)
+    pairs = list(zip(fresh["log"], warm["log"], strict=True))
+    require(
+        all(a["prompt"] == b["prompt"] for a, b in pairs)
+        and sum(a["reply"] != b["reply"] for a, b in pairs) == 6,
+        "fresh process comparison changed",
+    )
     results = json.dumps(index, indent=2) + "\n"
     if write:
         (web / "results.json").write_text(results)

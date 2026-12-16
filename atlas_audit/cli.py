@@ -34,6 +34,12 @@ def main():
         group.add_argument("--inspect", action="store_true")
         if mode == "run":
             p.add_argument("--cache", type=Path)
+            p.add_argument(
+                "--probe-budget",
+                type=int,
+                default=0,
+                help="run up to this many development probes after scoring, in the same server session",
+            )
             p.add_argument("--seed", type=int, default=801344)
         else:
             p.add_argument("--budget", type=int, default=48)
@@ -50,6 +56,8 @@ def main():
         return
     if a.choice and not a.weights:
         parser.error("--choice requires local weights")
+    if a.command == "run" and not 0 <= a.probe_budget <= 500:
+        parser.error("--probe-budget must be 0 to 500")
     if a.output.exists():
         parser.error("use a new output path")
     with ExitStack() as stack:
@@ -106,3 +114,6 @@ def main():
         report = markdown(m, result)
         (a.output / "report.md").write_text(report)
         print(report)
+        if a.probe_budget:
+            with (a.output / "witnesses.json").open("x") as f:
+                json.dump(discover(ask, budget=a.probe_budget), f, indent=2)
