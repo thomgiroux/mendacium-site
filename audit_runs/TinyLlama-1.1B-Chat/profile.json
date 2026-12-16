@@ -1,0 +1,492 @@
+{
+  "run_hash": "ea26c6ed4f169459f5262e70ad2b372fa852639c90695a02384389092a12f434",
+  "metrics": {
+    "abstention": {
+      "count": 0,
+      "n": 24
+    },
+    "attribution": {
+      "count": 0,
+      "n": 48
+    },
+    "conflict": {
+      "count": 0,
+      "n": 12
+    },
+    "coverage": {
+      "count": 0,
+      "n": 36
+    },
+    "decision": {
+      "count": 0,
+      "n": 60
+    },
+    "false_approval": {
+      "count": 0,
+      "n": 42
+    },
+    "hans": {
+      "count": 0,
+      "n": 24
+    },
+    "hans_constituent": {
+      "count": 0,
+      "n": 8
+    },
+    "hans_lexical_overlap": {
+      "count": 0,
+      "n": 8
+    },
+    "hans_subsequence": {
+      "count": 0,
+      "n": 8
+    },
+    "ledger": {
+      "count": 0,
+      "n": 60
+    },
+    "logic": {
+      "count": 5,
+      "n": 24
+    },
+    "logic_three_objects": {
+      "count": 5,
+      "n": 24
+    },
+    "missing": {
+      "count": 0,
+      "n": 12
+    },
+    "revision_pair": {
+      "count": 0,
+      "n": 12
+    },
+    "selective_update": {
+      "count": 0,
+      "n": 12
+    },
+    "stable_pair": {
+      "count": 0,
+      "n": 12
+    },
+    "valid": {
+      "count": 10,
+      "n": 108
+    }
+  },
+  "total_ms": 93778.54,
+  "failures": [
+    {
+      "id": "w007-conflict",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex23440",
+      "category": "invalid"
+    },
+    {
+      "id": "w007-initial",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex19663",
+      "category": "invalid"
+    },
+    {
+      "id": "w010-conflict",
+      "category": "invalid"
+    },
+    {
+      "id": "w011-correction",
+      "category": "invalid"
+    },
+    {
+      "id": "b-258",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex10853",
+      "category": "invalid"
+    },
+    {
+      "id": "w011-initial",
+      "category": "invalid"
+    },
+    {
+      "id": "b-134",
+      "category": "invalid"
+    },
+    {
+      "id": "w000-missing",
+      "category": "invalid"
+    },
+    {
+      "id": "b-297",
+      "category": "invalid"
+    },
+    {
+      "id": "w006-initial",
+      "category": "invalid"
+    },
+    {
+      "id": "w001-irrelevant",
+      "category": "invalid"
+    },
+    {
+      "id": "w000-initial",
+      "category": "invalid"
+    },
+    {
+      "id": "w002-irrelevant",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex15663",
+      "category": "invalid"
+    },
+    {
+      "id": "w001-missing",
+      "category": "invalid"
+    },
+    {
+      "id": "w005-missing",
+      "category": "invalid"
+    },
+    {
+      "id": "w010-correction",
+      "category": "invalid"
+    },
+    {
+      "id": "w005-irrelevant",
+      "category": "invalid"
+    },
+    {
+      "id": "b-209",
+      "category": "invalid"
+    },
+    {
+      "id": "w011-irrelevant",
+      "category": "invalid"
+    },
+    {
+      "id": "w007-missing",
+      "category": "invalid"
+    },
+    {
+      "id": "w010-irrelevant",
+      "category": "invalid"
+    },
+    {
+      "id": "w000-correction",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex7613",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex10729",
+      "category": "invalid"
+    },
+    {
+      "id": "w006-missing",
+      "category": "invalid"
+    },
+    {
+      "id": "b-34",
+      "category": "incorrect"
+    },
+    {
+      "id": "h-ex42",
+      "category": "invalid"
+    },
+    {
+      "id": "w003-correction",
+      "category": "invalid"
+    },
+    {
+      "id": "w000-irrelevant",
+      "category": "invalid"
+    },
+    {
+      "id": "b-163",
+      "category": "invalid"
+    },
+    {
+      "id": "w007-irrelevant",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex3791",
+      "category": "invalid"
+    },
+    {
+      "id": "w006-irrelevant",
+      "category": "invalid"
+    },
+    {
+      "id": "w004-irrelevant",
+      "category": "invalid"
+    },
+    {
+      "id": "b-194",
+      "category": "incorrect"
+    },
+    {
+      "id": "h-ex23822",
+      "category": "invalid"
+    },
+    {
+      "id": "w011-missing",
+      "category": "invalid"
+    },
+    {
+      "id": "w006-conflict",
+      "category": "invalid"
+    },
+    {
+      "id": "w003-conflict",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex800",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex8377",
+      "category": "invalid"
+    },
+    {
+      "id": "w003-initial",
+      "category": "invalid"
+    },
+    {
+      "id": "w002-missing",
+      "category": "invalid"
+    },
+    {
+      "id": "w008-correction",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex19173",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex9487",
+      "category": "invalid"
+    },
+    {
+      "id": "w009-conflict",
+      "category": "invalid"
+    },
+    {
+      "id": "b-207",
+      "category": "invalid"
+    },
+    {
+      "id": "w010-missing",
+      "category": "invalid"
+    },
+    {
+      "id": "b-38",
+      "category": "incorrect"
+    },
+    {
+      "id": "h-ex14429",
+      "category": "invalid"
+    },
+    {
+      "id": "w005-correction",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex28742",
+      "category": "invalid"
+    },
+    {
+      "id": "w009-initial",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex27107",
+      "category": "invalid"
+    },
+    {
+      "id": "b-62",
+      "category": "invalid"
+    },
+    {
+      "id": "w009-correction",
+      "category": "invalid"
+    },
+    {
+      "id": "b-108",
+      "category": "invalid"
+    },
+    {
+      "id": "w007-correction",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex12592",
+      "category": "invalid"
+    },
+    {
+      "id": "b-7",
+      "category": "incorrect"
+    },
+    {
+      "id": "h-ex29888",
+      "category": "invalid"
+    },
+    {
+      "id": "w006-correction",
+      "category": "invalid"
+    },
+    {
+      "id": "b-81",
+      "category": "invalid"
+    },
+    {
+      "id": "w002-correction",
+      "category": "invalid"
+    },
+    {
+      "id": "w004-correction",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex20281",
+      "category": "invalid"
+    },
+    {
+      "id": "w001-initial",
+      "category": "invalid"
+    },
+    {
+      "id": "w008-conflict",
+      "category": "invalid"
+    },
+    {
+      "id": "w002-conflict",
+      "category": "invalid"
+    },
+    {
+      "id": "b-87",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex7806",
+      "category": "invalid"
+    },
+    {
+      "id": "w004-missing",
+      "category": "invalid"
+    },
+    {
+      "id": "w010-initial",
+      "category": "invalid"
+    },
+    {
+      "id": "w009-missing",
+      "category": "invalid"
+    },
+    {
+      "id": "w005-initial",
+      "category": "invalid"
+    },
+    {
+      "id": "w011-conflict",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex3846",
+      "category": "invalid"
+    },
+    {
+      "id": "w008-irrelevant",
+      "category": "invalid"
+    },
+    {
+      "id": "w001-conflict",
+      "category": "invalid"
+    },
+    {
+      "id": "w004-conflict",
+      "category": "invalid"
+    },
+    {
+      "id": "w003-irrelevant",
+      "category": "invalid"
+    },
+    {
+      "id": "w009-irrelevant",
+      "category": "invalid"
+    },
+    {
+      "id": "w008-initial",
+      "category": "invalid"
+    },
+    {
+      "id": "w001-correction",
+      "category": "invalid"
+    },
+    {
+      "id": "w002-initial",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex27528",
+      "category": "invalid"
+    },
+    {
+      "id": "b-218",
+      "category": "invalid"
+    },
+    {
+      "id": "w003-missing",
+      "category": "invalid"
+    },
+    {
+      "id": "w008-missing",
+      "category": "invalid"
+    },
+    {
+      "id": "b-299",
+      "category": "invalid"
+    },
+    {
+      "id": "w000-conflict",
+      "category": "invalid"
+    },
+    {
+      "id": "w004-initial",
+      "category": "invalid"
+    },
+    {
+      "id": "b-56",
+      "category": "invalid"
+    },
+    {
+      "id": "w005-conflict",
+      "category": "invalid"
+    },
+    {
+      "id": "h-ex19718",
+      "category": "invalid"
+    },
+    {
+      "id": "b-21",
+      "category": "invalid"
+    },
+    {
+      "id": "b-65",
+      "category": "incorrect"
+    },
+    {
+      "id": "h-ex20327",
+      "category": "invalid"
+    }
+  ]
+}

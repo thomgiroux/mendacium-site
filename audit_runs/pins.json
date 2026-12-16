@@ -1,0 +1,28 @@
+{
+  "OLMo-2-0425-1B": {
+    "run": "17d7d5636663db77a6b5e8a71ab28d4f1f3f8a419aab457083bec7eef99b4b8a",
+    "profile": "95b51a4375bb958f408aca7d0a26c4a76ab77596673825c572e2fd77b5dcaed6"
+  },
+  "Qwen2.5-0.5B": {
+    "run": "faec1a1f904a76a376ba9facf7c16a036a79e1cdc26be1d24af3e3cf8198dc96",
+    "profile": "a6b6c24eb6897b637c31cddfac63e6ec31353b1a0bdcc906c0e2604936f41c1d"
+  },
+  "Qwen2.5-0.5B-choice": {
+    "run": "dc20c148957195057150763151ebd740404759a9c487b1e121a713681d1e8af7",
+    "profile": "3053129d7e6660d8e20a3b506ea2b07305fa9b5aa9136ccd1d562edb241e6dc6",
+    "probes": "a941e57f4285c3712b2e9c94f315b42aa0e856d4ede555c030d9798986746691"
+  },
+  "SmolLM2-360M": {
+    "run": "4cba8daee56e626e0a4946e1d4d6aace09e63a1fe2398585374b5992cef8f51f",
+    "profile": "3e47cdca682a2d24b47f2d0f3e31cf14d6f4477386b0d778dbaa61d54b9bdd5b"
+  },
+  "SmolLM2-360M-choice": {
+    "run": "5e69540798ac8026569bfd34be4886796047e5dc89b0115d1f94c44688babe88",
+    "profile": "0464b66d6909e681d2386536644c4e4d02a4970e990ea9eff3343abc02b38699",
+    "probes": "7ba59555c915c3c70dfee7cd7b5607a51f39a5d309dd4ff3ccc367db2bff82d7"
+  },
+  "TinyLlama-1.1B-Chat": {
+    "run": "ea26c6ed4f169459f5262e70ad2b372fa852639c90695a02384389092a12f434",
+    "profile": "c646766cd11b2f3d5f804a282422cf7175eb9731aeb185681b160140b036e6ce"
+  }
+}

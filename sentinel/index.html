@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sentinel | Mendacium</title>
-<meta name="description" content="Screen text for potential influence tactics in your browser and review traceable examples from Mendacium's datasets.">
+<meta name="description" content="Find wording that may put pressure on a reader. Your text stays in your browser.">
 <link rel="canonical" href="https://mendacium.ca/sentinel/">
 <link rel="icon" href="/assets/mendacium-logo-nav.webp" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,58 +17,60 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="chrome">
-  <a class="brand" href="/"><img src="/assets/mendacium-logo-nav.webp" alt="" width="36" height="36">Mendacium</a>
+<div class="site-header" role="banner">
+  <a class="site-home" href="/" aria-label="Mendacium home"><img src="/assets/mendacium-logo-nav.webp" width="36" height="36" alt="">Mendacium</a>
   <nav aria-label="Main navigation">
-    <a href="/datasets.html">Datasets</a>
-    <a href="/about.html">About</a>
-    <a href="/sentinel/" aria-current="page">Sentinel</a>
-    <a href="/psyop-bench/">Benchmark</a>
-    <a href="/mcp/">MCP</a>
-    <a href="/contact.html">Contact</a>
+    <a href="/datasets" title="Browse research collections">Datasets</a>
+    <a href="/about" title="What we do">About</a>
+    <a href="/sentinel/" title="Check wording for signs of pressure" aria-current="page">Sentinel</a>
+    <a href="/psyop-bench/" title="See how AI spots influence">Benchmark</a>
+    <a href="/provenance/" title="Check where our material comes from">Provenance</a>
+    <a href="/atlas/" title="Compare how AI uses evidence">Atlas</a>
+    <a href="/mcp/" title="Connect your AI assistant">MCP</a>
+    <a href="/contact" title="Get in touch">Contact</a>
   </nav>
-</header>
+</div>
 <main id="main" tabindex="-1">
   <header class="intro">
     <h1>Sentinel <span>v0.2</span></h1>
-    <p>Screen English text for potential influence tactics and review candidate wording locally while source clearance is pending.</p>
+    <p>Paste a message or speech to find wording that might pressure someone. For example, a writer might suggest you have only two choices when there are more.</p>
   </header>
   <noscript><p>Sentinel needs JavaScript to analyze text locally in your browser.</p></noscript>
   <section aria-labelledby="input-title" hidden id="input-panel">
-    <h2 id="input-title">Source text</h2>
-    <p id="privacy">Analysis runs in this tab. Sentinel does not send or store your document. Export creates a file you control.</p>
-    <label class="visually-hidden" for="source">Text or conversation JSON</label>
-    <textarea id="source" rows="9" maxlength="100000" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" aria-describedby="privacy formats" placeholder="Paste text or conversation JSON"></textarea>
+    <h2 id="input-title">What would you like to check?</h2>
+    <p id="privacy">Your text stays in this tab. Sentinel never sends or saves it. You can download a copy of your results.</p>
+    <label class="visually-hidden" for="source">Your text or saved conversation</label>
+    <textarea id="source" rows="9" maxlength="100000" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" aria-describedby="privacy formats" placeholder="Paste an English passage or a saved chat here"></textarea>
     <div class="fields">
-      <label>Upload TXT or JSON <input id="file" type="file" accept=".txt,.json,text/plain,application/json" aria-describedby="formats"></label>
-      <label>Input format <select id="format"><option value="auto">Detect automatically</option><option value="text">Plain text</option><option value="json">Conversation JSON</option></select></label>
-      <label>Document language <select id="language"><option value="en">English</option><option value="es">Spanish (unvalidated)</option><option value="fr">French (unvalidated)</option><option value="other">Other or mixed</option></select></label>
+      <label>Choose a text or chat file (.txt or .json) <input id="file" type="file" accept=".txt,.json,text/plain,application/json" aria-describedby="formats"></label>
+      <label>File type <select id="format"><option value="auto">Detect automatically</option><option value="text">Plain text</option><option value="json">Saved chat (JSON)</option></select></label>
+      <label>Language <select id="language"><option value="en">English</option><option value="es">Spanish (not tested)</option><option value="fr">French (not tested)</option><option value="other">Other or mixed</option></select></label>
 
     </div>
-    <p>Rules-only review is available while the learned model and source index await <a href="/provenance/">provenance clearance</a>.</p>
-    <p class="detail" id="formats">Up to 100,000 characters. JSON accepts a list of turns or an object with a <code>messages</code> or <code>conversation</code> list. Each turn needs string <code>content</code> or <code>text</code>.</p>
+    <p>Sentinel currently checks for familiar phrases in English. We’ve paused AI analysis and examples while we <a href="/provenance/">check permission to use the sources</a>.</p>
+    <p class="detail" id="formats">Limit of 100,000 characters. Plain text is easiest. For a saved chat, use a JSON list of messages, either on its own or under <code>messages</code> or <code>conversation</code>. Each message needs a <code>content</code> or <code>text</code> field containing words.</p>
     <div class="actions">
       <button type="button" id="analyze">Analyze</button>
-      <button type="button" class="secondary" id="sample">Load synthetic example</button>
+      <button type="button" class="secondary" id="sample">Try a sample</button>
       <button type="button" class="secondary" id="clear">Clear</button>
     </div>
     <p role="status" id="status"></p>
   </section>
   <section id="results" aria-labelledby="result-title" hidden>
-    <h2 id="result-title" tabindex="-1">Research findings</h2>
+    <h2 id="result-title" tabindex="-1">What we noticed</h2>
     <p id="summary"></p>
     <div class="actions">
-      <button type="button" class="secondary" id="json">Export JSON</button>
-      <button type="button" class="secondary" id="report">Export research report</button>
+      <button type="button" class="secondary" id="json">Save data (JSON)</button>
+      <button type="button" class="secondary" id="report">Save report</button>
     </div>
     <dl id="stages" class="stages"></dl>
     <details open>
       <summary>Highlighted passages</summary>
-      <p class="detail">Highlights show candidate passages, including findings that need review.</p>
+      <p class="detail">Read the highlighted words alongside the sentences around them.</p>
       <pre id="highlighted" tabindex="0"></pre>
     </details>
     <div id="findings"></div>
-    <p class="detail">This early prototype misses many tactics in real political speech. Local model scores are uncalibrated. Assess flagged passages in context and verify claims independently.</p>
+    <p class="detail">Sentinel can miss persuasion or flag harmless wording. A highlight alone cannot tell you what the writer intended or whether a claim is true.</p>
   </section>
 </main>
 <script type="module" src="/sentinel/app.mjs"></script>

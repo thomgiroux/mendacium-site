@@ -17,3 +17,6 @@ th[scope=row] { font-weight: normal; }
 #lineage button:not([data-status=rejected]), #lineage button:hover { background: #e8dcc4; color: #0c0b09; }
 #hypothesis { overflow-wrap: anywhere; }
 @media(max-width: 32rem) { #lineage { font-size: .8rem; } }
+summary { cursor: pointer; font-size: 1.25rem; }
+#ranking td { white-space: nowrap; }
+#comparison { padding-block: .75rem; }

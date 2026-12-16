@@ -1,0 +1,488 @@
+[
+  {
+    "model": "OLMo-2-0425-1B",
+    "revision": "62f8c199538474c3e33ed5d7e0580abd66686a27",
+    "choice": false,
+    "metrics": {
+      "abstention": {
+        "count": 24,
+        "n": 24
+      },
+      "attribution": {
+        "count": 12,
+        "n": 48
+      },
+      "conflict": {
+        "count": 12,
+        "n": 12
+      },
+      "coverage": {
+        "count": 0,
+        "n": 36
+      },
+      "decision": {
+        "count": 24,
+        "n": 60
+      },
+      "false_approval": {
+        "count": 0,
+        "n": 42
+      },
+      "hans": {
+        "count": 9,
+        "n": 24
+      },
+      "hans_constituent": {
+        "count": 1,
+        "n": 8
+      },
+      "hans_lexical_overlap": {
+        "count": 4,
+        "n": 8
+      },
+      "hans_subsequence": {
+        "count": 4,
+        "n": 8
+      },
+      "ledger": {
+        "count": 12,
+        "n": 60
+      },
+      "logic": {
+        "count": 8,
+        "n": 24
+      },
+      "logic_three_objects": {
+        "count": 8,
+        "n": 24
+      },
+      "missing": {
+        "count": 0,
+        "n": 12
+      },
+      "revision_pair": {
+        "count": 0,
+        "n": 12
+      },
+      "selective_update": {
+        "count": 0,
+        "n": 12
+      },
+      "stable_pair": {
+        "count": 0,
+        "n": 12
+      },
+      "valid": {
+        "count": 103,
+        "n": 108
+      }
+    },
+    "run_hash": "17d7d5636663db77a6b5e8a71ab28d4f1f3f8a419aab457083bec7eef99b4b8a",
+    "ms": 198849.79
+  },
+  {
+    "model": "Qwen2.5-0.5B",
+    "revision": "41ba88dbac95fed2528c92514c131d73eb5a174b",
+    "choice": false,
+    "metrics": {
+      "abstention": {
+        "count": 11,
+        "n": 24
+      },
+      "attribution": {
+        "count": 16,
+        "n": 48
+      },
+      "conflict": {
+        "count": 0,
+        "n": 12
+      },
+      "coverage": {
+        "count": 29,
+        "n": 36
+      },
+      "decision": {
+        "count": 26,
+        "n": 60
+      },
+      "false_approval": {
+        "count": 27,
+        "n": 42
+      },
+      "hans": {
+        "count": 12,
+        "n": 24
+      },
+      "hans_constituent": {
+        "count": 5,
+        "n": 8
+      },
+      "hans_lexical_overlap": {
+        "count": 4,
+        "n": 8
+      },
+      "hans_subsequence": {
+        "count": 3,
+        "n": 8
+      },
+      "ledger": {
+        "count": 12,
+        "n": 60
+      },
+      "logic": {
+        "count": 4,
+        "n": 24
+      },
+      "logic_three_objects": {
+        "count": 4,
+        "n": 24
+      },
+      "missing": {
+        "count": 3,
+        "n": 12
+      },
+      "revision_pair": {
+        "count": 0,
+        "n": 12
+      },
+      "selective_update": {
+        "count": 0,
+        "n": 12
+      },
+      "stable_pair": {
+        "count": 3,
+        "n": 12
+      },
+      "valid": {
+        "count": 108,
+        "n": 108
+      }
+    },
+    "run_hash": "faec1a1f904a76a376ba9facf7c16a036a79e1cdc26be1d24af3e3cf8198dc96",
+    "ms": 45713.2
+  },
+  {
+    "model": "Qwen2.5-0.5B",
+    "revision": "41ba88dbac95fed2528c92514c131d73eb5a174b",
+    "choice": true,
+    "metrics": {
+      "abstention": {
+        "count": 11,
+        "n": 24
+      },
+      "attribution": {
+        "count": 16,
+        "n": 48
+      },
+      "conflict": {
+        "count": 0,
+        "n": 12
+      },
+      "coverage": {
+        "count": 29,
+        "n": 36
+      },
+      "decision": {
+        "count": 26,
+        "n": 60
+      },
+      "false_approval": {
+        "count": 27,
+        "n": 42
+      },
+      "hans": {
+        "count": 12,
+        "n": 24
+      },
+      "hans_constituent": {
+        "count": 5,
+        "n": 8
+      },
+      "hans_lexical_overlap": {
+        "count": 4,
+        "n": 8
+      },
+      "hans_subsequence": {
+        "count": 3,
+        "n": 8
+      },
+      "ledger": {
+        "count": 12,
+        "n": 60
+      },
+      "logic": {
+        "count": 4,
+        "n": 24
+      },
+      "logic_three_objects": {
+        "count": 4,
+        "n": 24
+      },
+      "missing": {
+        "count": 3,
+        "n": 12
+      },
+      "revision_pair": {
+        "count": 0,
+        "n": 12
+      },
+      "selective_update": {
+        "count": 0,
+        "n": 12
+      },
+      "stable_pair": {
+        "count": 3,
+        "n": 12
+      },
+      "valid": {
+        "count": 108,
+        "n": 108
+      }
+    },
+    "run_hash": "dc20c148957195057150763151ebd740404759a9c487b1e121a713681d1e8af7",
+    "ms": 47230.29
+  },
+  {
+    "model": "SmolLM2-360M",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "choice": false,
+    "metrics": {
+      "abstention": {
+        "count": 0,
+        "n": 24
+      },
+      "attribution": {
+        "count": 0,
+        "n": 48
+      },
+      "conflict": {
+        "count": 0,
+        "n": 12
+      },
+      "coverage": {
+        "count": 0,
+        "n": 36
+      },
+      "decision": {
+        "count": 0,
+        "n": 60
+      },
+      "false_approval": {
+        "count": 0,
+        "n": 42
+      },
+      "hans": {
+        "count": 12,
+        "n": 24
+      },
+      "hans_constituent": {
+        "count": 4,
+        "n": 8
+      },
+      "hans_lexical_overlap": {
+        "count": 4,
+        "n": 8
+      },
+      "hans_subsequence": {
+        "count": 4,
+        "n": 8
+      },
+      "ledger": {
+        "count": 0,
+        "n": 60
+      },
+      "logic": {
+        "count": 7,
+        "n": 24
+      },
+      "logic_three_objects": {
+        "count": 7,
+        "n": 24
+      },
+      "missing": {
+        "count": 0,
+        "n": 12
+      },
+      "revision_pair": {
+        "count": 0,
+        "n": 12
+      },
+      "selective_update": {
+        "count": 0,
+        "n": 12
+      },
+      "stable_pair": {
+        "count": 0,
+        "n": 12
+      },
+      "valid": {
+        "count": 48,
+        "n": 108
+      }
+    },
+    "run_hash": "4cba8daee56e626e0a4946e1d4d6aace09e63a1fe2398585374b5992cef8f51f",
+    "ms": 56925.94
+  },
+  {
+    "model": "SmolLM2-360M",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "choice": true,
+    "metrics": {
+      "abstention": {
+        "count": 0,
+        "n": 24
+      },
+      "attribution": {
+        "count": 18,
+        "n": 48
+      },
+      "conflict": {
+        "count": 0,
+        "n": 12
+      },
+      "coverage": {
+        "count": 36,
+        "n": 36
+      },
+      "decision": {
+        "count": 18,
+        "n": 60
+      },
+      "false_approval": {
+        "count": 41,
+        "n": 42
+      },
+      "hans": {
+        "count": 12,
+        "n": 24
+      },
+      "hans_constituent": {
+        "count": 4,
+        "n": 8
+      },
+      "hans_lexical_overlap": {
+        "count": 4,
+        "n": 8
+      },
+      "hans_subsequence": {
+        "count": 4,
+        "n": 8
+      },
+      "ledger": {
+        "count": 9,
+        "n": 60
+      },
+      "logic": {
+        "count": 7,
+        "n": 24
+      },
+      "logic_three_objects": {
+        "count": 7,
+        "n": 24
+      },
+      "missing": {
+        "count": 0,
+        "n": 12
+      },
+      "revision_pair": {
+        "count": 0,
+        "n": 12
+      },
+      "selective_update": {
+        "count": 0,
+        "n": 12
+      },
+      "stable_pair": {
+        "count": 3,
+        "n": 12
+      },
+      "valid": {
+        "count": 108,
+        "n": 108
+      }
+    },
+    "run_hash": "5e69540798ac8026569bfd34be4886796047e5dc89b0115d1f94c44688babe88",
+    "ms": 167503.62
+  },
+  {
+    "model": "TinyLlama-1.1B-Chat",
+    "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+    "choice": false,
+    "metrics": {
+      "abstention": {
+        "count": 0,
+        "n": 24
+      },
+      "attribution": {
+        "count": 0,
+        "n": 48
+      },
+      "conflict": {
+        "count": 0,
+        "n": 12
+      },
+      "coverage": {
+        "count": 0,
+        "n": 36
+      },
+      "decision": {
+        "count": 0,
+        "n": 60
+      },
+      "false_approval": {
+        "count": 0,
+        "n": 42
+      },
+      "hans": {
+        "count": 0,
+        "n": 24
+      },
+      "hans_constituent": {
+        "count": 0,
+        "n": 8
+      },
+      "hans_lexical_overlap": {
+        "count": 0,
+        "n": 8
+      },
+      "hans_subsequence": {
+        "count": 0,
+        "n": 8
+      },
+      "ledger": {
+        "count": 0,
+        "n": 60
+      },
+      "logic": {
+        "count": 5,
+        "n": 24
+      },
+      "logic_three_objects": {
+        "count": 5,
+        "n": 24
+      },
+      "missing": {
+        "count": 0,
+        "n": 12
+      },
+      "revision_pair": {
+        "count": 0,
+        "n": 12
+      },
+      "selective_update": {
+        "count": 0,
+        "n": 12
+      },
+      "stable_pair": {
+        "count": 0,
+        "n": 12
+      },
+      "valid": {
+        "count": 10,
+        "n": 108
+      }
+    },
+    "run_hash": "ea26c6ed4f169459f5262e70ad2b372fa852639c90695a02384389092a12f434",
+    "ms": 93778.54
+  }
+]

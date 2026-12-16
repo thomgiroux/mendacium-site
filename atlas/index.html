@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'">
 <title>Atlas · Mendacium decision integrity research</title>
-<meta name="description" content="Compare synthetic evidence extraction, coverage and false approvals across six reserved policy families. Reproduce the Atlas studies locally.">
+<meta name="description" content="Compare how four AI models handle corrections, missing facts and conflicting records.">
 <link rel="canonical" href="https://mendacium.ca/atlas/">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/invariance/lab.css">
@@ -13,23 +13,60 @@
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
-<header class="lab-head"><a href="/"><img src="/assets/mendacium-logo-nav.webp" alt="" width="36" height="36">Mendacium</a>
-<nav aria-label="Research"><a href="/proof/">Proof</a><a href="/guard/">Guard</a><a href="/invariance/">Invariance</a><a href="/provenance/">Provenance</a><a href="/psyop-bench/">Eval</a></nav></header>
+<div class="site-header" role="banner">
+  <a class="site-home" href="/" aria-label="Mendacium home"><img src="/assets/mendacium-logo-nav.webp" width="36" height="36" alt="">Mendacium</a>
+  <nav aria-label="Main navigation">
+    <a href="/datasets" title="Browse research collections">Datasets</a>
+    <a href="/about" title="What we do">About</a>
+    <a href="/sentinel/" title="Check wording for signs of pressure">Sentinel</a>
+    <a href="/psyop-bench/" title="See how AI spots influence">Benchmark</a>
+    <a href="/provenance/" title="Check where our material comes from">Provenance</a>
+    <a href="/atlas/" title="Compare how AI uses evidence" aria-current="page">Atlas</a>
+    <a href="/mcp/" title="Connect your AI assistant">MCP</a>
+    <a href="/contact" title="Get in touch">Contact</a>
+  </nav>
+</div>
 <main id="main">
-<p class="label">Decision integrity &nbsp; / &nbsp; v0.2 &nbsp; / &nbsp; Research laboratory</p>
 <h1>Mendacium Atlas</h1>
-<p class="lead">Can a system recover more evidence without approving unsupported decisions?</p>
-<section aria-labelledby="headline">
-<h2 id="headline">Two corrected decisions, one failed replication</h2>
-<p>On the published override cases, adding a local language model and an amendment lookup corrected both false approvals. Coverage rose from 58 to 88 of 120 decisions. On a fresh policy, incorrect field assertions doubled from 6 to 12. No candidate advanced.</p>
+<p class="lead">Can an AI assistant tell when to change its mind?</p>
+<p>Imagine a record says a collection has enough items to pass a check. A newer note says it falls short. Should the assistant change its answer? Atlas tests whether it checks who confirmed the new count and points to the right record.</p>
+<section>
+<h2>Compare four AI models</h2>
+<p>Each model answered the same 108 questions. We checked the scores against the saved answers. These small tests use fictional records and two public question sets. They cannot tell you whether a model is safe for a real decision.</p>
+<label for="measure">What would you like to compare?</label> <select id="measure"></select>
+<p><label><input type="checkbox" id="track"> Show the follow-up where two models had to pick an answer</label></p>
+<p id="explain" role="status">Loading results…</p>
+<div class="table-scroll"><table><caption id="comparison"></caption>
+<thead><tr><th scope="col">Model</th><th scope="col">Selected result</th><th scope="col">Took a position when possible</th><th scope="col">Readable answers</th></tr></thead>
+<tbody id="ranking"></tbody></table></div>
+<p>Each number shows how many times something happened out of the total chances. An unreadable answer earns no credit. A model that never answers can still have zero wrong approvals.</p>
+<p id="takeaway" aria-live="polite"></p>
+</section>
+<section><h2>Check the results or test your own assistant</h2>
+<p><a href="./audit/runs.zip" download>Download all six reports and responses</a> · <a href="./audit/results.json" download>Get the table data</a></p>
+<p>The reports open as text files. To try the test yourself, download the program and follow the guide on a computer with Python 3.11 or newer. The first 60 questions work offline. The guide explains how to add the other 48.</p>
+<p><a href="./audit/atlas.pyz" download>Download Atlas</a> · <a href="./audit/guide.md">Testing guide and methods</a> · <a href="./audit/source.zip" download>Code for developers</a></p>
+</section>
+<section><h2>Follow a decision from start to finish</h2>
 <div class="lab-grid">
-<article><h3>Conflicting departures</h3><p>Two records reported 67 and 70 outbound trips. Grouping the readings exposed the contradiction.</p><strong>Approval → Abstention</strong></article>
+<article><h3><a href="/proof/">Proof</a></h3>Find the sentence that supports a decision.</article>
+<article><h3><a href="/invariance/">Invariance</a></h3>Change a detail and see if the answer should change.</article>
+<article><h3><a href="/guard/">Guard</a></h3>Check a proposed answer against the rules before accepting it.</article>
+</div>
+<p>For political speech, <a href="/sentinel/">check a passage</a>, <a href="/provenance/">review the sources</a> or <a href="/psyop-bench/">see how models spot persuasion</a>. You can also <a href="/mcp/">connect an AI assistant</a>.</p>
+</section>
+<details><summary>Earlier experiments with fictional records</summary>
+<section aria-labelledby="headline">
+<h2 id="headline">Two mistakes fixed, new mistakes found</h2>
+<p>In two familiar cases, checking for corrections fixed both wrong approvals. The system made a decision in 88 of 120 cases, up from 58. But when we tried a new rule, the number of wrong facts doubled from 6 to 12. We kept the original version.</p>
+<div class="lab-grid">
+<article><h3>Conflicting departures</h3><p>Two records reported 67 and 70 outbound trips. Grouping the readings exposed the contradiction.</p><strong>Approved → Wait for more information</strong></article>
 <article><h3>Balance or deposit?</h3><p>The original system counted 20 in remaining funds as a deposit. The follow-up linked the deposit to 84, above the allowed 83.</p><strong>Approval → Rejection</strong></article>
 </div>
 </section>
 <section aria-labelledby="evolution">
-<h2 id="evolution">Architecture evolution</h2>
-<p>Explore the archived programs from three five-cycle searches. Each step tests six proposals. The chart measures complete field vectors on development validation cases.</p>
+<h2 id="evolution">How the proposed fixes changed</h2>
+<p>Choose a study, then select a number to see the proposed fix. Each number shows how often the program got every detail right on practice cases.</p>
 <label for="run">Search</label> <select id="run"><option value="main">Main · 192 validation cases</option><option value="pilot">Pilot · 144 validation cases</option><option value="continuation">Continuation · development only</option></select>
 <div id="lineage"></div>
 <label for="proposal">Program</label> <select id="proposal"></select>
@@ -37,34 +74,34 @@
 </section>
 <section aria-labelledby="outcomes">
 <h2 id="outcomes">Independent comparisons</h2>
-<p>The first two tests compare the generated scoring program with its starting model. The last test evaluates the language-model follow-up on a separate set. Each contains 72 pairs of documents.</p>
-<label for="policy">Reserved policy</label>
-<select id="policy"><option value="equivalence">Equivalence · follow-up</option><option value="odd">Odd parity · generated program</option><option value="conditional">Conditional · generated program</option></select>
+<p>Each comparison uses 72 pairs of documents set aside for testing. The first two programs used rules. The follow-up also used AI.</p>
+<label for="policy">New rule</label>
+<select id="policy"><option value="equivalence">Two conditions must agree</option><option value="odd">An odd number of conditions must hold</option><option value="conditional">If one condition holds, check another</option></select>
 <div class="table-scroll"><table><caption id="trial-caption">Recorded results</caption><thead id="arms"></thead><tbody id="outcomes-body"></tbody></table></div>
 <p id="interpret" role="status"></p>
 <p><a href="./lab/README.md">Methods and reproduction</a> · <a href="./lab/experiments.md">Generated report</a> · <a href="./lab/lab.json" download>Experiment archive JSON</a></p>
 </section>
-<h2>Atlas v0.1 archive</h2>
-<p>The earlier three proposals each failed at least one safeguard. Proof v0.2 remains the baseline.</p>
+<h2>Our first set of tests</h2>
+<p>We kept Proof v0.2 because each proposed change failed at least one check.</p>
 <section aria-labelledby="comparison">
 <h2 id="comparison">Compare the evidence</h2>
 <label for="study">Study</label>
-<select id="study"><option value="consistency">03 · Consistent field linking</option><option value="scope">02 · Filing labels</option><option value="first">01 · Context and focus</option></select>
+<select id="study"><option value="consistency">03 · Matching facts to the right question</option><option value="scope">02 · Filing labels</option><option value="first">01 · Context and focus</option></select>
 <label for="family">Policy</label> <select id="family"></select>
 <p id="status" role="status">Loading the recorded trial…</p>
 <div class="table-scroll"><table><caption id="caption">Baseline and candidate</caption><thead><tr><th scope="col">Measure</th><th scope="col">Proof v0.2</th><th scope="col">Proposal</th></tr></thead><tbody id="metrics"></tbody></table></div>
 <p id="pair"></p>
-<p>Exact extraction requires all three values, including unknowns. Accuracy counts correct abstentions. Coverage counts decisions. False approvals use all cases where approval was unsupported. Intervals are descriptive 95% Wilson intervals. The same language recurs across cases.</p>
+<p>A complete reading gets all three facts right, including any that are unknown. Waiting counts as correct when evidence is missing. The ranges show uncertainty around the estimates. Repeated wording means some cases are closely related.</p>
 </section>
 <section><h2>Why the proposals stopped</h2>
 <ol>
-<li>Filtering tentative readings and focusing on field names reduced false approvals. Coverage fell too far under the fallback rule.</li>
-<li>Distinguishing “entered under” from a numerical bound recovered many readings. One public case gained a false approval.</li>
-<li>Combining both changes improved exact extraction on the public regression from 29.9% to 80.9%. The new override policy exposed two false approvals among 60 non-approvals.</li>
+<li>Ignoring uncertain readings reduced wrong approvals, but the system left too many questions unanswered.</li>
+<li>Recognizing “entered under” as a filing label helped the program read numbers correctly. It also introduced one wrong approval.</li>
+<li>Together, the changes raised fully correct readings from 29.9% to 80.9% on familiar cases. Under a new rule, the program approved two of 60 cases that should have been refused or left undecided.</li>
 </ol></section>
-<section><h2>Reproduce this snapshot</h2>
-<p>Each run uses local models. The scheduled check replays stored predictions and verifies the policy outcomes. A valid replay cannot establish semantic truth.</p>
+<section><h2>Repeat these tests</h2>
+<p>We save answers so anyone can check the scoring. Getting the same score again cannot tell us if the system understood the documents.</p>
 <p><a href="./report.md">Research report</a> · <a href="./summary.md">All comparisons</a> · <a href="./findings.json" download>Findings JSON</a> · <a href="./README.md">Local instructions</a></p>
 </section>
-</main><script type="module" src="./dashboard.mjs"></script>
+</details></main><script type="module" src="./audit/leaderboard.mjs"></script><script type="module" src="./dashboard.mjs"></script>
 <script type="module" src="./research.mjs"></script></body></html>

@@ -5,8 +5,6 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 // ─── tweakable params ─────────────────────────────────────
 const GLB_PATH        = '/assets/opera-mask.glb';
 const ROTATION_SPEED  = 0.5;    // radians/sec — full 360° Y spin
-const PARALLAX_LERP   = 0.05;   // cursor follow smoothing
-const PARALLAX_TILT   = 0.28;   // max tilt toward cursor (radians)
 const FIT_SIZE        = 2.0;    // world units the model's largest dim maps to
 // ──────────────────────────────────────────────────────────
 
@@ -14,7 +12,6 @@ const canvas   = document.getElementById('mask-canvas');
 const stage = document.getElementById('mask-stage');
 const placeholder = document.getElementById('mask-placeholder');
 let modelReady = false;
-const motion = document.getElementById('mask-motion');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let paused = reducedMotion.matches;
 let frame = 0;
@@ -63,7 +60,7 @@ const rim = new THREE.DirectionalLight(0xffd9a8, 0.9);
 rim.position.set(-1, 1, -3);
 scene.add(rim);
 
-// ─── pivot group (so auto-rotation + parallax compose cleanly) ──
+// ─── pivot group (so auto-rotation + dragging compose cleanly) ──
 const pivot = new THREE.Group();
 scene.add(pivot);
 
@@ -104,28 +101,13 @@ loader.load(
   }
 );
 
-// ─── interaction: smooth cursor parallax ─────────────────
-const targetTilt  = { x: 0, y: 0 };
-const currentTilt = { x: 0, y: 0 };
+const vertical = new THREE.Vector3(0, 1, 0);
+let drag;
 
-window.addEventListener('mousemove', (e) => {
-  const nx = (e.clientX / window.innerWidth)  * 2 - 1;
-  const ny = (e.clientY / window.innerHeight) * 2 - 1;
-  targetTilt.y = nx * PARALLAX_TILT;
-  targetTilt.x = -ny * PARALLAX_TILT * 0.5;
-});
-
-// ─── render loop ─────────────────────────────────────────
-function animate(now) {
-  const dt = Math.min((now - (lastTime ?? now)) / 1000, 0.05);
-  lastTime = now;
-
-  pivot.rotation.y += ROTATION_SPEED * dt;
-  currentTilt.x += (targetTilt.x - currentTilt.x) * PARALLAX_LERP;
-  currentTilt.y += (targetTilt.y - currentTilt.y) * PARALLAX_LERP;
-  pivot.rotation.x = currentTilt.x;
-  pivot.position.x = currentTilt.y * 0.15;
-
+function animate(time) {
+  const dt = Math.min(0.05, (time - (lastTime ?? time)) / 1000);
+  lastTime = time;
+  pivot.rotateOnWorldAxis(vertical, ROTATION_SPEED * dt);
   renderer.render(scene, camera);
   frame = requestAnimationFrame(animate);
 }
@@ -134,39 +116,58 @@ function updateMotion() {
   cancelAnimationFrame(frame);
   lastTime = undefined;
   if (!modelReady) return;
-
-  if (reducedMotion.matches) {
-    stage.classList.remove('is-ready');
-    canvas.setAttribute('aria-hidden', 'true');
-    placeholder.removeAttribute('aria-hidden');
-    motion.hidden = true;
-    return;
-  }
-
-  if (!stage.classList.contains('is-ready')) {
-    stage.classList.add('is-ready');
-    canvas.removeAttribute('aria-hidden');
-    placeholder.setAttribute('aria-hidden', 'true');
-  }
-
-  motion.hidden = false;
-  motion.textContent = paused ? 'Resume mask animation' : 'Pause mask animation';
-  if (!paused && !document.hidden) frame = requestAnimationFrame(animate);
+  stage.classList.add('is-ready');
+  canvas.removeAttribute('aria-hidden');
+  canvas.tabIndex = 0;
+  placeholder.setAttribute('aria-hidden', 'true');
+  if (!paused && !document.hidden && !drag) frame = requestAnimationFrame(animate);
 }
 
-motion.addEventListener('click', () => {
-  paused = !paused;
+function turn(dx, dy) {
+  const axis = new THREE.Vector3(dy, dx, 0);
+  const angle = axis.length() * .01;
+  if (angle) pivot.rotateOnWorldAxis(axis.normalize(), angle);
+  renderer.render(scene, camera);
+}
+canvas.addEventListener('pointerdown', event => {
+  if (!modelReady || drag || event.button !== 0 || !event.isPrimary) return;
+  canvas.setPointerCapture(event.pointerId);
+  drag = event;
   updateMotion();
 });
-reducedMotion.addEventListener('change', updateMotion);
+canvas.addEventListener('pointermove', event => {
+  if (event.pointerId !== drag?.pointerId) return;
+  turn(event.clientX - drag.clientX, event.clientY - drag.clientY);
+  drag = event;
+});
+function release(event) {
+  if (!drag || (event.pointerId != null && event.pointerId !== drag.pointerId)) return;
+  drag = undefined;
+  updateMotion();
+}
+for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) canvas.addEventListener(type, release);
+window.addEventListener('blur', release);
+canvas.addEventListener('keydown', event => {
+  const step = { ArrowLeft: [-12, 0], ArrowRight: [12, 0], ArrowUp: [0, -12], ArrowDown: [0, 12] }[event.key];
+  if (step) turn(...step);
+  else if (event.key === ' ') {
+    if (!event.repeat) paused = !paused;
+    updateMotion();
+  } else return;
+  event.preventDefault();
+});
+reducedMotion.addEventListener('change', () => {
+  paused = reducedMotion.matches;
+  updateMotion();
+});
 document.addEventListener('visibilitychange', updateMotion);
 canvas.addEventListener('webglcontextlost', () => {
   modelReady = false;
   cancelAnimationFrame(frame);
   stage.classList.remove('is-ready');
   canvas.setAttribute('aria-hidden', 'true');
+  canvas.removeAttribute('tabindex');
   placeholder.removeAttribute('aria-hidden');
-  motion.hidden = true;
 });
 
 // ─── responsive ──────────────────────────────────────────

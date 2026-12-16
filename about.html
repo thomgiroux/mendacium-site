@@ -6,11 +6,11 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>About | Mendacium</title>
-<meta name="description" content="Learn how Mendacium selects source records, documents reuse terms, and evaluates annotations for research on political influence.">
+<meta name="description" content="Learn how we study persuasion and check AI answers.">
 <link rel="canonical" href="https://mendacium.ca/about.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="About | Mendacium">
-<meta property="og:description" content="Learn how Mendacium selects source records, documents reuse terms, and evaluates annotations for research on political influence.">
+<meta property="og:description" content="Learn how we study persuasion and check AI answers.">
 <meta property="og:url" content="https://mendacium.ca/about.html">
 <meta property="og:image" content="https://mendacium.ca/assets/mendacium-logo.png">
 <link rel="icon" href="/assets/mendacium-logo-nav.webp" type="image/webp">
@@ -373,17 +373,19 @@
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
 
-  <header class="chrome">
-    <a class="brand" href="index.html"><img class="brand-logo" src="assets/mendacium-logo-nav.webp" alt="" width="36" height="36" decoding="async" />Mendacium</a>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="datasets.html">Datasets</a>
-      <a href="about.html" class="active" aria-current="page">About</a>
-      <a href="index.html">Home</a>
-      <a href="/sentinel/">Sentinel</a>
-      <a href="/psyop-bench/">Benchmark</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </header>
+  <div class="site-header" role="banner">
+  <a class="site-home" href="/" aria-label="Mendacium home"><img src="/assets/mendacium-logo-nav.webp" width="36" height="36" alt="">Mendacium</a>
+  <nav aria-label="Main navigation">
+    <a href="/datasets" title="Browse research collections">Datasets</a>
+    <a href="/about" title="What we do" aria-current="page">About</a>
+    <a href="/sentinel/" title="Check wording for signs of pressure">Sentinel</a>
+    <a href="/psyop-bench/" title="See how AI spots influence">Benchmark</a>
+    <a href="/provenance/" title="Check where our material comes from">Provenance</a>
+    <a href="/atlas/" title="Compare how AI uses evidence">Atlas</a>
+    <a href="/mcp/" title="Connect your AI assistant">MCP</a>
+    <a href="/contact" title="Get in touch">Contact</a>
+  </nav>
+</div>
 
   <main class="wrap" id="main" tabindex="-1">
 
@@ -395,21 +397,21 @@
     <!-- ───── Section 1 — Positioning ───── -->
     <section class="block">
       <h2 class="sec-title">What is Mendacium?</h2>
-      <p class="lede">Mendacium publishes datasets and benchmarks for studying rhetorical influence in political and institutional speech. We start with attributable records and document how they become research data.</p>
+      <p class="lede">We study how people use words to persuade and how AI responds to pressure. You can <a href="/sentinel/">check a passage</a> or <a href="/atlas/">see how AI handles conflicting evidence</a>.</p>
 
       <div class="cols">
         <div>
           <div class="subhead">What we provide</div>
           <ul class="clean">
-            <li>Multilingual political speech corpora</li>
-            <li>Documented influence-tactic annotations</li>
-            <li>A model evaluation benchmark</li>
+            <li>Political speeches in several languages</li>
+            <li>Examples of persuasive wording</li>
+            <li>Tests for AI assistants</li>
           </ul>
         </div>
         <div>
           <div class="subhead">Who uses this work</div>
           <ul class="clean">
-            <li>Computational social science researchers</li>
+            <li>Social scientists</li>
             <li>Political communication researchers</li>
             <li>AI evaluation and safety teams</li>
             <li>Civil society researchers</li>
@@ -420,40 +422,40 @@
 
     <!-- ───── Section 2 — Dataset Design ───── -->
     <section class="block">
-      <h2 class="sec-title">What makes our datasets defensible?</h2>
+      <h2 class="sec-title">How can you check our work?</h2>
 
       <div class="feature-grid">
         <div class="feature">
           <div class="q">Traceable sources</div>
-          <div class="q-desc">Start from source records that readers can identify and consult.</div>
+          <div class="q-desc">We look for original records that readers can check.</div>
         </div>
         <div class="feature">
-          <div class="q">Documented reuse</div>
-          <div class="q-desc">Use CC0, CC BY 4.0, or public-domain sources and document the applicable terms.</div>
+          <div class="q">Permission to share</div>
+          <div class="q-desc">We check which passages people can reuse. <a href="/provenance/">See what still needs review.</a></div>
         </div>
         <div class="feature">
-          <div class="q">Transparent annotations</div>
-          <div class="q-desc">Dataset cards explain label definitions, annotation methods, and known limitations.</div>
+          <div class="q">What labels mean</div>
+          <div class="q-desc">Each collection explains the labels, who added them and where they might be wrong.</div>
         </div>
         <div class="feature">
-          <div class="q">Reproducible evaluation</div>
-          <div class="q-desc">Benchmark releases identify the item set, prompts, and scorer used.</div>
+          <div class="q">Repeatable tests</div>
+          <div class="q-desc">We explain what we asked and how we scored the answers.</div>
         </div>
       </div>
 
       <div class="taxonomy">
-        <div class="subhead">Taxonomy — coverage areas</div>
+        <div class="subhead">What we look for</div>
         <div class="tax-row">
           <div class="tax-name">Political rhetoric</div>
-          <div class="tax-detail">Influence tactics as they appear in political and institutional speech.</div>
+          <div class="tax-detail">How officials and institutions try to persuade an audience.</div>
         </div>
         <div class="tax-row">
           <div class="tax-name">Influence tactics</div>
-          <div class="tax-detail">Categories include appeals to fear, false dichotomies, social proof, and loaded language.</div>
+          <div class="tax-detail">For example, a speaker may appeal to fear, leave out other choices or suggest everyone already agrees.</div>
         </div>
         <div class="tax-row">
           <div class="tax-name">Interpretation limits</div>
-          <div class="tax-detail">An annotation describes the language in a passage. It cannot establish the speaker’s intent or the truth of a claim.</div>
+          <div class="tax-detail">A label describes the words in a passage. It cannot establish the speaker’s intent or the truth of a claim.</div>
         </div>
       </div>
     </section>
@@ -473,15 +475,15 @@
         <div class="step">
           <div class="num">02</div>
           <div>
-            <div class="step-title">Document annotation</div>
-            <div class="step-body">Apply the release taxonomy to chunks of source text and record the annotation method and model where applicable.</div>
+            <div class="step-title">Explain each label</div>
+            <div class="step-body">Label each passage and record how we chose the label, including which AI helped.</div>
           </div>
         </div>
         <div class="step">
           <div class="num">03</div>
           <div>
             <div class="step-title">Publish and evaluate</div>
-            <div class="step-body">Publish source and licensing notes, label definitions, and limitations in the dataset card. Report benchmark results against a named release.</div>
+            <div class="step-body">Explain where the passages came from, how others can use them, and which version we tested.</div>
           </div>
         </div>
       </div>

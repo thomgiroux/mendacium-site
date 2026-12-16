@@ -6,6 +6,9 @@ on:
   pull_request:
     paths:
       - 'atlas/**'
+      - 'atlas_audit/**'
+      - 'audit_runs/**'
+      - 'scripts/package-audit.py'
       - 'evals/atlas.py'
       - 'invariance/**'
       - 'proof/semantic/**'
@@ -27,3 +30,8 @@ jobs:
       - run: python3 -m atlas.replay.report
       - run: python3 -m atlas.lab.report
       - run: cat atlas/summary.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Rescore the public comparison against pinned sources
+        if: github.event_name == 'pull_request'
+        run: |
+          python3 -m atlas_audit fetch "$RUNNER_TEMP/cache"
+          python3 scripts/package-audit.py --cache "$RUNNER_TEMP/cache"

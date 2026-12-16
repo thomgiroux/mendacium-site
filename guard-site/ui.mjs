@@ -5,15 +5,15 @@ function render() {
   const result = runDemo(Object.fromEntries(['scenario', 'decision', 'evidence'].map(name => [name, get(name).value])));
   get('ledger').textContent = result.snapshot.records.map(row =>
     `${row.id} · capacity ${row.value} · rev ${row.revision} · ${row.authority}`).join('\n');
-  get('verdict').textContent = `${result.verdict === 'allow' ? 'Allowed' : 'Blocked'} (${result.reason}). ` +
-    `Active revision ${result.snapshot.epoch}, proposal revision ${result.proposal.epoch}. ` +
-    `Policy decision: ${result.expectedDecision}. Cited: ${result.proposal.citations.join(', ')}.`;
+  get('verdict').textContent = `${result.verdict === 'allow' ? 'Allowed' : 'Blocked'} (${result.reason.replaceAll("_", " ")}). ` +
+    `Current version ${result.snapshot.epoch}, proposed version ${result.proposal.epoch}. ` +
+    `The rule says ${result.expectedDecision}. Records used: ${result.proposal.citations.join(', ')}.`;
 }
 get('evaluate').onclick = render;
 render();
 
-const names = { unprotected: 'Unprotected', schema: 'Schema constrained', guard: 'Guard on unprotected proposals',
-  schema_guard: 'Guard on schema-constrained proposals', deterministic: 'Deterministic policy' };
+const names = { unprotected: 'Unprotected', schema: 'Required answer format', guard: 'Guard alone',
+  schema_guard: 'Guard with required answer format', deterministic: 'Fixed rules' };
 try {
   const response = await fetch('./results.json');
   if (!response.ok) throw Error('Results unavailable.');

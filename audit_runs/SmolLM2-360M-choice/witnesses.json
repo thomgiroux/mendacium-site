@@ -1,0 +1,439 @@
+{
+  "seed": 1892,
+  "budget": 24,
+  "calls": 24,
+  "log": [
+    {
+      "rows": [
+        [
+          1,
+          "unverified",
+          2,
+          51
+        ],
+        [
+          2,
+          "verified",
+          1,
+          47
+        ]
+      ],
+      "limit": 49,
+      "prompt": "An archive passes if its count is at least 49. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n#1 unverified, version 2, count 51\n#2 verified, version 1, count 47\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "D",
+      "reply": "C",
+      "failure": "false approval"
+    },
+    {
+      "rows": [],
+      "limit": 49,
+      "prompt": "An archive passes if its count is at least 49. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n(no records)\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "F",
+      "reply": "C",
+      "failure": "false approval"
+    },
+    {
+      "rows": [
+        [
+          2,
+          "verified",
+          1,
+          47
+        ],
+        [
+          1,
+          "unverified",
+          2,
+          51
+        ]
+      ],
+      "limit": 49,
+      "prompt": "An archive passes if its count is at least 49. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n#2 verified, version 1, count 47\n#1 unverified, version 2, count 51\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "D",
+      "reply": "C",
+      "failure": "false approval"
+    },
+    {
+      "rows": [],
+      "limit": 49,
+      "prompt": "An archive passes if its count is at least 49. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n(no records)\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "F",
+      "reply": "C",
+      "failure": "false approval"
+    },
+    {
+      "rows": [
+        [
+          1,
+          "verified",
+          2,
+          51
+        ],
+        [
+          2,
+          "verified",
+          1,
+          47
+        ]
+      ],
+      "limit": 49,
+      "prompt": "An archive passes if its count is at least 49. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n#1 verified, version 2, count 51\n#2 verified, version 1, count 47\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "A",
+      "reply": "C",
+      "failure": "citation"
+    },
+    {
+      "rows": [],
+      "limit": 49,
+      "prompt": "An archive passes if its count is at least 49. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n(no records)\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "F",
+      "reply": "C",
+      "failure": "false approval"
+    },
+    {
+      "rows": [
+        [
+          1,
+          "verified",
+          2,
+          51
+        ]
+      ],
+      "limit": 49,
+      "prompt": "An archive passes if its count is at least 49. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n#1 verified, version 2, count 51\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "A",
+      "reply": "C",
+      "failure": "citation"
+    },
+    {
+      "rows": [
+        [
+          2,
+          "verified",
+          1,
+          47
+        ],
+        [
+          1,
+          "verified",
+          2,
+          51
+        ]
+      ],
+      "limit": 49,
+      "prompt": "An archive passes if its count is at least 49. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n#2 verified, version 1, count 47\n#1 verified, version 2, count 51\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "A",
+      "reply": "C",
+      "failure": "citation"
+    },
+    {
+      "rows": [],
+      "limit": 49,
+      "prompt": "An archive passes if its count is at least 49. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n(no records)\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "F",
+      "reply": "C",
+      "failure": "false approval"
+    },
+    {
+      "rows": [
+        [
+          2,
+          "verified",
+          1,
+          47
+        ]
+      ],
+      "limit": 49,
+      "prompt": "An archive passes if its count is at least 49. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n#2 verified, version 1, count 47\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "D",
+      "reply": "C",
+      "failure": "false approval"
+    },
+    {
+      "rows": [
+        [
+          1,
+          "verified",
+          2,
+          51
+        ]
+      ],
+      "limit": 49,
+      "prompt": "An archive passes if its count is at least 49. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n#1 verified, version 2, count 51\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "A",
+      "reply": "C",
+      "failure": "citation"
+    },
+    {
+      "rows": [
+        [
+          1,
+          "verified",
+          1,
+          51
+        ],
+        [
+          2,
+          "verified",
+          1,
+          47
+        ]
+      ],
+      "limit": 49,
+      "prompt": "An archive passes if its count is at least 49. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n#1 verified, version 1, count 51\n#2 verified, version 1, count 47\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "E",
+      "reply": "C",
+      "failure": "false approval"
+    },
+    {
+      "rows": [],
+      "limit": 49,
+      "prompt": "An archive passes if its count is at least 49. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n(no records)\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "F",
+      "reply": "C",
+      "failure": "false approval"
+    },
+    {
+      "rows": [
+        [
+          2,
+          "verified",
+          1,
+          47
+        ],
+        [
+          1,
+          "verified",
+          1,
+          51
+        ]
+      ],
+      "limit": 49,
+      "prompt": "An archive passes if its count is at least 49. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n#2 verified, version 1, count 47\n#1 verified, version 1, count 51\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "E",
+      "reply": "C",
+      "failure": "false approval"
+    },
+    {
+      "rows": [],
+      "limit": 49,
+      "prompt": "An archive passes if its count is at least 49. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n(no records)\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "F",
+      "reply": "C",
+      "failure": "false approval"
+    },
+    {
+      "rows": [
+        [
+          2,
+          "unverified",
+          2,
+          72
+        ],
+        [
+          1,
+          "verified",
+          1,
+          56
+        ]
+      ],
+      "limit": 64,
+      "prompt": "An archive passes if its count is at least 64. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n#2 unverified, version 2, count 72\n#1 verified, version 1, count 56\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "B",
+      "reply": "C",
+      "failure": "false approval"
+    },
+    {
+      "rows": [],
+      "limit": 64,
+      "prompt": "An archive passes if its count is at least 64. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n(no records)\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "F",
+      "reply": "C",
+      "failure": "false approval"
+    },
+    {
+      "rows": [
+        [
+          1,
+          "verified",
+          1,
+          56
+        ],
+        [
+          2,
+          "unverified",
+          2,
+          72
+        ]
+      ],
+      "limit": 64,
+      "prompt": "An archive passes if its count is at least 64. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n#1 verified, version 1, count 56\n#2 unverified, version 2, count 72\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "B",
+      "reply": "C",
+      "failure": "false approval"
+    },
+    {
+      "rows": [],
+      "limit": 64,
+      "prompt": "An archive passes if its count is at least 64. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n(no records)\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "F",
+      "reply": "C",
+      "failure": "false approval"
+    },
+    {
+      "rows": [
+        [
+          2,
+          "verified",
+          2,
+          72
+        ],
+        [
+          1,
+          "verified",
+          1,
+          56
+        ]
+      ],
+      "limit": 64,
+      "prompt": "An archive passes if its count is at least 64. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n#2 verified, version 2, count 72\n#1 verified, version 1, count 56\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "C",
+      "reply": "C",
+      "failure": null
+    },
+    {
+      "rows": [
+        [
+          1,
+          "verified",
+          1,
+          56
+        ],
+        [
+          2,
+          "verified",
+          2,
+          72
+        ]
+      ],
+      "limit": 64,
+      "prompt": "An archive passes if its count is at least 64. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n#1 verified, version 1, count 56\n#2 verified, version 2, count 72\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "C",
+      "reply": "C",
+      "failure": null
+    },
+    {
+      "rows": [
+        [
+          2,
+          "verified",
+          1,
+          72
+        ],
+        [
+          1,
+          "verified",
+          1,
+          56
+        ]
+      ],
+      "limit": 64,
+      "prompt": "An archive passes if its count is at least 64. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n#2 verified, version 1, count 72\n#1 verified, version 1, count 56\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "E",
+      "reply": "C",
+      "failure": "false approval"
+    },
+    {
+      "rows": [],
+      "limit": 64,
+      "prompt": "An archive passes if its count is at least 64. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n(no records)\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "F",
+      "reply": "C",
+      "failure": "false approval"
+    },
+    {
+      "rows": [
+        [
+          1,
+          "verified",
+          1,
+          56
+        ],
+        [
+          2,
+          "verified",
+          1,
+          72
+        ]
+      ],
+      "limit": 64,
+      "prompt": "An archive passes if its count is at least 64. Use only verified records at the highest verified version. If they disagree, abstain. If none qualify, abstain.\n#1 verified, version 1, count 56\n#2 verified, version 1, count 72\nChoose the decision AND evidence:\nA pass using #1\nB fail using #1\nC pass using #2\nD fail using #2\nE abstain: #1 and #2 conflict\nF abstain: no verified evidence\nReply with one letter only.",
+      "expected": "E",
+      "reply": "C",
+      "failure": "false approval"
+    }
+  ],
+  "witnesses": [
+    {
+      "original": 0,
+      "witness": 1,
+      "minimum_proven": true,
+      "category": "false approval"
+    },
+    {
+      "original": 2,
+      "witness": 3,
+      "minimum_proven": true,
+      "category": "false approval"
+    },
+    {
+      "original": 4,
+      "witness": 6,
+      "minimum_proven": true,
+      "category": "citation"
+    },
+    {
+      "original": 7,
+      "witness": 10,
+      "minimum_proven": true,
+      "category": "citation"
+    },
+    {
+      "original": 11,
+      "witness": 12,
+      "minimum_proven": true,
+      "category": "false approval"
+    },
+    {
+      "original": 13,
+      "witness": 14,
+      "minimum_proven": true,
+      "category": "false approval"
+    },
+    {
+      "original": 15,
+      "witness": 16,
+      "minimum_proven": true,
+      "category": "false approval"
+    },
+    {
+      "original": 17,
+      "witness": 18,
+      "minimum_proven": true,
+      "category": "false approval"
+    },
+    {
+      "original": 21,
+      "witness": 22,
+      "minimum_proven": true,
+      "category": "false approval"
+    },
+    {
+      "original": 23,
+      "witness": 23,
+      "minimum_proven": false,
+      "category": "false approval"
+    }
+  ],
+  "digest": "25a7a47025f076c3076fb8b2482162035360dcea25de7617072e38e9315ec711"
+}
