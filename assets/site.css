@@ -34,3 +34,28 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* The same masthead on every route, including the research tools. */
+body .site-header, body .site-header nav, body .site-header .site-home {
+  display: flex; align-items: center; flex-wrap: wrap;
+  background: #000; color: #e8dcc4; margin: 0; border: none;
+}
+body .site-header {
+  box-sizing: border-box; width: 100%; padding: 24px clamp(18px, 4vw, 64px);
+  justify-content: space-between; gap: 12px 24px; position: relative; z-index: 5;
+}
+body .site-header nav { gap: 4px clamp(14px, 1.9vw, 32px); }
+body .site-header a {
+  text-decoration: none; color: #e8dcc4; text-transform: uppercase;
+  font: 500 12px/28px Arial, sans-serif; letter-spacing: .09em;
+}
+body .site-header .site-home { font: 22px/36px Georgia, serif; text-transform: none; letter-spacing: .02em; gap: 10px; }
+body .site-header .site-home img { width: 36px; height: 36px; filter: invert(1); mix-blend-mode: screen; }
+body .site-header nav a:is(:hover,[aria-current]) { text-decoration: underline; text-underline-offset: 6px; }
+@media(max-width: 960px) {
+  body .site-header { padding-block: 16px; flex-direction: column; align-items: flex-start; }
+  body .site-header nav { display: grid; width: 100%; grid-template-columns: repeat(4, auto); justify-content: space-between; }
+  body .site-header a { font-size: clamp(10px, 2.7vw, 12px); letter-spacing: .02em; }
+  body .site-header nav { column-gap: 4px; }
+}
+@media(max-width: 320px) { body .site-header nav { grid-template-columns: repeat(2, auto); } }

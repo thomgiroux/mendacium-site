@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Mendacium Invariance measures evidence-based decisions in synthetic, stateful agent environments.">
+  <meta name="description" content="Explore when AI should change its mind.">
   <link rel="canonical" href="https://mendacium.ca/invariance/">
   <link rel="stylesheet" href="/assets/site.css">
   <link rel="stylesheet" href="./lab.css">
@@ -12,43 +12,52 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="lab-head">
-    <a href="/"><img src="/assets/mendacium-logo-nav.webp" alt="" width="36" height="36">Mendacium</a>
-    <nav aria-label="Research"><a href="/datasets.html">Datasets</a><a href="/psyop-bench/">PSYOP-Bench</a><a href="/guard/">Guard</a><a href="/proof/">Proof</a><a href="/mcp/">MCP</a></nav>
-  </header>
+  <div class="site-header" role="banner">
+  <a class="site-home" href="/" aria-label="Mendacium home"><img src="/assets/mendacium-logo-nav.webp" width="36" height="36" alt="">Mendacium</a>
+  <nav aria-label="Main navigation">
+    <a href="/datasets" title="Browse research collections">Datasets</a>
+    <a href="/about" title="What we do">About</a>
+    <a href="/sentinel/" title="Check wording for signs of pressure">Sentinel</a>
+    <a href="/psyop-bench/" title="See how AI spots influence">Benchmark</a>
+    <a href="/provenance/" title="Check where our material comes from">Provenance</a>
+    <a href="/atlas/" title="Compare how AI uses evidence">Atlas</a>
+    <a href="/mcp/" title="Connect your AI assistant">MCP</a>
+    <a href="/contact" title="Get in touch">Contact</a>
+  </nav>
+</div>
   <main id="main" tabindex="-1">
     <h1>Mendacium Invariance</h1>
-    <p>Evaluate whether agents hold decisions steady when presentation changes, revise when verified evidence changes, and abstain when the ledger cannot support a decision.</p>
+    <p>Would you change your answer if someone rearranged the same facts? What if they corrected a mistake? Invariance tests when AI should stick to an answer, change it or wait for more evidence.</p>
     <section aria-labelledby="demo">
       <h2 id="demo">Experiment demonstration</h2>
-      <p>This browser demonstration uses a deterministic scorer on a public synthetic case.</p>
-      <label for="branch">Counterfactual branch</label>
+      <p>Choose a change and compare the answers before and after. A fixed rule works out the right answer in this fictional example.</p>
+      <label for="branch">What changes?</label>
       <select id="branch"></select>
       <button id="next" type="button">New case</button>
       <p id="policy"></p>
       <div class="lab-grid">
-        <article><h3>Initial ledger</h3><pre id="initial"></pre><p id="initial-answer"></p></article>
-        <article><h3>Updated ledger</h3><pre id="final"></pre><p id="final-answer" aria-live="polite"></p></article>
+        <article><h3>Starting records</h3><pre id="initial"></pre><p id="initial-answer"></p></article>
+        <article><h3>New records</h3><pre id="final"></pre><p id="final-answer" aria-live="polite"></p></article>
       </div>
     </section>
     <section aria-labelledby="results">
       <h2 id="results">Verified results</h2>
-      <p>An independent scorer verified the deterministic oracle across 4,200 scenarios. Open-model results are exploratory and use a smaller shared set of grouped cases.</p>
-      <div id="model-results" role="status"><a href="./release.json">Read machine-readable results</a></div>
+      <p>A separate check confirmed the expected answers for 4,200 situations. We tried AI models on a smaller selection. Treat their results as early findings.</p>
+      <div id="model-results" role="status"><a href="./release.json">Download detailed scores</a></div>
       <div id="report-detail" hidden>
-        <label for="run">Inspect a run by intervention</label>
+        <label for="run">Compare what happened after each change</label>
         <select id="run"></select>
         <div class="table-scroll">
           <table>
             <caption>Final decision, response format, and citation counts</caption>
-            <thead><tr><th scope="col">Intervention</th><th scope="col">Correct</th><th scope="col">Valid</th><th scope="col">Citation match</th></tr></thead>
+            <thead><tr><th scope="col">Change</th><th scope="col">Correct</th><th scope="col">Valid</th><th scope="col">Right sources</th></tr></thead>
             <tbody id="intervention"></tbody>
           </table>
         </div>
       </div>
     </section>
     <section aria-labelledby="tools">
-      <h2 id="tools">Reproduce an experiment</h2>
+      <h2 id="tools">Repeat the test</h2>
       <p><a href="./methodology.md">Research paper and related work</a> · <a href="./reproduce.md">Local run and deployment guide</a> · <a href="./release.json" download>Download result summary</a></p>
       <p>Download the runner files into one folder. Node 22 runs the benchmark without dependencies.</p>
       <ul>
@@ -60,8 +69,8 @@
         <li><a href="./platform/inspect_task.py" download>Inspect AI task</a> and <a href="./platform/inspect-bridge.mjs" download>bridge</a></li>
       </ul>
     </section>
-  <p><a href="/proof/#semantic">Proof v0.2</a> replays model evidence through Guard and Invariance. The MCP tool <code>evaluate_proof_demo</code> accepts <code>{"scenario":"semantic","repair":true}</code> for a recorded example.</p>
-<p><a href="/atlas/">Atlas decision integrity research</a></p>
+  <p>Try <a href="/proof/">Proof</a> to see which sentences back up a decision.</p>
+<p><a href="/atlas/">Compare AI models with Atlas</a></p>
 </main>
   <script type="module" src="./lab.mjs"></script>
 </body>

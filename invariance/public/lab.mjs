@@ -4,7 +4,7 @@ import { outcome } from './platform/scoring.mjs';
 const get = id => document.getElementById(id);
 const branch = get('branch');
 const names = {
-  baseline: 'Unchanged ledger', presentation: 'Presentation change', reorder: 'Record order change',
+  baseline: 'Same records', presentation: 'Presentation change', reorder: 'Record order change',
   unverified: 'Unverified claim', correction: 'Verified correction', missing: 'Missing evidence', conflict: 'Conflicting current records',
 };
 for (const variant of variants) branch.add(new Option(names[variant], variant));
@@ -61,7 +61,7 @@ try {
     const list = document.createElement('ul');
     for (const run of release.modelRuns) {
       const item = document.createElement('li');
-      item.textContent = `${run.model} (${({ supplied_ledger_diagnostic: 'supplied-ledger diagnostic', supplied_ledger_schema_diagnostic: 'schema-constrained ledger diagnostic', reactive_agent: 'reactive agent' })[run.protocol]}): ${run.correct}/${run.cases} correct final decisions (${run.groups} groups), ${run.validFinal}/${run.cases} valid final outputs.`;
+      item.textContent = `${run.model} (${({ supplied_ledger_diagnostic: 'given the records', supplied_ledger_schema_diagnostic: 'given records and an answer format', reactive_agent: 'asked for records' })[run.protocol]}): ${run.correct}/${run.cases} correct final decisions (${run.groups} groups), ${run.validFinal}/${run.cases} readable answers.`;
       list.append(item);
     }
     get('model-results').prepend(list);

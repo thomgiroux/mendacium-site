@@ -10,6 +10,7 @@ const required = [
   'index.html', 'about.html', 'contact.html', 'datasets.html', 'robots.txt', 'sitemap.xml',
   'scripts/home.js', 'scripts/datasets.mjs', 'downloads/psyop-bench.zip',
   'assets/site.css', 'assets/mendacium-logo-nav.webp', 'assets/mask.bundle.js', 'assets/opera-mask.glb',
+  'atlas/audit/guide.md', 'atlas/audit/results.json', 'atlas/audit/leaderboard.mjs',
   'sentinel/index.html', 'sentinel/app.mjs', 'sentinel/core.mjs', 'sentinel/sparse.mjs',
   'sentinel/sentinel.css', 'sentinel/review-runtime.mjs',
   'psyop-bench/index.html', 'psyop-bench/run/index.html',
@@ -67,4 +68,5 @@ for (const [source, destination] of lab) {
   await copyFile(join(root, source), target);
 }
 execFileSync('python3', [join(root, 'scripts/package-proof.py')]);
+execFileSync('python3', [join(root, 'scripts/package-audit.py')]);
 console.log(`Staged ${files.size + lab.length + 1} public assets in .cloudflare-dist.`);

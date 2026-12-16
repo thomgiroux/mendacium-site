@@ -9,32 +9,43 @@
 <link rel="stylesheet" href="/invariance/lab.css">
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
-<header class="lab-head"><a href="/"><img alt="" src="/assets/mendacium-logo-nav.webp" width="36" height="36">Mendacium</a>
-<nav><a href="/guard/">Guard</a><a href="/invariance/">Invariance</a><a href="/mcp/">MCP</a></nav></header>
+<div class="site-header" role="banner">
+  <a class="site-home" href="/" aria-label="Mendacium home"><img src="/assets/mendacium-logo-nav.webp" width="36" height="36" alt="">Mendacium</a>
+  <nav aria-label="Main navigation">
+    <a href="/datasets" title="Browse research collections">Datasets</a>
+    <a href="/about" title="What we do">About</a>
+    <a href="/sentinel/" title="Check wording for signs of pressure">Sentinel</a>
+    <a href="/psyop-bench/" title="See how AI spots influence">Benchmark</a>
+    <a href="/provenance/" title="Check where our material comes from">Provenance</a>
+    <a href="/atlas/" title="Compare how AI uses evidence">Atlas</a>
+    <a href="/mcp/" title="Connect your AI assistant">MCP</a>
+    <a href="/contact" title="Get in touch">Contact</a>
+  </nav>
+</div>
 <main id="main">
 <h1>Mendacium Proof</h1>
 <p>Trace a decision to the exact sentences that support it. The simulated policy requires at least 10 units of stock and at most two defects.</p>
 <section id="semantic">
-<h2>Proof v0.2 · Semantic extraction</h2>
-<p>Can an encoder link unfamiliar wording to a policy field? In 240 cases with new terminology, layouts and voting rules, MiniLM L6 with lexical matching made 191 correct decisions. The lexical baseline abstained throughout, including 64 correct abstentions.</p>
-<p>In 288 additional cases across six new domains, adding MiniLM to WordNet improved decision accuracy from 53.1% to 70.1%. Only 29.9% of hybrid cases had every field correct. A missed contradiction caused a false approval in the separate terminology test.</p>
-<p><a href="./semantic.md">Methods and reproduction</a> · <a href="./semantic.json">Main results</a> · <a href="./transfer.json">Six-domain results</a> · <a href="./semantic/sample-output.json">Inspect model claims</a> · <a href="./proof.zip">Download local SDK</a></p>
+<h2>Can AI recognize the same fact in different words?</h2>
+<p>We changed the wording, page layouts and rules in 240 cases. Combining AI with word matching led to 191 correct decisions. Word matching alone always chose to wait. That was right in 64 cases.</p>
+<p>Across 288 more cases, adding AI raised correct decisions from 53.1% to 70.1%. But only 29.9% of the readings got every fact right. In the first test, a missed disagreement led to a wrong approval.</p>
+<p><a href="./semantic.md">Methods and reproduction</a> · <a href="./semantic.json">Main results</a> · <a href="./transfer.json">Six-domain results</a> · <a href="./semantic/sample-output.json">Inspect model claims</a> · <a href="./proof.zip">Download developer tools</a></p>
 </section>
 <section>
 <h2>Inspect a case · v0.1</h2>
 <label for="scenario">Evidence</label>
-<select id="scenario"><option value="conflict">Conflicting reports</option><option value="missing">Missing reading</option><option value="complete">Complete report</option><option value="unresolved">No amendment available</option></select>
-<label><input type="checkbox" id="repair"> Look up a trusted amendment</label>
+<select id="scenario"><option value="conflict">Conflicting reports</option><option value="missing">Missing reading</option><option value="complete">Complete report</option><option value="unresolved">No correction available</option></select>
+<label><input type="checkbox" id="repair"> Check for a verified correction</label>
 <div class="lab-grid"><article><h3>Original note</h3><ol id="lines"></ol></article>
 <article><h3>Evidence check</h3><p id="status" role="status"></p><ul id="quotes"></ul></article></div>
-<p>This unsigned browser simulation uses a fixed sentence grammar and deterministic policy. The local SDK adds Ed25519 verification.</p>
+<p>This example follows fixed rules and recognizes only certain sentence patterns. The downloadable tools can also check digital signatures to confirm who signed a record.</p>
 </section>
-<section><h2>Held-out evaluation · v0.1</h2>
-<p>Each model saw 24 primary documents. Only the recovery arms could request amendments. Invalid model output counts as an error.</p>
-<label for="model">Inference run</label><select id="model"></select>
+<section><h2>Tests on unseen documents · v0.1</h2>
+<p>Each model read 24 documents. Some versions could request corrections. We counted unreadable answers as mistakes.</p>
+<label for="model">Test run</label><select id="model"></select>
 <div class="table-scroll"><table><caption>Counts out of 24 cases, with 16 definitive tasks</caption>
-<thead><tr><th>Method</th><th>Correct</th><th>Completed</th><th>Abstained</th><th>Exact extraction</th></tr></thead>
-<tbody id="metrics"></tbody></table></div><p>The deterministic recovery baseline matched Proof. All 24 out-of-grammar paraphrases were rejected in a separate stress test.</p></section>
+<thead><tr><th>Method</th><th>Correct</th><th>Completed</th><th>Abstained</th><th>All facts correct</th></tr></thead>
+<tbody id="metrics"></tbody></table></div><p>A simple rule that checked for corrections matched Proof’s score. In a separate test, the system rejected all 24 reworded examples.</p></section>
 <p><a href="./paper.md">Research paper</a> · <a href="./results.json" download>Results</a> · <a href="./proof.zip" download>Download SDK and experiments</a> · <a href="./README.md">SDK guide</a> · <a href="./example.json" download>Signed example</a> · <a href="./sdk.mjs" download>Node SDK</a> · <a href="./verify.py" download>Python verifier</a></p>
-<p><a href="/atlas/">Atlas decision integrity research</a></p>
+<p><a href="/atlas/">Compare AI models with Atlas</a></p>
 </main><script type="module" src="./ui.mjs"></script></body></html>

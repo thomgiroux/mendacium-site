@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src https://fonts.googleapis.com https://fonts.gstatic.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Connect an MCP client to Mendacium’s pinned research data, citation verification, and local Sentinel analysis.">
+<meta name="description" content="Connect your AI assistant to Mendacium research and check text with Sentinel.">
 <title>Mendacium MCP</title>
 <link rel="canonical" href="https://mendacium.ca/mcp/">
 <link rel="icon" href="/assets/mendacium-logo-nav.webp" type="image/webp">
@@ -16,29 +16,32 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="chrome">
-  <a class="brand" href="/"><img src="/assets/mendacium-logo-nav.webp" alt="" width="36" height="36">Mendacium</a>
+<div class="site-header" role="banner">
+  <a class="site-home" href="/" aria-label="Mendacium home"><img src="/assets/mendacium-logo-nav.webp" width="36" height="36" alt="">Mendacium</a>
   <nav aria-label="Main navigation">
-    <a href="/datasets.html">Datasets</a>
-    <a href="/sentinel/">Sentinel</a>
-    <a href="/psyop-bench/">Benchmark</a>
-    <a href="/provenance/">Provenance</a>
-    <a href="/mcp/" aria-current="page">MCP</a>
+    <a href="/datasets" title="Browse research collections">Datasets</a>
+    <a href="/about" title="What we do">About</a>
+    <a href="/sentinel/" title="Check wording for signs of pressure">Sentinel</a>
+    <a href="/psyop-bench/" title="See how AI spots influence">Benchmark</a>
+    <a href="/provenance/" title="Check where our material comes from">Provenance</a>
+    <a href="/atlas/" title="Compare how AI uses evidence">Atlas</a>
+    <a href="/mcp/" title="Connect your AI assistant" aria-current="page">MCP</a>
+    <a href="/contact" title="Get in touch">Contact</a>
   </nav>
-</header>
+</div>
 <main id="main" tabindex="-1">
   <header class="intro">
     <h1>Mendacium MCP <span>v0.1</span></h1>
-    <p>Connect a Model Context Protocol client to pinned research citations, public-record examples, and Sentinel v0.2.</p>
+    <p>Ask your AI assistant about our research or have it check a passage with Sentinel. MCP is the connection that lets your assistant use these tools. It runs on your computer.</p>
   </header>
-  <section aria-labelledby="setup">
-    <h2 id="setup">Install locally</h2>
-    <p>Use Node.js 22 or later and Git. The client launches the server over standard input and output. The website hosts these instructions. A remote MCP endpoint is not available.</p>
+  <details><summary>Installation instructions for Codex and Claude</summary><section aria-labelledby="setup">
+    <h2 id="setup">Set up on your computer</h2>
+    <p>Install Git and Node.js 22 or newer first. Open a terminal and run these commands in order. There’s no online service to sign in to.</p>
     <pre tabindex="0"><code>git clone https://github.com/thomgiroux/mendacium-site.git
 cd mendacium-site
 npm ci --omit=dev --ignore-scripts
 npm run mcp:demo</code></pre>
-    <p>The demo uses the official MCP SDK client to check the active source gate and run a rules-only review.</p>
+    <p>The last command checks which sources are available and tries a sample text. Next, choose your assistant. Replace <code>/absolute/path/mendacium-site</code> with the full location of the folder you just downloaded.</p>
 
     <h3>Codex</h3>
     <pre tabindex="0"><code>codex mcp add mendacium -- node "/absolute/path/mendacium-site/mcp/server.mjs"
@@ -48,7 +51,7 @@ codex mcp get mendacium</code></pre>
     <pre tabindex="0"><code>claude mcp add --transport stdio --scope user mendacium -- node "/absolute/path/mendacium-site/mcp/server.mjs"
 claude mcp list</code></pre>
 
-    <h3>Claude Desktop and other stdio clients</h3>
+    <h3>Claude Desktop and similar apps</h3>
     <p>In Claude Desktop, open Settings, choose Developer, then Edit Config. Add the server to the existing <code>mcpServers</code> object and restart the app. In other local MCP clients, use the same command and arguments.</p>
     <pre tabindex="0"><code>{
   "mcpServers": {
@@ -58,27 +61,27 @@ claude mcp list</code></pre>
     }
   }
 }</code></pre>
-    <p class="detail">Replace the sample path with your checkout path. If your GUI client cannot find Node.js, use the absolute path to the Node executable for <code>command</code>.</p>
+    <p class="detail">If the app cannot find Node.js, replace <code>node</code> with the full path to the program.</p>
   </section>
-  <section aria-labelledby="examples">
-    <h2 id="examples">Research examples</h2>
+  </details><section aria-labelledby="examples">
+    <h2 id="examples">Questions to try</h2>
     <ul>
-      <li>“Show the Congressional Record remediation checks and identify which decisions still need human review.”</li>
-      <li>“Find datasets for political speech and list their reuse terms. Explain which license applies to each dataset and which applies to the original excerpt.”</li>
-      <li>“Run Sentinel on this English transcript. Summarize the flagged passages, review notes, source citations, and uncertainty.”</li>
-      <li>“Summarize PSYOP-Bench’s pilot scope and headline metric using aggregate metadata.”</li>
+      <li>“Which problems in the Congressional Record still need a human review?”</li>
+      <li>“Which collections cover political speeches? Can I reuse a quotation from one?”</li>
+      <li>“Check this English message with Sentinel. Which words might make a reader feel pressured?”</li>
+      <li>“What does PSYOP-Bench test? How do you score an answer?”</li>
     </ul>
-    <p class="detail"><code>search_datasets</code>, <code>search_annotated_examples</code>, <code>retrieve_source</code>, <code>verify_provenance</code>, <code>get_tactic_taxonomy</code>, <code>get_benchmark_metadata</code>, <code>analyze_text</code>, <code>get_provenance_audit</code>, <code>list_expansion_proposals</code>, <code>get_invariance_metadata</code>, <code>get_guard_metadata</code>, <code>evaluate_guard_demo</code>, <code>get_proof_metadata</code>, and <code>evaluate_proof_demo</code> return structured JSON.</p>
-    <p>Read the <a href="/provenance/">Provenance audit</a> to distinguish source evidence and unresolved rights from snapshot integrity checks.</p>
+    <details><summary>Tool names for developers</summary><p class="detail"><code>search_datasets</code>, <code>search_annotated_examples</code>, <code>retrieve_source</code>, <code>verify_provenance</code>, <code>get_tactic_taxonomy</code>, <code>get_benchmark_metadata</code>, <code>analyze_text</code>, <code>get_provenance_audit</code>, <code>list_expansion_proposals</code>, <code>get_invariance_metadata</code>, <code>get_guard_metadata</code>, <code>evaluate_guard_demo</code>, <code>get_proof_metadata</code>, and <code>evaluate_proof_demo</code> return structured JSON.</p></details>
+    <p>See <a href="/provenance/">which sources we’ve checked</a>.</p>
   </section>
   <section aria-labelledby="limits">
-    <h2 id="limits">Evidence and limits</h2>
-    <p>Verification checks a bundled row from a pinned Hugging Face revision. It does not contact the Hub at runtime. Benchmark tools expose release metadata and taxonomy. The active excerpt index is withheld during original-source rights review.</p>
-    <p>The archived learned model measured 64.9% candidate-label precision, 27.0% recall, and 38.2% micro F1. It flagged 1 of 98 benign controls. Those results apply to the archived model. The active release offers rules-only review while source rights are unresolved.</p>
-    <p>The local server does not send or store submitted text. Review your client’s data handling before sending sensitive material. Client models may process prompts and tool results outside your device.</p>
+    <h2 id="limits">What to know before you start</h2>
+    <p>The tools read saved research files. Live updates and answers to test questions are unavailable. We’re withholding excerpts while we check permission to share them.</p>
+    <p>Sentinel currently looks for phrases. In an older AI version, about 65% of the labels it suggested were correct, but it spotted only 27% of the expected labels. Those results do not apply to today’s phrase checks.</p>
+    <p>Mendacium’s tool does not send or save your text. Your AI assistant may share it with its provider. Check your app’s privacy settings before sharing anything sensitive.</p>
     <p><a href="https://github.com/thomgiroux/mendacium-site">Source and developer documentation</a> · <a href="https://github.com/thomgiroux/mendacium-site/blob/fac5754653b3e310a29fcf1f30d46020113c0e34/docs/sentinel-v02-results.md">Sentinel evaluation</a></p>
   </section>
-<p><a href="/proof/#semantic">Proof v0.2</a> replays model evidence through Guard and Invariance. The MCP tool <code>evaluate_proof_demo</code> accepts <code>{"scenario":"semantic","repair":true}</code> for a recorded example.</p>
+<p>Try <a href="/proof/">Proof</a> to see how a correction can change a decision.</p>
 </main>
 </body>
 </html>

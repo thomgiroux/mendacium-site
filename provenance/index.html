@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src https://fonts.googleapis.com https://fonts.gstatic.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Inspect Mendacium dataset provenance, public-record source evidence, intake quarantine, and expansion proposals.">
+<meta name="description" content="See where our passages come from and which sources still need review.">
 <title>Mendacium Provenance</title>
 <link rel="canonical" href="https://mendacium.ca/provenance/">
 <link rel="icon" href="/assets/mendacium-logo-nav.webp" type="image/webp">
@@ -16,51 +16,55 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="chrome">
-  <a class="brand" href="/"><img src="/assets/mendacium-logo-nav.webp" alt="" width="36" height="36">Mendacium</a>
+<div class="site-header" role="banner">
+  <a class="site-home" href="/" aria-label="Mendacium home"><img src="/assets/mendacium-logo-nav.webp" width="36" height="36" alt="">Mendacium</a>
   <nav aria-label="Main navigation">
-    <a href="/datasets.html">Datasets</a>
-    <a href="/sentinel/">Sentinel</a>
-    <a href="/provenance/" aria-current="page">Provenance</a>
-    <a href="/mcp/">MCP</a>
+    <a href="/datasets" title="Browse research collections">Datasets</a>
+    <a href="/about" title="What we do">About</a>
+    <a href="/sentinel/" title="Check wording for signs of pressure">Sentinel</a>
+    <a href="/psyop-bench/" title="See how AI spots influence">Benchmark</a>
+    <a href="/provenance/" title="Check where our material comes from" aria-current="page">Provenance</a>
+    <a href="/atlas/" title="Compare how AI uses evidence">Atlas</a>
+    <a href="/mcp/" title="Connect your AI assistant">MCP</a>
+    <a href="/contact" title="Get in touch">Contact</a>
   </nav>
-</header>
+</div>
 <main id="main" tabindex="-1">
   <header class="intro">
     <h1>Provenance <span>v0.1</span></h1>
-    <p>Trace dataset records to source documents, inspect reuse evidence, and review candidates before they enter a new release.</p>
+    <p>Where did a passage come from? Can we use it again? Provenance checks our collections against the original documents and flags gaps for a person to review.</p>
   </header>
   <section aria-labelledby="findings">
-    <h2 id="findings">Release audit</h2>
-    <p>The December 2026 audit covered 107,021 published JSONL rows across the Congressional Record, multilingual, and public PSYOP-Bench releases. The reviewed report also audits 189,989 rows in the separately published multilingual Parquet representation.</p>
+    <h2 id="findings">What we found</h2>
+    <p>We checked 107,021 entries across three collections. We also checked 189,989 entries in another version of the collection that covers several languages. Some entries appear in both versions.</p>
     <ul>
-      <li>Congressional Record contained 280 normalized duplicate occurrences, including 88 across the train/test split. Six duplicate occurrences had different tactic annotations.</li>
-      <li>In a sample of 16 GovInfo granules, 190 dataset passages matched the normalized original text. Reuse rights at the individual-record level still require review.</li>
-      <li>The multilingual JSONL contained 80,000 training rows versus 169,989 declared in the dataset card. The audited JSONL rows lacked annotator model provenance. Parquet matched the card and carried model IDs.</li>
-      <li>1,097 multilingual JSONL rows shared 12 consecutive normalized words with a public benchmark passage. These matches warrant review before split design. Common language can produce a match.</li>
+      <li>In the Congressional Record, we found 280 repeats after ignoring formatting differences. Of these, 88 crossed between material for teaching AI and material for testing it. Six repeats had different labels.</li>
+      <li>We matched 190 passages to a sample of 16 government documents. We still need to check permission to reuse each passage.</li>
+      <li>One file listed 80,000 training examples. The other had the expected 169,989 and identified which AI added the labels.</li>
+      <li>We found 1,097 entries that shared 12 words in a row with test questions. Common phrases can match by chance, so we need to check these by hand.</li>
     </ul>
-    <p>Quarantine applies to proposed intake and reuse. The audit did not modify the published datasets.</p>
+    <p>We’ve set uncertain material aside for review. The published files are unchanged.</p>
   </section>
   <section aria-labelledby="remediation">
-    <h2 id="remediation">Remediation candidate</h2>
-    <p>Candidate 0.1.0-rc.1 removes measured duplicate and cross-split collisions from the review queue. It links 100,000 missing JSONL annotator IDs to matching pinned Parquet records. Publication and learned training await original-source rights clearance.</p>
-    <p><a download href="/provenance/downloads/remediation.json">Download remediation manifest (JSON)</a></p>
+    <h2 id="remediation">What we’ve proposed</h2>
+    <p>The proposed files remove known repeats and recover missing details about who added labels to 100,000 entries. We’ll wait for permission before publishing the changes or using these records to train AI.</p>
+    <p><a download href="/provenance/downloads/remediation.json">Download the proposed changes (JSON)</a></p>
   </section>
   <section aria-labelledby="downloads">
-    <h2 id="downloads">Download reviewed outputs</h2>
+    <h2 id="downloads">Read the review</h2>
     <ul>
-      <li><a download href="/provenance/downloads/manifest.json">Audit manifest (JSON)</a></li>
-      <li><a download href="/provenance/downloads/report.md">Research report (Markdown)</a></li>
-      <li><a download href="/provenance/downloads/proposals.json">Expansion proposals (JSON)</a></li>
+      <li><a download href="/provenance/downloads/manifest.json">List of checks and results (JSON)</a></li>
+      <li><a download href="/provenance/downloads/report.md">Full report (text)</a></li>
+      <li><a download href="/provenance/downloads/proposals.json">Sources we’re considering (JSON)</a></li>
     </ul>
-    <p>The scheduled audit produces record and quarantine receipts as workflow artifacts for review. Publication of a new website snapshot requires a repository change.</p>
+    <p>We run checks regularly. Only reviewed results appear here.</p>
   </section>
   <section aria-labelledby="review">
-    <h2 id="review">Review a candidate</h2>
-    <p>Discovery uses approved institutional catalogs. Every proposal requires a reviewer to confirm public-record origin, record-level attribution, and public domain, CC0, or CC BY 4.0 reuse rights. Repository metadata can document a corpus license while rights to an individual quotation remain unresolved.</p>
-    <p>Use <code>get_provenance_audit</code> or <code>list_expansion_proposals</code> in <a href="/mcp/">Mendacium MCP</a> to read the reviewed snapshot. The <a href="https://github.com/thomgiroux/mendacium-site">source repository</a> includes the audit command and methodology.</p>
+    <h2 id="review">How we decide what to include</h2>
+    <p>A reviewer checks the source and the right to reuse each passage. We accept public domain material, CC0 or CC BY 4.0. A book may be free to share while a quotation inside it still has restrictions.</p>
+    <p><a href="/mcp/">Ask your AI assistant about these findings</a> or <a href="https://github.com/thomgiroux/mendacium-site">see how we ran the checks</a>.</p>
   </section>
-<p><a href="/atlas/">Atlas decision integrity research</a></p>
+<p><a href="/atlas/">Compare AI models with Atlas</a></p>
 </main>
 </body>
 </html>

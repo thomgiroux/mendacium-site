@@ -27,14 +27,29 @@ function invalidate() {
   byId('analyze').disabled = false;
 }
 
+const headings = {
+  appeal_to_fear: 'Using fear to push for action',
+  false_dichotomy: 'Presenting only two choices',
+  appeal_to_authority: 'Relying on someone’s title',
+  scarcity_urgency: 'Pushing for a quick decision',
+  social_proof: 'Saying everyone else agrees',
+  guilt_shame: 'Using guilt or shame',
+  flattery_ingratiation: 'Using praise to win agreement',
+  gaslighting: 'Questioning someone’s memory',
+  loaded_language: 'Using emotionally charged words',
+  appeal_to_tradition: 'Saying it has always been this way',
+  appeal_to_nature: 'Saying natural means better',
+  slippery_slope: 'Predicting a chain of bad outcomes',
+  ad_hominem: 'Attacking the person instead of the argument',
+};
+
 function render(doc, result) {
   const count = result.findings.length;
-  const surfaced = result.findings.filter(finding => finding.status === 'potential_tactic').length;
-  byId('summary').textContent = `${count} candidate${count === 1 ? '' : 's'} · ${surfaced} potential tactic${surfaced === 1 ? '' : 's'} · ${count - surfaced} need review. ` +
-    'Rules-only review. The learned model and evidence index are paused pending source rights review.' +
-    (result.abstention ? ` ${result.abstention}` : '') +
-    (result.omittedCandidates ? ` ${result.omittedCandidates} candidates omitted after the 200-result limit.` : '');
-  const stageLabels = { detection: 'Candidates detected', retrieval: 'With references', criticalReview: 'Review notes added', adjudication: 'Candidates assessed' };
+  byId('summary').textContent = (count ? `We found ${count} possible sign${count === 1 ? '' : 's'} of pressure. Check each one in context.`
+    : language.value !== 'en' ? 'Please choose English and use English text for this check.'
+    : 'No phrases matched our checks. Other forms of pressure may still be present.') +
+    (result.omittedCandidates ? ` We only show the first 200 matches. ${result.omittedCandidates} more were left out.` : '');
+  const stageLabels = { detection: 'Possible matches', retrieval: 'With examples', criticalReview: 'With notes', adjudication: 'Matches checked' };
   for (const [id, number] of Object.entries(result.stages)) {
     const item = el('div');
     item.append(el('dt', stageLabels[id]), el('dd', String(number)));
@@ -52,10 +67,14 @@ function render(doc, result) {
   const panel = byId('findings');
   for (const finding of result.findings) {
     const card = el('article');
-    card.append(el('h3', finding.label.replaceAll('_', ' ')),
+    card.append(el('h3', headings[finding.label] ?? finding.label.replaceAll('_', ' ')),
       el('p', `${finding.status.replaceAll('_', ' ')} · ${finding.uncertainty} uncertainty`),
       el('blockquote', finding.text), el('p', finding.rationale));
-    for (const note of finding.review) card.append(el('p', note));
+    for (const note of finding.review) {
+      if (note.startsWith("Nearby wording")) card.append(el("p", "This might be a quote or an example. Check who is speaking."));
+      else if (note.startsWith("An operational")) card.append(el("p", "A real warning or deadline could explain the urgency."));
+    }
+    card.append(el('p', 'We have no approved comparison examples yet. Read the full passage before drawing conclusions.'));
     panel.append(card);
   }
   results.hidden = false;
@@ -81,7 +100,7 @@ file.addEventListener('change', async () => {
     format.value = /\.json$/i.test(selected.name) ? 'json' : 'text';
     status.textContent = 'File loaded in this tab.';
   } catch (error) {
-    if (ticket === generation) status.textContent = error instanceof TypeError ? 'The file must be UTF-8 text.' : error.message;
+    if (ticket === generation) status.textContent = error instanceof TypeError ? 'Save the file as plain text (UTF-8) and try again.' : error.message;
   }
 });
 byId('sample').addEventListener('click', () => {
@@ -89,7 +108,7 @@ byId('sample').addEventListener('click', () => {
   source.value = 'You are either with us or against us. Everyone already agrees, so sign it now.\n\nThe fire drill announcement said: “There are only two options.” This sentence reports the wording.';
   format.value = 'text';
   language.value = 'en';
-  status.textContent = 'Synthetic example loaded.';
+  status.textContent = 'Sample loaded. Choose Analyze to check it.';
 });
 byId('clear').addEventListener('click', () => {
   invalidate();
@@ -107,7 +126,7 @@ byId('analyze').addEventListener('click', () => {
   invalidate();
   const ticket = generation;
   byId('analyze').disabled = true;
-  status.textContent = 'Running local analysis…';
+  status.textContent = 'Checking the text…';
   try {
     const doc = parseInput(source.value, format.value);
     currentReport = analyzeForReview(doc, language.value);
