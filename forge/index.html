@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'">
+<title>Forge · Mendacium</title>
+<meta name="description" content="Find repeated passages, missing labels and overlap between practice and test questions on your own computer.">
+<link rel="canonical" href="https://mendacium.ca/forge/">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/invariance/lab.css">
+<link rel="stylesheet" href="/atlas/atlas.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<div class="site-header" role="banner">
+  <a class="site-home" href="/" aria-label="Mendacium home"><img src="/assets/mendacium-logo-nav.webp" width="36" height="36" alt="">Mendacium</a>
+  <nav aria-label="Main navigation">
+    <a href="/datasets" title="Browse research collections">Datasets</a>
+    <a href="/about" title="What we do">About</a>
+    <a href="/sentinel/" title="Check wording for signs of pressure">Sentinel</a>
+    <a href="/psyop-bench/" title="See how AI spots influence">Benchmark</a>
+    <a href="/provenance/" title="Check where our material comes from">Provenance</a>
+    <a href="/atlas/" title="Compare how AI uses evidence">Atlas</a>
+    <a href="/mcp/" title="Connect your AI assistant">MCP</a>
+    <a href="/contact" title="Get in touch">Contact</a>
+  </nav>
+</div>
+<main id="main">
+<h1>Mendacium Forge</h1>
+<p class="lead">Could an AI get a test question right because it saw the answer during practice?</p>
+<p>Forge checks collections of text on your computer. It looks for repeated passages, conflicting labels and examples that may have slipped into a test. Your files stay where they are. Nothing is uploaded.</p>
+<section><h2>What does Forge check?</h2>
+<div class="lab-grid">
+<article><h3>Repeated examples</h3>Find passages that appear more than once, even when punctuation or spacing changes. Compare them with public test questions.</article>
+<article><h3>Missing examples</h3>See which labels rarely appear. Forge writes fictional examples for you to review. <a href="/sentinel/">Sentinel</a> highlights phrases worth checking.</article>
+<article><h3>Missing sources</h3>See which records lack a source reference. A link alone cannot prove permission to reuse a passage. <a href="/provenance/">Read about our checks.</a></article>
+</div></section>
+<section><h2>Did extra practice help?</h2>
+<p>In <a href="/atlas/">Atlas</a>, assistants sometimes chose the wrong file or trusted an estimate over a verified number. We used those mistakes to design two simpler tasks. A small program learned to pick the correct side of a pair of descriptions.</p>
+<p>We gave it extra practice with the right answer equally often on each side. We compared this with the same amount of practice where one side was usually right.</p>
+<div class="table-scroll"><table><caption>Correct answers per task, repeated three times</caption>
+<thead><tr><th>Test</th><th>Before</th><th>More of the same</th><th>Balanced practice</th></tr></thead>
+<tbody><tr><th>Familiar words in a new layout</th><td>80 / 80</td><td>80 / 80</td><td>80 / 80</td></tr>
+<tr><th>Unfamiliar words</th><td>40 / 80</td><td>40 / 80</td><td>40 / 80</td></tr></tbody></table></div>
+<p>Extra practice made no difference. With unfamiliar words the program did as well as a coin flip. These results describe a small experiment with repeated phrases. We haven’t retrained the assistants in Atlas or the live Sentinel tool.</p></section>
+<section><h2>Try Forge on your computer</h2>
+<p>Download and unzip the toolkit. You’ll need Python 3.11 or newer and Node.js 22 or newer. Open a terminal in the extracted folder and run the following command to try the study without your own files.</p>
+<pre>python3 -m forge --out forge-runs/demo</pre>
+<p><a download href="./toolkit.zip">Download Forge</a> · <a href="./README.md">Check your own files</a> · <a download href="./report.md">Download results</a></p></section>
+</main></body></html>
