@@ -1,0 +1,61 @@
+{
+  "source": {
+    "generated": 1797470938000,
+    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_month.geojson",
+    "title": "USGS Significant Earthquakes, Past Month",
+    "status": 200,
+    "api": "2.8.2",
+    "count": 25
+  },
+  "sha256": "15498d613e23fb42250d3bc5968b55479a57eac8d868bce5ebf8ba7c11bb552f",
+  "documents": [
+    {
+      "id": "us7000u61t",
+      "net": "us",
+      "mag": 5.4,
+      "time": 1797196400947,
+      "updated": 1797321587139,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+    },
+    {
+      "id": "us6000ufsm",
+      "net": "us",
+      "mag": 6.4,
+      "time": 1796422557515,
+      "updated": 1796509488571,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"
+    },
+    {
+      "id": "us6000uei4",
+      "net": "us",
+      "mag": 6.8,
+      "time": 1796045759722,
+      "updated": 1796943405386,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"
+    },
+    {
+      "id": "us6000uee5",
+      "net": "us",
+      "mag": 7.4,
+      "time": 1796008061480,
+      "updated": 1797391063214,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"
+    },
+    {
+      "id": "us6000ue3p",
+      "net": "us",
+      "mag": 6.7,
+      "time": 1795871707475,
+      "updated": 1795958514425,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p"
+    },
+    {
+      "id": "us6000ud6h",
+      "net": "us",
+      "mag": 6.4,
+      "time": 1795518373590,
+      "updated": 1797455747944,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud6h"
+    }
+  ]
+}
