@@ -24,6 +24,7 @@ for (const [path, content] of [
   ['/psyop-bench/run/', 'Reproduce with Inspect AI'],
   ['/psyop-bench/results/qwen2-5-0-5b-instruct-q4-k-m.json', 'transcript_verification'],
   ['/sitemap.xml', 'https://mendacium.ca/provenance/'],
+  ['/atlas/v04/results.json','reversed'], ['/atlas/v04/report.md','Following a changing record'],
   ['/atlas/audit/results.json', 'selective_update'], ['/atlas/audit/leaderboard.mjs', 'Following corrections'], ['/atlas/audit/guide.md', 'Atlas Audit'],
   ['/atlas/lab/lab.json','incidents'], ['/atlas/research.mjs','lineage'], ['/atlas/', 'Mendacium Atlas'], ['/atlas/findings.json','evidence_sha256'], ['/atlas/dashboard.mjs','paired'],
   ['/proof/', 'Inspect a case'],
@@ -49,7 +50,7 @@ for (const [path, content] of [
 
 for (const path of [
   '/assets/mask.bundle.js', '/assets/opera-mask.glb', '/assets/mendacium-logo-nav.webp',
-  '/atlas/audit/atlas.pyz', '/atlas/audit/source.zip', '/atlas/audit/runs.zip', '/downloads/psyop-bench.zip', '/proof/proof.zip',
+  '/atlas/v04/study.zip', '/atlas/audit/atlas.pyz', '/atlas/audit/source.zip', '/atlas/audit/runs.zip', '/downloads/psyop-bench.zip', '/proof/proof.zip',
 ]) {
   const result = await read(path);
   assert.equal(result.status, 200, path);

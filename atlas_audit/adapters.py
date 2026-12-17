@@ -71,7 +71,7 @@ def endpoint(url, model, *, remote=False, headers=None, choice=False):
 
 
 @contextmanager
-def local(server, weights, model, *, choice=False):
+def local(server, weights, model, *, choice=False, return_url=False):
     binary = Path(server).resolve(strict=True)
     weights = Path(weights).resolve(strict=True)
     with socket.socket() as sock:
@@ -114,7 +114,8 @@ def local(server, weights, model, *, choice=False):
             time.sleep(0.1)
         else:
             raise TimeoutError("model startup")
-        yield endpoint(f"http://127.0.0.1:{port}/v1", model, choice=choice)
+        url = f"http://127.0.0.1:{port}/v1"
+        yield url if return_url else endpoint(url, model, choice=choice)
     finally:
         proc.terminate()
         try:

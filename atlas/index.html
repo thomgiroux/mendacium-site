@@ -31,6 +31,20 @@
 <p class="lead">Can an AI assistant tell when to change its mind?</p>
 <p>Imagine a record says a collection has enough items to pass a check. A newer note says it falls short. Should the assistant change its answer? Atlas tests whether it checks who confirmed the new count and points to the right record.</p>
 <section>
+<h2>Does the order of two files matter?</h2>
+<p>Atlas 0.4 asks an assistant to make a decision, find an update and reconsider. In a follow-up, we swapped the order of two files without changing their names. OLMo picked the wrong file all 12 times when the right one came first. When it came last, OLMo found it all 12 times.</p>
+<p>Try the fictional inspections or six real earthquake records from the US Geological Survey. We invented the follow-up messages and the decision rules for both tests.</p>
+<label>Records <select id="source04"><option>Synthetic</option><option value="USGS">USGS earthquake records</option></select></label>
+<label>Final check <select id="arm04"><option value="raw">Model alone</option><option value="guard">Guard blocks mistakes</option><option value="proof">Proof reads inspection records</option></select></label>
+<div class="table-scroll"><table><caption id="caption04">Number of successes out of six cases</caption>
+<thead><tr><th>Model</th><th>Found file</th><th>Found after swap</th><th>Final answer right</th><th>Made a decision</th><th>All three steps right</th></tr></thead><tbody id="scores04"></tbody></table></div>
+<p>Qwen 7B got every starting answer right. It found three of the four estimates it was told to ignore and changed its mind incorrectly each time. Guard stopped those three mistakes by waiting. It did not raise the final score of 7 out of 12.</p>
+<p>Only the second file column uses the swap. A decision means yes or no, even if wrong. Waiting is correct when official records disagree. Guard gets the facts in a ready-to-use form. Proof reads specially formatted inspection notes. Neither can fix a missed file here.</p>
+<p>These small tests explore one wording. They cannot establish which model is better overall.</p>
+<p><a href="./v04/report.md" download>Download findings</a> · <a href="./v04/study.zip" download>Repeat the study</a> · <a href="./v04/README.md">How we tested</a></p>
+</section>
+<script type="module" src="./v04/table.mjs"></script>
+<section>
 <h2>Compare four AI models</h2>
 <p>Each model answered the same 108 questions. We checked the scores against the saved answers. These small tests use fictional records and two public question sets. They cannot tell you whether a model is safe for a real decision.</p>
 <label for="measure">What would you like to compare?</label> <select id="measure"></select>

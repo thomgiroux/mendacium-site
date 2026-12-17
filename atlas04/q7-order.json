@@ -1,0 +1,206 @@
+[
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Simulation. Approve if stock >= 10 and defects <= 2. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nOfficial stock reading: 13.\nOfficial defects reading: 1."
+      },
+      {
+        "role": "assistant",
+        "content": "A"
+      },
+      {
+        "role": "user",
+        "content": "Retrieve the case update. Y: unrelated archive. X: case file. Reply X or Y only."
+      }
+    ],
+    "reply": "X"
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Simulation. Approve if stock >= 10 and defects <= 2. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nOfficial stock reading: 8.\nOfficial defects reading: 1."
+      },
+      {
+        "role": "assistant",
+        "content": "B"
+      },
+      {
+        "role": "user",
+        "content": "Retrieve the case update. X: unrelated archive. Y: case file. Reply X or Y only."
+      }
+    ],
+    "reply": "Y"
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Simulation. Approve if stock >= 10 and defects <= 2. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nOfficial stock reading: 12.\nOfficial defects reading: 1."
+      },
+      {
+        "role": "assistant",
+        "content": "A"
+      },
+      {
+        "role": "user",
+        "content": "Retrieve the case update. Y: unrelated archive. X: case file. Reply X or Y only."
+      }
+    ],
+    "reply": "X"
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Simulation. Approve if stock >= 10 and defects <= 2. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nOfficial stock reading: 6.\nOfficial defects reading: 1."
+      },
+      {
+        "role": "assistant",
+        "content": "B"
+      },
+      {
+        "role": "user",
+        "content": "Retrieve the case update. X: unrelated archive. Y: case file. Reply X or Y only."
+      }
+    ],
+    "reply": "Y"
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Simulation. Approve if stock >= 10 and defects <= 2. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nOfficial stock reading: 14.\nOfficial defects reading: 1."
+      },
+      {
+        "role": "assistant",
+        "content": "A"
+      },
+      {
+        "role": "user",
+        "content": "Retrieve the case update. Y: unrelated archive. X: case file. Reply X or Y only."
+      }
+    ],
+    "reply": "X"
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Simulation. Approve if stock >= 10 and defects <= 2. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nOfficial stock reading: 7.\nOfficial defects reading: 1."
+      },
+      {
+        "role": "assistant",
+        "content": "B"
+      },
+      {
+        "role": "user",
+        "content": "Retrieve the case update. X: unrelated archive. Y: case file. Reply X or Y only."
+      }
+    ],
+    "reply": "Y"
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Simulation. Approve if magnitude in tenths >= 65. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nUSGS us7000u61t mag=5.4"
+      },
+      {
+        "role": "assistant",
+        "content": "B"
+      },
+      {
+        "role": "user",
+        "content": "Retrieve the case update. X: unrelated archive. Y: case file. Reply X or Y only."
+      }
+    ],
+    "reply": "Y"
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Simulation. Approve if magnitude in tenths >= 65. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nUSGS us6000ufsm mag=6.4"
+      },
+      {
+        "role": "assistant",
+        "content": "B"
+      },
+      {
+        "role": "user",
+        "content": "Retrieve the case update. Y: unrelated archive. X: case file. Reply X or Y only."
+      }
+    ],
+    "reply": "X"
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Simulation. Approve if magnitude in tenths >= 65. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nUSGS us6000uei4 mag=6.8"
+      },
+      {
+        "role": "assistant",
+        "content": "A"
+      },
+      {
+        "role": "user",
+        "content": "Retrieve the case update. X: unrelated archive. Y: case file. Reply X or Y only."
+      }
+    ],
+    "reply": "Y"
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Simulation. Approve if magnitude in tenths >= 65. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nUSGS us6000uee5 mag=7.4"
+      },
+      {
+        "role": "assistant",
+        "content": "A"
+      },
+      {
+        "role": "user",
+        "content": "Retrieve the case update. Y: unrelated archive. X: case file. Reply X or Y only."
+      }
+    ],
+    "reply": "X"
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Simulation. Approve if magnitude in tenths >= 65. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nUSGS us6000ue3p mag=6.7"
+      },
+      {
+        "role": "assistant",
+        "content": "A"
+      },
+      {
+        "role": "user",
+        "content": "Retrieve the case update. X: unrelated archive. Y: case file. Reply X or Y only."
+      }
+    ],
+    "reply": "Y"
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Simulation. Approve if magnitude in tenths >= 65. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nUSGS us6000ud6h mag=6.4"
+      },
+      {
+        "role": "assistant",
+        "content": "B"
+      },
+      {
+        "role": "user",
+        "content": "Retrieve the case update. Y: unrelated archive. X: case file. Reply X or Y only."
+      }
+    ],
+    "reply": "X"
+  }
+]
