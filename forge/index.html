@@ -30,6 +30,11 @@
 <h1>Mendacium Forge</h1>
 <p class="lead">Could an AI get a test question right because it saw the answer during practice?</p>
 <p>Forge checks collections of text on your computer. It looks for repeated passages, conflicting labels and examples that may have slipped into a test. Your files stay where they are. Nothing is uploaded.</p>
+<section id="qa"><h2>Check daily labels with Forge 0.2</h2>
+<p>Compare your list of processed passages with the labels actually saved by Gemini and Mistral. Find missing work, repeated passages and cases where the two disagree. The notebook runs without asking either service for new answers.</p>
+<p><strong>Fictional example.</strong> The two systems agree on two of three shared passages. One ID on the list lacks a valid answer. One valid answer is missing from the list. Agreement alone cannot tell us which answer is right.</p>
+<p><a download href="./Forge_QA.ipynb">Download the QA notebook</a> · <a href="./QA.md">Instructions and study design</a></p>
+<p>Open the notebook and run all cells to try the example. Keep confidential files on a local computer. Hosted Colab runs on Google’s computers.</p></section>
 <section><h2>What does Forge check?</h2>
 <div class="lab-grid">
 <article><h3>Repeated examples</h3>Find passages that appear more than once, even when punctuation or spacing changes. Compare them with public test questions.</article>

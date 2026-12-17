@@ -51,7 +51,7 @@ for (const [path, content] of [
 
 for (const path of [
   '/assets/mask.bundle.js', '/assets/opera-mask.glb', '/assets/mendacium-logo-nav.webp',
-  '/forge/toolkit.zip', '/atlas/v04/study.zip', '/atlas/audit/atlas.pyz', '/atlas/audit/source.zip', '/atlas/audit/runs.zip', '/downloads/psyop-bench.zip', '/proof/proof.zip',
+  '/forge/Forge_QA.ipynb','/forge/toolkit.zip', '/atlas/v04/study.zip', '/atlas/audit/atlas.pyz', '/atlas/audit/source.zip', '/atlas/audit/runs.zip', '/downloads/psyop-bench.zip', '/proof/proof.zip',
 ]) {
   const result = await read(path);
   assert.equal(result.status, 200, path);

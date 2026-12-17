@@ -1,3 +1,5 @@
+For daily Gemini and Mistral annotations, see [Forge 0.2 QA](QA.md) and Forge_QA.ipynb. The separate synthetic study below remains at version 0.1.
+
 # Mendacium Forge 0.1
 
 Forge checks a local export after collection. It has no sync, upload, deletion, remote training or Colab scheduling step. It does not need your processed ID list. Keep the original files and your daily process unchanged.

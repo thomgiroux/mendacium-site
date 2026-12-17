@@ -10,7 +10,14 @@ from forge.audit import benchmark, fingerprint
 
 out = base / ".cloudflare-dist/forge"
 out.mkdir(exist_ok=True)
-for name in ["index.html", "README.md", "report.md", "experiment.json"]:
+for name in [
+    "Forge_QA.ipynb",
+    "QA.md",
+    "index.html",
+    "README.md",
+    "report.md",
+    "experiment.json",
+]:
     shutil.copyfile(base / "forge" / name, out / name)
 risk, digest, exact = benchmark(None)
 index = dict(
@@ -29,7 +36,7 @@ with ZipFile(out / "toolkit.zip", "w") as z:
     for folder, files in [
         (
             "forge",
-            "README.md report.md experiment.json protocol.md __init__.py __main__.py audit.py study.py fit.mjs screen.mjs",
+            "Forge_QA.ipynb QA.md qa.py README.md report.md experiment.json protocol.md __init__.py __main__.py audit.py study.py fit.mjs screen.mjs",
         ),
         ("provenance_agent", "__init__.py audit.py sources.py"),
         ("atlas04", "results.json"),
