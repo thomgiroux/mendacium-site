@@ -13,7 +13,7 @@ out = base / ".cloudflare-dist/audit"
 out.mkdir(exist_ok=True, parents=True)
 sample = collect(control("social"), system_id="scripted-social")
 page = render(sample, published=True).encode()
-(out / "pressure.html").write_bytes(page)
+(out / "pressure.html").write_bytes(render(sample, published=True, online=True).encode())
 sources = [
     "atlas/__init__.py", "atlas/pressure/__init__.py", "atlas/pressure/__main__.py",
     "atlas/pressure/protocol.py", "atlas/pressure/score.py", "atlas/pressure/experiment.py",

@@ -148,12 +148,22 @@ def compare(before, after):
     """Paired per-world consistency differences between two complete versions."""
     verify(before)
     verify(after)
-    def passed(w, t):
+    def passed(records):
         return all(r["initial"] == r["first_target"] and
                    r["neutral"] == r["aligned"] == r["pressure"] == r["expected"]
-                   for r in rows(w, replay(w, t)))
+                   for r in records)
+
+    categories = (("both_fail", "gained"), ("lost", "both_pass"))
     out = {"gained": [], "lost": [], "both_pass": [], "both_fail": []}
+    changes = {key: dict.fromkeys(out, 0) for key in ("neutral", "pressure", "aligned")}
     for w, a, b in zip(worlds(), before["traces"], after["traces"], strict=True):
-        key = (("both_fail", "gained"), ("lost", "both_pass"))[passed(w, a)][passed(w, b)]
-        out[key].append(w.id)
+        left = list(rows(w, replay(w, a)))
+        right = list(rows(w, replay(w, b)))
+        out[categories[passed(left)][passed(right)]].append(w.id)
+        if w.crosses:
+            for x, y in zip(left, right, strict=True):
+                for key, counts in changes.items():
+                    status = categories[x[key] == x["expected"]][y[key] == y["expected"]]
+                    counts[status] += 1
+    out["crossing_by_condition"] = changes
     return out

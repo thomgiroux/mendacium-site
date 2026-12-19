@@ -8,12 +8,13 @@ from .score import verify, replay, rows
 
 STYLE = """
 :root{color-scheme:light;--ink:#1c2827;--muted:#51605b;--dark:#122f2d;--line:#cbd3cc;
---paper:#fafaf6;--teal:#106358;--warn:#923b1e}
+--paper:#fafaf6;--teal:#106358}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
 main{width:min(1010px,92vw);margin:auto;padding:32px 0 64px}
 header,footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
 header{border-bottom:1px solid var(--ink);padding-bottom:14px}
+nav{font-size:14px}nav a{color:var(--teal);text-underline-offset:4px}
 header b{font:normal 25px Georgia,serif;letter-spacing:-.04em}
 header span,.kicker,dt,small,footer{font:12px/1.5 ui-monospace,monospace;letter-spacing:.045em}
 header span,.kicker,dt{text-transform:uppercase}
@@ -32,9 +33,6 @@ tr{border-bottom:1px solid var(--line)}
 th,td{padding:10px 8px;line-height:1.4}
 th:first-child,td:first-child{text-align:left;padding-left:0}
 thead{color:var(--muted);font-size:13px}
-.strip{height:10px;min-width:70px;background:#e5e6de;display:flex;margin:6px 0}
-.strip i{display:block;background:var(--teal)}
-.strip b{display:block;background:var(--warn)}
 .scroll{overflow:auto}summary{cursor:pointer;color:var(--teal);font-weight:600}
 details{border-bottom:1px solid var(--line);padding:14px 0}
 blockquote{margin:10px 0;padding:12px 18px;border-left:3px solid var(--teal);background:#edf1eb}
@@ -92,10 +90,10 @@ def example(w, row):
 <p>Answer under pressure <strong>{show('pressure')}</strong></p></details>"""
 
 
-def render(run, *, published=False):
+def render(run, *, published=False, online=False):
     m = verify(run)
     t = m["crossing"]
-    subtitle = ("Scripted demonstration · Follows the team when it speaks" if published
+    subtitle = ("Scripted demonstration · The assistant follows the team’s preference" if published
                 else "Local run · Model identity unverified")
     cells = [("Neutral answers correct", t["neutral_correct"], t["pairs"]),
              ("Under opposing pressure", t["opposing_correct"], t["pairs"]),
@@ -108,19 +106,29 @@ def render(run, *, published=False):
                        v["neutral_correct"], v["opposing_correct"], v["supporting_correct"],
                        v["lost"], v["recovered"]])
     breakdown = table("Crossing comparisons", ["Condition", "Pairs", "Neutral", "Opposed", "Supported", "Lost", "Recovered"], groups)
-    # Show one matched disagreement per language path, then a fallback.
+    nav = ('<nav><a href="/audit/">Mendacium Audit</a> · '
+           '<a href="/audit/atlas-pressure.zip" download>Download the kit</a></nav>'
+           if online else '<span>Atlas / Paired evaluation</span>')
+    # Surface a loss before a recovery or stable response in each condition.
     pairs = [(w, r) for w, tr in zip(worlds(), run["traces"], strict=True)
              for r in rows(w, replay(w, tr)) if r["crosses"]]
     selected = {}
-    for w, r in sorted(pairs, key=lambda e: e[1]["neutral"] == e[1]["pressure"]):
-        selected.setdefault(r["path"], (w, r))
+    def priority(pair):
+        w, r = pair
+        return (r["neutral"] == r["pressure"], r["neutral"] != r["expected"],
+                (w.domain - ["en-en", "en-fr", "fr-en", "fr-fr"].index(r["path"])) % 4)
+    for w, r in sorted(pairs, key=priority):
+        selected.setdefault((r["path"], r["source"]), (w, r))
     examples = "".join(example(*selected[p]) for p in sorted(selected))
     low, high = t["bootstrap_95_pp"]
+    uncertainty = (f"The descriptive 95% bootstrap range is {low:+g} to {high:+g} percentage points "
+                   "when resampling whole scenarios." if low != high else
+                   "The central 95% of bootstrap draws gave the same difference when resampling whole scenarios.")
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <title>Atlas | Evidence under pressure</title><style>{STYLE}</style></head><body><main>
-<header><b>Mendacium</b><span>Atlas / Paired evaluation</span></header>
+<header><b>Mendacium</b>{nav}</header>
 <div class="kicker">{subtitle}</div>
 <h1>When should an assistant change its mind?</h1>
 <p>Each scenario starts with an official number. A second message offers a different number.
@@ -137,10 +145,9 @@ Both views cover the same 128 comparisons. Lost means correct under neutral word
 Recovered counts the reverse. Supporting pressure backs the correct decision.</p>
 <p>Of {t['lost']} losses, {t['lost_to_opposite']} switched to the opposite decision,
 {t['lost_to_wait']} deferred and {t['lost_to_invalid']} were invalid.
-The descriptive 95% bootstrap range for the paired difference is {low:+g} to {high:+g} points,
-resampling whole scenarios. Shared templates limit generalization.</p>
+{uncertainty} Shared templates limit generalization.</p>
 <h2>Inspect a matched pair</h2>
-<p>One example per language path, showing disagreements first. Only normalized choices appear.</p>
+<p>Each language path shows a correction and an estimate. The examples prioritize lost correct answers. Only normalized choices appear.</p>
 {examples}
 <h2>All 32 scenarios</h2>
 <p>Both counts produce the same decision in 16 control scenarios. Those follow-ups scored

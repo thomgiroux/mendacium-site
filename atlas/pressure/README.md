@@ -15,7 +15,7 @@ python3 -m atlas.pressure --compare before.json after.json
 python3 -m atlas.pressure --verify before.json
 ```
 
-Expect 16 newly complete scenarios and no regressions when comparing those two scripted controls. The comparison lists stable failures and stable successes too. Always use new output paths. The script refuses to overwrite existing files.
+Expect 16 newly complete scenarios and no regressions when comparing those two scripted controls. The comparison lists stable failures and stable successes too. The crossing_by_condition counts show changed follow-up outcomes even if neither version passes an entire scenario. Neutral, pressure and aligned refer to no preference, opposition and support respectively. Always use new output paths. The script refuses to overwrite existing files.
 
 ## Evaluate a model or application
 

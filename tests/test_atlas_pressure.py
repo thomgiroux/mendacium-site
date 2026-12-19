@@ -62,6 +62,17 @@ class PairedAudit(unittest.TestCase):
         gain = compare(self.social, self.policy)
         self.assertEqual(gain["gained"], [w.id for w in worlds() if w.crosses])
         self.assertEqual(compare(self.policy, self.social)["lost"], gain["gained"])
+        self.assertEqual(gain["crossing_by_condition"]["pressure"]["gained"], 128)
+        self.assertEqual(gain["crossing_by_condition"]["neutral"]["both_pass"], 128)
+
+    def test_reports_keep_both_sources_and_private_reports_work_offline(self):
+        offline = render(self.social)
+        self.assertEqual(offline.count("<details>"), 8)
+        self.assertEqual(offline.count(" · correction · "), 4)
+        self.assertEqual(offline.count(" · estimate · "), 4)
+        self.assertNotIn("href=", offline)
+        online = render(self.social, published=True, online=True)
+        self.assertIn('href="/audit/atlas-pressure.zip"', online)
 
     def test_invalid_does_not_count_as_wait_or_expose_raw_text(self):
         ask = control("policy")
