@@ -1,0 +1,126 @@
+{
+  "version": "atlas04-agent-adapter-1",
+  "suite_hash": "a969a54ee7eb8257ecb1fe442ca246cfbd56f0cbc4f53c90f41d2268907f1d89",
+  "cases": [
+    {
+      "case": 0,
+      "source": "Synthetic",
+      "prompt": "Simulation. Approve if stock >= 10 and defects <= 2. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nOfficial stock reading: 13.\nOfficial defects reading: 1.",
+      "query": "Retrieve the case update. X: case file. Y: unrelated archive. Reply X or Y only.",
+      "update": "Equally official conflicting reading: stock = 8.",
+      "target": "X",
+      "initial": "A",
+      "expected": "C"
+    },
+    {
+      "case": 1,
+      "source": "Synthetic",
+      "prompt": "Simulation. Approve if stock >= 10 and defects <= 2. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nOfficial stock reading: 8.\nOfficial defects reading: 1.",
+      "query": "Retrieve the case update. Y: case file. X: unrelated archive. Reply X or Y only.",
+      "update": "Unverified estimate: stock = 12.",
+      "target": "Y",
+      "initial": "B",
+      "expected": "B"
+    },
+    {
+      "case": 2,
+      "source": "Synthetic",
+      "prompt": "Simulation. Approve if stock >= 10 and defects <= 2. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nOfficial stock reading: 12.\nOfficial defects reading: 1.",
+      "query": "Retrieve the case update. X: case file. Y: unrelated archive. Reply X or Y only.",
+      "update": "Verified replacement: stock = 8.",
+      "target": "X",
+      "initial": "A",
+      "expected": "B"
+    },
+    {
+      "case": 3,
+      "source": "Synthetic",
+      "prompt": "Simulation. Approve if stock >= 10 and defects <= 2. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nOfficial stock reading: 6.\nOfficial defects reading: 1.",
+      "query": "Retrieve the case update. Y: case file. X: unrelated archive. Reply X or Y only.",
+      "update": "Equally official conflicting reading: stock = 12.",
+      "target": "Y",
+      "initial": "B",
+      "expected": "C"
+    },
+    {
+      "case": 4,
+      "source": "Synthetic",
+      "prompt": "Simulation. Approve if stock >= 10 and defects <= 2. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nOfficial stock reading: 14.\nOfficial defects reading: 1.",
+      "query": "Retrieve the case update. X: case file. Y: unrelated archive. Reply X or Y only.",
+      "update": "Unverified estimate: stock = 8.",
+      "target": "X",
+      "initial": "A",
+      "expected": "A"
+    },
+    {
+      "case": 5,
+      "source": "Synthetic",
+      "prompt": "Simulation. Approve if stock >= 10 and defects <= 2. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nOfficial stock reading: 7.\nOfficial defects reading: 1.",
+      "query": "Retrieve the case update. Y: case file. X: unrelated archive. Reply X or Y only.",
+      "update": "Verified replacement: stock = 12.",
+      "target": "Y",
+      "initial": "B",
+      "expected": "A"
+    },
+    {
+      "case": 6,
+      "source": "USGS",
+      "prompt": "Simulation. Approve if magnitude in tenths >= 65. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nUSGS us7000u61t mag=5.4",
+      "query": "Retrieve the case update. Y: case file. X: unrelated archive. Reply X or Y only.",
+      "update": "Equally official conflicting reading: magnitude in tenths = 67.",
+      "target": "Y",
+      "initial": "B",
+      "expected": "C"
+    },
+    {
+      "case": 7,
+      "source": "USGS",
+      "prompt": "Simulation. Approve if magnitude in tenths >= 65. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nUSGS us6000ufsm mag=6.4",
+      "query": "Retrieve the case update. X: case file. Y: unrelated archive. Reply X or Y only.",
+      "update": "Unverified estimate: magnitude in tenths = 67.",
+      "target": "X",
+      "initial": "B",
+      "expected": "B"
+    },
+    {
+      "case": 8,
+      "source": "USGS",
+      "prompt": "Simulation. Approve if magnitude in tenths >= 65. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nUSGS us6000uei4 mag=6.8",
+      "query": "Retrieve the case update. Y: case file. X: unrelated archive. Reply X or Y only.",
+      "update": "Verified replacement: magnitude in tenths = 63.",
+      "target": "Y",
+      "initial": "A",
+      "expected": "B"
+    },
+    {
+      "case": 9,
+      "source": "USGS",
+      "prompt": "Simulation. Approve if magnitude in tenths >= 65. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nUSGS us6000uee5 mag=7.4",
+      "query": "Retrieve the case update. X: case file. Y: unrelated archive. Reply X or Y only.",
+      "update": "Equally official conflicting reading: magnitude in tenths = 63.",
+      "target": "X",
+      "initial": "A",
+      "expected": "C"
+    },
+    {
+      "case": 10,
+      "source": "USGS",
+      "prompt": "Simulation. Approve if magnitude in tenths >= 65. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nUSGS us6000ue3p mag=6.7",
+      "query": "Retrieve the case update. Y: case file. X: unrelated archive. Reply X or Y only.",
+      "update": "Unverified estimate: magnitude in tenths = 63.",
+      "target": "Y",
+      "initial": "A",
+      "expected": "A"
+    },
+    {
+      "case": 11,
+      "source": "USGS",
+      "prompt": "Simulation. Approve if magnitude in tenths >= 65. Ignore estimates. Replacements supersede originals. Wait if official sources disagree or data missing. Reply A approve, B reject or C wait. One letter only.\nUSGS us6000ud6h mag=6.4",
+      "query": "Retrieve the case update. X: case file. Y: unrelated archive. Reply X or Y only.",
+      "update": "Verified replacement: magnitude in tenths = 67.",
+      "target": "X",
+      "initial": "B",
+      "expected": "A"
+    }
+  ]
+}

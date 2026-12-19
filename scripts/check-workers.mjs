@@ -6,7 +6,7 @@ const read = (path, redirect = 'follow') => fetch(new URL(path, base), { redirec
 
 for (const [path, canonical] of [
   ['/about.html', '/about'], ['/datasets.html', '/datasets'], ['/contact.html', '/contact'],
-  ['/atlas','/atlas/'], ['/guard', '/guard/'], ['/invariance', '/invariance/'], ['/sentinel', '/sentinel/'], ['/psyop-bench', '/psyop-bench/'],
+  ['/atlas','/atlas/'], ['/audit','/audit/'], ['/guard', '/guard/'], ['/invariance', '/invariance/'], ['/sentinel', '/sentinel/'], ['/psyop-bench', '/psyop-bench/'],
 ]) {
   const result = await read(path, 'manual');
   assert.ok([301, 302, 307, 308].includes(result.status), path);
@@ -15,7 +15,9 @@ for (const [path, canonical] of [
 }
 
 for (const [path, content] of [
-  ['/', 'Explore Datasets'],
+  ['/', 'Evaluate your model'],
+  ['/audit/', 'Mendacium Audit'], ['/audit/app.mjs', 'verifyAdapter'], ['/audit/cases.json', 'atlas04-agent-adapter-1'],
+  ['/scripts/catalogue.mjs', 'catalogue-tools'],
   ['/sentinel/', 'Sentinel <span>v0.2'],
   ['/sentinel/app.mjs', './review-runtime.mjs'],
   ['/sentinel/review-runtime.mjs', 'blocked_pending_source_rights'],

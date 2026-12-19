@@ -4,7 +4,7 @@ Mendacium publishes datasets and benchmarks for studying rhetorical influence in
 political and institutional speech. Dataset cards document the source records,
 reuse terms, annotation methods, and limitations for each release.
 
-**External researchers:** [Run Atlas against your own assistant](atlas04/INTEGRATION.md)
+**External researchers:** [Mendacium Audit](https://mendacium.ca/audit/) summarizes public pilot results or locally imported Atlas traces. [Run Atlas against your own assistant](atlas04/INTEGRATION.md)
 with a zero-dependency offline smoke test and a transport-neutral Python adapter.
 
 ## Develop and verify

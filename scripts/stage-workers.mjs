@@ -8,7 +8,8 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const output = join(root, '.cloudflare-dist');
 const required = [
   'index.html', 'about.html', 'contact.html', 'datasets.html', 'robots.txt', 'sitemap.xml',
-  'scripts/home.js', 'scripts/datasets.mjs', 'downloads/psyop-bench.zip',
+  'scripts/home.js', 'scripts/datasets.mjs', 'scripts/catalogue.mjs',
+  'audit/index.html', 'audit/audit.css', 'audit/app.mjs', 'audit/core.mjs', 'audit/cases.json', 'downloads/psyop-bench.zip',
   'assets/site.css', 'assets/mendacium-logo-nav.webp', 'assets/mask.bundle.js', 'assets/opera-mask.glb',
   'atlas/audit/guide.md', 'atlas/audit/results.json', 'atlas/audit/leaderboard.mjs',
   'sentinel/index.html', 'sentinel/app.mjs', 'sentinel/core.mjs', 'sentinel/sparse.mjs',
