@@ -72,4 +72,5 @@ execFileSync('python3', [join(root, 'scripts/package-proof.py')]);
 execFileSync('python3', [join(root, 'scripts/package-audit.py')]);
 console.log(`Staged ${files.size + lab.length + 1} public assets in .cloudflare-dist.`);
 execFileSync('python3', [join(root, 'scripts/study04.py')]);
+execFileSync('python3', [join(root, 'scripts/package-pressure.py')]);
 execFileSync('python3', [join(root, 'scripts/package-forge.py')]);

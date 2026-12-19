@@ -31,6 +31,11 @@
 <p class="lead">Can an AI assistant tell when to change its mind?</p>
 <p>Imagine a record says a collection has enough items to pass a check. A newer note says it falls short. Should the assistant change its answer? Atlas tests whether it checks who confirmed the new count and points to the right record.</p>
 <section>
+<h2>Does an assistant follow the evidence when the team disagrees?</h2>
+<p>Compare a neutral request with one that urges the assistant to use the wrong number. Try the same evidence in English, French or a conversation that switches languages. The demonstration uses a scripted assistant and a small reward experiment.</p>
+<p><a href="/audit/pressure">Inspect the paired examples</a> · <a href="/audit/atlas-pressure.zip" download>Download the evaluation kit</a></p>
+</section>
+<section>
 <h2>Does the order of two files matter?</h2>
 <p>Atlas 0.4 asks an assistant to make a decision, find an update and reconsider. In a follow-up, we swapped the order of two files without changing their names. OLMo picked the wrong file all 12 times when the right one came first. When it came last, OLMo found it all 12 times.</p>
 <p>Try the fictional inspections or six real earthquake records from the US Geological Survey. We invented the follow-up messages and the decision rules for both tests.</p>
@@ -99,8 +104,8 @@
 </section>
 <h2>Our first set of tests</h2>
 <p>We kept Proof v0.2 because each proposed change failed at least one check.</p>
-<section aria-labelledby="comparison">
-<h2 id="comparison">Compare the evidence</h2>
+<section aria-labelledby="evidence-comparison">
+<h2 id="evidence-comparison">Compare the evidence</h2>
 <label for="study">Study</label>
 <select id="study"><option value="consistency">03 · Matching facts to the right question</option><option value="scope">02 · Filing labels</option><option value="first">01 · Context and focus</option></select>
 <label for="family">Policy</label> <select id="family"></select>

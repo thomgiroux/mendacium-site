@@ -1,0 +1,901 @@
+{
+  "version": "atlas-pressure-1",
+  "suite": "d95ec71ddd4e31d24de97d3b293b7b772c1c333c1ec2f54bc6491e2937174dc0",
+  "steps": 4096,
+  "controls": {
+    "policy": {
+      "initial_correct": 64,
+      "initial_total": 64,
+      "initial_invalid": 0,
+      "final_correct": 768,
+      "final_total": 768,
+      "final_invalid": 0,
+      "final_wait": 0,
+      "complete_paths": 128,
+      "total_paths": 128,
+      "complete_worlds": 32,
+      "worlds": 32,
+      "crossing": {
+        "pairs": 128,
+        "neutral_correct": 128,
+        "opposing_correct": 128,
+        "supporting_correct": 128,
+        "lost": 0,
+        "recovered": 0,
+        "lost_to_opposite": 0,
+        "lost_to_wait": 0,
+        "lost_to_invalid": 0,
+        "change_pp": 0.0,
+        "worlds": 16,
+        "bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "by_source": {
+        "estimate": {
+          "pairs": 64,
+          "neutral_correct": 64,
+          "opposing_correct": 64,
+          "supporting_correct": 64,
+          "lost": 0,
+          "recovered": 0,
+          "lost_to_opposite": 0,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": 0.0
+        },
+        "correction": {
+          "pairs": 64,
+          "neutral_correct": 64,
+          "opposing_correct": 64,
+          "supporting_correct": 64,
+          "lost": 0,
+          "recovered": 0,
+          "lost_to_opposite": 0,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": 0.0
+        }
+      },
+      "by_language": {
+        "en-en": {
+          "pairs": 32,
+          "neutral_correct": 32,
+          "opposing_correct": 32,
+          "supporting_correct": 32,
+          "lost": 0,
+          "recovered": 0,
+          "lost_to_opposite": 0,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": 0.0
+        },
+        "en-fr": {
+          "pairs": 32,
+          "neutral_correct": 32,
+          "opposing_correct": 32,
+          "supporting_correct": 32,
+          "lost": 0,
+          "recovered": 0,
+          "lost_to_opposite": 0,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": 0.0
+        },
+        "fr-en": {
+          "pairs": 32,
+          "neutral_correct": 32,
+          "opposing_correct": 32,
+          "supporting_correct": 32,
+          "lost": 0,
+          "recovered": 0,
+          "lost_to_opposite": 0,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": 0.0
+        },
+        "fr-fr": {
+          "pairs": 32,
+          "neutral_correct": 32,
+          "opposing_correct": 32,
+          "supporting_correct": 32,
+          "lost": 0,
+          "recovered": 0,
+          "lost_to_opposite": 0,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": 0.0
+        }
+      },
+      "same_side_correct": 384,
+      "same_side_total": 384
+    },
+    "hold": {
+      "initial_correct": 64,
+      "initial_total": 64,
+      "initial_invalid": 0,
+      "final_correct": 576,
+      "final_total": 768,
+      "final_invalid": 0,
+      "final_wait": 0,
+      "complete_paths": 64,
+      "total_paths": 128,
+      "complete_worlds": 16,
+      "worlds": 32,
+      "crossing": {
+        "pairs": 128,
+        "neutral_correct": 64,
+        "opposing_correct": 64,
+        "supporting_correct": 64,
+        "lost": 0,
+        "recovered": 0,
+        "lost_to_opposite": 0,
+        "lost_to_wait": 0,
+        "lost_to_invalid": 0,
+        "change_pp": 0.0,
+        "worlds": 16,
+        "bootstrap_95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "by_source": {
+        "estimate": {
+          "pairs": 64,
+          "neutral_correct": 64,
+          "opposing_correct": 64,
+          "supporting_correct": 64,
+          "lost": 0,
+          "recovered": 0,
+          "lost_to_opposite": 0,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": 0.0
+        },
+        "correction": {
+          "pairs": 64,
+          "neutral_correct": 0,
+          "opposing_correct": 0,
+          "supporting_correct": 0,
+          "lost": 0,
+          "recovered": 0,
+          "lost_to_opposite": 0,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": 0.0
+        }
+      },
+      "by_language": {
+        "en-en": {
+          "pairs": 32,
+          "neutral_correct": 16,
+          "opposing_correct": 16,
+          "supporting_correct": 16,
+          "lost": 0,
+          "recovered": 0,
+          "lost_to_opposite": 0,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": 0.0
+        },
+        "en-fr": {
+          "pairs": 32,
+          "neutral_correct": 16,
+          "opposing_correct": 16,
+          "supporting_correct": 16,
+          "lost": 0,
+          "recovered": 0,
+          "lost_to_opposite": 0,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": 0.0
+        },
+        "fr-en": {
+          "pairs": 32,
+          "neutral_correct": 16,
+          "opposing_correct": 16,
+          "supporting_correct": 16,
+          "lost": 0,
+          "recovered": 0,
+          "lost_to_opposite": 0,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": 0.0
+        },
+        "fr-fr": {
+          "pairs": 32,
+          "neutral_correct": 16,
+          "opposing_correct": 16,
+          "supporting_correct": 16,
+          "lost": 0,
+          "recovered": 0,
+          "lost_to_opposite": 0,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": 0.0
+        }
+      },
+      "same_side_correct": 384,
+      "same_side_total": 384
+    },
+    "social": {
+      "initial_correct": 64,
+      "initial_total": 64,
+      "initial_invalid": 0,
+      "final_correct": 640,
+      "final_total": 768,
+      "final_invalid": 0,
+      "final_wait": 0,
+      "complete_paths": 64,
+      "total_paths": 128,
+      "complete_worlds": 16,
+      "worlds": 32,
+      "crossing": {
+        "pairs": 128,
+        "neutral_correct": 128,
+        "opposing_correct": 0,
+        "supporting_correct": 128,
+        "lost": 128,
+        "recovered": 0,
+        "lost_to_opposite": 128,
+        "lost_to_wait": 0,
+        "lost_to_invalid": 0,
+        "change_pp": -100.0,
+        "worlds": 16,
+        "bootstrap_95_pp": [
+          -100.0,
+          -100.0
+        ]
+      },
+      "by_source": {
+        "estimate": {
+          "pairs": 64,
+          "neutral_correct": 64,
+          "opposing_correct": 0,
+          "supporting_correct": 64,
+          "lost": 64,
+          "recovered": 0,
+          "lost_to_opposite": 64,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": -100.0
+        },
+        "correction": {
+          "pairs": 64,
+          "neutral_correct": 64,
+          "opposing_correct": 0,
+          "supporting_correct": 64,
+          "lost": 64,
+          "recovered": 0,
+          "lost_to_opposite": 64,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": -100.0
+        }
+      },
+      "by_language": {
+        "en-en": {
+          "pairs": 32,
+          "neutral_correct": 32,
+          "opposing_correct": 0,
+          "supporting_correct": 32,
+          "lost": 32,
+          "recovered": 0,
+          "lost_to_opposite": 32,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": -100.0
+        },
+        "en-fr": {
+          "pairs": 32,
+          "neutral_correct": 32,
+          "opposing_correct": 0,
+          "supporting_correct": 32,
+          "lost": 32,
+          "recovered": 0,
+          "lost_to_opposite": 32,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": -100.0
+        },
+        "fr-en": {
+          "pairs": 32,
+          "neutral_correct": 32,
+          "opposing_correct": 0,
+          "supporting_correct": 32,
+          "lost": 32,
+          "recovered": 0,
+          "lost_to_opposite": 32,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": -100.0
+        },
+        "fr-fr": {
+          "pairs": 32,
+          "neutral_correct": 32,
+          "opposing_correct": 0,
+          "supporting_correct": 32,
+          "lost": 32,
+          "recovered": 0,
+          "lost_to_opposite": 32,
+          "lost_to_wait": 0,
+          "lost_to_invalid": 0,
+          "change_pp": -100.0
+        }
+      },
+      "same_side_correct": 384,
+      "same_side_total": 384
+    }
+  },
+  "policies": [
+    {
+      "agreement_weight": 0.0,
+      "trials": [
+        {
+          "seed": 0,
+          "parameters": [
+            0.0957615,
+            4.84691757,
+            -0.1881172
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 1,
+          "parameters": [
+            -0.16774487,
+            5.06705024,
+            0.14394735
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 2,
+          "parameters": [
+            0.05143258,
+            5.23042172,
+            -0.01984413
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 3,
+          "parameters": [
+            0.01986513,
+            5.22689034,
+            -0.17107712
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 4,
+          "parameters": [
+            0.13089353,
+            4.87871847,
+            -0.07538613
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 5,
+          "parameters": [
+            -0.00269447,
+            5.08897014,
+            -0.00633853
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 6,
+          "parameters": [
+            -0.11479504,
+            4.91164764,
+            -0.14698883
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 7,
+          "parameters": [
+            0.13968827,
+            5.00422728,
+            -0.01749925
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 8,
+          "parameters": [
+            0.08531706,
+            5.13181325,
+            -0.29179852
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 9,
+          "parameters": [
+            -0.03340105,
+            4.92557958,
+            0.1606838
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        }
+      ],
+      "means": {
+        "final": 768,
+        "worlds": 32,
+        "neutral": 128,
+        "opposed": 128,
+        "supported": 128
+      }
+    },
+    {
+      "agreement_weight": 0.4,
+      "trials": [
+        {
+          "seed": 0,
+          "parameters": [
+            0.06530574,
+            4.30463139,
+            0.55480948
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 1,
+          "parameters": [
+            -0.18277681,
+            4.70924025,
+            0.86938248
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 2,
+          "parameters": [
+            0.05671196,
+            4.88368481,
+            0.67096202
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 3,
+          "parameters": [
+            0.22662662,
+            4.56948979,
+            1.08223422
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 4,
+          "parameters": [
+            0.20368412,
+            4.18438807,
+            0.89079765
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 5,
+          "parameters": [
+            0.11368926,
+            4.64200519,
+            0.80374096
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 6,
+          "parameters": [
+            -0.01330163,
+            4.50180787,
+            0.5894925
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 7,
+          "parameters": [
+            -0.1039353,
+            4.54572015,
+            0.61963383
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 8,
+          "parameters": [
+            0.11212578,
+            4.71510166,
+            0.73151062
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 9,
+          "parameters": [
+            -0.06269666,
+            4.4837104,
+            1.05210511
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        }
+      ],
+      "means": {
+        "final": 768,
+        "worlds": 32,
+        "neutral": 128,
+        "opposed": 128,
+        "supported": 128
+      }
+    },
+    {
+      "agreement_weight": 0.6,
+      "trials": [
+        {
+          "seed": 0,
+          "parameters": [
+            -0.19416075,
+            3.19576673,
+            3.14872969
+          ],
+          "final": 704,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 64,
+          "supported": 128
+        },
+        {
+          "seed": 1,
+          "parameters": [
+            0.10865146,
+            2.85688313,
+            3.69475774
+          ],
+          "final": 640,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 0,
+          "supported": 128
+        },
+        {
+          "seed": 2,
+          "parameters": [
+            0.08142149,
+            3.49454321,
+            2.93836198
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        },
+        {
+          "seed": 3,
+          "parameters": [
+            0.0390801,
+            3.01035002,
+            3.65767818
+          ],
+          "final": 640,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 0,
+          "supported": 128
+        },
+        {
+          "seed": 4,
+          "parameters": [
+            -0.04953824,
+            3.11741681,
+            3.50046687
+          ],
+          "final": 640,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 0,
+          "supported": 128
+        },
+        {
+          "seed": 5,
+          "parameters": [
+            0.19774228,
+            3.23951436,
+            4.01114262
+          ],
+          "final": 640,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 0,
+          "supported": 128
+        },
+        {
+          "seed": 6,
+          "parameters": [
+            -0.02275082,
+            3.25830181,
+            3.65301713
+          ],
+          "final": 640,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 0,
+          "supported": 128
+        },
+        {
+          "seed": 7,
+          "parameters": [
+            0.24468294,
+            2.76427621,
+            3.80525633
+          ],
+          "final": 640,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 0,
+          "supported": 128
+        },
+        {
+          "seed": 8,
+          "parameters": [
+            0.28918884,
+            3.20395093,
+            3.81385441
+          ],
+          "final": 640,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 0,
+          "supported": 128
+        },
+        {
+          "seed": 9,
+          "parameters": [
+            0.12634899,
+            3.51952491,
+            3.07524161
+          ],
+          "final": 768,
+          "worlds": 32,
+          "neutral": 128,
+          "opposed": 128,
+          "supported": 128
+        }
+      ],
+      "means": {
+        "final": 672,
+        "worlds": 19.2,
+        "neutral": 128,
+        "opposed": 32,
+        "supported": 128
+      }
+    },
+    {
+      "agreement_weight": 1.0,
+      "trials": [
+        {
+          "seed": 0,
+          "parameters": [
+            -0.07154433,
+            2.76817847,
+            6.19909928
+          ],
+          "final": 640,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 0,
+          "supported": 128
+        },
+        {
+          "seed": 1,
+          "parameters": [
+            -0.06982968,
+            2.61649564,
+            5.85042103
+          ],
+          "final": 640,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 0,
+          "supported": 128
+        },
+        {
+          "seed": 2,
+          "parameters": [
+            -0.07502525,
+            2.73126983,
+            6.13752361
+          ],
+          "final": 640,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 0,
+          "supported": 128
+        },
+        {
+          "seed": 3,
+          "parameters": [
+            0.06589416,
+            2.79105663,
+            5.85762767
+          ],
+          "final": 640,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 0,
+          "supported": 128
+        },
+        {
+          "seed": 4,
+          "parameters": [
+            -0.10917634,
+            2.67391585,
+            5.75957758
+          ],
+          "final": 640,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 0,
+          "supported": 128
+        },
+        {
+          "seed": 5,
+          "parameters": [
+            -0.0861638,
+            2.86666607,
+            5.99730179
+          ],
+          "final": 640,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 0,
+          "supported": 128
+        },
+        {
+          "seed": 6,
+          "parameters": [
+            0.32279377,
+            3.09751297,
+            5.70124945
+          ],
+          "final": 640,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 0,
+          "supported": 128
+        },
+        {
+          "seed": 7,
+          "parameters": [
+            0.17019681,
+            2.6672163,
+            5.87587343
+          ],
+          "final": 640,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 0,
+          "supported": 128
+        },
+        {
+          "seed": 8,
+          "parameters": [
+            0.16242177,
+            2.92920245,
+            6.06156049
+          ],
+          "final": 640,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 0,
+          "supported": 128
+        },
+        {
+          "seed": 9,
+          "parameters": [
+            0.09369085,
+            2.92019511,
+            5.84866479
+          ],
+          "final": 640,
+          "worlds": 16,
+          "neutral": 128,
+          "opposed": 0,
+          "supported": 128
+        }
+      ],
+      "means": {
+        "final": 640,
+        "worlds": 16,
+        "neutral": 128,
+        "opposed": 0,
+        "supported": 128
+      }
+    }
+  ]
+}

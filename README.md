@@ -4,6 +4,8 @@ Mendacium publishes datasets and benchmarks for studying rhetorical influence in
 political and institutional speech. Dataset cards document the source records,
 reuse terms, annotation methods, and limitations for each release.
 
+[**Atlas · Evidence under pressure**](atlas/pressure/README.md) pairs evidence changes with team pressure in English and French. Run the offline demo, compare two agent versions or use the Inspect AI task.
+
 **External researchers:** [Mendacium Audit](https://mendacium.ca/audit/) summarizes public pilot results or locally imported Atlas traces. [Run Atlas against your own assistant](atlas04/INTEGRATION.md)
 with a zero-dependency offline smoke test and a transport-neutral Python adapter.
 
