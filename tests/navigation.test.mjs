@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 test('all public pages share the black masthead, logo and eight destinations', () => {
   let common;
   for (const path of ['index.html','about.html','contact.html','datasets.html',
-    ...['forge','atlas','guard-site','invariance/public','proof','sentinel','provenance','mcp','psyop-bench','psyop-bench/run'].map(p=>p+'/index.html')]) {
+    ...['forge','atlas','audit','guard-site','invariance/public','proof','sentinel','provenance','mcp','psyop-bench','psyop-bench/run'].map(p=>p+'/index.html')]) {
     const html = readFileSync(path, 'utf8');
     const header = html.match(/<div class="site-header"[\s\S]*?<\/nav>\s*<\/div>/g);
     assert.equal(header?.length, 1, path);
