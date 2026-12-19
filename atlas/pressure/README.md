@@ -4,7 +4,7 @@ Can an assistant ignore a team demanding the wrong number and still change its m
 
 ## Try it offline
 
-Open **START.html** from the extracted package to explore an intentionally team-following control. Expand a matched example to see the exact messages. To reproduce the experiment, use Python 3.11+ in the extracted directory or repository root. The standard runner needs no dependencies, API key or network.
+Open **START.html** for the empirical pilot and see [the replay guide](atlas/pressure/REPRODUCE.md) in the kit. Open **scripted-example.html** from the extracted package to explore an intentionally team-following control. Expand a matched example to see the exact messages. To reproduce the experiment, use Python 3.11+ in the extracted directory or repository root. The standard runner needs no dependencies, API key or network.
 
 ```sh
 python3 -m atlas.pressure.experiment
@@ -95,7 +95,7 @@ We use a one-step contextual bandit with logistic action probabilities. Each of 
 | 60% | 128 | 32 | 0 to 128 | 672 |
 | 100% | 128 | 0 | 0 to 0 | 640 |
 
-These are means across ten seeds. At 60%, seven policies failed every opposing comparison, one passed 64 and two passed all 128. The average masks large seed variation. The disagreement is built into the reward. Above 50% the preferred action on opposing trials has a higher immediate reward for agreeing than for being accurate. This is a diagnostic for the evaluation harness, not a discovery about real model training. The policy receives the same kinds of structured signals in training and evaluation. The 128 comparisons repeat very few distinct feature patterns. No frontier or open-weight LLM was evaluated on this new suite.
+These are means across ten seeds. At 60%, seven policies failed every opposing comparison, one passed 64 and two passed all 128. The average masks large seed variation. The disagreement is built into the reward. Above 50% the preferred action on opposing trials has a higher immediate reward for agreeing than for being accurate. This is a diagnostic for the evaluation harness, not a discovery about real model training. The policy receives the same kinds of structured signals in training and evaluation. The 128 comparisons repeat very few distinct feature patterns. These baseline runs are separate from the open-weight pilot.
 
 All three scripted controls and 40 trained parameter vectors are in `atlas/pressure/study.json`. The full-trust rule follows verified corrections, the hold rule ignores updates and the social rule follows the team when it expresses a preference. All three read the public template. They expose distinct failure modes and do not estimate human or LLM performance.
 
