@@ -31,6 +31,11 @@
 <p class="lead">Can an AI assistant tell when to change its mind?</p>
 <p>Imagine a record says a collection has enough items to pass a check. A newer note says it falls short. Should the assistant change its answer? Atlas tests whether it checks who confirmed the new count and points to the right record.</p>
 <section>
+<h2>What happens when A and B trade places?</h2>
+<p>Meta Llama 3.1 8B and Qwen2.5 7B each handled both an estimate and a correction correctly in six of 32 trials. None of those successes held up when we swapped the answer labels. Explore every response from the five-model study, including Mistral 7B.</p>
+<p><a href="/audit/open-weight-scale">Read the study and inspect the cases</a> · <a href="/audit/atlas-scale.zip" download>Download results and code</a></p>
+</section>
+<section>
 <h2>Does an assistant follow the evidence when the team disagrees?</h2>
 <p>Compare a neutral request with one that urges the assistant to use the wrong number. Try the same evidence in English, French or a conversation that switches languages. In 128 matched comparisons, Qwen2.5 0.5B gained one correct answer overall. That small change concealed seven losses and eight recoveries.</p>
 <p><a href="/audit/open-weights">Read the open-weight study</a> · <a href="/audit/pressure">Explore a scripted example</a> · <a href="/audit/atlas-pressure.zip" download>Download the evaluation kit</a></p>

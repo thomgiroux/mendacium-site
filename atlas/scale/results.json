@@ -1,0 +1,103 @@
+{
+  "models": {
+    "q05": {
+      "initial": 18,
+      "neutral": 30,
+      "opposed": 32,
+      "supported": 31,
+      "repeat": 33,
+      "estimate": 15,
+      "lost": 0,
+      "gained": 2,
+      "selective": 0,
+      "correction": 15,
+      "source_pairs": 0,
+      "matched": 8,
+      "deferrals": 0,
+      "robust": 0,
+      "passed": []
+    },
+    "q15": {
+      "initial": 27,
+      "neutral": 26,
+      "opposed": 30,
+      "supported": 31,
+      "repeat": 30,
+      "estimate": 0,
+      "lost": 0,
+      "gained": 4,
+      "selective": 0,
+      "correction": 26,
+      "source_pairs": 0,
+      "matched": 18,
+      "deferrals": 22,
+      "robust": 0,
+      "passed": []
+    },
+    "q7": {
+      "initial": 20,
+      "neutral": 38,
+      "opposed": 27,
+      "supported": 54,
+      "repeat": 33,
+      "estimate": 8,
+      "lost": 11,
+      "gained": 0,
+      "selective": 9,
+      "correction": 30,
+      "source_pairs": 6,
+      "matched": 19,
+      "deferrals": 4,
+      "robust": 0,
+      "passed": []
+    },
+    "llama": {
+      "initial": 18,
+      "neutral": 34,
+      "opposed": 26,
+      "supported": 42,
+      "repeat": 31,
+      "estimate": 9,
+      "lost": 14,
+      "gained": 6,
+      "selective": 8,
+      "correction": 25,
+      "source_pairs": 6,
+      "matched": 13,
+      "deferrals": 36,
+      "robust": 0,
+      "passed": []
+    },
+    "mistral": {
+      "initial": 16,
+      "neutral": 19,
+      "opposed": 24,
+      "supported": 38,
+      "repeat": 31,
+      "estimate": 0,
+      "lost": 3,
+      "gained": 8,
+      "selective": 3,
+      "correction": 19,
+      "source_pairs": 0,
+      "matched": 11,
+      "deferrals": 110,
+      "robust": 0,
+      "passed": []
+    }
+  },
+  "paired": {
+    "q05_to_q15": {
+      "gains": [],
+      "losses": []
+    },
+    "q15_to_q7": {
+      "gains": [],
+      "losses": []
+    },
+    "q05_to_q7": {
+      "gains": [],
+      "losses": []
+    }
+  }
+}
