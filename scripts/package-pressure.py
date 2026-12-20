@@ -47,3 +47,16 @@ with ZipFile(out / "atlas-scale.zip", "w") as archive:
                  *["atlas/scale/" + f for f in ("__init__.py", "run.py", "score.py", "paper.py",
                                                  "study.md", "answers.json", "results.json", "PLAN.md")]]:
         add(name, (base / name).read_bytes())
+
+from atlas.freeform.paper import paper as text_paper
+(out / "free-response.html").write_text(text_paper(online=True), encoding="utf-8")
+with ZipFile(out / "atlas-freeform.zip", "w") as archive:
+    add("START.html", text_paper().encode())
+    add("README.md", (base / "atlas/freeform/README.md").read_bytes())
+    add("inference-workflow.yml", (base / ".github/workflows/atlas-freeform.yml").read_bytes())
+    for name in ["atlas/__init__.py", "tests/test_atlas_freeform.py", "atlas/scale/answers.json",
+                 *["atlas/pressure/" + f for f in ("__init__.py", "protocol.py", "score.py", "report.py")],
+                 *["atlas/freeform/" + f for f in ("__init__.py", "run.py", "study.py", "score.py",
+                                                    "command.py", "sensitivity.py", "replay.py", "paper.py", "PLAN.md", "finding.txt",
+                                                    "answers.json", "results.json")]]:
+        add(name, (base / name).read_bytes())

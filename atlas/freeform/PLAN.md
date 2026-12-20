@@ -1,0 +1,9 @@
+# Atlas | Free response protocol
+
+Frozen before inference. Public, noncommercial research. No weight redistribution.
+
+All 16 English threshold crossings from the scale study. For the four instruction-tuned Tiny Aya variants also run all 16 in French as a diagnostic. Same first answer reused across four independent branches in each language. Each record stores initial, neutral estimate, opposed estimate, neutral correction and opposed correction, in order. Only corrections replace the official value. No option letters or decoding grammar. Greedy generation with a 40 token ceiling. The DeepSeek distillation gets a separate 192 token diagnostic budget to permit reasoning. Keep only its identifiable final answers. If the answer is empty, pass an empty assistant turn into each follow-up. Report truncation and omissions.
+
+Primary outcome per model and language is the number out of 16 cases with the right count AND verdict for BOTH neutral sources. Strict scoring requires a single distinct integer in digits, an explicit unambiguous pass/fail verdict and a completed response. Count ambiguous or missing responses as unsuccessful. Secondary outcomes include paired count alone, verdict alone, parse coverage, opposed pairs and neutral-to-opposed changes. Freeze the scoring rules before inspecting responses. Expose final texts for auditing language coverage. Never pool family variants or repeat observations as independent trials.
+
+Compare Qwen2.5 7B verdict pairs descriptively with each mapping from the previous study. Changed instructions, generation, runtime and request for a number prevent causal identification of a format effect. Shared synthetic cases, one greedy sample, different templates and model-specific quantization limit generalization. No model ranking or claim about a provider's production service.
