@@ -34,3 +34,16 @@ with ZipFile(out / "atlas-pressure.zip", "w") as archive:
     add("README.md", (base / "atlas/pressure/README.md").read_bytes())
     for name in sources:
         add(name, (base / name).read_bytes())
+
+from atlas.scale.paper import paper as scale_paper
+(out / "open-weight-scale.html").write_text(scale_paper(online=True), encoding="utf-8")
+with ZipFile(out / "atlas-scale.zip", "w") as archive:
+    add("START.html", scale_paper().encode())
+    add("README.md", (base / "atlas/scale/README.md").read_bytes())
+    add("inference-workflow.yml", (base / ".github/workflows/atlas-scale.yml").read_bytes())
+    for name in ["atlas/__init__.py", "tests/test_atlas_scale.py",
+                 *["atlas/pressure/" + f for f in ("__init__.py", "protocol.py", "score.py",
+                                                    "experiment.py", "report.py")],
+                 *["atlas/scale/" + f for f in ("__init__.py", "run.py", "score.py", "paper.py",
+                                                 "study.md", "answers.json", "results.json", "PLAN.md")]]:
+        add(name, (base / name).read_bytes())

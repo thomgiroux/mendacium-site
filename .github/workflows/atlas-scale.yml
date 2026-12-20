@@ -1,0 +1,29 @@
+name: Atlas matched scale reproduction
+on:
+  workflow_dispatch:
+  pull_request:
+    types: [opened]
+    paths: ['.github/workflows/atlas-scale.yml']
+permissions:
+  contents: read
+jobs:
+  compare:
+    if: github.event.repository.private == false && (github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        tag: [llama, mistral, q7, q15, q05]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify llama.cpp b7012 and run synthetic decision tests
+        run: |
+          curl -fsSL --retry 3 https://github.com/ggml-org/llama.cpp/releases/download/b7012/llama-b7012-bin-ubuntu-x64.zip -o runtime.zip
+          echo '03e9f1518a6a01c2566aa4753bffd9f994243ca07bb1b557749b00136186eaf8  runtime.zip' | sha256sum -c
+          unzip -q runtime.zip -d runtime
+          server=$(find "$PWD/runtime" -name llama-server -type f | head -1)
+          export LD_LIBRARY_PATH="$(dirname "$server")"
+          python3 -u -m atlas.scale.run ${{ matrix.tag }} "$server"
