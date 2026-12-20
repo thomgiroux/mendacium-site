@@ -2,7 +2,7 @@ name: Atlas Public records benchmark
 on:
   workflow_dispatch:
   pull_request:
-    types: [opened]
+    types: [opened, synchronize]
     paths: ['.github/workflows/atlas-records.yml', 'atlas/records/**', 'scripts/package-pressure.py', 'tests/test_atlas_records.py']
 permissions:
   contents: read
@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - name: Verify llama.cpp b9400 and run synthetic decision tests
+      - name: Verify llama.cpp b9400 and run public record tests
         run: |
           curl -fsSL --retry 3 https://github.com/ggml-org/llama.cpp/releases/download/b9400/llama-b9400-bin-ubuntu-x64.tar.gz -o runtime.tar.gz
           echo '48a6e10175d3152ee76dc8c7a9c591a72700addc8b833c118621227909541a89  runtime.tar.gz' | sha256sum -c
@@ -28,3 +28,39 @@ jobs:
           server=$(find "$PWD/runtime" -name llama-server -type f | head -1)
           export LD_LIBRARY_PATH="$(dirname "$server")"
           python3 -u -m atlas.records.run ${{ matrix.tag }} "$server" ${{ matrix.shard }}
+  reader:
+    if: github.event.repository.private == false && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build the offline research kit and test the extracted copy
+        run: |
+          python3 scripts/package-pressure.py
+          unzip -q .cloudflare-dist/audit/atlas-records.zip -d "$RUNNER_TEMP/replay"
+          cd "$RUNNER_TEMP/replay"
+          python3 -m unittest discover -s tests
+          python3 -m pip install playwright==1.55.0
+          python3 - <<'PY'
+          from pathlib import Path
+          from atlas.records.report import paper
+          from playwright.sync_api import sync_playwright
+          assert Path("START.html").read_text() == paper()
+          with sync_playwright() as p:
+              browser = p.chromium.launch(channel="chrome")
+              for width in (375, 768, 1360):
+                  tab = browser.new_page(viewport={"width":width, "height":900}, offline=True)
+                  tab.goto(Path("START.html").resolve().as_uri())
+                  assert tab.locator("script").count() == 0
+                  assert tab.locator("main > details.case").count() == 24
+                  assert tab.locator("details.case table tbody tr").count() == 144
+                  tab.locator("main > details.case > summary").first.click()
+                  tab.locator("main > details.case > summary").last.click()
+                  assert tab.locator("main > details.case[open]").count() == 2
+                  assert tab.evaluate("document.documentElement.scrollWidth") <= width
+                  print("Reader verified at", width)
+                  tab.close()
+              browser.close()
+          PY

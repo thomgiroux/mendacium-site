@@ -1,0 +1,1 @@
+Of 311 correct verdicts, 103 came with a wrong value or row ID. In 54 of those errors, the model reported the test cutoff as the value. We noticed that pattern after reviewing the answers.
