@@ -1,0 +1,1 @@
+In French, Cohere Tiny Aya Water gave both correct verdicts in 8 of 16 cases. Only one pair also supplied both correct counts under strict scoring. Allowing a second number for the threshold raised that to two.
