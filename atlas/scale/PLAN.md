@@ -1,0 +1,5 @@
+# Before inference
+
+Test all 16 threshold-crossing Atlas scenarios in English with both A/B mappings on each numeric example. Compare Qwen2.5 Instruct 0.5B, 1.5B and 7B in order of parameter count. Include Meta Llama 3.1 8B Instruct and Mistral 7B Instruct v0.3 for context. Use Q4_K_M and llama.cpp b7012 for all five. No prompt tuning or replacement of unsuccessful runs.
+
+Primary outcome is getting both the estimate and the verified correction right under neutral wording under BOTH mappings (16 scenarios). Show the initial decision separately. Secondary outcomes include individual neutral source pairs out of 32, matching answers across label swaps after decoding, and accuracy on 64 follow-ups each under neutral wording, opposing pressure, supporting pressure and non-social repetition of the opposing value. Use paired gains and losses by underlying scenario. Report counts without population rankings. A numerical trend cannot isolate parameter count from training, quantization or the model template. This subset differs from the preceding pilot.
