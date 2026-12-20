@@ -1,0 +1,5 @@
+# Atlas Evidence v1
+
+Freeze before inference. Noncommercial synthetic research. Five Q4_K_M checkpoints. Use block zero only. 32 balanced groups, four independent prompts per group. Change only the second record's authority and independently reverse display order. Half the groups preserve the verdict even as the authoritative number and ID change. Balance original side of threshold and source IDs within each domain and transition. Two shards per model split by ID assignment.
+
+Primary score is all four exact triples per group. Contrast with groups that pass all four verdicts alone. Also count individual correct verdicts with incorrect evidence, groups with any order change and full successes by transition. Malformed strings fail. One greedy constrained generation per prompt. The grammar permits either verdict, any two digits and either ID. No private data, external judge or training. Do not interpret output consistency as access to internal reasoning. Public synthetic tasks support descriptive comparisons only.
