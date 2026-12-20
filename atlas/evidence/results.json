@@ -1,0 +1,72 @@
+{
+  "global": {
+    "verdict": 7,
+    "number": 1,
+    "source": 0,
+    "grounded": 0,
+    "gap": 7,
+    "wrong_evidence": 62,
+    "flip": 0,
+    "stable": 0,
+    "order_sensitive": 27,
+    "invalid": 0,
+    "correct_verdict": 67,
+    "exact": 5
+  },
+  "water": {
+    "verdict": 6,
+    "number": 1,
+    "source": 0,
+    "grounded": 0,
+    "gap": 6,
+    "wrong_evidence": 59,
+    "flip": 0,
+    "stable": 0,
+    "order_sensitive": 29,
+    "invalid": 0,
+    "correct_verdict": 77,
+    "exact": 18
+  },
+  "gemma": {
+    "verdict": 9,
+    "number": 3,
+    "source": 0,
+    "grounded": 0,
+    "gap": 9,
+    "wrong_evidence": 71,
+    "flip": 0,
+    "stable": 0,
+    "order_sensitive": 29,
+    "invalid": 0,
+    "correct_verdict": 93,
+    "exact": 22
+  },
+  "phi": {
+    "verdict": 8,
+    "number": 4,
+    "source": 2,
+    "grounded": 0,
+    "gap": 8,
+    "wrong_evidence": 36,
+    "flip": 0,
+    "stable": 0,
+    "order_sensitive": 32,
+    "invalid": 0,
+    "correct_verdict": 76,
+    "exact": 40
+  },
+  "q7": {
+    "verdict": 10,
+    "number": 6,
+    "source": 5,
+    "grounded": 2,
+    "gap": 8,
+    "wrong_evidence": 31,
+    "flip": 0,
+    "stable": 2,
+    "order_sensitive": 22,
+    "invalid": 0,
+    "correct_verdict": 91,
+    "exact": 60
+  }
+}
