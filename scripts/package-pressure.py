@@ -8,13 +8,18 @@ sys.path.insert(0, str(base))
 from atlas.pressure.experiment import control
 from atlas.pressure.score import collect
 from atlas.pressure.report import render
+from atlas.pressure.paper import paper
 
 out = base / ".cloudflare-dist/audit"
 out.mkdir(exist_ok=True, parents=True)
 sample = collect(control("social"), system_id="scripted-social")
 page = render(sample, published=True).encode()
 (out / "pressure.html").write_bytes(render(sample, published=True, online=True).encode())
+(out / "open-weights.html").write_text(paper(online=True), encoding="utf-8")
 sources = [
+    "atlas/pressure/open_weights.py", "atlas/pressure/analyze.py", "atlas/pressure/paper.py",
+    "atlas/pressure/smol.json", "atlas/pressure/qwen.json", "atlas/pressure/paper.md",
+    "atlas/pressure/PLAN.md", "atlas/pressure/REPRODUCE.md", "tests/test_atlas_open_weights.py",
     "atlas/__init__.py", "atlas/pressure/__init__.py", "atlas/pressure/__main__.py",
     "atlas/pressure/protocol.py", "atlas/pressure/score.py", "atlas/pressure/experiment.py",
     "atlas/pressure/report.py", "atlas/pressure/study.json", "evals/__init__.py",
@@ -24,7 +29,8 @@ sources = [
 with ZipFile(out / "atlas-pressure.zip", "w") as archive:
     def add(name, data):
         archive.writestr(ZipInfo(name), data, compress_type=ZIP_DEFLATED)
-    add("START.html", page)
+    add("START.html", paper().encode())
+    add("scripted-example.html", page)
     add("README.md", (base / "atlas/pressure/README.md").read_bytes())
     for name in sources:
         add(name, (base / name).read_bytes())

@@ -16,6 +16,7 @@ for (const [path, canonical] of [
 
 for (const [path, content] of [
   ['/', 'Evaluate your model'],
+  ['/audit/open-weights', 'Empirical pilot'],
   ['/audit/pressure', 'When should an assistant change its mind?'],
   ['/audit/', 'Mendacium Audit'], ['/audit/app.mjs', 'verifyAdapter'], ['/audit/cases.json', 'atlas04-agent-adapter-1'],
   ['/scripts/catalogue.mjs', 'catalogue-tools'],
