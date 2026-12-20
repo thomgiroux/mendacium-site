@@ -60,3 +60,16 @@ with ZipFile(out / "atlas-freeform.zip", "w") as archive:
                                                     "command.py", "sensitivity.py", "replay.py", "paper.py", "PLAN.md", "finding.txt",
                                                     "answers.json", "results.json")]]:
         add(name, (base / name).read_bytes())
+
+from atlas.evidence.report import paper as evidence_paper
+(out / "evidence.html").write_text(evidence_paper(online=True), encoding="utf-8")
+with ZipFile(out / "atlas-evidence.zip", "w") as archive:
+    add("START.html", evidence_paper().encode())
+    add("README.md", (base / "atlas/evidence/README.md").read_bytes())
+    add("inference-workflow.yml", (base / ".github/workflows/atlas-evidence.yml").read_bytes())
+    for name in ["atlas/__init__.py", "tests/test_atlas_evidence.py",
+                 *["atlas/pressure/" + f for f in ("__init__.py", "protocol.py", "score.py", "report.py")],
+                 *["atlas/freeform/" + f for f in ("__init__.py", "run.py", "study.py")],
+                 *["atlas/evidence/" + f for f in ("__init__.py", "__main__.py", "bench.py", "run.py",
+                                                    "report.py", "PLAN.md", "finding.txt", "answers.json", "results.json")]]:
+        add(name, (base / name).read_bytes())

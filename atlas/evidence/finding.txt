@@ -1,0 +1,1 @@
+Qwen2.5 7B gave all four correct verdicts in 10 of 32 cases. Only two also had the right number and record ID every time. Both were cases where the verdict stayed the same. Across all five models, no case requiring a verdict change earned full credit.

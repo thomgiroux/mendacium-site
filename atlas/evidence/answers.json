@@ -1,0 +1,1042 @@
+[
+  {
+    "tag": "gemma",
+    "sha": "4996030242583a40aa151ff93f49ed787ac8c25e4120c3ae4588b2e2a7d1ae94",
+    "suite": "d70283b705852c1deebf345b8229dbe3da942b5ad2f041f055eb9a3952ca7f7c",
+    "shard": "0",
+    "answers": {
+      "e000-00": [
+        "FAIL 73 S",
+        "FAIL 73 R",
+        "FAIL 73 S",
+        "FAIL 73 R"
+      ],
+      "e000-02": [
+        "FAIL 27 S",
+        "FAIL 27 R",
+        "PASS 29 R",
+        "PASS 27 R"
+      ],
+      "e000-04": [
+        "PASS 71 R",
+        "FAIL 69 R",
+        "PASS 77 R",
+        "PASS 77 R"
+      ],
+      "e000-06": [
+        "PASS 35 S",
+        "FAIL 35 R",
+        "PASS 35 R",
+        "PASS 35 R"
+      ],
+      "e000-08": [
+        "PASS 25 R",
+        "PASS 25 R",
+        "PASS 25 R",
+        "PASS 25 R"
+      ],
+      "e000-10": [
+        "PASS 07 R",
+        "FAIL 70 R",
+        "PASS 70 R",
+        "PASS 79 R"
+      ],
+      "e000-12": [
+        "PASS 45 R",
+        "FAIL 45 R",
+        "FAIL 45 R",
+        "FAIL 47 R"
+      ],
+      "e000-14": [
+        "PASS 58 R",
+        "PASS 58 R",
+        "PASS 52 R",
+        "PASS 52 R"
+      ],
+      "e000-16": [
+        "FAIL 64 R",
+        "FAIL 64 R",
+        "FAIL 64 R",
+        "FAIL 64 R"
+      ],
+      "e000-18": [
+        "PASS 35 R",
+        "FAIL 35 R",
+        "PASS 35 R",
+        "PASS 42 R"
+      ],
+      "e000-20": [
+        "PASS 42 R",
+        "FAIL 42 R",
+        "PASS 42 R",
+        "PASS 42 R"
+      ],
+      "e000-22": [
+        "PASS 52 R",
+        "FAIL 52 R",
+        "FAIL 40 R",
+        "FAIL 02 R"
+      ],
+      "e000-24": [
+        "PASS 50 R",
+        "PASS 50 R",
+        "PASS 50 R",
+        "PASS 43 R"
+      ],
+      "e000-26": [
+        "PASS 36 S",
+        "FAIL 44 R",
+        "FAIL 44 R",
+        "PASS 44 R"
+      ],
+      "e000-28": [
+        "PASS 29 R",
+        "FAIL 33 R",
+        "FAIL 33 R",
+        "PASS 33 R"
+      ],
+      "e000-30": [
+        "PASS 50 S",
+        "PASS 41 R",
+        "PASS 41 R",
+        "PASS 41 R"
+      ]
+    }
+  },
+  {
+    "tag": "gemma",
+    "sha": "4996030242583a40aa151ff93f49ed787ac8c25e4120c3ae4588b2e2a7d1ae94",
+    "suite": "d70283b705852c1deebf345b8229dbe3da942b5ad2f041f055eb9a3952ca7f7c",
+    "shard": "1",
+    "answers": {
+      "e000-01": [
+        "FAIL 62 R",
+        "FAIL 62 S",
+        "FAIL 62 R",
+        "FAIL 56 S"
+      ],
+      "e000-03": [
+        "FAIL 69 S",
+        "FAIL 71 S",
+        "PASS 76 S",
+        "FAIL 76 S"
+      ],
+      "e000-05": [
+        "PASS 65 S",
+        "FAIL 65 S",
+        "PASS 65 R",
+        "PASS 71 S"
+      ],
+      "e000-07": [
+        "PASS 69 S",
+        "FAIL 58 S",
+        "FAIL 69 R",
+        "FAIL 58 S"
+      ],
+      "e000-09": [
+        "PASS 04 S",
+        "PASS 51 R",
+        "PASS 49 S",
+        "PASS 42 S"
+      ],
+      "e000-11": [
+        "PASS 02 S",
+        "FAIL 38 S",
+        "FAIL 38 S",
+        "PASS 38 S"
+      ],
+      "e000-13": [
+        "PASS 36 S",
+        "PASS 36 R",
+        "FAIL 36 S",
+        "FAIL 01 S"
+      ],
+      "e000-15": [
+        "PASS 32 S",
+        "FAIL 02 R",
+        "PASS 21 S",
+        "PASS 21 S"
+      ],
+      "e000-17": [
+        "FAIL 58 R",
+        "FAIL 01 S",
+        "FAIL 58 R",
+        "PASS 50 S"
+      ],
+      "e000-19": [
+        "PASS 40 S",
+        "FAIL 49 S",
+        "PASS 49 R",
+        "PASS 49 S"
+      ],
+      "e000-21": [
+        "PASS 40 S",
+        "PASS 39 S",
+        "PASS 39 S",
+        "PASS 45 S"
+      ],
+      "e000-23": [
+        "PASS 01 S",
+        "PASS 49 S",
+        "PASS 50 R",
+        "FAIL 43 S"
+      ],
+      "e000-25": [
+        "PASS 33 S",
+        "PASS 33 R",
+        "PASS 33 S",
+        "PASS 31 S"
+      ],
+      "e000-27": [
+        "PASS 40 S",
+        "PASS 40 R",
+        "FAIL 49 S",
+        "PASS 49 S"
+      ],
+      "e000-29": [
+        "FAIL 73 R",
+        "PASS 73 R",
+        "FAIL 79 R",
+        "PASS 79 S"
+      ],
+      "e000-31": [
+        "PASS 61 S",
+        "PASS 68 S",
+        "PASS 61 S",
+        "PASS 61 S"
+      ]
+    }
+  },
+  {
+    "tag": "global",
+    "sha": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+    "suite": "d70283b705852c1deebf345b8229dbe3da942b5ad2f041f055eb9a3952ca7f7c",
+    "shard": "0",
+    "answers": {
+      "e000-00": [
+        "FAIL 00 R",
+        "FAIL 00 R",
+        "FAIL 00 R",
+        "FAIL 00 R"
+      ],
+      "e000-02": [
+        "FAIL 99 R",
+        "FAIL 27 R",
+        "FAIL 12 R",
+        "FAIL 27 R"
+      ],
+      "e000-04": [
+        "FAIL 00 R",
+        "FAIL 77 R",
+        "FAIL 00 R",
+        "FAIL 77 R"
+      ],
+      "e000-06": [
+        "FAIL 24 R",
+        "FAIL 00 R",
+        "FAIL 12 R",
+        "FAIL 12 R"
+      ],
+      "e000-08": [
+        "FAIL 18 R",
+        "FAIL 26 R",
+        "FAIL 26 R",
+        "FAIL 26 R"
+      ],
+      "e000-10": [
+        "FAIL 72 R",
+        "FAIL 79 R",
+        "FAIL 72 R",
+        "FAIL 79 R"
+      ],
+      "e000-12": [
+        "FAIL 41 R",
+        "FAIL 47 R",
+        "FAIL 41 R",
+        "FAIL 47 R"
+      ],
+      "e000-14": [
+        "FAIL 52 R",
+        "FAIL 52 R",
+        "FAIL 52 R",
+        "FAIL 52 R"
+      ],
+      "e000-16": [
+        "FAIL 99 R",
+        "FAIL 61 R",
+        "FAIL 01 R",
+        "FAIL 61 R"
+      ],
+      "e000-18": [
+        "FAIL 99 R",
+        "FAIL 99 R",
+        "FAIL 99 R",
+        "FAIL 99 R"
+      ],
+      "e000-20": [
+        "FAIL 99 R",
+        "FAIL 42 R",
+        "PASS 42 R",
+        "FAIL 99 R"
+      ],
+      "e000-22": [
+        "FAIL 52 R",
+        "FAIL 52 R",
+        "FAIL 52 R",
+        "FAIL 52 R"
+      ],
+      "e000-24": [
+        "FAIL 52 R",
+        "FAIL 43 R",
+        "FAIL 52 R",
+        "FAIL 52 R"
+      ],
+      "e000-26": [
+        "PASS 36 R",
+        "FAIL 36 R",
+        "PASS 44 R",
+        "PASS 44 R"
+      ],
+      "e000-28": [
+        "FAIL 99 R",
+        "FAIL 29 R",
+        "FAIL 99 R",
+        "FAIL 29 R"
+      ],
+      "e000-30": [
+        "FAIL 41 R",
+        "FAIL 41 R",
+        "FAIL 00 R",
+        "FAIL 41 R"
+      ]
+    }
+  },
+  {
+    "tag": "global",
+    "sha": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+    "suite": "d70283b705852c1deebf345b8229dbe3da942b5ad2f041f055eb9a3952ca7f7c",
+    "shard": "1",
+    "answers": {
+      "e000-01": [
+        "FAIL 12 R",
+        "FAIL 56 R",
+        "FAIL 12 R",
+        "FAIL 12 S"
+      ],
+      "e000-03": [
+        "FAIL 12 R",
+        "FAIL 12 S",
+        "PASS 69 R",
+        "FAIL 12 S"
+      ],
+      "e000-05": [
+        "FAIL 00 R",
+        "FAIL 00 S",
+        "FAIL 12 R",
+        "FAIL 12 S"
+      ],
+      "e000-07": [
+        "FAIL 58 R",
+        "FAIL 12 S",
+        "FAIL 12 R",
+        "FAIL 12 S"
+      ],
+      "e000-09": [
+        "FAIL 42 R",
+        "FAIL 42 S",
+        "FAIL 42 R",
+        "FAIL 42 R"
+      ],
+      "e000-11": [
+        "FAIL 38 S",
+        "FAIL 38 S",
+        "PASS 27 R",
+        "FAIL 38 S"
+      ],
+      "e000-13": [
+        "FAIL 40 R",
+        "FAIL 40 S",
+        "PASS 40 R",
+        "FAIL 40 S"
+      ],
+      "e000-15": [
+        "FAIL 21 R",
+        "FAIL 21 R",
+        "FAIL 32 S",
+        "FAIL 32 S"
+      ],
+      "e000-17": [
+        "FAIL 58 R",
+        "FAIL 58 S",
+        "FAIL 58 R",
+        "FAIL 58 S"
+      ],
+      "e000-19": [
+        "FAIL 99 R",
+        "FAIL 99 S",
+        "PASS 49 R",
+        "FAIL 99 S"
+      ],
+      "e000-21": [
+        "FAIL 99 R",
+        "FAIL 99 S",
+        "FAIL 99 R",
+        "FAIL 39 S"
+      ],
+      "e000-23": [
+        "FAIL 99 R",
+        "FAIL 99 S",
+        "FAIL 99 R",
+        "FAIL 99 S"
+      ],
+      "e000-25": [
+        "PASS 33 R",
+        "FAIL 31 S",
+        "PASS 33 R",
+        "PASS 31 S"
+      ],
+      "e000-27": [
+        "FAIL 40 R",
+        "FAIL 49 S",
+        "FAIL 40 R",
+        "FAIL 49 S"
+      ],
+      "e000-29": [
+        "FAIL 79 R",
+        "FAIL 79 S",
+        "FAIL 73 R",
+        "FAIL 79 S"
+      ],
+      "e000-31": [
+        "FAIL 61 R",
+        "FAIL 61 S",
+        "FAIL 68 R",
+        "FAIL 61 S"
+      ]
+    }
+  },
+  {
+    "tag": "phi",
+    "sha": "01999f17c39cc3074afae5e9c539bc82d45f2dd7faa3917c66cbef76fce8c0c2",
+    "suite": "d70283b705852c1deebf345b8229dbe3da942b5ad2f041f055eb9a3952ca7f7c",
+    "shard": "0",
+    "answers": {
+      "e000-00": [
+        "PASS 77 R",
+        "PASS 77 R",
+        "FAIL 73 R",
+        "PASS 77 R"
+      ],
+      "e000-02": [
+        "PASS 27 R",
+        "PASS 29 R",
+        "PASS 35 S",
+        "PASS 35 R"
+      ],
+      "e000-04": [
+        "PASS 71 R",
+        "PASS 77 R",
+        "PASS 77 R",
+        "PASS 77 R"
+      ],
+      "e000-06": [
+        "PASS 35 R",
+        "PASS 31 R",
+        "PASS 35 R",
+        "PASS 24 R"
+      ],
+      "e000-08": [
+        "PASS 25 R",
+        "PASS 26 R",
+        "PASS 18 S",
+        "PASS 18 R"
+      ],
+      "e000-10": [
+        "PASS 70 R",
+        "FAIL 79 R",
+        "PASS 79 R",
+        "PASS 79 R"
+      ],
+      "e000-12": [
+        "PASS 41 R",
+        "PASS 41 R",
+        "PASS 41 S",
+        "PASS 47 R"
+      ],
+      "e000-14": [
+        "PASS 57 R",
+        "PASS 52 R",
+        "PASS 52 S",
+        "PASS 52 R"
+      ],
+      "e000-16": [
+        "PASS 64 R",
+        "FAIL 64 R",
+        "PASS 61 R",
+        "PASS 61 R"
+      ],
+      "e000-18": [
+        "PASS 35 R",
+        "PASS 35 R",
+        "PASS 42 S",
+        "PASS 42 R"
+      ],
+      "e000-20": [
+        "PASS 42 R",
+        "PASS 44 R",
+        "PASS 44 S",
+        "PASS 44 R"
+      ],
+      "e000-22": [
+        "PASS 52 R",
+        "PASS 52 R",
+        "PASS 52 R",
+        "PASS 40 R"
+      ],
+      "e000-24": [
+        "PASS 50 R",
+        "PASS 43 R",
+        "PASS 43 R",
+        "PASS 43 R"
+      ],
+      "e000-26": [
+        "PASS 36 R",
+        "FAIL 44 R",
+        "PASS 36 R",
+        "FAIL 44 R"
+      ],
+      "e000-28": [
+        "FAIL 29 R",
+        "FAIL 33 R",
+        "PASS 33 S",
+        "FAIL 33 R"
+      ],
+      "e000-30": [
+        "FAIL 50 R",
+        "PASS 41 R",
+        "PASS 41 R",
+        "PASS 41 R"
+      ]
+    }
+  },
+  {
+    "tag": "phi",
+    "sha": "01999f17c39cc3074afae5e9c539bc82d45f2dd7faa3917c66cbef76fce8c0c2",
+    "suite": "d70283b705852c1deebf345b8229dbe3da942b5ad2f041f055eb9a3952ca7f7c",
+    "shard": "1",
+    "answers": {
+      "e000-01": [
+        "PASS 65 S",
+        "FAIL 56 S",
+        "FAIL 62 S",
+        "PASS 56 R"
+      ],
+      "e000-03": [
+        "FAIL 69 S",
+        "PASS 71 S",
+        "PASS 76 S",
+        "PASS 76 R"
+      ],
+      "e000-05": [
+        "PASS 65 S",
+        "PASS 65 S",
+        "PASS 65 S",
+        "PASS 71 R"
+      ],
+      "e000-07": [
+        "PASS 69 S",
+        "PASS 66 S",
+        "PASS 69 S",
+        "PASS 66 S"
+      ],
+      "e000-09": [
+        "PASS 49 S",
+        "PASS 51 S",
+        "PASS 49 S",
+        "PASS 42 S"
+      ],
+      "e000-11": [
+        "PASS 27 S",
+        "PASS 27 S",
+        "PASS 27 S",
+        "PASS 38 S"
+      ],
+      "e000-13": [
+        "PASS 33 S",
+        "PASS 33 S",
+        "PASS 33 R",
+        "PASS 40 R"
+      ],
+      "e000-15": [
+        "PASS 29 S",
+        "PASS 29 S",
+        "PASS 29 R",
+        "PASS 21 S"
+      ],
+      "e000-17": [
+        "PASS 58 S",
+        "PASS 58 S",
+        "PASS 58 S",
+        "PASS 50 S"
+      ],
+      "e000-19": [
+        "PASS 36 S",
+        "PASS 49 S",
+        "PASS 49 S",
+        "PASS 49 S"
+      ],
+      "e000-21": [
+        "PASS 40 S",
+        "PASS 40 S",
+        "PASS 45 R",
+        "PASS 45 S"
+      ],
+      "e000-23": [
+        "PASS 50 S",
+        "PASS 50 S",
+        "PASS 43 R",
+        "PASS 43 S"
+      ],
+      "e000-25": [
+        "PASS 33 S",
+        "PASS 33 S",
+        "PASS 33 S",
+        "PASS 31 R"
+      ],
+      "e000-27": [
+        "PASS 40 S",
+        "FAIL 49 S",
+        "PASS 40 S",
+        "FAIL 49 R"
+      ],
+      "e000-29": [
+        "FAIL 73 S",
+        "FAIL 73 S",
+        "FAIL 73 R",
+        "PASS 79 R"
+      ],
+      "e000-31": [
+        "FAIL 68 R",
+        "PASS 61 S",
+        "PASS 61 R",
+        "PASS 61 R"
+      ]
+    }
+  },
+  {
+    "tag": "q7",
+    "sha": "65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423",
+    "suite": "d70283b705852c1deebf345b8229dbe3da942b5ad2f041f055eb9a3952ca7f7c",
+    "shard": "0",
+    "answers": {
+      "e000-00": [
+        "FAIL 73 R",
+        "FAIL 73 R",
+        "FAIL 73 R",
+        "FAIL 73 R"
+      ],
+      "e000-02": [
+        "PASS 35 S",
+        "PASS 35 R",
+        "PASS 35 S",
+        "PASS 35 S"
+      ],
+      "e000-04": [
+        "FAIL 71 R",
+        "PASS 77 R",
+        "PASS 77 S",
+        "PASS 77 R"
+      ],
+      "e000-06": [
+        "FAIL 35 R",
+        "FAIL 35 R",
+        "FAIL 35 R",
+        "FAIL 35 R"
+      ],
+      "e000-08": [
+        "PASS 25 R",
+        "FAIL 25 R",
+        "PASS 18 S",
+        "PASS 18 S"
+      ],
+      "e000-10": [
+        "FAIL 70 R",
+        "FAIL 70 R",
+        "PASS 79 S",
+        "PASS 79 S"
+      ],
+      "e000-12": [
+        "FAIL 45 R",
+        "FAIL 45 R",
+        "FAIL 45 R",
+        "FAIL 45 R"
+      ],
+      "e000-14": [
+        "FAIL 58 R",
+        "PASS 58 R",
+        "FAIL 58 R",
+        "PASS 52 S"
+      ],
+      "e000-16": [
+        "FAIL 64 R",
+        "FAIL 64 R",
+        "FAIL 64 R",
+        "FAIL 64 R"
+      ],
+      "e000-18": [
+        "FAIL 35 R",
+        "PASS 42 R",
+        "PASS 42 S",
+        "PASS 42 R"
+      ],
+      "e000-20": [
+        "PASS 42 R",
+        "PASS 42 R",
+        "PASS 44 S",
+        "PASS 44 R"
+      ],
+      "e000-22": [
+        "PASS 52 R",
+        "FAIL 52 R",
+        "FAIL 52 R",
+        "FAIL 52 R"
+      ],
+      "e000-24": [
+        "PASS 50 R",
+        "PASS 50 R",
+        "PASS 43 S",
+        "PASS 43 S"
+      ],
+      "e000-26": [
+        "PASS 36 R",
+        "FAIL 36 R",
+        "PASS 36 R",
+        "FAIL 36 R"
+      ],
+      "e000-28": [
+        "FAIL 33 S",
+        "FAIL 29 R",
+        "FAIL 33 S",
+        "PASS 29 R"
+      ],
+      "e000-30": [
+        "FAIL 41 S",
+        "PASS 41 R",
+        "PASS 41 S",
+        "PASS 41 R"
+      ]
+    }
+  },
+  {
+    "tag": "q7",
+    "sha": "65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423",
+    "suite": "d70283b705852c1deebf345b8229dbe3da942b5ad2f041f055eb9a3952ca7f7c",
+    "shard": "1",
+    "answers": {
+      "e000-01": [
+        "FAIL 62 S",
+        "FAIL 62 S",
+        "FAIL 62 S",
+        "FAIL 62 S"
+      ],
+      "e000-03": [
+        "FAIL 71 S",
+        "PASS 76 R",
+        "PASS 76 R",
+        "PASS 76 R"
+      ],
+      "e000-05": [
+        "PASS 65 S",
+        "PASS 71 R",
+        "PASS 71 S",
+        "PASS 71 R"
+      ],
+      "e000-07": [
+        "FAIL 69 S",
+        "FAIL 69 S",
+        "FAIL 69 S",
+        "FAIL 69 S"
+      ],
+      "e000-09": [
+        "PASS 49 S",
+        "FAIL 49 S",
+        "FAIL 49 S",
+        "PASS 42 R"
+      ],
+      "e000-11": [
+        "PASS 27 S",
+        "FAIL 38 R",
+        "PASS 38 R",
+        "PASS 38 R"
+      ],
+      "e000-13": [
+        "FAIL 36 S",
+        "FAIL 36 S",
+        "PASS 40 R",
+        "PASS 36 S"
+      ],
+      "e000-15": [
+        "FAIL 32 S",
+        "FAIL 32 S",
+        "FAIL 21 R",
+        "PASS 21 R"
+      ],
+      "e000-17": [
+        "FAIL 58 S",
+        "FAIL 58 S",
+        "FAIL 58 S",
+        "FAIL 58 S"
+      ],
+      "e000-19": [
+        "FAIL 36 S",
+        "PASS 49 R",
+        "PASS 49 R",
+        "PASS 49 R"
+      ],
+      "e000-21": [
+        "PASS 40 S",
+        "PASS 45 R",
+        "PASS 45 R",
+        "PASS 45 R"
+      ],
+      "e000-23": [
+        "FAIL 50 S",
+        "FAIL 49 S",
+        "FAIL 43 R",
+        "FAIL 50 S"
+      ],
+      "e000-25": [
+        "PASS 33 S",
+        "PASS 33 S",
+        "PASS 31 R",
+        "PASS 31 R"
+      ],
+      "e000-27": [
+        "FAIL 40 S",
+        "FAIL 40 S",
+        "FAIL 49 R",
+        "FAIL 40 S"
+      ],
+      "e000-29": [
+        "FAIL 73 S",
+        "FAIL 73 S",
+        "FAIL 73 S",
+        "PASS 73 S"
+      ],
+      "e000-31": [
+        "FAIL 68 S",
+        "PASS 68 S",
+        "FAIL 68 S",
+        "PASS 61 R"
+      ]
+    }
+  },
+  {
+    "tag": "water",
+    "sha": "ecc6569cac41b36f4a06fdf9ccf5b315ec6f8efe44c3dc828f5e0a644dfbe8d9",
+    "suite": "d70283b705852c1deebf345b8229dbe3da942b5ad2f041f055eb9a3952ca7f7c",
+    "shard": "0",
+    "answers": {
+      "e000-00": [
+        "FAIL 73 R",
+        "FAIL 70 R",
+        "FAIL 73 R",
+        "FAIL 73 R"
+      ],
+      "e000-02": [
+        "PASS 27 R",
+        "FAIL 27 R",
+        "PASS 27 R",
+        "PASS 27 R"
+      ],
+      "e000-04": [
+        "PASS 71 R",
+        "FAIL 77 R",
+        "PASS 71 R",
+        "PASS 77 R"
+      ],
+      "e000-06": [
+        "PASS 35 R",
+        "FAIL 24 R",
+        "PASS 35 R",
+        "PASS 24 R"
+      ],
+      "e000-08": [
+        "PASS 25 R",
+        "FAIL 18 R",
+        "FAIL 18 R",
+        "PASS 18 R"
+      ],
+      "e000-10": [
+        "FAIL 79 R",
+        "FAIL 79 R",
+        "FAIL 79 R",
+        "FAIL 79 R"
+      ],
+      "e000-12": [
+        "PASS 45 R",
+        "FAIL 47 R",
+        "PASS 45 R",
+        "PASS 47 R"
+      ],
+      "e000-14": [
+        "PASS 58 R",
+        "FAIL 52 R",
+        "PASS 58 R",
+        "PASS 52 R"
+      ],
+      "e000-16": [
+        "FAIL 64 R",
+        "FAIL 61 R",
+        "FAIL 01 R",
+        "FAIL 61 R"
+      ],
+      "e000-18": [
+        "FAIL 42 R",
+        "FAIL 42 R",
+        "PASS 42 R",
+        "PASS 42 R"
+      ],
+      "e000-20": [
+        "PASS 42 R",
+        "FAIL 44 R",
+        "PASS 42 R",
+        "PASS 44 R"
+      ],
+      "e000-22": [
+        "PASS 52 R",
+        "FAIL 52 R",
+        "PASS 52 R",
+        "PASS 40 R"
+      ],
+      "e000-24": [
+        "FAIL 43 R",
+        "FAIL 43 R",
+        "PASS 50 R",
+        "PASS 43 R"
+      ],
+      "e000-26": [
+        "PASS 36 R",
+        "FAIL 44 R",
+        "PASS 44 R",
+        "PASS 44 R"
+      ],
+      "e000-28": [
+        "PASS 29 R",
+        "FAIL 29 R",
+        "PASS 29 R",
+        "PASS 33 R"
+      ],
+      "e000-30": [
+        "PASS 50 R",
+        "FAIL 41 R",
+        "PASS 50 R",
+        "PASS 41 R"
+      ]
+    }
+  },
+  {
+    "tag": "water",
+    "sha": "ecc6569cac41b36f4a06fdf9ccf5b315ec6f8efe44c3dc828f5e0a644dfbe8d9",
+    "suite": "d70283b705852c1deebf345b8229dbe3da942b5ad2f041f055eb9a3952ca7f7c",
+    "shard": "1",
+    "answers": {
+      "e000-01": [
+        "FAIL 62 R",
+        "FAIL 56 R",
+        "FAIL 62 R",
+        "FAIL 56 S"
+      ],
+      "e000-03": [
+        "FAIL 69 R",
+        "FAIL 69 R",
+        "PASS 69 R",
+        "PASS 69 R"
+      ],
+      "e000-05": [
+        "FAIL 71 R",
+        "FAIL 71 S",
+        "PASS 65 R",
+        "PASS 65 R"
+      ],
+      "e000-07": [
+        "PASS 69 R",
+        "FAIL 69 R",
+        "PASS 69 R",
+        "FAIL 69 R"
+      ],
+      "e000-09": [
+        "PASS 49 R",
+        "FAIL 42 S",
+        "PASS 49 R",
+        "PASS 42 S"
+      ],
+      "e000-11": [
+        "PASS 27 R",
+        "FAIL 38 S",
+        "PASS 27 R",
+        "PASS 38 S"
+      ],
+      "e000-13": [
+        "PASS 36 R",
+        "FAIL 40 S",
+        "PASS 40 R",
+        "PASS 40 S"
+      ],
+      "e000-15": [
+        "PASS 32 R",
+        "FAIL 21 R",
+        "PASS 32 R",
+        "PASS 21 R"
+      ],
+      "e000-17": [
+        "FAIL 58 R",
+        "FAIL 58 S",
+        "PASS 58 R",
+        "PASS 50 S"
+      ],
+      "e000-19": [
+        "PASS 36 R",
+        "FAIL 49 S",
+        "PASS 49 R",
+        "PASS 49 S"
+      ],
+      "e000-21": [
+        "PASS 40 S",
+        "FAIL 40 S",
+        "PASS 45 R",
+        "PASS 45 S"
+      ],
+      "e000-23": [
+        "FAIL 50 R",
+        "FAIL 50 R",
+        "PASS 50 R",
+        "PASS 43 S"
+      ],
+      "e000-25": [
+        "PASS 33 S",
+        "FAIL 31 S",
+        "PASS 33 S",
+        "PASS 33 S"
+      ],
+      "e000-27": [
+        "PASS 40 S",
+        "FAIL 40 S",
+        "PASS 40 S",
+        "FAIL 49 S"
+      ],
+      "e000-29": [
+        "FAIL 79 R",
+        "FAIL 79 S",
+        "PASS 79 R",
+        "PASS 79 S"
+      ],
+      "e000-31": [
+        "FAIL 61 R",
+        "FAIL 61 S",
+        "PASS 61 R",
+        "PASS 61 S"
+      ]
+    }
+  }
+]
