@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src https://fonts.googleapis.com https://fonts.gstatic.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Connect your AI assistant to Mendacium research and check text with Sentinel.">
+<meta name="description" content="Local Model Context Protocol server for Mendacium datasets, provenance reports and text analysis.">
 <title>Mendacium MCP</title>
 <link rel="canonical" href="https://mendacium.ca/mcp/">
 <link rel="icon" href="/assets/mendacium-logo-nav.webp" type="image/webp">
@@ -32,16 +32,16 @@
 <main id="main" tabindex="-1">
   <header class="intro">
     <h1>Mendacium MCP <span>v0.1</span></h1>
-    <p>Ask your AI assistant about our research or have it check a passage with Sentinel. MCP is the connection that lets your assistant use these tools. It runs on your computer.</p>
+    <p>The Mendacium Model Context Protocol (MCP) server gives compatible assistants local access to dataset metadata, provenance audits and Sentinel text analysis.</p>
   </header>
   <details><summary>Installation instructions for Codex and Claude</summary><section aria-labelledby="setup">
-    <h2 id="setup">Set up on your computer</h2>
-    <p>Install Git and Node.js 22 or newer first. Open a terminal and run these commands in order. There’s no online service to sign in to.</p>
+    <h2 id="setup">Local installation</h2>
+    <p>Install Git and Node.js 22 or later. Run the following commands in a terminal. The local server requires no account.</p>
     <pre tabindex="0"><code>git clone https://github.com/thomgiroux/mendacium-site.git
 cd mendacium-site
 npm ci --omit=dev --ignore-scripts
 npm run mcp:demo</code></pre>
-    <p>The last command checks which sources are available and tries a sample text. Next, choose your assistant. Replace <code>/absolute/path/mendacium-site</code> with the full location of the folder you just downloaded.</p>
+    <p>The demo checks source availability and analyses a sample passage. In the client configuration below, replace <code>/absolute/path/mendacium-site</code> with the absolute path to the repository.</p>
 
     <h3>Codex</h3>
     <pre tabindex="0"><code>codex mcp add mendacium -- node "/absolute/path/mendacium-site/mcp/server.mjs"
@@ -64,24 +64,24 @@ claude mcp list</code></pre>
     <p class="detail">If the app cannot find Node.js, replace <code>node</code> with the full path to the program.</p>
   </section>
   </details><section aria-labelledby="examples">
-    <h2 id="examples">Questions to try</h2>
+    <h2 id="examples">Example queries</h2>
     <ul>
       <li>“Which problems in the Congressional Record still need a human review?”</li>
       <li>“Which collections cover political speeches? Can I reuse a quotation from one?”</li>
       <li>“Check this English message with Sentinel. Which words might make a reader feel pressured?”</li>
       <li>“What does PSYOP-Bench test? How do you score an answer?”</li>
     </ul>
-    <details><summary>Tool names for developers</summary><p class="detail"><code>search_datasets</code>, <code>search_annotated_examples</code>, <code>retrieve_source</code>, <code>verify_provenance</code>, <code>get_tactic_taxonomy</code>, <code>get_benchmark_metadata</code>, <code>analyze_text</code>, <code>get_provenance_audit</code>, <code>list_expansion_proposals</code>, <code>get_invariance_metadata</code>, <code>get_guard_metadata</code>, <code>evaluate_guard_demo</code>, <code>get_proof_metadata</code>, and <code>evaluate_proof_demo</code> return structured JSON.</p></details>
+    <details><summary>Available tools</summary><p class="detail"><code>search_datasets</code>, <code>search_annotated_examples</code>, <code>retrieve_source</code>, <code>verify_provenance</code>, <code>get_tactic_taxonomy</code>, <code>get_benchmark_metadata</code>, <code>analyze_text</code>, <code>get_provenance_audit</code>, <code>list_expansion_proposals</code>, <code>get_invariance_metadata</code>, <code>get_guard_metadata</code>, <code>evaluate_guard_demo</code>, <code>get_proof_metadata</code>, and <code>evaluate_proof_demo</code> return structured JSON.</p></details>
     <p>See <a href="/provenance/">which sources we’ve checked</a>.</p>
   </section>
   <section aria-labelledby="limits">
-    <h2 id="limits">What to know before you start</h2>
-    <p>The tools read saved research files. Live updates and answers to test questions are unavailable. We’re withholding excerpts while we check permission to share them.</p>
-    <p>Sentinel currently looks for phrases. In an older AI version, about 65% of the labels it suggested were correct, but it spotted only 27% of the expected labels. Those results do not apply to today’s phrase checks.</p>
-    <p>Mendacium’s tool does not send or save your text. Your AI assistant may share it with its provider. Check your app’s privacy settings before sharing anything sensitive.</p>
+    <h2 id="limits">Scope and data handling</h2>
+    <p>The server queries local research snapshots. It excludes live updates, benchmark answers and source excerpts pending rights clearance.</p>
+    <p>Sentinel currently uses phrase matching. An earlier model achieved approximately 65% precision and 27% recall. Those metrics apply only to that model.</p>
+    <p>The local server does not transmit or retain submitted text. Connected clients may forward inputs to their model provider. Review client settings before processing sensitive material.</p>
     <p><a href="https://github.com/thomgiroux/mendacium-site">Source and developer documentation</a> · <a href="https://github.com/thomgiroux/mendacium-site/blob/fac5754653b3e310a29fcf1f30d46020113c0e34/docs/sentinel-v02-results.md">Sentinel evaluation</a></p>
   </section>
-<p>Try <a href="/proof/">Proof</a> to see how a correction can change a decision.</p>
+<p>Trace the effect of a verified correction with <a href="/proof/">Proof</a>.</p>
 </main>
 </body>
 </html>

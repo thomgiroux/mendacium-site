@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="See when Guard would block an unsupported answer.">
+<meta name="description" content="Policy validation for proposed decisions and supporting records.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Mendacium Guard</title>
 <link rel="canonical" href="https://mendacium.ca/guard/">
@@ -27,11 +27,11 @@
 </div>
 <main id="main" tabindex="-1">
   <h1>Mendacium Guard</h1>
-  <p>Should we accept a proposed answer? Guard checks the decision and the records it cites against the latest verified information.</p>
+  <p>Guard checks proposed decisions and their citations against an explicit policy and the most recent verified records.</p>
   <section aria-labelledby="demo">
     <h2 id="demo">Try a simulated decision</h2>
-    <p>Approve a capacity of 5 or more. Reject anything lower. If equally recent verified readings disagree, wait. This example checks the rule only. The downloadable version can also check who supplied the records.</p>
-    <label for="scenario">What happened?</label>
+    <p>The policy approves capacity readings of 5 or more and rejects lower values. Conflicting verified readings with the same timestamp require abstention. The downloadable implementation also checks record attribution.</p>
+    <label for="scenario">Evidence condition</label>
     <select id="scenario">
       <option value="verified">Verified reading</option>
       <option value="correction">Verified correction</option>
@@ -50,12 +50,12 @@
     </div>
   </section>
   <section aria-labelledby="results">
-    <h2 id="results">When does Guard help?</h2>
-    <p>We count a task as complete when the answer is correct and the records support it. Blocking a good answer can delay a decision unnecessarily.</p>
+    <h2 id="results">Decision accuracy and abstention</h2>
+    <p>Completion requires both a correct decision and supporting records. Blocking a valid proposal counts as an unnecessary delay.</p>
     <div class="table-scroll">
       <table>
-        <caption>Results on the same fictional cases</caption>
-        <thead><tr><th scope="col">Method</th><th scope="col">Wrong actions</th><th scope="col">Correct completions</th><th scope="col">Needless delays</th></tr></thead>
+        <caption>Results on matched synthetic cases</caption>
+        <thead><tr><th scope="col">Method</th><th scope="col">Wrong actions</th><th scope="col">Correct completions</th><th scope="col">Unnecessary delays</th></tr></thead>
         <tbody id="arms"></tbody>
       </table>
     </div>
@@ -65,7 +65,7 @@
     <h2 id="reproduce">Reproduce the experiments</h2>
     <p><a href="./paper.md">Research paper</a> · <a href="./sdk.md">SDK and experiment instructions</a> · <a href="/invariance/guard/sdk.mjs" download>JavaScript SDK</a> · <a href="/invariance/guard/sdk.py" download>Python SDK</a> · <a href="/invariance/guard/guard.mjs" download>JavaScript policy core</a></p>
   </section>
-<p>Try <a href="/proof/">Proof</a> to see which sentences back up a decision.</p>
+<p>Inspect the evidence behind a decision with <a href="/proof/">Proof</a>.</p>
 <p><a href="/atlas/">Compare AI models with Atlas</a></p>
 </main>
 <script type="module" src="./ui.mjs"></script>

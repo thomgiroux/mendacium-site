@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sentinel | Mendacium</title>
-<meta name="description" content="Find wording that may put pressure on a reader. Your text stays in your browser.">
+<meta name="description" content="Browser-based analysis of English text for phrases associated with influence tactics.">
 <link rel="canonical" href="https://mendacium.ca/sentinel/">
 <link rel="icon" href="/assets/mendacium-logo-nav.webp" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,12 +33,12 @@
 <main id="main" tabindex="-1">
   <header class="intro">
     <h1>Sentinel <span>v0.2</span></h1>
-    <p>Paste a message or speech to find wording that might pressure someone. For example, a writer might suggest you have only two choices when there are more.</p>
+    <p>Sentinel identifies phrases associated with influence tactics in English text. For example, a false dilemma presents two options as the only possible choices.</p>
   </header>
   <noscript><p>Sentinel needs JavaScript to analyze text locally in your browser.</p></noscript>
   <section aria-labelledby="input-title" hidden id="input-panel">
-    <h2 id="input-title">What would you like to check?</h2>
-    <p id="privacy">Your text stays in this tab. Sentinel never sends or saves it. You can download a copy of your results.</p>
+    <h2 id="input-title">Text analysis</h2>
+    <p id="privacy">Sentinel processes text locally in this browser tab. It does not transmit or retain inputs. Results are available for download.</p>
     <label class="visually-hidden" for="source">Your text or saved conversation</label>
     <textarea id="source" rows="9" maxlength="100000" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" aria-describedby="privacy formats" placeholder="Paste an English passage or a saved chat here"></textarea>
     <div class="fields">
@@ -47,8 +47,8 @@
       <label>Language <select id="language"><option value="en">English</option><option value="es">Spanish (not tested)</option><option value="fr">French (not tested)</option><option value="other">Other or mixed</option></select></label>
 
     </div>
-    <p>Sentinel currently checks for familiar phrases in English. We’ve paused AI analysis and examples while we <a href="/provenance/">check permission to use the sources</a>.</p>
-    <p class="detail" id="formats">Limit of 100,000 characters. Plain text is easiest. For a saved chat, use a JSON list of messages, either on its own or under <code>messages</code> or <code>conversation</code>. Each message needs a <code>content</code> or <code>text</code> field containing words.</p>
+    <p>The current release uses English phrase matching. Model inference and source excerpts remain disabled pending <a href="/provenance/">source rights review</a>.</p>
+    <p class="detail" id="formats">Maximum input length is 100,000 characters. For JSON, provide an array of messages at the root or under <code>messages</code> or <code>conversation</code>. Each message needs a <code>content</code> or <code>text</code> field containing words.</p>
     <div class="actions">
       <button type="button" id="analyze">Analyze</button>
       <button type="button" class="secondary" id="sample">Try a sample</button>
@@ -57,7 +57,7 @@
     <p role="status" id="status"></p>
   </section>
   <section id="results" aria-labelledby="result-title" hidden>
-    <h2 id="result-title" tabindex="-1">What we noticed</h2>
+    <h2 id="result-title" tabindex="-1">Analysis results</h2>
     <p id="summary"></p>
     <div class="actions">
       <button type="button" class="secondary" id="json">Save data (JSON)</button>
@@ -66,14 +66,14 @@
     <dl id="stages" class="stages"></dl>
     <details open>
       <summary>Highlighted passages</summary>
-      <p class="detail">Read the highlighted words alongside the sentences around them.</p>
+      <p class="detail">Assess each match in its surrounding context.</p>
       <pre id="highlighted" tabindex="0"></pre>
     </details>
     <div id="findings"></div>
-    <p class="detail">Sentinel can miss persuasion or flag harmless wording. A highlight alone cannot tell you what the writer intended or whether a claim is true.</p>
+    <p class="detail">Phrase matching can produce false positives and false negatives. A match cannot establish the author’s intent or the accuracy of a claim.</p>
   </section>
-<p><a href="/forge/">Check a collection of examples on your computer with Forge.</a></p>
-<p>In a <a href="/forge/#qa">fictional Forge example</a>, two systems gave different labels to one of three shared passages. Check the wording before trusting a label.</p></main>
+<p><a href="/forge/">Audit a local dataset with Forge.</a></p>
+<p>In a <a href="/forge/#qa">synthetic Forge example</a>, two systems gave different labels to one of three shared passages. Review disputed labels against the original passage.</p></main>
 <script type="module" src="/sentinel/app.mjs"></script>
 </body>
 </html>

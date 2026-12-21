@@ -1,3 +1,4 @@
+import { track, momentum, poseAt } from './spin.mjs';
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
@@ -102,12 +103,35 @@ loader.load(
 );
 
 const vertical = new THREE.Vector3(0, 1, 0);
-let drag;
+const idle = new THREE.Quaternion();
+const spin = new THREE.Quaternion();
+const axis = new THREE.Vector3();
+let drag, coast;
+let onHome = stage.getClientRects().length > 0;
 
 function animate(time) {
-  const dt = Math.min(0.05, (time - (lastTime ?? time)) / 1000);
+  const dt = Math.min(0.1, (time - (lastTime ?? time)) / 1000);
   lastTime = time;
-  pivot.rotateOnWorldAxis(vertical, ROTATION_SPEED * dt);
+  if (coast) {
+    coast.elapsed += dt;
+    const pose = poseAt(coast.fling, coast.elapsed);
+    // Blend between fixed orientations so crossing 180° cannot reverse the return path.
+    pivot.quaternion.copy(coast.origin);
+    if (coast.fling) pivot.rotateOnWorldAxis(coast.axis, pose.angle);
+    if (pose.blend > 0) {
+      pivot.quaternion.slerp(idle, pose.blend);
+      // Ramp back up to the original angular speed while settling upright.
+      pivot.rotateOnWorldAxis(vertical, ROTATION_SPEED * pose.idleSeconds);
+    }
+    if (pose.done) {
+      idle.copy(pivot.quaternion);
+      coast = undefined;
+    }
+  } else {
+    spin.setFromAxisAngle(vertical, ROTATION_SPEED * dt);
+    idle.premultiply(spin).normalize();
+    pivot.quaternion.copy(idle);
+  }
   renderer.render(scene, camera);
   frame = requestAnimationFrame(animate);
 }
@@ -120,37 +144,53 @@ function updateMotion() {
   canvas.removeAttribute('aria-hidden');
   canvas.tabIndex = 0;
   placeholder.setAttribute('aria-hidden', 'true');
-  if (!paused && !document.hidden && !drag) frame = requestAnimationFrame(animate);
+  if (!paused && onHome && !document.hidden && !drag) frame = requestAnimationFrame(animate);
 }
 
 function turn(dx, dy) {
-  const axis = new THREE.Vector3(dy, dx, 0);
-  const angle = axis.length() * .01;
-  if (angle) pivot.rotateOnWorldAxis(axis.normalize(), angle);
+  axis.set(dy, dx, 0);
+  const angle = axis.length();
+  if (!angle) return;
+  pivot.rotateOnWorldAxis(axis.normalize(), angle);
   renderer.render(scene, camera);
 }
+
+function settle(fling = null) {
+  coast = {
+    fling, elapsed: 0, origin: pivot.quaternion.clone(),
+    axis: fling && new THREE.Vector3(fling.x, fling.y, 0)
+  };
+  updateMotion();
+}
+
 canvas.addEventListener('pointerdown', event => {
   if (!modelReady || drag || event.button !== 0 || !event.isPrimary) return;
   canvas.setPointerCapture(event.pointerId);
-  drag = event;
+  coast = undefined;
+  drag = { pointerId: event.pointerId, scale: 6 / Math.max(canvas.clientWidth, 240), samples: [] };
+  track(drag, event);
   updateMotion();
 });
 canvas.addEventListener('pointermove', event => {
-  if (event.pointerId !== drag?.pointerId) return;
-  turn(event.clientX - drag.clientX, event.clientY - drag.clientY);
-  drag = event;
+  if (drag && event.pointerId === drag.pointerId) turn(...track(drag, event));
 });
 function release(event) {
   if (!drag || (event.pointerId != null && event.pointerId !== drag.pointerId)) return;
+  const released = event.type === 'pointerup';
+  if (released) turn(...track(drag, event));
+  const fling = released && !paused ? momentum(drag) : null;
   drag = undefined;
-  updateMotion();
+  settle(fling);
 }
 for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) canvas.addEventListener(type, release);
 window.addEventListener('blur', release);
 canvas.addEventListener('keydown', event => {
-  const step = { ArrowLeft: [-12, 0], ArrowRight: [12, 0], ArrowUp: [0, -12], ArrowDown: [0, 12] }[event.key];
-  if (step) turn(...step);
-  else if (event.key === ' ') {
+  if (drag) return;
+  const step = { ArrowLeft: [-.12, 0], ArrowRight: [.12, 0], ArrowUp: [0, -.12], ArrowDown: [0, .12] }[event.key];
+  if (step) {
+    turn(...step);
+    settle();
+  } else if (event.key === ' ') {
     if (!event.repeat) paused = !paused;
     updateMotion();
   } else return;
@@ -158,9 +198,18 @@ canvas.addEventListener('keydown', event => {
 });
 reducedMotion.addEventListener('change', () => {
   paused = reducedMotion.matches;
+  settle();
+});
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden && drag) release({ type: 'cancel' });
   updateMotion();
 });
-document.addEventListener('visibilitychange', updateMotion);
+window.addEventListener('hashchange', () => {
+  onHome = stage.getClientRects().length > 0;
+  if (!onHome && drag) release({ type: 'cancel' });
+  resize();
+  updateMotion();
+});
 canvas.addEventListener('webglcontextlost', () => {
   modelReady = false;
   cancelAnimationFrame(frame);
@@ -180,6 +229,7 @@ function resize() {
   camera.updateProjectionMatrix();
   if (modelReady && !renderer.getContext().isContextLost()) renderer.render(scene, camera);
 }
+new ResizeObserver(resize).observe(stage);
 window.addEventListener('resize', resize);
 
 resize();

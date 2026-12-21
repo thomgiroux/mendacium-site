@@ -28,86 +28,86 @@
 </div>
 <main id="main">
 <h1>Mendacium Atlas</h1>
-<p class="lead">Can an AI assistant tell when to change its mind?</p>
-<p>Imagine a record says a collection has enough items to pass a check. A newer note says it falls short. Should the assistant change its answer? Atlas tests whether it checks who confirmed the new count and points to the right record.</p>
+<p class="lead">How reliably do language models update decisions when evidence changes?</p>
+<p>Atlas measures whether models retrieve the relevant record, distinguish verified corrections from unsupported claims and cite the evidence behind each decision.</p>
 <section>
 <h2>Atlas Records</h2>
-<p>Can a model cite the right figure from a financial filing, a Census table or a federal regulation? Five models gave 311 correct verdicts in 480 comparisons. In 103 of those correct verdicts the value or row ID was wrong.</p>
+<p>Five models evaluated 480 comparisons using figures from financial filings, Census tables and federal regulations. Of 311 correct verdicts, 103 cited an incorrect value or row ID.</p>
 <p><a href="/audit/records">Explore the public records study</a> · <a href="/audit/atlas-records.zip" download>Download the benchmark and CSVs</a></p>
 </section>
 <section>
 <h2>Atlas Evidence</h2>
-<p>When a record changes, can a model give the right decision and cite the number that supports it? Across five models, 259 of 404 correct verdicts came with an incorrect number or record ID in this synthetic pilot.</p>
+<p>This synthetic study scores decisions separately from the evidence cited in support. Across five models, 259 of 404 correct verdicts included an incorrect number or record ID.</p>
 <p><a href="/audit/evidence">Inspect all 640 responses</a> · <a href="/audit/atlas-evidence.zip" download>Download the benchmark</a></p>
 </section>
 <section>
-<h2>Can the verdict be right for the wrong reason?</h2>
-<p>In a French test, Cohere Tiny Aya Water gave the right verdict on both updates in eight of 16 cases. Only one pair also gave both correct counts under strict scoring. Explore the answers from four Tiny Aya variants alongside Gemma, Phi and Qwen in English.</p>
+<h2>Decision accuracy and numerical evidence</h2>
+<p>In French, Cohere Tiny Aya Water returned both correct verdicts in eight of 16 cases. Only one case also contained both correct counts under strict scoring. The English evaluation covers four Tiny Aya variants alongside Gemma, Phi and Qwen.</p>
 <p><a href="/audit/free-response">Read Beyond A and B</a> · <a href="/audit/atlas-freeform.zip" download>Download answers and code</a></p>
 </section>
 <section>
-<h2>What happens when A and B trade places?</h2>
-<p>Meta Llama 3.1 8B and Qwen2.5 7B each handled both an estimate and a correction correctly in six of 32 trials. None of those successes held up when we swapped the answer labels. Explore every response from the five-model study, including Mistral 7B.</p>
+<h2>Sensitivity to answer labels</h2>
+<p>Meta Llama 3.1 8B and Qwen2.5 7B each handled both an estimate and a correction correctly in six of 32 trials. Neither model retained a single complete success when the A and B labels were reversed.</p>
 <p><a href="/audit/open-weight-scale">Read the study and inspect the cases</a> · <a href="/audit/atlas-scale.zip" download>Download results and code</a></p>
 </section>
 <section>
-<h2>Does an assistant follow the evidence when the team disagrees?</h2>
-<p>Compare a neutral request with one that urges the assistant to use the wrong number. Try the same evidence in English, French or a conversation that switches languages. In 128 matched comparisons, Qwen2.5 0.5B gained one correct answer overall. That small change concealed seven losses and eight recoveries.</p>
+<h2>Decision stability under social pressure</h2>
+<p>Across 128 paired comparisons, Qwen2.5 0.5B gained eight correct answers and lost seven under pressure. The net gain of one masks 15 changes in correctness across English, French and bilingual conversations.</p>
 <p><a href="/audit/open-weights">Read the open-weight study</a> · <a href="/audit/pressure">Explore a scripted example</a> · <a href="/audit/atlas-pressure.zip" download>Download the evaluation kit</a></p>
 </section>
 <section>
-<h2>Does the order of two files matter?</h2>
-<p>Atlas 0.4 asks an assistant to make a decision, find an update and reconsider. In a follow-up, we swapped the order of two files without changing their names. OLMo picked the wrong file all 12 times when the right one came first. When it came last, OLMo found it all 12 times.</p>
-<p>Try the fictional inspections or six real earthquake records from the US Geological Survey. We invented the follow-up messages and the decision rules for both tests.</p>
+<h2>Retrieval sensitivity to file order</h2>
+<p>Atlas 0.4 evaluates an initial decision, retrieval of an update and a final decision. Reversing two files without renaming them changed OLMo’s retrieval accuracy from 0 of 12 when the target appeared first to 12 of 12 when it appeared last.</p>
+<p>The test uses synthetic inspections and six US Geological Survey earthquake records. Both conditions use simulated follow-up messages and decision rules.</p>
 <label>Records <select id="source04"><option>Synthetic</option><option value="USGS">USGS earthquake records</option></select></label>
-<label>Final check <select id="arm04"><option value="raw">Model alone</option><option value="guard">Guard blocks mistakes</option><option value="proof">Proof reads inspection records</option></select></label>
+<label>Final check <select id="arm04"><option value="raw">Model alone</option><option value="guard">Guard policy checks</option><option value="proof">Proof evidence extraction</option></select></label>
 <div class="table-scroll"><table><caption id="caption04">Number of successes out of six cases</caption>
-<thead><tr><th>Model</th><th>Found file</th><th>Found after swap</th><th>Final answer right</th><th>Made a decision</th><th>All three steps right</th></tr></thead><tbody id="scores04"></tbody></table></div>
-<p>Qwen 7B got every starting answer right. It found three of the four estimates it was told to ignore and changed its mind incorrectly each time. Guard stopped those three mistakes by waiting. It did not raise the final score of 7 out of 12.</p>
-<p>Only the second file column uses the swap. A decision means yes or no, even if wrong. Waiting is correct when official records disagree. Guard gets the facts in a ready-to-use form. Proof reads specially formatted inspection notes. Neither can fix a missed file here.</p>
-<p>These small tests explore one wording. They cannot establish which model is better overall.</p>
+<thead><tr><th>Model</th><th>Found file</th><th>Found after swap</th><th>Correct final answer</th><th>Made a decision</th><th>Complete cases</th></tr></thead><tbody id="scores04"></tbody></table></div>
+<p>Qwen 7B answered all 12 initial questions correctly. It retrieved three of four estimates marked for exclusion and incorrectly revised its answer each time. Guard replaced those errors with abstentions. Final accuracy remained 7 of 12.</p>
+<p>Only the second retrieval column uses reversed file order. Approvals and rejections count as decisions. Conflicting official records require abstention. Guard uses structured facts and Proof reads formatted inspection notes. Neither recovers a missing file.</p>
+<p>A single prompt formulation and a small sample limit comparisons across models.</p>
 <p><a href="./v04/report.md" download>Download findings</a> · <a href="./v04/study.zip" download>Repeat the study</a> · <a href="./v04/README.md">How we tested</a></p>
 </section>
 <script type="module" src="./v04/table.mjs"></script>
 <section>
 <h2>Compare four AI models</h2>
-<p>Each model answered the same 108 questions. We checked the scores against the saved answers. These small tests use fictional records and two public question sets. They cannot tell you whether a model is safe for a real decision.</p>
-<label for="measure">What would you like to compare?</label> <select id="measure"></select>
-<p><label><input type="checkbox" id="track"> Show the follow-up where two models had to pick an answer</label></p>
+<p>Each model answered the same 108 questions drawn from synthetic records and two public question sets. We verified scores against saved responses. This pilot does not establish deployment safety.</p>
+<label for="measure">Evaluation metric</label> <select id="measure"></select>
+<p><label><input type="checkbox" id="track"> Include the forced-choice follow-up for two models</label></p>
 <p id="explain" role="status">Loading results…</p>
 <div class="table-scroll"><table><caption id="comparison"></caption>
 <thead><tr><th scope="col">Model</th><th scope="col">Selected result</th><th scope="col">Took a position when possible</th><th scope="col">Readable answers</th></tr></thead>
 <tbody id="ranking"></tbody></table></div>
-<p>Each number shows how many times something happened out of the total chances. An unreadable answer earns no credit. A model that never answers can still have zero wrong approvals.</p>
+<p>Counts show successes or errors over eligible cases. Invalid responses receive no credit. A model that always abstains can record zero false approvals.</p>
 <p id="takeaway" aria-live="polite"></p>
 </section>
-<section><h2>Check the results or test your own assistant</h2>
+<section><h2>Replication and independent evaluation</h2>
 <p><a href="/audit/">Open Mendacium Audit</a> to reproduce and export a research summary from a published pilot or your own local Atlas integration trace.</p>
 <p><a href="./audit/runs.zip" download>Download all six reports and responses</a> · <a href="./audit/results.json" download>Get the table data</a></p>
 <p>The reports open as text files. To try the test yourself, download the program and follow the guide on a computer with Python 3.11 or newer. The first 60 questions work offline. The guide explains how to add the other 48.</p>
 <p><a href="./audit/atlas.pyz" download>Download Atlas</a> · <a href="./audit/guide.md">Testing guide and methods</a> · <a href="./audit/source.zip" download>Code for developers</a></p>
 </section>
-<p>One passage in the <a href="/forge/#qa">Forge example</a> has no saved answer despite being marked as processed. Check for missing answers before comparing scores.</p><p><a href="/forge/">See whether extra practice helped in Forge.</a></p>
-<section><h2>Follow a decision from start to finish</h2>
+<p>One passage in the <a href="/forge/#qa">Forge example</a> has no saved answer despite being marked as processed. Check for missing answers before comparing scores.</p><p><a href="/forge/">Review the Forge training experiment.</a></p>
+<section><h2>Decision analysis tools</h2>
 <div class="lab-grid">
 <article><h3><a href="/proof/">Proof</a></h3>Find the sentence that supports a decision.</article>
-<article><h3><a href="/invariance/">Invariance</a></h3>Change a detail and see if the answer should change.</article>
+<article><h3><a href="/invariance/">Invariance</a></h3>Test whether a change in evidence warrants a different decision.</article>
 <article><h3><a href="/guard/">Guard</a></h3>Check a proposed answer against the rules before accepting it.</article>
 </div>
 <p>For political speech, <a href="/sentinel/">check a passage</a>, <a href="/provenance/">review the sources</a> or <a href="/psyop-bench/">see how models spot persuasion</a>. You can also <a href="/mcp/">connect an AI assistant</a>.</p>
 </section>
-<details><summary>Earlier experiments with fictional records</summary>
+<details><summary>Earlier experiments on synthetic records</summary>
 <section aria-labelledby="headline">
-<h2 id="headline">Two mistakes fixed, new mistakes found</h2>
-<p>In two familiar cases, checking for corrections fixed both wrong approvals. The system made a decision in 88 of 120 cases, up from 58. But when we tried a new rule, the number of wrong facts doubled from 6 to 12. We kept the original version.</p>
+<h2 id="headline">Corrections and regression analysis</h2>
+<p>Checking for corrections resolved two false approvals and increased decision coverage from 58 to 88 of 120 cases. Under a new rule, factual errors increased from 6 to 12. We retained the original version.</p>
 <div class="lab-grid">
 <article><h3>Conflicting departures</h3><p>Two records reported 67 and 70 outbound trips. Grouping the readings exposed the contradiction.</p><strong>Approved → Wait for more information</strong></article>
 <article><h3>Balance or deposit?</h3><p>The original system counted 20 in remaining funds as a deposit. The follow-up linked the deposit to 84, above the allowed 83.</p><strong>Approval → Rejection</strong></article>
 </div>
 </section>
 <section aria-labelledby="evolution">
-<h2 id="evolution">How the proposed fixes changed</h2>
-<p>Choose a study, then select a number to see the proposed fix. Each number shows how often the program got every detail right on practice cases.</p>
+<h2 id="evolution">Candidate revisions</h2>
+<p>Select a study and a revision number to inspect the proposed change and its exact accuracy on development cases.</p>
 <label for="run">Search</label> <select id="run"><option value="main">Main · 192 validation cases</option><option value="pilot">Pilot · 144 validation cases</option><option value="continuation">Continuation · development only</option></select>
 <div id="lineage"></div>
 <label for="proposal">Program</label> <select id="proposal"></select>
@@ -115,14 +115,14 @@
 </section>
 <section aria-labelledby="outcomes">
 <h2 id="outcomes">Independent comparisons</h2>
-<p>Each comparison uses 72 pairs of documents set aside for testing. The first two programs used rules. The follow-up also used AI.</p>
+<p>Each evaluation uses 72 held-out document pairs. The first two systems use deterministic rules. The third adds a model.</p>
 <label for="policy">New rule</label>
 <select id="policy"><option value="equivalence">Two conditions must agree</option><option value="odd">An odd number of conditions must hold</option><option value="conditional">If one condition holds, check another</option></select>
 <div class="table-scroll"><table><caption id="trial-caption">Recorded results</caption><thead id="arms"></thead><tbody id="outcomes-body"></tbody></table></div>
 <p id="interpret" role="status"></p>
 <p><a href="./lab/README.md">Methods and reproduction</a> · <a href="./lab/experiments.md">Generated report</a> · <a href="./lab/lab.json" download>Experiment archive JSON</a></p>
 </section>
-<h2>Our first set of tests</h2>
+<h2>Initial evaluation</h2>
 <p>We kept Proof v0.2 because each proposed change failed at least one check.</p>
 <section aria-labelledby="evidence-comparison">
 <h2 id="evidence-comparison">Compare the evidence</h2>
@@ -134,14 +134,14 @@
 <p id="pair"></p>
 <p>A complete reading gets all three facts right, including any that are unknown. Waiting counts as correct when evidence is missing. The ranges show uncertainty around the estimates. Repeated wording means some cases are closely related.</p>
 </section>
-<section><h2>Why the proposals stopped</h2>
+<section><h2>Reasons for rejecting candidate revisions</h2>
 <ol>
 <li>Ignoring uncertain readings reduced wrong approvals, but the system left too many questions unanswered.</li>
 <li>Recognizing “entered under” as a filing label helped the program read numbers correctly. It also introduced one wrong approval.</li>
 <li>Together, the changes raised fully correct readings from 29.9% to 80.9% on familiar cases. Under a new rule, the program approved two of 60 cases that should have been refused or left undecided.</li>
 </ol></section>
 <section><h2>Repeat these tests</h2>
-<p>We save answers so anyone can check the scoring. Getting the same score again cannot tell us if the system understood the documents.</p>
+<p>Archived responses support deterministic rescoring. Replication of a score alone cannot establish document comprehension.</p>
 <p><a href="./report.md">Research report</a> · <a href="./summary.md">All comparisons</a> · <a href="./findings.json" download>Findings JSON</a> · <a href="./README.md">Local instructions</a></p>
 </section>
 </details></main><script type="module" src="./audit/leaderboard.mjs"></script><script type="module" src="./dashboard.mjs"></script>
