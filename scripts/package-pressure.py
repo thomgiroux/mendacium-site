@@ -120,3 +120,6 @@ with ZipFile(out / "atlas-cutoff.zip", "w") as archive:
                  *["atlas/cutoff/" + f for f in ("__init__.py", "design.py", "analysis.py", "bind.py", "report.py",
                                                  "run.py", "PLAN.md", "answers.json", "results.json","example.jsonl")]]:
         add(name, (base / name).read_bytes())
+
+from atlas.integrity.package import build as build_integrity
+build_integrity(out)

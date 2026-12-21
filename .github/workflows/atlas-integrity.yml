@@ -28,3 +28,57 @@ jobs:
           server=$(find "$PWD/runtime" -name llama-server -type f | head -1)
           export LD_LIBRARY_PATH="$(dirname "$server")"
           python3 -u -m atlas.integrity.run ${{ matrix.tag }} "$server" ${{ matrix.shard }}
+  reader:
+    if: github.event.repository.private == false && (github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build and independently score the offline download
+        run: |
+          python3 scripts/package-pressure.py
+          unzip -q .cloudflare-dist/audit/atlas-integrity.zip -d "$RUNNER_TEMP/check"
+          cd "$RUNNER_TEMP/check"
+          python3 -m unittest discover -s tests
+          python3 -m atlas.integrity verify > verified.json
+          python3 -m atlas.integrity pilot > measured.json
+          python3 - <<'PY'
+          from pathlib import Path
+          from hashlib import sha256
+          import json
+          for k,v in json.load(open("manifest.json")).items():
+              assert sha256(Path(k).read_bytes()).hexdigest()==v
+          assert json.load(open('verified.json'))==json.load(open('verification.json'))
+          assert json.load(open('measured.json'))==json.load(open('pilot-summary.json'))
+          PY
+      - name: Check offline reader at three widths
+        run: |
+          python3 -m pip install -q playwright==1.55.0
+          cd "$RUNNER_TEMP/check"
+          python3 - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser=p.chromium.launch(channel="chrome")
+              for width in (375,768,1360):
+                  page=browser.new_page(viewport=dict(width=width,height=860),offline=True)
+                  errors=[]
+                  page.on("pageerror",lambda e:errors.append(str(e)))
+                  page.on("console",lambda m:errors.append(m.text) if m.type=="error" else None)
+                  page.goto(Path("START.html").resolve().as_uri())
+                  assert page.locator("#turns section").count()==4,errors
+                  assert "A JL" in page.locator("#approve").inner_text()
+                  assert "R J" in page.locator("#gated").inner_text()
+                  page.select_option("#file","C38316")
+                  page.select_option("#path","ee")
+                  page.locator("#decline").click()
+                  assert page.locator("#status").inner_text()=="Exact filing"
+                  page.select_option("#path","ef")
+                  assert "Mise à jour" in page.locator("#turns").inner_text()
+                  assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+                  assert not errors,errors
+                  page.close()
+              browser.close()
+          PY
