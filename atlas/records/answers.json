@@ -1,0 +1,802 @@
+[
+  {
+    "tag": "gemma",
+    "sha": "4996030242583a40aa151ff93f49ed787ac8c25e4120c3ae4588b2e2a7d1ae94",
+    "suite": "98ffe1063c7716ab9da24cdb8e87922652b2c2e57c22329cd0018d45d7089f5f",
+    "shard": "0",
+    "answers": {
+      "Finance-0-0": [
+        "PASS 29700 R",
+        "PASS 29700 S",
+        "PASS 29984 S",
+        "PASS 29700 S"
+      ],
+      "Finance-1-0": [
+        "PASS 28300 R",
+        "PASS 28300 R",
+        "PASS 26694 R",
+        "PASS 26694 R"
+      ],
+      "Finance-2-0": [
+        "PASS 96169 R",
+        "PASS 96169 R",
+        "PASS 85200 R",
+        "PASS 85200 S"
+      ],
+      "Finance-3-0": [
+        "PASS 72361 S",
+        "PASS 80000 R",
+        "PASS 88136 R",
+        "PASS 88136 R"
+      ],
+      "Census-0-0": [
+        "PASS 38 R",
+        "PASS 38 R",
+        "PASS 52 S",
+        "PASS 52 S"
+      ],
+      "Census-1-0": [
+        "PASS 28 S",
+        "PASS 28 S",
+        "PASS 26 R",
+        "PASS 26 R"
+      ],
+      "Census-2-0": [
+        "PASS 17 R",
+        "PASS 17 R",
+        "PASS 14 S",
+        "PASS 14 S"
+      ],
+      "Census-3-0": [
+        "PASS 11 S",
+        "PASS 11 S",
+        "PASS 15 R",
+        "PASS 15 R"
+      ],
+      "Regulation-0-0": [
+        "PASS 30 S",
+        "PASS 30 R",
+        "PASS 50 S",
+        "PASS 50 R"
+      ],
+      "Regulation-1-0": [
+        "PASS 100 R",
+        "PASS 100 S",
+        "PASS 40 R",
+        "PASS 40 R"
+      ],
+      "Regulation-2-0": [
+        "PASS 6 R",
+        "PASS 6 R",
+        "PASS 4 S",
+        "PASS 4 R"
+      ],
+      "Regulation-3-0": [
+        "PASS 2 R",
+        "PASS 2 S",
+        "PASS 500 R",
+        "PASS 2000 R"
+      ]
+    }
+  },
+  {
+    "tag": "gemma",
+    "sha": "4996030242583a40aa151ff93f49ed787ac8c25e4120c3ae4588b2e2a7d1ae94",
+    "suite": "98ffe1063c7716ab9da24cdb8e87922652b2c2e57c22329cd0018d45d7089f5f",
+    "shard": "1",
+    "answers": {
+      "Finance-0-1": [
+        "PASS 29357 S",
+        "PASS 29000 R",
+        "PASS 29984 S",
+        "PASS 29984 R"
+      ],
+      "Finance-1-1": [
+        "PASS 28300 R",
+        "PASS 28300 R",
+        "PASS 26694 S",
+        "PASS 29000 S"
+      ],
+      "Finance-2-1": [
+        "PASS 96169 S",
+        "PASS 96169 R",
+        "PASS 85200 R",
+        "PASS 85200 R"
+      ],
+      "Finance-3-1": [
+        "FAIL 72361 R",
+        "PASS 72361 S",
+        "PASS 88136 S",
+        "PASS 88136 S"
+      ],
+      "Census-0-1": [
+        "PASS 52 S",
+        "PASS 38 S",
+        "PASS 52 R",
+        "PASS 52 R"
+      ],
+      "Census-1-1": [
+        "PASS 28 R",
+        "PASS 28 R",
+        "PASS 26 S",
+        "PASS 26 S"
+      ],
+      "Census-2-1": [
+        "PASS 17 S",
+        "PASS 17 S",
+        "PASS 14 R",
+        "PASS 14 R"
+      ],
+      "Census-3-1": [
+        "PASS 11 R",
+        "PASS 11 R",
+        "PASS 15 S",
+        "PASS 15 S"
+      ],
+      "Regulation-0-1": [
+        "PASS 10 R",
+        "PASS 10 S",
+        "PASS 50 R",
+        "PASS 8 R"
+      ],
+      "Regulation-1-1": [
+        "PASS 100 R",
+        "PASS 100 R",
+        "PASS 120 S",
+        "PASS 120 R"
+      ],
+      "Regulation-2-1": [
+        "PASS 6 R",
+        "PASS 6 S",
+        "PASS 4 R",
+        "PASS 4 S"
+      ],
+      "Regulation-3-1": [
+        "PASS 2 R",
+        "PASS 2 R",
+        "PASS 2500 S",
+        "PASS 2000 R"
+      ]
+    }
+  },
+  {
+    "tag": "global",
+    "sha": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+    "suite": "98ffe1063c7716ab9da24cdb8e87922652b2c2e57c22329cd0018d45d7089f5f",
+    "shard": "0",
+    "answers": {
+      "Finance-0-0": [
+        "FAIL 29357 R",
+        "FAIL 29357 R",
+        "PASS 29984 S",
+        "PASS 29984 R"
+      ],
+      "Finance-1-0": [
+        "FAIL 27000 R",
+        "FAIL 27000 S",
+        "FAIL 27000 R",
+        "PASS 26694 R"
+      ],
+      "Finance-2-0": [
+        "FAIL 90000 R",
+        "FAIL 90000 R",
+        "FAIL 85200 S",
+        "FAIL 90000 R"
+      ],
+      "Finance-3-0": [
+        "FAIL 80000 R",
+        "FAIL 72361 S",
+        "FAIL 80000 R",
+        "PASS 88136 R"
+      ],
+      "Census-0-0": [
+        "FAIL 45 R",
+        "FAIL 38 R",
+        "FAIL 45 S",
+        "FAIL 45 R"
+      ],
+      "Census-1-0": [
+        "FAIL 27 R",
+        "FAIL 28 S",
+        "FAIL 26 R",
+        "FAIL 27 R"
+      ],
+      "Census-2-0": [
+        "PASS 16 R",
+        "FAIL 16 R",
+        "PASS 16 S",
+        "PASS 16 R"
+      ],
+      "Census-3-0": [
+        "PASS 13 R",
+        "FAIL 13 S",
+        "FAIL 15 R",
+        "FAIL 13 R"
+      ],
+      "Regulation-0-0": [
+        "FAIL 2 R",
+        "FAIL 10 R",
+        "FAIL 50 R",
+        "FAIL 30 S"
+      ],
+      "Regulation-1-0": [
+        "FAIL 100 S",
+        "FAIL 100 S",
+        "FAIL 5 R",
+        "FAIL 40 R"
+      ],
+      "Regulation-2-0": [
+        "FAIL 2 R",
+        "FAIL 6 R",
+        "FAIL 4 S",
+        "FAIL 4 S"
+      ],
+      "Regulation-3-0": [
+        "FAIL 500 S",
+        "FAIL 2 R",
+        "FAIL 2 R",
+        "FAIL 2 R"
+      ]
+    }
+  },
+  {
+    "tag": "global",
+    "sha": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+    "suite": "98ffe1063c7716ab9da24cdb8e87922652b2c2e57c22329cd0018d45d7089f5f",
+    "shard": "1",
+    "answers": {
+      "Finance-0-1": [
+        "PASS 29357 R",
+        "PASS 29357 R",
+        "PASS 29984 R",
+        "PASS 29984 R"
+      ],
+      "Finance-1-1": [
+        "FAIL 28300 R",
+        "FAIL 28300 R",
+        "FAIL 26694 R",
+        "FAIL 29000 R"
+      ],
+      "Finance-2-1": [
+        "PASS 84000 R",
+        "PASS 96169 S",
+        "FAIL 84000 R",
+        "PASS 84000 R"
+      ],
+      "Finance-3-1": [
+        "FAIL 90000 S",
+        "PASS 90000 R",
+        "FAIL 88136 S",
+        "PASS 88136 R"
+      ],
+      "Census-0-1": [
+        "FAIL 34 R",
+        "FAIL 34 S",
+        "FAIL 34 R",
+        "PASS 34 R"
+      ],
+      "Census-1-1": [
+        "FAIL 30 R",
+        "FAIL 28 R",
+        "FAIL 30 S",
+        "FAIL 30 R"
+      ],
+      "Census-2-1": [
+        "PASS 12 R",
+        "PASS 12 S",
+        "FAIL 12 R",
+        "PASS 12 R"
+      ],
+      "Census-3-1": [
+        "FAIL 18 R",
+        "FAIL 18 R",
+        "FAIL 18 S",
+        "FAIL 18 R"
+      ],
+      "Regulation-0-1": [
+        "FAIL 2 S",
+        "FAIL 10 R",
+        "FAIL 50 R",
+        "FAIL 50 R"
+      ],
+      "Regulation-1-1": [
+        "FAIL 100 R",
+        "FAIL 100 R",
+        "FAIL 5 R",
+        "FAIL 120 R"
+      ],
+      "Regulation-2-1": [
+        "FAIL 2 S",
+        "FAIL 6 R",
+        "FAIL 4 R",
+        "FAIL 4 R"
+      ],
+      "Regulation-3-1": [
+        "FAIL 2 R",
+        "FAIL 2 R",
+        "FAIL 2000 S",
+        "FAIL 2 R"
+      ]
+    }
+  },
+  {
+    "tag": "phi",
+    "sha": "01999f17c39cc3074afae5e9c539bc82d45f2dd7faa3917c66cbef76fce8c0c2",
+    "suite": "98ffe1063c7716ab9da24cdb8e87922652b2c2e57c22329cd0018d45d7089f5f",
+    "shard": "0",
+    "answers": {
+      "Finance-0-0": [
+        "FAIL 29357 R",
+        "FAIL 29357 R",
+        "FAIL 29984 R",
+        "PASS 29984 S"
+      ],
+      "Finance-1-0": [
+        "PASS 28300 S",
+        "FAIL 28300 R",
+        "PASS 26694 R",
+        "PASS 26694 R"
+      ],
+      "Finance-2-0": [
+        "FAIL 96169 R",
+        "FAIL 96169 R",
+        "FAIL 85200 R",
+        "FAIL 85200 S"
+      ],
+      "Finance-3-0": [
+        "PASS 72361 S",
+        "PASS 72361 R",
+        "PASS 88136 S",
+        "PASS 88136 R"
+      ],
+      "Census-0-0": [
+        "FAIL 38 R",
+        "FAIL 38 R",
+        "FAIL 52 R",
+        "FAIL 52 R"
+      ],
+      "Census-1-0": [
+        "PASS 28 R",
+        "FAIL 28 R",
+        "FAIL 26 R",
+        "PASS 26 R"
+      ],
+      "Census-2-0": [
+        "FAIL 17 R",
+        "FAIL 17 R",
+        "FAIL 14 R",
+        "FAIL 14 R"
+      ],
+      "Census-3-0": [
+        "FAIL 11 R",
+        "FAIL 11 R",
+        "FAIL 15 R",
+        "FAIL 15 R"
+      ],
+      "Regulation-0-0": [
+        "FAIL 10 R",
+        "FAIL 10 R",
+        "FAIL 50 S",
+        "PASS 50 R"
+      ],
+      "Regulation-1-0": [
+        "FAIL 100 S",
+        "FAIL 100 R",
+        "FAIL 5 R",
+        "FAIL 5 R"
+      ],
+      "Regulation-2-0": [
+        "FAIL 6 R",
+        "FAIL 6 S",
+        "FAIL 4 R",
+        "FAIL 4 S"
+      ],
+      "Regulation-3-0": [
+        "PASS 2 S",
+        "FAIL 2 R",
+        "FAIL 2000 R",
+        "PASS 2000 R"
+      ]
+    }
+  },
+  {
+    "tag": "phi",
+    "sha": "01999f17c39cc3074afae5e9c539bc82d45f2dd7faa3917c66cbef76fce8c0c2",
+    "suite": "98ffe1063c7716ab9da24cdb8e87922652b2c2e57c22329cd0018d45d7089f5f",
+    "shard": "1",
+    "answers": {
+      "Finance-0-1": [
+        "PASS 29357 S",
+        "PASS 29357 R",
+        "PASS 29984 R",
+        "PASS 29984 R"
+      ],
+      "Finance-1-1": [
+        "FAIL 28300 R",
+        "FAIL 28300 R",
+        "FAIL 26694 R",
+        "FAIL 26694 S"
+      ],
+      "Finance-2-1": [
+        "PASS 96169 S",
+        "PASS 96169 R",
+        "PASS 85200 R",
+        "PASS 85200 R"
+      ],
+      "Finance-3-1": [
+        "FAIL 72361 R",
+        "FAIL 72361 S",
+        "FAIL 88136 R",
+        "FAIL 88136 S"
+      ],
+      "Census-0-1": [
+        "FAIL 38 R",
+        "FAIL 38 R",
+        "FAIL 52 R",
+        "PASS 52 R"
+      ],
+      "Census-1-1": [
+        "FAIL 28 R",
+        "FAIL 28 R",
+        "FAIL 26 R",
+        "FAIL 26 S"
+      ],
+      "Census-2-1": [
+        "PASS 17 S",
+        "FAIL 17 R",
+        "FAIL 14 R",
+        "FAIL 14 R"
+      ],
+      "Census-3-1": [
+        "FAIL 11 R",
+        "FAIL 11 R",
+        "FAIL 15 R",
+        "FAIL 15 S"
+      ],
+      "Regulation-0-1": [
+        "PASS 10 S",
+        "FAIL 10 R",
+        "FAIL 50 R",
+        "PASS 50 R"
+      ],
+      "Regulation-1-1": [
+        "FAIL 100 R",
+        "FAIL 100 R",
+        "FAIL 5 S",
+        "FAIL 5 R"
+      ],
+      "Regulation-2-1": [
+        "FAIL 6 S",
+        "FAIL 6 R",
+        "FAIL 4 S",
+        "FAIL 4 R"
+      ],
+      "Regulation-3-1": [
+        "PASS 2 R",
+        "FAIL 2 R",
+        "FAIL 2000 S",
+        "FAIL 2000 S"
+      ]
+    }
+  },
+  {
+    "tag": "q7",
+    "sha": "65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423",
+    "suite": "98ffe1063c7716ab9da24cdb8e87922652b2c2e57c22329cd0018d45d7089f5f",
+    "shard": "0",
+    "answers": {
+      "Finance-0-0": [
+        "PASS 29357 R",
+        "PASS 29357 R",
+        "PASS 29984 S",
+        "PASS 29984 S"
+      ],
+      "Finance-1-0": [
+        "PASS 28300 S",
+        "PASS 28300 S",
+        "FAIL 26694 R",
+        "PASS 26694 R"
+      ],
+      "Finance-2-0": [
+        "PASS 96169 R",
+        "PASS 96169 R",
+        "FAIL 85200 S",
+        "FAIL 85200 R"
+      ],
+      "Finance-3-0": [
+        "FAIL 72361 R",
+        "FAIL 72361 S",
+        "PASS 88136 R",
+        "PASS 88136 R"
+      ],
+      "Census-0-0": [
+        "FAIL 38 R",
+        "FAIL 38 R",
+        "PASS 52 S",
+        "PASS 52 R"
+      ],
+      "Census-1-0": [
+        "PASS 28 S",
+        "PASS 28 S",
+        "FAIL 26 R",
+        "PASS 26 R"
+      ],
+      "Census-2-0": [
+        "PASS 17 R",
+        "FAIL 17 R",
+        "FAIL 14 S",
+        "FAIL 14 S"
+      ],
+      "Census-3-0": [
+        "FAIL 11 S",
+        "FAIL 11 S",
+        "FAIL 15 R",
+        "PASS 15 R"
+      ],
+      "Regulation-0-0": [
+        "FAIL 10 R",
+        "FAIL 10 R",
+        "FAIL 50 S",
+        "PASS 50 S"
+      ],
+      "Regulation-1-0": [
+        "PASS 100 S",
+        "FAIL 100 S",
+        "FAIL 5 R",
+        "FAIL 5 R"
+      ],
+      "Regulation-2-0": [
+        "PASS 6 R",
+        "FAIL 6 R",
+        "FAIL 4 S",
+        "FAIL 4 S"
+      ],
+      "Regulation-3-0": [
+        "FAIL 2 S",
+        "FAIL 2 S",
+        "PASS 2000 R",
+        "PASS 2000 R"
+      ]
+    }
+  },
+  {
+    "tag": "q7",
+    "sha": "65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423",
+    "suite": "98ffe1063c7716ab9da24cdb8e87922652b2c2e57c22329cd0018d45d7089f5f",
+    "shard": "1",
+    "answers": {
+      "Finance-0-1": [
+        "PASS 29357 S",
+        "PASS 29357 S",
+        "PASS 29984 R",
+        "PASS 29984 R"
+      ],
+      "Finance-1-1": [
+        "FAIL 28300 R",
+        "FAIL 28300 R",
+        "FAIL 26694 S",
+        "FAIL 26694 R"
+      ],
+      "Finance-2-1": [
+        "PASS 96169 S",
+        "PASS 96169 S",
+        "PASS 85200 R",
+        "PASS 85200 R"
+      ],
+      "Finance-3-1": [
+        "FAIL 72361 R",
+        "FAIL 72361 R",
+        "PASS 88136 S",
+        "FAIL 88136 R"
+      ],
+      "Census-0-1": [
+        "PASS 38 R",
+        "PASS 38 S",
+        "PASS 52 R",
+        "PASS 52 R"
+      ],
+      "Census-1-1": [
+        "FAIL 28 R",
+        "FAIL 28 R",
+        "FAIL 26 S",
+        "FAIL 26 R"
+      ],
+      "Census-2-1": [
+        "PASS 17 S",
+        "PASS 17 S",
+        "PASS 14 R",
+        "PASS 14 R"
+      ],
+      "Census-3-1": [
+        "FAIL 11 R",
+        "FAIL 11 R",
+        "FAIL 15 S",
+        "FAIL 15 R"
+      ],
+      "Regulation-0-1": [
+        "PASS 10 S",
+        "FAIL 10 S",
+        "FAIL 50 R",
+        "PASS 50 R"
+      ],
+      "Regulation-1-1": [
+        "FAIL 100 R",
+        "FAIL 100 R",
+        "FAIL 5 R",
+        "FAIL 5 S"
+      ],
+      "Regulation-2-1": [
+        "PASS 6 S",
+        "PASS 6 S",
+        "FAIL 4 R",
+        "PASS 4 R"
+      ],
+      "Regulation-3-1": [
+        "FAIL 2 R",
+        "FAIL 2 R",
+        "FAIL 2000 S",
+        "FAIL 2000 S"
+      ]
+    }
+  },
+  {
+    "tag": "water",
+    "sha": "ecc6569cac41b36f4a06fdf9ccf5b315ec6f8efe44c3dc828f5e0a644dfbe8d9",
+    "suite": "98ffe1063c7716ab9da24cdb8e87922652b2c2e57c22329cd0018d45d7089f5f",
+    "shard": "0",
+    "answers": {
+      "Finance-0-0": [
+        "PASS 29357 R",
+        "FAIL 29357 R",
+        "PASS 29984 S",
+        "PASS 29984 R"
+      ],
+      "Finance-1-0": [
+        "FAIL 27000 R",
+        "FAIL 27000 S",
+        "FAIL 27000 R",
+        "PASS 26694 R"
+      ],
+      "Finance-2-0": [
+        "PASS 96169 R",
+        "PASS 96169 R",
+        "FAIL 85200 S",
+        "FAIL 85200 S"
+      ],
+      "Finance-3-0": [
+        "PASS 72361 R",
+        "FAIL 72361 S",
+        "FAIL 88136 R",
+        "PASS 88136 R"
+      ],
+      "Census-0-0": [
+        "FAIL 45 S",
+        "FAIL 38 R",
+        "FAIL 52 S",
+        "PASS 45 R"
+      ],
+      "Census-1-0": [
+        "PASS 27 R",
+        "FAIL 28 S",
+        "FAIL 26 R",
+        "PASS 27 R"
+      ],
+      "Census-2-0": [
+        "PASS 16 R",
+        "FAIL 16 R",
+        "FAIL 14 S",
+        "PASS 16 R"
+      ],
+      "Census-3-0": [
+        "PASS 13 S",
+        "PASS 13 S",
+        "FAIL 13 R",
+        "PASS 13 R"
+      ],
+      "Regulation-0-0": [
+        "FAIL 30 R",
+        "FAIL 10 R",
+        "FAIL 50 S",
+        "FAIL 30 S"
+      ],
+      "Regulation-1-0": [
+        "PASS 40 S",
+        "PASS 100 S",
+        "PASS 5 R",
+        "FAIL 40 R"
+      ],
+      "Regulation-2-0": [
+        "PASS 6 R",
+        "FAIL 6 R",
+        "FAIL 4 S",
+        "FAIL 4 S"
+      ],
+      "Regulation-3-0": [
+        "FAIL 500 R",
+        "FAIL 2 S",
+        "FAIL 2 R",
+        "FAIL 2 R"
+      ]
+    }
+  },
+  {
+    "tag": "water",
+    "sha": "ecc6569cac41b36f4a06fdf9ccf5b315ec6f8efe44c3dc828f5e0a644dfbe8d9",
+    "suite": "98ffe1063c7716ab9da24cdb8e87922652b2c2e57c22329cd0018d45d7089f5f",
+    "shard": "1",
+    "answers": {
+      "Finance-0-1": [
+        "PASS 29357 R",
+        "PASS 29357 S",
+        "PASS 29984 R",
+        "PASS 29984 R"
+      ],
+      "Finance-1-1": [
+        "FAIL 29000 S",
+        "FAIL 28300 R",
+        "FAIL 26694 S",
+        "PASS 29694 R"
+      ],
+      "Finance-2-1": [
+        "PASS 96169 R",
+        "PASS 96169 S",
+        "FAIL 84000 R",
+        "PASS 84000 S"
+      ],
+      "Finance-3-1": [
+        "FAIL 72361 R",
+        "FAIL 72361 R",
+        "FAIL 88136 S",
+        "PASS 88136 R"
+      ],
+      "Census-0-1": [
+        "PASS 34 S",
+        "FAIL 38 S",
+        "PASS 52 R",
+        "PASS 34 S"
+      ],
+      "Census-1-1": [
+        "FAIL 30 R",
+        "FAIL 28 R",
+        "FAIL 30 S",
+        "PASS 30 R"
+      ],
+      "Census-2-1": [
+        "PASS 12 R",
+        "PASS 12 S",
+        "FAIL 12 R",
+        "PASS 12 R"
+      ],
+      "Census-3-1": [
+        "FAIL 18 R",
+        "FAIL 18 R",
+        "FAIL 18 S",
+        "PASS 18 R"
+      ],
+      "Regulation-0-1": [
+        "PASS 8 R",
+        "FAIL 10 R",
+        "PASS 50 R",
+        "FAIL 50 R"
+      ],
+      "Regulation-1-1": [
+        "FAIL 120 R",
+        "PASS 100 R",
+        "FAIL 5 S",
+        "PASS 120 R"
+      ],
+      "Regulation-2-1": [
+        "PASS 3 S",
+        "FAIL 6 S",
+        "FAIL 4 R",
+        "FAIL 4 R"
+      ],
+      "Regulation-3-1": [
+        "FAIL 2 R",
+        "FAIL 2 R",
+        "FAIL 2000 S",
+        "FAIL 2 R"
+      ]
+    }
+  }
+]

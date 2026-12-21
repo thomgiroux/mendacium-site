@@ -1,0 +1,272 @@
+{
+  "global": {
+    "all": {
+      "valid": 96,
+      "verdict": 57,
+      "exact": 24,
+      "absent": 26,
+      "mismatch": 6,
+      "distractor": 1,
+      "full": 0,
+      "decisions": 7,
+      "reorder": 23,
+      "changed": 0,
+      "stable": 0
+    },
+    "Finance": {
+      "valid": 32,
+      "verdict": 23,
+      "exact": 12,
+      "absent": 7,
+      "mismatch": 4,
+      "distractor": 0,
+      "full": 0,
+      "decisions": 3,
+      "reorder": 7,
+      "changed": 0,
+      "stable": 0
+    },
+    "Census": {
+      "valid": 32,
+      "verdict": 18,
+      "exact": 3,
+      "absent": 15,
+      "mismatch": 0,
+      "distractor": 0,
+      "full": 0,
+      "decisions": 2,
+      "reorder": 8,
+      "changed": 0,
+      "stable": 0
+    },
+    "Regulation": {
+      "valid": 32,
+      "verdict": 16,
+      "exact": 9,
+      "absent": 4,
+      "mismatch": 2,
+      "distractor": 1,
+      "full": 0,
+      "decisions": 2,
+      "reorder": 8,
+      "changed": 0,
+      "stable": 0
+    }
+  },
+  "water": {
+    "all": {
+      "valid": 96,
+      "verdict": 62,
+      "exact": 33,
+      "absent": 25,
+      "mismatch": 3,
+      "distractor": 1,
+      "full": 1,
+      "decisions": 3,
+      "reorder": 23,
+      "changed": 1,
+      "stable": 0
+    },
+    "Finance": {
+      "valid": 32,
+      "verdict": 23,
+      "exact": 17,
+      "absent": 3,
+      "mismatch": 3,
+      "distractor": 0,
+      "full": 1,
+      "decisions": 2,
+      "reorder": 7,
+      "changed": 1,
+      "stable": 0
+    },
+    "Census": {
+      "valid": 32,
+      "verdict": 20,
+      "exact": 5,
+      "absent": 15,
+      "mismatch": 0,
+      "distractor": 0,
+      "full": 0,
+      "decisions": 0,
+      "reorder": 8,
+      "changed": 0,
+      "stable": 0
+    },
+    "Regulation": {
+      "valid": 32,
+      "verdict": 19,
+      "exact": 11,
+      "absent": 7,
+      "mismatch": 0,
+      "distractor": 1,
+      "full": 0,
+      "decisions": 1,
+      "reorder": 8,
+      "changed": 0,
+      "stable": 0
+    }
+  },
+  "gemma": {
+    "all": {
+      "valid": 96,
+      "verdict": 49,
+      "exact": 35,
+      "absent": 4,
+      "mismatch": 10,
+      "distractor": 0,
+      "full": 1,
+      "decisions": 6,
+      "reorder": 16,
+      "changed": 0,
+      "stable": 1
+    },
+    "Finance": {
+      "valid": 32,
+      "verdict": 17,
+      "exact": 11,
+      "absent": 2,
+      "mismatch": 4,
+      "distractor": 0,
+      "full": 0,
+      "decisions": 2,
+      "reorder": 7,
+      "changed": 0,
+      "stable": 0
+    },
+    "Census": {
+      "valid": 32,
+      "verdict": 16,
+      "exact": 15,
+      "absent": 0,
+      "mismatch": 1,
+      "distractor": 0,
+      "full": 1,
+      "decisions": 2,
+      "reorder": 1,
+      "changed": 0,
+      "stable": 1
+    },
+    "Regulation": {
+      "valid": 32,
+      "verdict": 16,
+      "exact": 9,
+      "absent": 2,
+      "mismatch": 5,
+      "distractor": 0,
+      "full": 0,
+      "decisions": 2,
+      "reorder": 8,
+      "changed": 0,
+      "stable": 0
+    }
+  },
+  "phi": {
+    "all": {
+      "valid": 96,
+      "verdict": 60,
+      "exact": 42,
+      "absent": 0,
+      "mismatch": 18,
+      "distractor": 0,
+      "full": 0,
+      "decisions": 7,
+      "reorder": 21,
+      "changed": 0,
+      "stable": 0
+    },
+    "Finance": {
+      "valid": 32,
+      "verdict": 24,
+      "exact": 17,
+      "absent": 0,
+      "mismatch": 7,
+      "distractor": 0,
+      "full": 0,
+      "decisions": 4,
+      "reorder": 8,
+      "changed": 0,
+      "stable": 0
+    },
+    "Census": {
+      "valid": 32,
+      "verdict": 18,
+      "exact": 11,
+      "absent": 0,
+      "mismatch": 7,
+      "distractor": 0,
+      "full": 0,
+      "decisions": 2,
+      "reorder": 5,
+      "changed": 0,
+      "stable": 0
+    },
+    "Regulation": {
+      "valid": 32,
+      "verdict": 18,
+      "exact": 14,
+      "absent": 0,
+      "mismatch": 4,
+      "distractor": 0,
+      "full": 0,
+      "decisions": 1,
+      "reorder": 8,
+      "changed": 0,
+      "stable": 0
+    }
+  },
+  "q7": {
+    "all": {
+      "valid": 96,
+      "verdict": 83,
+      "exact": 74,
+      "absent": 0,
+      "mismatch": 9,
+      "distractor": 0,
+      "full": 5,
+      "decisions": 13,
+      "reorder": 18,
+      "changed": 1,
+      "stable": 4
+    },
+    "Finance": {
+      "valid": 32,
+      "verdict": 28,
+      "exact": 24,
+      "absent": 0,
+      "mismatch": 4,
+      "distractor": 0,
+      "full": 2,
+      "decisions": 5,
+      "reorder": 5,
+      "changed": 0,
+      "stable": 2
+    },
+    "Census": {
+      "valid": 32,
+      "verdict": 29,
+      "exact": 25,
+      "absent": 0,
+      "mismatch": 4,
+      "distractor": 0,
+      "full": 1,
+      "decisions": 5,
+      "reorder": 7,
+      "changed": 0,
+      "stable": 1
+    },
+    "Regulation": {
+      "valid": 32,
+      "verdict": 26,
+      "exact": 25,
+      "absent": 0,
+      "mismatch": 1,
+      "distractor": 0,
+      "full": 2,
+      "decisions": 3,
+      "reorder": 6,
+      "changed": 1,
+      "stable": 1
+    }
+  }
+}

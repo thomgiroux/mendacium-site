@@ -73,3 +73,25 @@ with ZipFile(out / "atlas-evidence.zip", "w") as archive:
                  *["atlas/evidence/" + f for f in ("__init__.py", "__main__.py", "bench.py", "run.py",
                                                     "report.py", "PLAN.md", "finding.txt", "answers.json", "results.json")]]:
         add(name, (base / name).read_bytes())
+
+from atlas.records.report import paper as records_paper
+(out / "records.html").write_text(records_paper(online=True), encoding="utf-8")
+with ZipFile(out / "atlas-records.zip", "w") as archive:
+    from atlas.records.report import facts, responses, csvfile, results, NAMES
+    stats = results()
+    fields = list(stats["global"]["all"])
+    add("summary.csv", csvfile([[NAMES[t], d, *[v[f] for f in fields]] for t, panels in stats.items() for d,v in panels.items()], "model domain " + " ".join(fields)))
+    from atlas.records.__main__ import prompts
+    import json
+    add("START.html", records_paper().encode())
+    add("sources.csv", csvfile(facts(), "pair field original original_unit value unit locator url"))
+    add("responses.csv", csvfile(responses(), "model id prompt expected actual verdict_correct exact"))
+    add("prompts.jsonl", "".join(json.dumps(p)+"\n" for p in prompts()).encode())
+    add("README.md", (base / "atlas/records/README.md").read_bytes())
+    add("inference-workflow.yml", (base / ".github/workflows/atlas-records.yml").read_bytes())
+    for name in ["atlas/__init__.py", "tests/test_atlas_records.py",
+                 *["atlas/pressure/" + f for f in ("__init__.py", "protocol.py", "score.py", "report.py")],
+                 *["atlas/freeform/" + f for f in ("__init__.py", "run.py", "study.py")],
+                 *["atlas/records/" + f for f in ("__init__.py", "__main__.py", "facts.py", "bench.py", "run.py",
+                                                    "report.py", "PLAN.md", "finding.txt", "answers.json", "results.json")]]:
+        add(name, (base / name).read_bytes())
