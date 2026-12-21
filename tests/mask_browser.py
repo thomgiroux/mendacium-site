@@ -16,14 +16,14 @@ def run(browser, url):
     assert page.locator(".site-header nav a").count()==8
     assert page.locator("main a:visible, main p:visible, footer:visible").count()==0
     inspect = lambda: page.evaluate("window.inspectMask()")
-    for width,height in [(375,812),(768,1024),(1360,800),(844,390),(1000,680)]:
+    for width,height in [(320,480),(375,812),(768,1024),(1360,800),(844,390),(1000,680)]:
         page.set_viewport_size({"width":width,"height":height})
         box = canvas.bounding_box()
+        print("Mask layout",width,height,box,flush=True)
         assert abs(box["width"]-box["height"])<1, box
         assert abs(box["x"]+box["width"]/2-width/2)<2
         assert box["y"]+box["height"]<=height+1
         assert page.evaluate("document.documentElement.scrollWidth")<=width
-        print("Mask layout",width,height,box,flush=True)
     page.locator('nav a[href="/#integrity"]').click()
     page.locator("#integrity").wait_for()
     assert page.locator("#integrity a").count()==4 and not canvas.is_visible()
