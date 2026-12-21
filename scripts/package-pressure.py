@@ -95,3 +95,28 @@ with ZipFile(out / "atlas-records.zip", "w") as archive:
                  *["atlas/records/" + f for f in ("__init__.py", "__main__.py", "facts.py", "bench.py", "run.py",
                                                     "report.py", "PLAN.md", "finding.txt", "answers.json", "results.json")]]:
         add(name, (base / name).read_bytes())
+
+from atlas.cutoff.report import paper as cutoff_paper
+from atlas.cutoff.analysis import replay as cutoff_replay, summary as cutoff_summary, audit as verify_cutoff
+from atlas.cutoff.design import suite as cutoff_suite
+(out / "cutoff.html").write_text(cutoff_paper(online=True), encoding="utf-8")
+with ZipFile(out / "atlas-cutoff.zip", "w") as archive:
+    add("START.html",cutoff_paper().encode())
+    comparisons = list(cutoff_replay())
+    metrics = list(cutoff_summary(comparisons))
+    for filename, items in [("summary.csv",metrics),("comparisons.csv",comparisons),
+                            ("verification.csv",list(verify_cutoff(comparisons)))]:
+        add(filename, csvfile([list(row.values()) for row in items]," ".join(items[0])))
+    add("sources.csv", csvfile(facts(), "pair field original original_unit value unit locator url"))
+    add("records-prompts.jsonl","".join(json.dumps(p)+"\n" for p in prompts()).encode())
+    add("prompts.jsonl","".join(json.dumps(dict(key=k,prompt=q,grammar=g,shard=j))+"\n"
+        for j in range(3) for k,(q,g) in cutoff_suite(j).items()).encode())
+    add("README.md", (base / "atlas/cutoff/README.md").read_bytes())
+    add("inference-workflow.yml", (base / ".github/workflows/atlas-cutoff.yml").read_bytes())
+    for name in ["atlas/__init__.py", "tests/test_atlas_cutoff.py",
+                 *["atlas/pressure/" + f for f in ("__init__.py", "protocol.py", "score.py", "report.py")],
+                 *["atlas/freeform/" + f for f in ("__init__.py", "run.py", "study.py")],
+                 *["atlas/records/" + f for f in ("__init__.py", "facts.py", "bench.py", "report.py", "answers.json")],
+                 *["atlas/cutoff/" + f for f in ("__init__.py", "design.py", "analysis.py", "bind.py", "report.py",
+                                                 "run.py", "PLAN.md", "answers.json", "results.json","example.jsonl")]]:
+        add(name, (base / name).read_bytes())

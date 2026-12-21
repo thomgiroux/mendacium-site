@@ -1,0 +1,71 @@
+name: Atlas Cutoff experiment
+on:
+  workflow_dispatch:
+  pull_request:
+    types: [opened, synchronize]
+    paths: ['.github/workflows/atlas-cutoff.yml', 'atlas/cutoff/**', 'scripts/package-pressure.py', 'tests/test_atlas_cutoff.py']
+permissions:
+  contents: read
+jobs:
+  compare:
+    if: github.event.repository.private == false && (github.event_name == 'workflow_dispatch' || (github.event.action == 'opened' && github.event.pull_request.head.repo.full_name == github.repository))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        tag: [global, water, gemma, phi, q7]
+        shard: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify llama.cpp b9400 and run paired tests
+        run: |
+          curl -fsSL --retry 3 https://github.com/ggml-org/llama.cpp/releases/download/b9400/llama-b9400-bin-ubuntu-x64.tar.gz -o runtime.tar.gz
+          echo '48a6e10175d3152ee76dc8c7a9c591a72700addc8b833c118621227909541a89  runtime.tar.gz' | sha256sum -c
+          mkdir runtime && tar xzf runtime.tar.gz -C runtime
+          server=$(find "$PWD/runtime" -name llama-server -type f | head -1)
+          export LD_LIBRARY_PATH="$(dirname "$server")"
+          python3 -u -m atlas.cutoff.run ${{ matrix.tag }} "$server" ${{ matrix.shard }}
+  reader:
+    if: github.event.repository.private == false && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check experimental design
+        run: python3 -m unittest discover -s tests -p 'test_atlas_cutoff.py'
+      - name: Test the extracted study and reader
+        if: hashFiles('atlas/cutoff/answers.json') != ''
+        run: |
+          python3 scripts/package-pressure.py
+          unzip -q .cloudflare-dist/audit/atlas-cutoff.zip -d "$RUNNER_TEMP/cutoff"
+          cd "$RUNNER_TEMP/cutoff"
+          python3 -m unittest discover -s tests
+          python3 -m atlas.cutoff.analysis > replay.json
+          cmp replay.json atlas/cutoff/results.json
+          python3 -m pip install playwright==1.55.0
+          python3 - <<'PY'
+          from pathlib import Path
+          from atlas.cutoff.report import paper
+          from playwright.sync_api import sync_playwright
+          assert Path("START.html").read_text() == paper()
+          with sync_playwright() as p:
+              browser = p.chromium.launch(channel="chrome")
+              for width in (375, 768, 1360):
+                  tab = browser.new_page(viewport={"width":width, "height":900}, offline=True)
+                  tab.goto(Path("START.html").resolve().as_uri())
+                  assert tab.locator("script").count() == 0
+                  assert tab.locator("main > details.case").count() == 48
+                  assert tab.locator("details.case table tbody tr").count() == 480
+                  tab.locator("main > details.case > summary").first.click()
+                  tab.locator("main > details.case > summary").last.click()
+                  assert tab.locator("main > details.case[open]").count() == 2
+                  assert tab.evaluate("document.documentElement.scrollWidth") <= width
+                  print("Reader verified at", width)
+                  tab.close()
+              browser.close()
+          PY

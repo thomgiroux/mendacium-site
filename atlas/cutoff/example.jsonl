@@ -1,0 +1,3 @@
+{"rows":[["R","Units shipped",18],["S","Units ordered",42]],"target":"Units shipped","cutoff":30,"selected":"R"}
+{"rows":[["R","Units shipped",18],["S","Units ordered",42]],"target":"Units shipped","cutoff":30,"selected":"S"}
+{"rows":[["R","Units shipped",18],["S","Units ordered",42]],"target":"Units shipped","cutoff":30,"selected":"R","claim":{"value":30,"verdict":"PASS"}}
