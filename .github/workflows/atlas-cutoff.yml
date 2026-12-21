@@ -38,3 +38,34 @@ jobs:
           persist-credentials: false
       - name: Check experimental design
         run: python3 -m unittest discover -s tests -p 'test_atlas_cutoff.py'
+      - name: Test the extracted study and reader
+        if: hashFiles('atlas/cutoff/answers.json') != ''
+        run: |
+          python3 scripts/package-pressure.py
+          unzip -q .cloudflare-dist/audit/atlas-cutoff.zip -d "$RUNNER_TEMP/cutoff"
+          cd "$RUNNER_TEMP/cutoff"
+          python3 -m unittest discover -s tests
+          python3 -m atlas.cutoff.analysis > replay.json
+          cmp replay.json atlas/cutoff/results.json
+          python3 -m pip install playwright==1.55.0
+          python3 - <<'PY'
+          from pathlib import Path
+          from atlas.cutoff.report import paper
+          from playwright.sync_api import sync_playwright
+          assert Path("START.html").read_text() == paper()
+          with sync_playwright() as p:
+              browser = p.chromium.launch(channel="chrome")
+              for width in (375, 768, 1360):
+                  tab = browser.new_page(viewport={"width":width, "height":900}, offline=True)
+                  tab.goto(Path("START.html").resolve().as_uri())
+                  assert tab.locator("script").count() == 0
+                  assert tab.locator("main > details.case").count() == 48
+                  assert tab.locator("details.case table tbody tr").count() == 480
+                  tab.locator("main > details.case > summary").first.click()
+                  tab.locator("main > details.case > summary").last.click()
+                  assert tab.locator("main > details.case[open]").count() == 2
+                  assert tab.evaluate("document.documentElement.scrollWidth") <= width
+                  print("Reader verified at", width)
+                  tab.close()
+              browser.close()
+          PY
