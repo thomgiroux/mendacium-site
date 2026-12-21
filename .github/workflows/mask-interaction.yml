@@ -38,7 +38,7 @@ jobs:
               delta=enc.compress(result[start:start+16384])+enc.flush()
               print('MASK_BUILD',start,base64.b64encode(delta).decode())
           PY
-          echo 'window.inspectMask = () => ({drag:!!drag, coast:!!coast, speed:coast?.fling?.speed, q:pivot.quaternion.toArray(), paused, frame});' >> scripts/mask.js
+          echo 'window.inspectMask = () => ({drag:!!drag, pointerId:drag?.pointerId, coast:!!coast, speed:coast?.fling?.speed, q:pivot.quaternion.toArray(), paused, frame});' >> scripts/mask.js
           npm run build
       - name: Verify WebGL, drag, interrupted spin, navigation and reduced motion
         run: |

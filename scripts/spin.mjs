@@ -8,7 +8,9 @@ export function track(pointer, event) {
   const last = pointer.samples.at(-1);
   if (last && time < last.time) return [0, 0];
   pointer.samples.push({ x, y, time });
-  while (pointer.samples.length > 2 && pointer.samples[1].time <= time - WINDOW_MS) {
+  // Discard a stationary press once a fresh pair of motion samples exists.
+  while (pointer.samples.length > 2 &&
+         (pointer.samples[1].time <= time - WINDOW_MS || pointer.samples[0].time < time - 2 * WINDOW_MS)) {
     pointer.samples.shift();
   }
   return last ? [(x - last.x) * pointer.scale, (y - last.y) * pointer.scale] : [0, 0];

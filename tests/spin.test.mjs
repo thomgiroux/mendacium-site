@@ -57,3 +57,13 @@ test('return is smooth and rejoins idle rotation at the normal angular speed', (
   assert.equal(end.blend,1);
   assert.ok(Math.abs(poseAt(f,3.7).idleSeconds - end.idleSeconds - .1)<1e-9);
 });
+
+test('a long press followed by a quick flick uses only the recent movement', () => {
+  const pointer = { samples: [], scale: .01 };
+  for (const [clientX,timeStamp] of [[0,0],[0,1000],[90,1070],[90,1075]]) {
+    track(pointer,{clientX,clientY:10,timeStamp});
+  }
+  const f = momentum(pointer);
+  assert.equal(f.y,1);
+  assert.equal(f.speed,12);
+});

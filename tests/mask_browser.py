@@ -39,7 +39,7 @@ def run(browser, url):
     page.evaluate("""() => {
       const c = document.querySelector('canvas');
       const fire = (type, x, y, time) => {
-        const ev = new PointerEvent(type,{pointerId:1, clientX:x, clientY:y, isPrimary:true});
+        const ev = new PointerEvent(type,{pointerId:window.inspectMask().pointerId, clientX:x, clientY:y, isPrimary:true});
         Object.defineProperty(ev, 'timeStamp', { value:time });
         c.dispatchEvent(ev);
       };
@@ -49,7 +49,8 @@ def run(browser, url):
       fire('pointerup',560,390,t+75);
     }""")
     page.mouse.up()
-    assert inspect()["speed"]>0
+    state = inspect()
+    assert state["speed"] and state["speed"]>0, state
     page.mouse.down()
     held = inspect()
     assert held["drag"] and not held["coast"]
