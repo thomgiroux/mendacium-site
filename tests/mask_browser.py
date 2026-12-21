@@ -1,6 +1,7 @@
 """Run on the instrumented CI build only. No inspector is bundled in production."""
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from threading import Thread
+from time import monotonic
 from playwright.sync_api import sync_playwright
 
 
@@ -16,6 +17,14 @@ def run(browser, url):
     assert page.locator(".site-header nav a").count()==8
     assert page.locator("main a:visible, main p:visible, footer:visible").count()==0
     inspect = lambda: page.evaluate("window.inspectMask()")
+    def wait_until(predicate):
+        deadline = monotonic()+40
+        while monotonic()<deadline:
+            if predicate(inspect()):
+                return
+            page.wait_for_timeout(80)
+        raise AssertionError(inspect())
+
     for width,height in [(320,480),(375,812),(768,1024),(1360,800),(844,390),(1000,680)]:
         page.set_viewport_size({"width":width,"height":height})
         box = canvas.bounding_box()
@@ -59,10 +68,10 @@ def run(browser, url):
     page.mouse.move(x-80,y+60)
     assert held["q"]!=inspect()["q"]
     page.mouse.up()
-    page.wait_for_function("!window.inspectMask().coast && !window.inspectMask().drag")
+    wait_until(lambda s: not s["coast"] and not s["drag"])
     q = inspect()["q"]
     assert abs(q[0])+abs(q[2])<1e-6
-    page.wait_for_function("q => window.inspectMask().q[1] !== q[1]",arg=q)
+    wait_until(lambda s: s["q"][1]!=q[1])
     print("Idle rotation restored",flush=True)
     canvas.focus()
     page.keyboard.press("Space")
@@ -70,7 +79,7 @@ def run(browser, url):
     page.keyboard.press("Space")
     assert not inspect()["paused"]
     page.emulate_media(reduced_motion="reduce")
-    page.wait_for_function("window.inspectMask().paused")
+    wait_until(lambda s: s["paused"])
     page.keyboard.press("ArrowDown")
     still = inspect()["q"]
     page.wait_for_timeout(300)

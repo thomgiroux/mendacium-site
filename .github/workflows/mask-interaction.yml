@@ -25,19 +25,10 @@ jobs:
         run: |
           npm ci --ignore-scripts
           npm run build
-          python3 - <<'PY'
-          import base64, hashlib, subprocess, zlib
-          from pathlib import Path
-          name='assets/mask.bundle.js'
-          original=subprocess.check_output(['git','show','HEAD:'+name])
-          result=Path(name).read_bytes()
-          print('MASK_SHA',hashlib.sha256(result).hexdigest())
-          for start in range(0,len(result),16384):
-              ref=original[max(start-8192,0):start+24576]
-              enc=zlib.compressobj(9,zdict=ref)
-              delta=enc.compress(result[start:start+16384])+enc.flush()
-              print('MASK_BUILD',start,base64.b64encode(delta).decode())
-          PY
+          git diff --exit-code --quiet -- assets/mask.bundle.js || {
+            echo "Rebuild the tracked mask asset with npm run build."
+            exit 1
+          }
           echo 'window.inspectMask = () => ({drag:!!drag, pointerId:drag?.pointerId, coast:!!coast, speed:coast?.fling?.speed, q:pivot.quaternion.toArray(), paused, frame});' >> scripts/mask.js
           npm run build
       - name: Verify WebGL, drag, interrupted spin, navigation and reduced motion
