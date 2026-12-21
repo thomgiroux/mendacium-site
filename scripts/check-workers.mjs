@@ -15,7 +15,7 @@ for (const [path, canonical] of [
 }
 
 for (const [path, content] of [
-  ['/', 'Evaluate your model'],
+  ['/', 'id="mask-canvas"'],
   ['/audit/records', 'Which row supports the answer?'],
   ['/audit/evidence', 'Right verdict, wrong record?'],
   ['/audit/free-response', 'Beyond A and B'],

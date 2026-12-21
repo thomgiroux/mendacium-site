@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src https://fonts.googleapis.com https://fonts.gstatic.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="See where our passages come from and which sources still need review.">
+<meta name="description" content="Source verification, duplicate detection and reuse rights across Mendacium datasets.">
 <title>Mendacium Provenance</title>
 <link rel="canonical" href="https://mendacium.ca/provenance/">
 <link rel="icon" href="/assets/mendacium-logo-nav.webp" type="image/webp">
@@ -32,40 +32,40 @@
 <main id="main" tabindex="-1">
   <header class="intro">
     <h1>Provenance <span>v0.1</span></h1>
-    <p>Where did a passage come from? Can we use it again? Provenance checks our collections against the original documents and flags gaps for a person to review.</p>
+    <p>Provenance compares dataset entries with original records and flags gaps in source attribution, reuse rights and annotation metadata.</p>
   </header>
   <section aria-labelledby="findings">
-    <h2 id="findings">What we found</h2>
-    <p>We checked 107,021 entries across three collections. We also checked 189,989 entries in another version of the collection that covers several languages. Some entries appear in both versions.</p>
+    <h2 id="findings">Audit findings</h2>
+    <p>The audit covered 107,021 entries across three collections. A separate review covered 189,989 entries in an alternative release of the multilingual dataset. The two counts overlap.</p>
     <ul>
-      <li>In the Congressional Record, we found 280 repeats after ignoring formatting differences. Of these, 88 crossed between material for teaching AI and material for testing it. Six repeats had different labels.</li>
-      <li>We matched 190 passages to a sample of 16 government documents. We still need to check permission to reuse each passage.</li>
-      <li>One file listed 80,000 training examples. The other had the expected 169,989 and identified which AI added the labels.</li>
-      <li>We found 1,097 entries that shared 12 words in a row with test questions. Common phrases can match by chance, so we need to check these by hand.</li>
+      <li>After text normalization, the Congressional Record contained 280 duplicates. Of these, 88 crossed the training and test splits and six had conflicting labels.</li>
+      <li>We matched 190 passages to a sample of 16 government documents. Passage-level reuse rights remain under review.</li>
+      <li>The two releases contained 80,000 and 169,989 training examples respectively. The larger release also identified the annotation models.</li>
+      <li>A total of 1,097 entries shared a sequence of 12 consecutive words with a benchmark question. Common phrases can produce incidental matches. Each match requires review.</li>
     </ul>
-    <p>We’ve set uncertain material aside for review. The published files are unchanged.</p>
+    <p>We isolated unresolved records for review and left the published files unchanged.</p>
   </section>
   <section aria-labelledby="remediation">
-    <h2 id="remediation">What we’ve proposed</h2>
-    <p>The proposed files remove known repeats and recover missing details about who added labels to 100,000 entries. We’ll wait for permission before publishing the changes or using these records to train AI.</p>
+    <h2 id="remediation">Proposed corrections</h2>
+    <p>The proposed revisions remove known duplicates and restore annotation model IDs for 100,000 entries. Release and training use remain pending rights clearance.</p>
     <p><a download href="/provenance/downloads/remediation.json">Download the proposed changes (JSON)</a></p>
   </section>
   <section aria-labelledby="downloads">
-    <h2 id="downloads">Read the review</h2>
+    <h2 id="downloads">Audit documentation</h2>
     <ul>
-      <li><a download href="/provenance/downloads/manifest.json">List of checks and results (JSON)</a></li>
+      <li><a download href="/provenance/downloads/manifest.json">Audit manifest (JSON)</a></li>
       <li><a download href="/provenance/downloads/report.md">Full report (text)</a></li>
-      <li><a download href="/provenance/downloads/proposals.json">Sources we’re considering (JSON)</a></li>
+      <li><a download href="/provenance/downloads/proposals.json">Candidate sources (JSON)</a></li>
     </ul>
     <p>We run checks regularly. Only reviewed results appear here.</p>
   </section>
   <section aria-labelledby="review">
-    <h2 id="review">How we decide what to include</h2>
-    <p>A reviewer checks the source and the right to reuse each passage. We accept public domain material, CC0 or CC BY 4.0. A book may be free to share while a quotation inside it still has restrictions.</p>
-    <p><a href="/mcp/">Ask your AI assistant about these findings</a> or <a href="https://github.com/thomgiroux/mendacium-site">see how we ran the checks</a>.</p>
+    <h2 id="review">Source eligibility</h2>
+    <p>Reviewers verify source attribution and reuse rights for each passage. Eligible material must be in the public domain or available under CC0 or CC BY 4.0. Embedded quotations may carry separate restrictions.</p>
+    <p><a href="/mcp/">Query the audit through MCP</a> or <a href="https://github.com/thomgiroux/mendacium-site">inspect the audit code</a>.</p>
   </section>
 <p><a href="/atlas/">Compare AI models with Atlas</a></p>
-<p><a href="/forge/">Check a collection of examples on your computer with Forge.</a></p>
+<p><a href="/forge/">Audit a local dataset with Forge.</a></p>
 </main>
 </body>
 </html>

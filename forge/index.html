@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'">
 <title>Forge · Mendacium</title>
-<meta name="description" content="Find repeated passages, missing labels and overlap between practice and test questions on your own computer.">
+<meta name="description" content="Local dataset audits for duplicate passages, missing annotations and benchmark overlap.">
 <link rel="canonical" href="https://mendacium.ca/forge/">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/invariance/lab.css">
@@ -28,29 +28,29 @@
 </div>
 <main id="main">
 <h1>Mendacium Forge</h1>
-<p class="lead">Could an AI get a test question right because it saw the answer during practice?</p>
-<p>Forge checks collections of text on your computer. It looks for repeated passages, conflicting labels and examples that may have slipped into a test. Your files stay where they are. Nothing is uploaded.</p>
-<section id="qa"><h2>Check daily labels with Forge 0.2</h2>
-<p>Compare your list of processed passages with the labels actually saved by Gemini and Mistral. Find missing work, repeated passages and cases where the two disagree. The notebook runs without asking either service for new answers.</p>
-<p><strong>Fictional example.</strong> The two systems agree on two of three shared passages. One ID on the list lacks a valid answer. One valid answer is missing from the list. Agreement alone cannot tell us which answer is right.</p>
+<p class="lead">Training data can contain the same passages used to evaluate a model.</p>
+<p>Forge scans local datasets for duplicates, inconsistent labels and overlap with evaluation items. The local workflow runs without uploading records.</p>
+<section id="qa"><h2>Annotation quality control · Forge 0.2</h2>
+<p>The notebook reconciles processed passage IDs with saved Gemini and Mistral annotations. It identifies missing outputs, duplicate records and label disagreements without calling either model.</p>
+<p><strong>Synthetic example.</strong> The models agree on two of three shared passages. One logged ID lacks a valid output and one valid output has no corresponding ID. Agreement alone cannot establish accuracy.</p>
 <p><a download href="./Forge_QA.ipynb">Download the QA notebook</a> · <a href="./QA.md">Instructions and study design</a></p>
-<p>Open the notebook and run all cells to try the example. Keep confidential files on a local computer. Hosted Colab runs on Google’s computers.</p></section>
-<section><h2>What does Forge check?</h2>
+<p>Run all notebook cells to reproduce the example. Use a local runtime for confidential data. Hosted Colab sessions run on Google infrastructure.</p></section>
+<section><h2>Dataset checks</h2>
 <div class="lab-grid">
-<article><h3>Repeated examples</h3>Find passages that appear more than once, even when punctuation or spacing changes. Compare them with public test questions.</article>
-<article><h3>Missing examples</h3>See which labels rarely appear. Forge writes fictional examples for you to review. <a href="/sentinel/">Sentinel</a> highlights phrases worth checking.</article>
-<article><h3>Missing sources</h3>See which records lack a source reference. A link alone cannot prove permission to reuse a passage. <a href="/provenance/">Read about our checks.</a></article>
+<article><h3>Duplicate detection</h3>Identify repeated passages after normalizing punctuation and spacing. Check for overlap with public benchmark items.</article>
+<article><h3>Label coverage</h3>Measure class imbalance and generate synthetic examples for review. <a href="/sentinel/">Sentinel</a> highlights phrases worth checking.</article>
+<article><h3>Source attribution</h3>Identify records without source references. A URL alone does not establish reuse rights. <a href="/provenance/">Read about our checks.</a></article>
 </div></section>
-<section><h2>Did extra practice help?</h2>
-<p>In <a href="/atlas/">Atlas</a>, assistants sometimes chose the wrong file or trusted an estimate over a verified number. We used those mistakes to design two simpler tasks. A small program learned to pick the correct side of a pair of descriptions.</p>
-<p>We gave it extra practice with the right answer equally often on each side. We compared this with the same amount of practice where one side was usually right.</p>
+<section><h2>Effect of balanced training data</h2>
+<p>In <a href="/atlas/">Atlas</a>, retrieval failures and misplaced reliance on estimates motivated two simplified classification tasks. A classifier selected the correct description from each pair.</p>
+<p>We compared equal volumes of additional training data. One condition balanced the position of the correct answer. The other retained the original position bias.</p>
 <div class="table-scroll"><table><caption>Correct answers per task, repeated three times</caption>
-<thead><tr><th>Test</th><th>Before</th><th>More of the same</th><th>Balanced practice</th></tr></thead>
+<thead><tr><th>Test</th><th>Before</th><th>Unbalanced training</th><th>Balanced training</th></tr></thead>
 <tbody><tr><th>Familiar words in a new layout</th><td>80 / 80</td><td>80 / 80</td><td>80 / 80</td></tr>
 <tr><th>Unfamiliar words</th><td>40 / 80</td><td>40 / 80</td><td>40 / 80</td></tr></tbody></table></div>
-<p>Extra practice made no difference. With unfamiliar words the program did as well as a coin flip. These results describe a small experiment with repeated phrases. We haven’t retrained the assistants in Atlas or the live Sentinel tool.</p></section>
-<section><h2>Try Forge on your computer</h2>
-<p>Download and unzip the toolkit. You’ll need Python 3.11 or newer and Node.js 22 or newer. Open a terminal in the extracted folder and run the following command to try the study without your own files.</p>
+<p>Neither training condition improved accuracy. Performance remained at chance on unfamiliar vocabulary. This experiment used a small classifier with repeated phrases. The Atlas models and Sentinel remained unchanged.</p></section>
+<section><h2>Local reproduction</h2>
+<p>Extract the toolkit and run the command below from its root directory. The example uses bundled data and requires Python 3.11 or later and Node.js 22 or later.</p>
 <pre>python3 -m forge --out forge-runs/demo</pre>
 <p><a download href="./toolkit.zip">Download Forge</a> · <a href="./README.md">Check your own files</a> · <a download href="./report.md">Download results</a></p></section>
 </main></body></html>

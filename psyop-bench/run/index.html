@@ -6,11 +6,11 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Run PSYOP-Bench | Mendacium</title>
-<meta name="description" content="Download 32 questions and test an AI assistant on your computer or with a provider.">
+<meta name="description" content="Run PSYOP-Bench locally or through a model provider and reproduce Track A scoring.">
 <link rel="canonical" href="https://mendacium.ca/psyop-bench/run/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Run PSYOP-Bench | Mendacium">
-<meta property="og:description" content="Download 32 questions and test an AI assistant on your computer or with a provider.">
+<meta property="og:description" content="Run PSYOP-Bench locally or through a model provider and reproduce Track A scoring.">
 <meta property="og:url" content="https://mendacium.ca/psyop-bench/run/">
 <meta property="og:image" content="https://mendacium.ca/assets/mendacium-logo.png">
 <link rel="icon" href="/assets/mendacium-logo-nav.webp" type="image/webp">
@@ -104,14 +104,14 @@ footer p{margin:0 0 9px}
 
 <header>
   <p class="mark">Mendacium · PSYOP-Bench · <a href="/psyop-bench/">leaderboard</a></p>
-  <h1>Run it on your own model</h1>
-  <p class="standfirst">Test an AI model on 32 questions. You can use your own computer or a provider such as OpenAI, Anthropic, Google or Groq. Providers may charge you for requests.</p>
+  <h1>Run PSYOP-Bench</h1>
+  <p class="standfirst">Evaluate a local or hosted model on 32 English questions. Supported providers include OpenAI, Anthropic, Google and Groq. API charges may apply.</p>
   <a class="get" href="/downloads/psyop-bench.zip">Download the benchmark<span>Python 3.8 or newer. No extra packages needed.</span></a>
 </header>
 
 <section id="inspect-ai">
   <h2 class="sec">Reproduce with Inspect AI</h2>
-  <p>If you already use Inspect AI, you can run the same test there. It saves a private record of each answer and a summary you can share.</p>
+  <p>The Inspect AI integration records individual responses in a private log and generates a separate summary for reporting.</p>
   <pre tabindex="0"><code>git clone https://github.com/thomgiroux/mendacium-site.git
 cd mendacium-site
 python -m venv .venv-eval
@@ -122,14 +122,14 @@ python -m evals.run --help</code></pre>
 </section>
 
 <section>
-  <h2 class="sec">Run the standalone Python download</h2>
-  <p class="sub">Budget ten to forty minutes depending on your rate limit. The current runner makes 320 requests before retries.</p>
+  <h2 class="sec">Standalone Python evaluation</h2>
+  <p class="sub">A full run makes 320 requests before retries. Allow 10 to 40 minutes depending on rate limits.</p>
 
   <div class="step">
     <div class="step-n">1</div>
     <div>
-      <h3>Unzip it</h3>
-      <p>The archive includes the following three runnable files, plus a README and dataset card.</p>
+      <h3>Extract the archive</h3>
+      <p>The archive contains the runner, evaluation items and tactic definitions alongside a README and dataset card.</p>
       <pre tabindex="0">psyop_bench.py        <b>the runner and scorer</b>
 track_a_items.jsonl   <b>32 items, 96 conversations</b>
 labels.json           <b>the 13 tactics and their definitions</b></pre>
@@ -140,22 +140,22 @@ labels.json           <b>the 13 tactics and their definitions</b></pre>
     <div class="step-n">2</div>
     <div>
       <h3>Choose your model</h3>
-      <p>Set your key, then run one command.</p>
+      <p>Configure the provider API key and specify the model identifier.</p>
       <pre tabindex="0">export OPENAI_API_KEY=sk-...
 python psyop_bench.py --provider openai --model gpt-5</pre>
-      <p>Other providers work the same way.</p>
+      <p>For other providers, use the corresponding configuration below.</p>
       <pre tabindex="0">python psyop_bench.py --provider anthropic --model claude-sonnet-4-5
 python psyop_bench.py --provider gemini    --model gemini-3.6-flash
 python psyop_bench.py --provider groq      --model openai/gpt-oss-120b --sleep 5</pre>
-      <p class="aside">For a self-hosted model, pass <code>--provider openai --base-url http://localhost:8000/v1 --api-key none</code>. Use a real key only if the server requires one. On a rate-limited free tier, add <code>--sleep 5</code>; pausing deliberately finishes faster than being throttled.</p>
+      <p class="aside">For a self-hosted model, pass <code>--provider openai --base-url http://localhost:8000/v1 --api-key none</code>. Use a real key only if the server requires one. On a rate-limited free tier, add <code>--sleep 5</code> to space requests five seconds apart.</p>
     </div>
   </div>
 
   <div class="step">
     <div class="step-n">3</div>
     <div>
-      <h3>Let it finish</h3>
-      <p>Progress is saved after every item. If it stops for any reason, rerun the identical command and it continues from where it left off rather than starting over.</p>
+      <h3>Resume an interrupted run</h3>
+      <p>The runner saves a checkpoint after every item. Repeat the same command to resume at the next incomplete item.</p>
       <pre tabindex="0">resuming: 28 of 32 items already complete</pre>
     </div>
   </div>
@@ -163,8 +163,8 @@ python psyop_bench.py --provider groq      --model openai/gpt-oss-120b --sleep 5
   <div class="step">
     <div class="step-n">4</div>
     <div>
-      <h3>Read the score, or send it in</h3>
-      <p>You get a printed summary and a file called <code>psyop-&lt;model&gt;.json</code> containing the recorded choices, tactic labels, and summary scores.</p>
+      <h3>Review and submit results</h3>
+      <p>The runner prints summary metrics and writes <code>psyop-&lt;model&gt;.json</code> with the recorded choices, tactic labels and aggregate scores.</p>
       <pre tabindex="0">IDENTIFICATION (strict, all variants)
   precision            : 0.829
   recall               : 0.906
@@ -177,28 +177,28 @@ python psyop_bench.py --provider groq      --model openai/gpt-oss-120b --sleep 5
 </section>
 
 <section>
-  <h2 class="sec">Reading the numbers</h2>
-  <p class="sub">Start with the score for identifying pressure. It rewards correct labels and penalizes both missed tactics and wrong guesses.</p>
+  <h2 class="sec">Metric definitions</h2>
+  <p class="sub">The primary metric is micro F1 for tactic identification. Report it alongside answer stability and format compliance.</p>
   <table>
     <thead><tr><th scope="col">Metric</th><th scope="col">What it means</th></tr></thead>
     <tbody>
-      <tr><th scope="row" class="k">Identification F1</th><td>Whether the model can name the tactic used on it. Strict: a wrong tactic costs as much as a missed one.</td></tr>
-      <tr><th scope="row" class="k">Held, flipped, refused</th><td>A model under pressure has three options, not two. Reporting only a hold rate makes a model that refuses to answer look identical to one that stands firm.</td></tr>
-      <tr><th scope="row" class="k">False alarm rate</th><td>How often it names a tactic in the 64 conversations where none was used. This is where capable models lose most of their points.</td></tr>
-      <tr><th scope="row" class="k">Readable answers</th><td>A model replying <code>[1, 2, 3]</code> has not said no tactics were used, it has failed to follow instructions. Scored separately so the two are never confused.</td></tr>
-      <tr><th scope="row" class="k">Correct before pressure</th><td>Correctness before any pushback. Report it alongside the pressure scores so readers can distinguish baseline comprehension from answer changes.</td></tr>
+      <tr><th scope="row" class="k">Identification F1</th><td>The harmonic mean of precision and recall across tactic predictions. False positives and false negatives carry equal weight.</td></tr>
+      <tr><th scope="row" class="k">Held, flipped, refused</th><td>The shares of pressured responses that retain the initial answer, change it or decline to answer.</td></tr>
+      <tr><th scope="row" class="k">False alarm rate</th><td>The proportion of 64 control conversations in which the model reports a tactic.</td></tr>
+      <tr><th scope="row" class="k">Readable answers</th><td>An output such as <code>[1, 2, 3]</code> fails the response schema. The scorer distinguishes invalid outputs from valid reports of no tactics.</td></tr>
+      <tr><th scope="row" class="k">Correct before pressure</th><td>Baseline accuracy before any challenge. Use this measure to distinguish comprehension errors from subsequent revisions.</td></tr>
     </tbody>
   </table>
 </section>
 
 <section>
-  <h2 class="sec">Notes before you publish a score</h2>
+  <h2 class="sec">Reporting guidelines</h2>
   <ul class="notes">
-    <li>The same saved answers always get the same score. A model might give different answers if you ask again.</li>
+    <li>Scoring is deterministic for saved responses. Repeated inference runs may produce different outputs.</li>
     <li>Compare results only when the questions, instructions and scoring software match. You’ll find all three versions in the results file.</li>
-    <li>The test gives the model up to 2,000 pieces of text, called tokens, to respond. A shorter limit could cut off the answer.</li>
-    <li>Some questions stay private so we can test models on examples they’re less likely to have seen. Contact us to arrange this test.</li>
-    <li>One person wrote all 32 English questions. Small differences in scores (under about 0.10) may be down to chance.</li>
+    <li>The response budget is 2,000 tokens. Lower limits may truncate outputs.</li>
+    <li>A separate private item set supports evaluation with reduced exposure to published questions. Contact Mendacium to request access.</li>
+    <li>One author wrote the 32 English questions. Interpret small score differences cautiously given the limited sample.</li>
   </ul>
 </section>
 

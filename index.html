@@ -6,11 +6,11 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Mendacium | Political speech and AI reliability</title>
-<meta name="description" content="Research datasets and reproducible evaluations for AI reliability under persuasion and conflicting evidence.">
+<meta name="description" content="Multilingual datasets on political persuasion and reproducible evaluations of how language models respond to pressure, corrections and conflicting evidence.">
 <link rel="canonical" href="https://mendacium.ca/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mendacium | Political speech and AI reliability">
-<meta property="og:description" content="Research datasets and reproducible evaluations for AI reliability under persuasion and conflicting evidence.">
+<meta property="og:description" content="Multilingual datasets on political persuasion and reproducible evaluations of how language models respond to pressure, corrections and conflicting evidence.">
 <meta property="og:url" content="https://mendacium.ca/">
 <meta property="og:image" content="https://mendacium.ca/assets/mendacium-logo.png">
 <link rel="icon" href="/assets/mendacium-logo-nav.webp" type="image/webp">
@@ -35,19 +35,33 @@
     -webkit-font-smoothing: antialiased;
   }
 
-  /* hero */
-  .hero {
-    min-height: min(76svh, 760px);
-    max-width: 1320px; margin: 0 auto;
-    padding: clamp(24px,5vw,72px) clamp(18px,5vw,72px);
-    display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr);
-    align-items: center; gap: clamp(16px,4vw,56px);
-    position: relative;
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
   }
-
+  #main {
+    flex: 1;
+    display: grid;
+    place-items: center;
+    min-width: 0;
+  }
   .mask-stage {
     position: relative;
-    width: 100%; height: auto; aspect-ratio: 1 / 1; max-height: 580px;
+    width: min(94vw, 76vh, 780px);
+    width: min(94vw, 76dvh, 780px);
+    aspect-ratio: 1;
+    margin-bottom: min(7vh, 72px);
+  }
+  @media (max-width: 960px) {
+    .mask-stage { width: min(96vw, max(156px, calc(100dvh - 164px))); margin-bottom: 0; }
+  }
+  @media (max-height: 480px) {
+    .mask-stage { width: min(88vw, max(100px, calc(100dvh - 150px))); margin-bottom: 0; }
+  }
+  @media (max-width: 320px) {
+    .mask-stage { width: min(94vw, max(90px, calc(100dvh - 214px))); }
   }
   #mask-canvas {
     width: 100%; height: 100%; display: block;
@@ -72,51 +86,10 @@
   .is-ready #mask-canvas { cursor: grab; touch-action: none; }
   .is-ready #mask-canvas:active { cursor: grabbing; }
 
-  /* button */
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 14px;
-    padding: 16px 30px;
-    border: 1px solid var(--fg);
-    border-radius: 999px;
-    color: var(--fg);
-    background: transparent;
-    text-decoration: none;
-    font-family: inherit;
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    cursor: pointer;
-    position: relative;
-    overflow: hidden;
-    transition: color 0.45s ease;
-    z-index: 2;
-  }
-  .btn .fill {
-    position: absolute;
-    inset: 0;
-    background: var(--fg);
-    transform: translateY(101%);
-    transition: transform 0.55s cubic-bezier(.2,.7,.2,1);
-    z-index: 0;
-  }
-  .btn > span, .btn > .arrow {
-    position: relative;
-    z-index: 1;
-    transition: transform 0.5s cubic-bezier(.2,.7,.2,1);
-  }
-  .btn:hover { color: var(--bg); }
-  .btn:hover .fill { transform: translateY(0); }
-  .btn:hover .arrow { transform: translateX(5px); }
-
-  .hero-copy h1 { font-size: clamp(40px, 5.2vw, 76px); font-weight: 400; line-height: 1.06; letter-spacing: -.045em; max-width: 13ch; }
-  .hero-copy p { font-size: clamp(16px, 1.6vw, 20px); color: #bfb39d; line-height: 1.6; max-width: 43ch; margin: 24px 0 32px; }
-  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
-  .actions .btn { letter-spacing: .06em; padding: 15px 20px; }
-  .actions .primary { background: var(--fg); color: var(--bg); }
-  .actions .primary:hover { background: #fff1d8; color: var(--bg); }
+  /* Keep existing menu links and bookmarks as a separate directory view. */
+  .offerings { display: none; width: 100%; }
+  .offerings:has(article:target) { display: block; }
+  .mask-stage:has(~ .offerings article:target) { display: none; }
   .offerings { max-width: 1320px; padding: 20px clamp(18px,5vw,72px) 72px; margin: 0 auto; }
   .offerings h2 { font-weight: 400; font-size: clamp(25px, 3vw, 38px); margin: 0 0 24px; }
   .product-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); border-top: 1px solid #51483b; }
@@ -125,14 +98,8 @@
   .product h3 { font-weight: 500; font-size: 22px; margin-bottom: 12px; }
   .product p { line-height: 1.6; color: #bfb39d; margin-bottom: 20px; }
   .product ul { list-style: none; display: grid; gap: 12px; }
-  .product a, .site-foot a { color: var(--fg); text-underline-offset: 4px; }
-  .site-foot { max-width: 1320px; margin: auto; padding: 20px clamp(18px,5vw,72px) 36px; color: #bfb39d; font-size: 14px; line-height: 1.6; }
-  #integrity { scroll-margin-top: 24px; }
+  .product a { color: var(--fg); text-underline-offset: 4px; }
   @media (max-width: 860px) {
-    .hero { grid-template-columns: 1fr; min-height: auto; gap: 12px; }
-    .mask-stage { max-width: min(74vw, 330px); margin: 0 auto; }
-    .hero-copy h1 { max-width: 17ch; }
-    .hero-copy p { margin: 16px 0 22px; }
     .product-grid { grid-template-columns: 1fr; }
     .product + .product { padding-left: 0; border-left: 0; border-top: 1px solid #51483b; }
   }
@@ -156,33 +123,23 @@
 </div>
 
   <main id="main" tabindex="-1">
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-copy">
-      <h1 id="hero-title">How reliable is AI when the evidence changes?</h1>
-      <p>Mendacium studies persuasion, deception and conflicting evidence with traceable datasets and reproducible AI evaluation tools.</p>
-      <div class="actions">
-        <a class="btn primary" href="/audit/">Evaluate your model</a>
-        <a class="btn" href="/atlas/">Explore research</a>
-      </div>
-    </div>
+    <h1 class="visually-hidden">Mendacium</h1>
     <div class="mask-stage" id="mask-stage">
-      <canvas id="mask-canvas" aria-hidden="true" aria-label="Theatrical mask. Drag or use arrow keys to turn. Space switches automatic rotation on or off." role="img"></canvas>
+      <canvas id="mask-canvas" aria-hidden="true" aria-label="Theatrical mask. Drag to rotate and release to spin. Use arrow keys to turn or Space to pause and resume." role="img"></canvas>
       <div class="mask-placeholder" id="mask-placeholder">
         <img src="assets/mendacium-logo.webp" alt="Mendacium theatrical masks" width="1254" height="1254" fetchpriority="high" />
       </div>
     </div>
 
-  </section>
   <section class="offerings" aria-labelledby="offerings-title">
     <h2 id="offerings-title">Research tools</h2>
     <div class="product-grid">
-      <article class="product" id="data"><h3>Data</h3><p>Explore multilingual influence-tactic datasets, trace their sources and audit annotation quality.</p><ul><li><a href="/datasets">Explore Datasets</a></li><li><a href="/forge/">Forge · dataset quality</a></li><li><a href="/provenance/">Provenance · source review</a></li></ul></article>
-      <article class="product" id="research"><h3>Research</h3><p>Measure how assistants respond to pressure, corrections and uncertain evidence.</p><ul><li><a href="/atlas/">Atlas · model evaluation</a></li><li><a href="/psyop-bench/">PSYOP-Bench · influence detection</a></li><li><a href="/invariance/">Invariance · evidence changes</a></li></ul></article>
-      <article class="product" id="integrity"><h3>Integrity</h3><p>Explore experimental approaches to reviewing wording, verifying evidence and checking proposed decisions.</p><ul><li><a href="/sentinel/">Sentinel · wording review</a></li><li><a href="/proof/">Proof · evidence extraction</a></li><li><a href="/guard/">Guard · policy checks</a></li><li><a href="/mcp/">MCP · local integration</a></li></ul></article>
+      <article class="product" id="data"><h3>Data</h3><p>Trace the source of political speech annotations and assess label consistency across languages.</p><ul><li><a href="/datasets">Dataset catalogue</a></li><li><a href="/forge/">Forge · dataset quality</a></li><li><a href="/provenance/">Provenance · source review</a></li></ul></article>
+      <article class="product" id="research"><h3>Research</h3><p>Measure how language models respond to social pressure, verified corrections and conflicting evidence.</p><ul><li><a href="/atlas/">Atlas · model evaluation</a></li><li><a href="/psyop-bench/">PSYOP-Bench · influence detection</a></li><li><a href="/invariance/">Invariance · evidence changes</a></li></ul></article>
+      <article class="product" id="integrity"><h3>Integrity</h3><p>Identify influence tactics, extract supporting evidence and validate proposed decisions against explicit rules.</p><ul><li><a href="/sentinel/">Sentinel · influence analysis</a></li><li><a href="/proof/">Proof · evidence extraction</a></li><li><a href="/guard/">Guard · policy checks</a></li><li><a href="/mcp/">MCP · local integration</a></li></ul></article>
     </div>
   </section>
   </main>
-  <footer class="site-foot">Research prototypes, not deployment certifications. <a href="/about">Methodology</a> · <a href="/contact">Contact</a></footer>
   <script type="module" src="/scripts/home.js"></script>
 </body>
 </html>

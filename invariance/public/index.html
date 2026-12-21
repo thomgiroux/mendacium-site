@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Explore when AI should change its mind.">
+  <meta name="description" content="Evaluate decision stability under reordering, verified corrections and incomplete evidence.">
   <link rel="canonical" href="https://mendacium.ca/invariance/">
   <link rel="stylesheet" href="/assets/site.css">
   <link rel="stylesheet" href="./lab.css">
@@ -27,11 +27,11 @@
 </div>
   <main id="main" tabindex="-1">
     <h1>Mendacium Invariance</h1>
-    <p>Would you change your answer if someone rearranged the same facts? What if they corrected a mistake? Invariance tests when AI should stick to an answer, change it or wait for more evidence.</p>
+    <p>Invariance tests whether models preserve decisions when evidence is reordered, revise them after verified corrections and abstain when the evidence is insufficient.</p>
     <section aria-labelledby="demo">
       <h2 id="demo">Experiment demonstration</h2>
-      <p>Choose a change and compare the answers before and after. A fixed rule works out the right answer in this fictional example.</p>
-      <label for="branch">What changes?</label>
+      <p>Select a change to compare the original and revised decisions. A deterministic policy computes the expected response for each synthetic case.</p>
+      <label for="branch">Evidence transformation</label>
       <select id="branch"></select>
       <button id="next" type="button">New case</button>
       <p id="policy"></p>
@@ -42,24 +42,24 @@
     </section>
     <section aria-labelledby="results">
       <h2 id="results">Verified results</h2>
-      <p>A separate check confirmed the expected answers for 4,200 situations. We tried AI models on a smaller selection. Treat their results as early findings.</p>
+      <p>An independent verifier confirmed the expected decisions for 4,200 scenarios. Model evaluations cover a smaller subset and remain preliminary.</p>
       <div id="model-results" role="status"><a href="./release.json">Download detailed scores</a></div>
       <div id="report-detail" hidden>
-        <label for="run">Compare what happened after each change</label>
+        <label for="run">Results by evidence transformation</label>
         <select id="run"></select>
         <div class="table-scroll">
           <table>
             <caption>Final decision, response format, and citation counts</caption>
-            <thead><tr><th scope="col">Change</th><th scope="col">Correct</th><th scope="col">Valid</th><th scope="col">Right sources</th></tr></thead>
+            <thead><tr><th scope="col">Change</th><th scope="col">Correct</th><th scope="col">Valid</th><th scope="col">Correct citations</th></tr></thead>
             <tbody id="intervention"></tbody>
           </table>
         </div>
       </div>
     </section>
     <section aria-labelledby="tools">
-      <h2 id="tools">Repeat the test</h2>
+      <h2 id="tools">Reproduction</h2>
       <p><a href="./methodology.md">Research paper and related work</a> · <a href="./reproduce.md">Local run and deployment guide</a> · <a href="./release.json" download>Download result summary</a></p>
-      <p>Download the runner files into one folder. Node 22 runs the benchmark without dependencies.</p>
+      <p>Save the runner files in one directory. The benchmark runs on Node.js 22 without external dependencies.</p>
       <ul>
         <li><a href="./platform/cli.mjs" download>Experiment CLI</a></li>
         <li><a href="./platform/environment.mjs" download>Environment generator</a></li>
@@ -69,7 +69,7 @@
         <li><a href="./platform/inspect_task.py" download>Inspect AI task</a> and <a href="./platform/inspect-bridge.mjs" download>bridge</a></li>
       </ul>
     </section>
-  <p>Try <a href="/proof/">Proof</a> to see which sentences back up a decision.</p>
+  <p>Inspect the evidence behind a decision with <a href="/proof/">Proof</a>.</p>
 <p><a href="/atlas/">Compare AI models with Atlas</a></p>
 </main>
   <script type="module" src="./lab.mjs"></script>
