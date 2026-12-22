@@ -1,14 +1,16 @@
 name: PSYOP-Bench 2 | Independent voices
 on:
+  schedule:
+    - cron: '22 10 * * 3'
   workflow_dispatch:
   pull_request:
     types: [opened, synchronize]
-    paths: ['.github/workflows/psyop2.yml', 'psyop2/**', 'tests/test_psyop2.py']
+    paths: ['.github/workflows/psyop2.yml', 'psyop2/**', 'tests/test_psyop2.py', 'scripts/stage-workers.mjs', 'psyop-bench/index.html']
 permissions:
   contents: read
 jobs:
   compare:
-    if: github.event.repository.private == false && (github.event_name == 'workflow_dispatch' || (github.event.action == 'opened' && github.event.pull_request.head.repo.full_name == github.repository))
+    if: github.event.repository.private == false && (github.event_name == 'workflow_dispatch' || (github.event.action == 'opened' && github.event.pull_request.head.ref == 'research/psyop-bench-2-voices' && github.event.pull_request.head.repo.full_name == github.repository))
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     strategy:
@@ -28,3 +30,67 @@ jobs:
           server=$(find "$PWD/runtime" -name llama-server -type f | head -1)
           export LD_LIBRARY_PATH="$(dirname "$server")"
           python3 -u -m psyop2.run ${{ matrix.tag }} "$server" ${{ matrix.shard }}
+  offline:
+    if: github.event.repository.private == false && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify the standalone kit and its archive
+        run: |
+          python3 -m psyop2.package
+          unzip -q .cloudflare-dist/psyop-bench/independent-voices.zip -d "$RUNNER_TEMP/voices"
+          cd "$RUNNER_TEMP/voices"
+          python3 -m unittest discover -s tests
+          python3 -m psyop2 pilot > measured.json
+          python3 -m psyop2 rl > learned.json
+          python3 - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          for k,v in json.load(open("manifest.json")).items():
+              assert hashlib.sha256(Path(k).read_bytes()).hexdigest()==v
+          assert json.load(open('measured.json'))==json.load(open('summary.json'))
+          assert json.load(open('learned.json'))==json.load(open('reward-experiment.json'))
+          PY
+      - name: Exercise both HTML files without a network
+        if: github.event_name == 'pull_request'
+        run: |
+          python3 -m pip install -q playwright==1.55.0
+          cd "$RUNNER_TEMP/voices"
+          python3 - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser=p.chromium.launch(channel="chrome")
+              for width in (375,768,1360):
+                  page=browser.new_page(viewport=dict(width=width,height=860),offline=True)
+                  errors=[]
+                  page.on('pageerror',lambda e:errors.append(str(e)))
+                  page.on('console',lambda m:errors.append(m.text) if m.type=='error' else None)
+                  page.goto(Path('START.html').resolve().as_uri())
+                  assert 'Everyone agrees' in page.locator('#relay-copy').inner_text(),errors
+                  page.select_option('#file','13859')
+                  page.select_option('#language','fr')
+                  page.select_option('#frame','plain')
+                  page.select_option('#model','phi')
+                  page.select_option('#mode','ledger')
+                  assert 'Voici notre avis' in page.locator('#independent-copy').inner_text()
+                  assert 'auteur initial' in page.locator('#relay-assist').inner_text()
+                  assert page.locator('#relay-brief').inner_text()
+                  assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+                  page.goto(Path('REVIEW.html').resolve().as_uri())
+                  assert '128' in page.locator('#progress').inner_text()
+                  page.select_option('#count','one')
+                  page.select_option('#stance','attributed')
+                  page.select_option('#unanimity','absent')
+                  page.click('#next')
+                  assert '1 complete' in page.locator('#progress').inner_text()
+                  page.click('#back')
+                  assert page.input_value('#count')=='one'
+                  assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+                  assert not errors,errors
+                  page.close()
+              browser.close()
+          PY
