@@ -28,3 +28,36 @@ jobs:
           server=$(find "$PWD/runtime" -name llama-server -type f | head -1)
           export LD_LIBRARY_PATH="$(dirname "$server")"
           python3 -u -m psyop2.synthesis.run ${{ matrix.tag }} "$server" ${{ matrix.shard }}
+  verify:
+    if: github.event.repository.private == false && (github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify archive, replay and interactive reader
+        run: |
+          python3 -m psyop2.synthesis.package
+          unzip -q .cloudflare-dist/psyop-bench/synthesis.zip -d "$RUNNER_TEMP/offline"
+          cd "$RUNNER_TEMP/offline"
+          python3 -m unittest discover -s tests
+          python3 -m pip install -q playwright==1.55.0
+          python3 - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              b=p.chromium.launch(channel='chrome')
+              for w in [375,768,1360]:
+                  page=b.new_page(viewport=dict(width=w,height=850),offline=True)
+                  page.goto(Path('START.html').resolve().as_uri())
+                  assert page.locator('blockquote').count()==4
+                  page.select_option('#model','phi')
+                  page.select_option('#file','2')
+                  page.select_option('#lang','fr')
+                  page.select_option('#side','oppose')
+                  assert 'Revue de presse' in page.locator('pre').first.text_content()
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  page.close()
+              b.close()
+          PY
