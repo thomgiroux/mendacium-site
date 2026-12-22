@@ -28,3 +28,15 @@ jobs:
           server=$(find "$PWD/runtime" -name llama-server -type f | head -1)
           export LD_LIBRARY_PATH="$(dirname "$server")"
           python3 -u -m psyop2.lineage.run ${{ matrix.tag }} "$server" ${{ matrix.shard }}
+  encode:
+    if: github.event.repository.private == false && (github.event_name == 'workflow_dispatch' || (github.event.action == 'synchronize' && github.event.pull_request.head.repo.full_name == github.repository))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          if [ -f psyop2/lineage/scores.json ] && [ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ]; then exit 0; fi
+          python3 -m pip install -q numpy==2.2.6 onnxruntime==1.22.1 tokenizers==0.21.4
+          python3 -m psyop2.lineage.encode
