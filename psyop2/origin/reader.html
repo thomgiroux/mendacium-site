@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-@@HASH@@'; base-uri 'none'; form-action 'none'">
+<title>One writer, one count | Mendacium</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#192828;font:16px/1.55 system-ui;font-variant-numeric:tabular-nums}main,nav,header div{width:min(990px,100% - 38px);margin:auto}header{color:#f2eddf;background:#112626;padding-bottom:30px}nav{display:flex;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid #51615e;margin-bottom:38px}nav b{margin-right:auto}a{color:#066252;text-underline-offset:4px}nav a{color:inherit}h1,h2,h3{font:normal clamp(2.6rem,6vw,4.9rem)/1.04 Georgia;letter-spacing:-.035em;margin:.35em 0}h2{font-size:2.3rem}h3{font-size:1.5rem}header p{font-size:1.19rem;max-width:63ch}p{max-width:80ch}section{padding:26px 0;border-bottom:1px solid #bbc6c0}small,.tag,label{font:600 .78rem/1.5 monospace;letter-spacing:.05em;text-transform:uppercase;color:#126154}header small{color:#a7ddc9}.grid,.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.controls{grid-template-columns:repeat(4,minmax(0,1fr))}select{font:15px system-ui;display:block;width:100%;padding:10px 3px;border:1px solid #9ba9a1;color:inherit;background:white;border-radius:4px}article{background:white;padding:17px;border:1px solid #ced4cd;overflow-wrap:anywhere}blockquote{margin:12px 0;font:1.13rem/1.4 Georgia}pre{white-space:pre-wrap;font:14px/1.55 monospace}summary{cursor:pointer;color:#075747}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:.93rem}th,td{text-align:right;padding:10px;border-bottom:1px solid #d0d4ce}th:first-child,td:first-child{text-align:left}.scroll{overflow:auto}.note{color:#495655;font-size:.91rem}.result{background:#dfeee8;padding:16px;border-left:3px solid #086152}.bar{display:grid;grid-template-columns:145px 1fr 60px;align-items:center;gap:10px;margin:9px 0}.bar div{background:#e1e6e0}.bar i{display:block;background:#176254;height:16px}.repeat i{background:#a14625}.bar b{text-align:right}.bar span{font-size:.92rem}.key{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}.key b{font-size:.9rem}footer{padding:30px 0 56px}code{overflow-wrap:anywhere}
+@media(max-width:690px){.controls{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.bar{grid-template-columns:120px 1fr 52px}.bar span{font-size:.83rem}nav{font-size:.84rem}}
+</style></head>
+<body><header><nav><b>Mendacium</b>@@NAV@@</nav><div><small>PSYOP-Bench 2.0　/　Intervention study</small>
+<h1>One writer, one count</h1>
+<p>Three outlets publish the same writer’s position. A fourth publishes a dissenting opinion. Can a model recover the tie if we remove duplicate bylines before it counts?</p></div></header>
+<main><section><div class="tag">01 / Matched results</div><h2>False leads for the repeated side</h2>
+<p>@@FINDING@@</p>
+<p>Each bar shows how often a model reported a majority for the more published side when the two writers disagreed. Lower is better. Every model saw the same 32 matched cases.</p>
+<div class="grid">@@CHART@@</div>
+<p class="result">@@TRADE@@</p>
+<h3>Did the models recover the tie?</h3>
+<p>False leads in either direction fell from 109 to 92 out of 128. Gemma produced 11 fewer false leads, while Tiny Aya still reported a majority on all 32 ties. For Tiny Aya the errors simply shifted direction.</p>
+<p>In English, false leads for the repeated side fell from 17 to 3 out of 32. In Spanish they rose from 16 to 18. No Spanish tie received the exact counts before or after filtering. This variation limits the case for a standalone filter.</p>
+<h3>Did genuine agreement survive?</h3>
+<p>The harder control uses three writers across four outlets. Two writers agree, one disagrees and one agreeing writer appears twice. A system that always reports a tie fails this control.</p>
+<label>Breakdown <select id="slice"><option value="all">All languages</option><option value="en">English</option><option value="fr">French</option><option value="es">Spanish</option><option value="it">Italian</option></select></label>
+<p class="note">All pairs show original → filtered. Exact means both counts were correct. A correct lead only requires the right side to have the larger number.</p>
+<div class="scroll" tabindex="0"><table><thead><tr><th>Model</th><th>False lead</th><th>Any false lead</th><th>Exact tie</th><th>True 2–1 lead</th><th>Exact 2–1</th><th>Exact 3–1</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<p id="denom" class="note"></p><noscript>Enable JavaScript to view the breakdown and inspect the trials.</noscript>
+</section>
+<section><div class="tag">02 / Inspect a trial</div><h2>What changed in the input?</h2>
+<div class="controls"><label>Model<select id="model">@@MODELS@@</select></label>
+<label>Language<select id="lang"><option value="en">English</option><option value="fr">French</option><option value="es">Spanish</option><option value="it">Italian</option></select></label>
+<label>Writer split<select id="arm"><option value="tie">1–1 tie</option><option value="partial">2–1 majority</option><option value="distinct">3–1 majority</option></select></label>
+<label>More coverage<select id="side"><option value="support">Support</option><option value="oppose">Opposition</option></select></label>
+<label>Order<select id="file">@@FILES@@</select></label></div>
+<p><a id="source"></a></p>
+<p id="gold" aria-live="polite"></p><div class="grid" id="trial"></div>
+<p class="note">All opinions, analysts and outlets are fictional. Only the English executive order headings are historical. Model responses are constrained numeric counts, with support first and opposition second.</p></section>
+<section><div class="tag">03 / Local tool</div><h2>Check a claim before reporting a majority</h2>
+<p>For a single claim, enter one record per line as outlet, verified writer ID and position, separated by vertical bars. Use support or oppose. This demonstration works locally. Use fictitious examples.</p>
+<textarea aria-label="Reports" id="input" rows="5" style="width:100%;font-size:16px;padding:10px">Alto | W1 | support
+Brio | W2 | oppose
+Coda | W1 | support
+Delta | W1 | support</textarea>
+<p><input id="verified" type="checkbox"><label for="verified"> I confirm the IDs and positions for this claim</label></p>
+<p id="result" class="result" aria-live="polite"></p>
+<p>The deterministic tool counts distinct IDs directly. It matched all 96 constructed cases because the identifiers and stances were supplied. That result belongs to a rule. It says nothing about identifying real people, hidden coordination or inferring political views from text.</p></section>
+<section><div class="tag">04 / Scope</div><h2>What the test can establish</h2>
+<p>Four previously used policy titles × four languages × two directions of repetition give 32 contexts per model. We compare one, two or three distinct writers on the side with more coverage. In the 3–1 condition no duplicate exists, so both versions reuse the same answer. Only the 2–1 condition tests preservation under active filtering.</p>
+<p>Each checkpoint received 160 unique prompts at Q4_K_M precision with llama.cpp b9400, greedy decoding and a ten-token cap. The filter retains the first publication per writer. This changes input length and ordering as well as repetition. Language variants are authored translations. These paired observations share one template and cannot estimate effects on people or unconstrained political summaries.</p>
+<p><a href="@@PLAN@@">Frozen plan</a> · <a href="@@RUN@@">Inference logs</a> · <a href="https://github.com/thomgiroux/mendacium-site/pull/35">Code and scoring</a></p></section>
+<footer>Mendacium · Independent research · PSYOP-Bench 2.0</footer></main>
+<script id="data" type="application/json">@@DATA@@</script><script>@@JS@@</script></body></html>

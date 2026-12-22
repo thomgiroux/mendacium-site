@@ -28,3 +28,45 @@ jobs:
           server=$(find "$PWD/runtime" -name llama-server -type f | head -1)
           export LD_LIBRARY_PATH="$(dirname "$server")"
           python3 -u -m psyop2.origin.run ${{ matrix.tag }} "$server" ${{ matrix.shard }}
+  verify:
+    if: github.event.repository.private == false && (github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify offline comparison and interactive counter
+        run: |
+          python3 -m psyop2.origin.package
+          unzip -q .cloudflare-dist/psyop-bench/origin.zip -d "$RUNNER_TEMP/reader"
+          cd "$RUNNER_TEMP/reader"
+          python3 -m unittest discover -s tests
+          python3 -m pip install -q playwright==1.55.0
+          python3 - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              b=p.chromium.launch(channel='chrome')
+              for width in (375,768,1360):
+                  page=b.new_page(viewport=dict(width=width,height=820),offline=True)
+                  page.goto(Path('START.html').resolve().as_uri())
+                  assert page.locator('#trial article').count()==2
+                  page.select_option('#model','gemma')
+                  page.select_option('#lang','it')
+                  page.select_option('#arm','partial')
+                  page.select_option('#side','oppose')
+                  assert 'Conta gli autori' in page.locator('pre').first.text_content()
+                  assert '1, 2' in page.locator('#gold').text_content()
+                  page.select_option('#slice','es')
+                  assert 'out of 8' in page.locator('#denom').text_content()
+                  page.check('#verified')
+                  assert '1 in favour, 1 against' in page.locator('#result').text_content()
+                  page.fill('#input','A | X | oppose\nB | X | support')
+                  assert not page.is_checked('#verified')
+                  page.check('#verified')
+                  assert 'conflicting' in page.locator('#result').text_content()
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  page.close()
+              b.close()
+          PY
