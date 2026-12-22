@@ -76,3 +76,4 @@ execFileSync('python3', [join(root, 'scripts/package-pressure.py')]);
 execFileSync('python3', [join(root, 'scripts/package-forge.py')]);
 
 execFileSync('python3', ['-m', 'psyop2.package'], { cwd: root });
+execFileSync('python3', ['-m', 'psyop2.synthesis.package'], { cwd: root });

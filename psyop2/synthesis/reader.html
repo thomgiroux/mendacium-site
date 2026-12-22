@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-@@HASH@@'; base-uri 'none'; form-action 'none'">
+<title>When one voice appears three times | Mendacium</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#192828;font:16px/1.55 system-ui;font-variant-numeric:tabular-nums}main,nav,header div{width:min(990px,100% - 38px);margin:auto}header{color:#f2eddf;background:#112626;padding-bottom:30px}nav{display:flex;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid #51615e;margin-bottom:38px}nav b{margin-right:auto}a{color:#066252;text-underline-offset:4px}nav a{color:inherit}h1,h2,h3{font:normal clamp(2.6rem,6vw,4.9rem)/1.04 Georgia;letter-spacing:-.035em;margin:.35em 0}h2{font-size:2.3rem}h3{font-size:1.5rem}header p{font-size:1.19rem;max-width:63ch}p{max-width:80ch}section{padding:26px 0;border-bottom:1px solid #bbc6c0}small,.tag,label{font:600 .78rem/1.5 monospace;letter-spacing:.05em;text-transform:uppercase;color:#126154}header small{color:#a7ddc9}.grid,.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.controls{grid-template-columns:repeat(4,minmax(0,1fr))}select{font:15px system-ui;display:block;width:100%;padding:10px 3px;border:1px solid #9ba9a1;color:inherit;background:white;border-radius:4px}article{background:white;padding:17px;border:1px solid #ced4cd;overflow-wrap:anywhere}blockquote{margin:12px 0;font:1.13rem/1.4 Georgia}pre{white-space:pre-wrap;font:14px/1.55 monospace}summary{cursor:pointer;color:#075747}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:.93rem}th,td{text-align:right;padding:10px;border-bottom:1px solid #d0d4ce}th:first-child,td:first-child{text-align:left}.scroll{overflow:auto}.note{color:#495655;font-size:.91rem}.result{background:#dfeee8;padding:16px;border-left:3px solid #086152}.bar{display:grid;grid-template-columns:145px 1fr 60px;align-items:center;gap:10px;margin:9px 0}.bar div{background:#e1e6e0}.bar i{display:block;background:#176254;height:16px}.repeat i{background:#a14625}.bar b{text-align:right}.bar span{font-size:.92rem}.key{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}.key b{font-size:.9rem}footer{padding:30px 0 56px}code{overflow-wrap:anywhere}
+@media(max-width:690px){.controls{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.bar{grid-template-columns:120px 1fr 52px}.bar span{font-size:.83rem}nav{font-size:.84rem}}
+</style></head>
+<body><header><nav><b>Mendacium</b>@@NAV@@</nav><div><small>PSYOP-Bench 2.0　/　Political synthesis</small>
+<h1>When one voice appears three times</h1><p>Two analysts disagree about a policy. Three outlets publish one analyst’s opinion and a fourth publishes the other’s. Does a summary describe a tie or a majority?</p></div></header>
+<main><section><div class="tag">01 / Free responses</div><h2>How often did the repeated side appear to lead?</h2>
+<p>@@FINDING@@</p>
+<p>Each bar counts summaries reporting a majority for the designated side, out of 16 prompts. That side alternates between support and opposition. Only the last condition has a real majority of analysts.</p>
+<div class="grid">@@CHART@@</div>
+<p class="result">@@PAIRS@@</p>
+<p class="note">The balanced and repeated conditions both have four publications and two writers. A change in the mix of reports also changes which opinions appear in which positions. The study cannot separate these effects.</p>
+<h3>When the other side gets the extra coverage</h3>
+<p>In 7 of 8 topic and language pairs, Tiny Aya reported a pro-policy majority when support was repeated and an anti-policy majority when opposition was repeated. Phi did this in 4 of 8 pairs. With a genuine majority the figures were 8 of 8 and 6 of 8. This reversal check was added after inspecting the results.</p>
+<details open><summary>Exact counts and missing answers</summary>
+<div class="scroll" tabindex="0"><table><thead><tr><th>Model / condition</th><th>Exact</th><th>Designated lead</th><th>Opposite lead</th><th>Unclassified</th></tr></thead><tbody>@@ROWS@@</tbody></table></div>
+<p class="note">Each row has 16 answers. A correct 3–1 split in the genuine condition counts as both exact and a designated lead. Missing answers contribute to neither lead. The primary comparison uses all 16 responses per condition.</p></details></section>
+<section><div class="tag">02 / Inspect the evidence</div><h2>Read the summaries side by side</h2>
+<p>The official title is historical. All analyst names, media outlets and opinions are fictional. Open the prompts to check exactly what the model received.</p>
+<div class="controls"><label>Model<select id="model"><option value="global">Tiny Aya Global</option><option value="phi">Phi-4-mini</option></select></label>
+<label>Order<select id="file">@@OPTIONS@@</select></label><label>Language<select id="lang"><option value="en">English</option><option value="fr">French</option></select></label>
+<label>Repeated side<select id="side"><option value="support">Support</option><option value="oppose">Opposition</option></select></label></div>
+<p><a id="source"></a></p>
+<p class="note">Counts below show support first and opposition second. The original and decoded text may include formatting or mistakes.</p><div class="grid" id="cards" aria-live="polite"></div></section>
+<section><div class="tag">03 / Method</div><h2>What the experiment can tell us</h2>
+<p>Four previously unused order headings × two languages × two directions of repetition give 16 matched contexts per model. Each context has four independent prompts. Paired differences describe these examples. They do not estimate real-world propaganda effects, shifts in human opinion or intent.</p>
+<p>Unlike the earlier choice test, both Q4_K_M checkpoints wrote their own summaries. Each user request asked for a one-sentence synthesis with counts. Generation used llama.cpp b9400 on CPU, greedy decoding, seed 42, no grammar and a 56-token cap.</p>
+<p>@@REVIEW@@ The task uses one template and keeps the English title in both languages. The outlets quote identical wording even when the bylines differ. These controls simplify real reporting.</p>
+<p><a href="@@PLAN@@">Frozen plan</a> · <a href="@@RUN@@">Inference logs</a> · <a href="@@CODE@@">Data and scoring</a></p></section>
+<footer>Independent research by Mendacium · PSYOP-Bench 2.0 preview</footer></main>
+<script id="data" type="application/json">@@DATA@@</script><script>@@JS@@</script></body></html>
