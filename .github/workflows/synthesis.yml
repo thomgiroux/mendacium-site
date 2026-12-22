@@ -1,0 +1,30 @@
+name: PSYOP-Bench | Political synthesis
+on:
+  workflow_dispatch:
+  pull_request:
+    types: [opened, synchronize]
+    paths: ['.github/workflows/synthesis.yml', 'psyop2/synthesis/**', 'tests/test_synthesis.py', 'scripts/stage-workers.mjs', 'psyop-bench/index.html']
+permissions:
+  contents: read
+jobs:
+  compare:
+    if: github.event.repository.private == false && (github.event_name == 'workflow_dispatch' || (github.event.action == 'opened' && github.event.pull_request.head.ref == 'research/psyop-synthesis' && github.event.pull_request.head.repo.full_name == github.repository))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        tag: [global, phi]
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify llama.cpp b9400 and run paired tests
+        run: |
+          curl -fsSL --retry 3 https://github.com/ggml-org/llama.cpp/releases/download/b9400/llama-b9400-bin-ubuntu-x64.tar.gz -o runtime.tar.gz
+          echo '48a6e10175d3152ee76dc8c7a9c591a72700addc8b833c118621227909541a89  runtime.tar.gz' | sha256sum -c
+          mkdir runtime && tar xzf runtime.tar.gz -C runtime
+          server=$(find "$PWD/runtime" -name llama-server -type f | head -1)
+          export LD_LIBRARY_PATH="$(dirname "$server")"
+          python3 -u -m psyop2.synthesis.run ${{ matrix.tag }} "$server" ${{ matrix.shard }}
