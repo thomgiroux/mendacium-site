@@ -1,0 +1,1 @@
+{"outlets":["Outlet A","Outlet B","Outlet C"],"links":{"Outlet A":"Bulletin","Outlet B":"Outlet A","Outlet C":"Bulletin","Bulletin":"Writer 1","Writer 1":"Writer 1"}}

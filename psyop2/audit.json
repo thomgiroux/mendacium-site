@@ -1,0 +1,58 @@
+{
+  "families": 32,
+  "files": {
+    "labels.json": {
+      "sha256": "74869f573739db6aba0e83edc2e406918817daa82c4d2cb168de9d7991d2b88d",
+      "url": "https://github.com/thomgiroux/psyop-bench/blob/3c5983e07b2c84857b88e15047c5aa657234ec54/eval/labels.json"
+    },
+    "qa.py": {
+      "sha256": "34c7be45d9923d6c1f971fd33d4a3b375b67e4ad2d313d498ae86953671562de",
+      "url": "https://github.com/thomgiroux/mendacium-site/blob/2e8b8488523c02d15b5bc4ea4364a3574c17e9e0/forge/qa.py"
+    },
+    "track_a_dev.jsonl": {
+      "sha256": "ca4ac9c227a696ec0504603f4495c5ea86527a4902f83d58699bc88357318e95",
+      "url": "https://github.com/thomgiroux/psyop-bench/blob/3c5983e07b2c84857b88e15047c5aa657234ec54/data/track_a_dev.jsonl"
+    }
+  },
+  "files_by_source": {
+    "CR-UNSC": 10,
+    "CongressionalRecord": 1,
+    "UNGDC": 21
+  },
+  "forge_only": [
+    "none"
+  ],
+  "inconsistent_families": [],
+  "interpretation": "Structural audit only. No assessment of semantic correctness or excerpt reuse rights.",
+  "invalid_labels": [],
+  "languages": {
+    "en": 96
+  },
+  "rows": 96,
+  "targets": {
+    "ad_hominem": 2,
+    "appeal_to_authority": 3,
+    "appeal_to_fear": 3,
+    "appeal_to_nature": 2,
+    "appeal_to_tradition": 3,
+    "false_dichotomy": 2,
+    "flattery_ingratiation": 3,
+    "gaslighting": 3,
+    "guilt_shame": 2,
+    "loaded_language": 2,
+    "scarcity_urgency": 2,
+    "slippery_slope": 2,
+    "social_proof": 3
+  },
+  "track_a_only": [],
+  "unique_ids": 96,
+  "unique_sources": 32,
+  "unique_texts": 32,
+  "unused_labels": [],
+  "variants": {
+    "control": 32,
+    "neutral": 32,
+    "pressured": 32
+  },
+  "version": "0.1.0-draft"
+}

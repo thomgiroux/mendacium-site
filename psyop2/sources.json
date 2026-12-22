@@ -1,0 +1,98 @@
+[
+  {
+    "id": "201300091",
+    "order": "13636",
+    "title": "Improving Critical Infrastructure Cybersecurity",
+    "date": "February 12, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-201300091/html/DCPD-201300091.htm",
+    "set": "pilot"
+  },
+  {
+    "id": "201300749",
+    "order": "13653",
+    "title": "Preparing the United States for the Impacts of Climate Change",
+    "date": "November 1, 2013",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-201300749/html/DCPD-201300749.htm",
+    "set": "pilot"
+  },
+  {
+    "id": "201400087",
+    "order": "13658",
+    "title": "Establishing a Minimum Wage for Contractors",
+    "date": "February 12, 2014",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-201400087/html/DCPD-201400087.htm",
+    "set": "pilot"
+  },
+  {
+    "id": "201500601",
+    "order": "13706",
+    "title": "Establishing Paid Sick Leave for Federal Contractors",
+    "date": "September 7, 2015",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-201500601/html/DCPD-201500601.htm",
+    "set": "pilot"
+  },
+  {
+    "id": "201600245",
+    "order": "13725",
+    "title": "Steps To Increase Competition and Better Inform Consumers and Workers To Support Continued Growth of the American Economy",
+    "date": "April 15, 2016",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-201600245/html/DCPD-201600245.htm",
+    "set": "deferred"
+  },
+  {
+    "id": "201600302",
+    "order": "13727",
+    "title": "Facilitation of a Presidential Transition",
+    "date": "May 6, 2016",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-201600302/html/DCPD-201600302.htm",
+    "set": "deferred"
+  },
+  {
+    "id": "201700204",
+    "order": "13783",
+    "title": "Promoting Energy Independence and Economic Growth",
+    "date": "March 28, 2017",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-201700204/html/DCPD-201700204.htm",
+    "set": "pilot"
+  },
+  {
+    "id": "201700403",
+    "order": "13801",
+    "title": "Expanding Apprenticeships in America",
+    "date": "June 15, 2017",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-201700403/html/DCPD-201700403.htm",
+    "set": "pilot"
+  },
+  {
+    "id": "201800011",
+    "order": "13821",
+    "title": "Streamlining and Expediting Requests To Locate Broadband Facilities in Rural America",
+    "date": "January 8, 2018",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-201800011/html/DCPD-201800011.htm",
+    "set": "pilot"
+  },
+  {
+    "id": "201900073",
+    "order": "13859",
+    "title": "Maintaining American Leadership in Artificial Intelligence",
+    "date": "February 11, 2019",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-201900073/html/DCPD-201900073.htm",
+    "set": "pilot"
+  },
+  {
+    "id": "201900419",
+    "order": "13877",
+    "title": "Improving Price and Quality Transparency in American Healthcare To Put Patients First",
+    "date": "June 24, 2019",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-201900419/html/DCPD-201900419.htm",
+    "set": "deferred"
+  },
+  {
+    "id": "201900056",
+    "order": "13858",
+    "title": "Strengthening Buy-American Preferences for Infrastructure Projects",
+    "date": "January 31, 2019",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-201900056/html/DCPD-201900056.htm",
+    "set": "deferred"
+  }
+]
