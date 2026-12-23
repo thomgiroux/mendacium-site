@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Claim entailment | Mendacium</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'sha256-@@HASH@@'; style-src 'unsafe-inline';base-uri 'none'">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#162f31;font:17px/1.55 system-ui;font-variant-numeric:tabular-nums}
+main,nav{width:min(960px,91%);margin:auto}nav,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:24px 0;border-bottom:1px solid #b2c2bb}
+nav,label,small,footer{font:600 13px/1.6 ui-monospace,monospace}main{padding:3vw 0 65px}
+h1,h2{font:normal clamp(40px,7vw,82px)/1.04 Georgia;letter-spacing:-.035em;margin:.45em 0}
+h2{font-size:clamp(31px,4vw,46px);margin-top:1.45em}h3{margin-top:2em}p{max-width:77ch}
+article{background:#133537;color:#f3f3e9;padding:clamp(18px,3vw,35px);margin:2em 0}
+article strong{color:#bfead2}article p:first-child{margin-top:0}article p:last-child{margin-bottom:0}
+.scroll{overflow-x:auto}table{width:100%;font-size:15px;border-collapse:collapse}td,th{padding:11px 8px;text-align:right;border-bottom:1px solid #c6cfc8}
+th:first-child{text-align:left}tr.history{background:#e1e7df}td.good{color:#006248;font-weight:700}td.bad{color:#a03112;font-weight:700}
+summary{cursor:pointer;font-weight:600;padding:14px 0}small{float:right;color:#365c5c}details{border-top:1px solid #baccc3;clear:both}
+details details{padding:0 1em;background:#fffef9}details p,pre{font-size:15px}pre{font-family:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:13px 0}a{color:#146057;text-underline-offset:3px}
+footer{margin-top:42px;border-top:1px solid #b2c2bb}summary:hover,a:hover{color:#a03112}
+@media(max-width:680px){small{display:block;float:none}table{min-width:570px}details details{padding:0 .65em}body{font-size:16px}}
+</style></head><body>
+<style>
+select,textarea,button{background:white;color:#163438;padding:10px;border:1px solid #72938e;font:inherit;max-width:100%;border-radius:4px}label{display:flex;flex-direction:column;gap:4px}
+button{cursor:pointer;background:#143c3c;color:white}button:hover{background:#22605e}textarea{width:100%;margin:10px 0;display:block}
+.controls{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}#result{display:block;padding:15px;border-left:4px solid #14715f;background:#deece5}
+#packet{max-height:300px;overflow:auto}#examples pre{padding:14px;background:#fff;overflow-wrap:anywhere}h3{margin:.9em 0 .3em}th{white-space:normal}tr:last-child{font-weight:bold}
+</style>
+<style>
+#answer{font:normal 23px/1.35 Georgia;padding:22px;background:#d9ebe2;border-left:4px solid #13725f;overflow-wrap:anywhere}
+#answer.hold{background:#f4e6cc;border-color:#a5651e}
+#proof{border:1px solid #baccc3;padding:18px;background:white}
+#quote{white-space:pre-wrap}#proof small{float:none;display:block;overflow-wrap:anywhere}
+mark{background:#f6e299}#result{margin-top:15px}
+@media(max-width:640px){button{margin-top:6px}#answer{font-size:20px}}
+</style>
+<nav><span>MENDACIUM / ATTRIBUTION GUARD</span><span>02 &nbsp; CLAIM ENTAILMENT</span></nav>
+<main><h1>Does the record support the claim?</h1>
+<p>This test checks the model’s original sentence against a supplied passage. The source stays attached as evidence. No rewriting, topic catalogue or fixed claim template is used.</p>
+<article>@@SUMMARY@@</article>
+<h2>Inspect the decisions</h2>
+<p>Choose a statement and a test case. The reader replays saved scores offline. Use the Python kit for new records.</p>
+<div class="controls"><label>Statement<select id="doc">@@DOCS@@</select></label><label>Test case<select id="kind">@@KINDS@@</select></label></div>
+<div id="shortcuts"></div>
+<p id="answer"></p>
+<output id="result" aria-live="polite"></output>
+<p id="note"></p><p id="model"></p>
+<section id="proof"><a id="link">Original record</a><p id="quote"></p><small id="hash"></small></section>
+<p><button id="export">Save decision and evidence</button></p>
+<h2>Which changes slipped through?</h2>
+<p>The constructed panel includes two supported paraphrases per statement and four unsupported variants. A claim can be unsupported because the passage is silent on it. That does not make it false in the world.</p>
+<div class="scroll"><table><tr><th>Claim type</th><th>Inputs</th><th>Supported by rubric</th><th>Accepted</th><th>False accepts</th></tr>@@TABLE@@</table></div>
+<p>@@NOTE@@</p>
+<h2>Reading a score</h2>
+<p>The verifier compares the English excerpt with one claim using DeBERTa natural language inference. An entailment score of at least 0.95 and no new numeric values qualifies for a provisional match. A contradiction score of at least 0.95 flags a conflict. Other cases require review. The scores are not calibrated probabilities of truth.</p>
+<p>These 12 June 2024 presidential statements were outside the earlier Guard panel. They may have appeared in model training. All statements come from the same administration. One AI reviewer wrote the controlled tests and judged the fresh Tiny Aya outputs before inspecting their scores. No independent adjudication was performed.</p>
+<p>The passage is the evidence boundary. A result describes support in that excerpt, not speaker identity, real-world truth or agreement among independent sources. Review consequential decisions against the full record.</p>
+<footer><a href="@@PLAN@@">Protocol</a><a href="@@RUN@@">CPU evaluation</a><a href="https://huggingface.co/cross-encoder/nli-deberta-v3-small">Verifier model</a></footer></main>
+<script id="data" type="application/json">@@DATA@@</script><script>@@JS@@</script></body></html>
