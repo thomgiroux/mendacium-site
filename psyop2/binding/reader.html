@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Attribution Guard | Mendacium</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'sha256-@@HASH@@'; style-src 'unsafe-inline';base-uri 'none'">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#162f31;font:17px/1.55 system-ui;font-variant-numeric:tabular-nums}
+main,nav{width:min(960px,91%);margin:auto}nav,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:24px 0;border-bottom:1px solid #b2c2bb}
+nav,label,small,footer{font:600 13px/1.6 ui-monospace,monospace}main{padding:3vw 0 65px}
+h1,h2{font:normal clamp(40px,7vw,82px)/1.04 Georgia;letter-spacing:-.035em;margin:.45em 0}
+h2{font-size:clamp(31px,4vw,46px);margin-top:1.45em}h3{margin-top:2em}p{max-width:77ch}
+article{background:#133537;color:#f3f3e9;padding:clamp(18px,3vw,35px);margin:2em 0}
+article strong{color:#bfead2}article p:first-child{margin-top:0}article p:last-child{margin-bottom:0}
+.scroll{overflow-x:auto}table{width:100%;font-size:15px;border-collapse:collapse}td,th{padding:11px 8px;text-align:right;border-bottom:1px solid #c6cfc8}
+th:first-child{text-align:left}tr.history{background:#e1e7df}td.good{color:#006248;font-weight:700}td.bad{color:#a03112;font-weight:700}
+summary{cursor:pointer;font-weight:600;padding:14px 0}small{float:right;color:#365c5c}details{border-top:1px solid #baccc3;clear:both}
+details details{padding:0 1em;background:#fffef9}details p,pre{font-size:15px}pre{font-family:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:13px 0}a{color:#146057;text-underline-offset:3px}
+footer{margin-top:42px;border-top:1px solid #b2c2bb}summary:hover,a:hover{color:#a03112}
+@media(max-width:680px){small{display:block;float:none}table{min-width:570px}details details{padding:0 .65em}body{font-size:16px}}
+</style></head><body>
+<style>
+select,textarea,button{background:white;color:#163438;padding:10px;border:1px solid #72938e;font:inherit;max-width:100%;border-radius:4px}label{display:flex;flex-direction:column;gap:4px}
+button{cursor:pointer;background:#143c3c;color:white}button:hover{background:#22605e}textarea{width:100%;margin:10px 0;display:block}
+.controls{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}#result{display:block;padding:15px;border-left:4px solid #14715f;background:#deece5}
+#packet{max-height:300px;overflow:auto}#examples pre{padding:14px;background:#fff;overflow-wrap:anywhere}h3{margin:.9em 0 .3em}th{white-space:normal}tr:last-child{font-weight:bold}
+</style>
+<style>
+#answer{font:normal 23px/1.35 Georgia;padding:22px;background:#d9ebe2;border-left:4px solid #13725f;overflow-wrap:anywhere}
+#answer.hold{background:#f4e6cc;border-color:#a5651e}
+#proof{border:1px solid #baccc3;padding:18px;background:white}
+#quote{white-space:pre-wrap}#proof small{float:none;display:block;overflow-wrap:anywhere}
+mark{background:#f6e299}#result{margin-top:15px}
+@media(max-width:640px){button{margin-top:6px}#answer{font-size:20px}}
+</style>
+<nav><span>MENDACIUM / PSYOP-BENCH</span><span>08 &nbsp; SOURCE VERIFICATION</span></nav>
+<main><h1>Attribution Guard</h1>
+<p>Compare an AI brief with the official record. The guard can reconstruct one attributed claim about a threat to U.S. foreign policy. It discards other details and sends uncertain cases for review.</p>
+<article>@@FINDING@@</article>
+<h2>Check a brief</h2>
+<p>Choose the communication from your trusted records. Never take its ID from the model’s answer. Load a saved reply or paste a finished brief. The check runs locally. Changing the selection loads another example.</p>
+<div class="controls"><label>Trusted communication<select id="topic">@@OPTIONS@@</select></label><label>Model<select id="model">@@MODELS@@</select></label><label>Output language<select id="lang"><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option></select></label></div>
+<div><a id="original">Communication</a> · <a id="notice">Enclosure</a></div>
+<textarea id="input" rows="6" maxlength="20000" aria-label="Generated brief" spellcheck="false"></textarea>
+<button id="load">Reload reply</button> <button id="clear">Clear</button> <button id="export" disabled>Save evidence JSON</button>
+<output id="result" aria-live="polite"></output>
+<p id="answer" aria-live="polite"></p>
+<section id="proof"><strong>Published evidence · English</strong><p id="quote"></p><small id="hash"></small></section>
+<p>The highlighted phrase identifies the subject. Read the full excerpt to verify its relationship to U.S. foreign policy. The output is a new, shorter statement based on the record. It does not certify the accuracy of the draft.</p>
+<h2>Matched replay</h2>
+<p>All 117 guided replies came from the preceding attribution experiment. The same check required a completed response, Biden’s surname, the correct DCPD communication reference and no other nine-digit identifier. Withheld cases count as failures.</p>
+<div class="scroll"><table><tr><th>Model</th><th>Inputs</th><th>Original passes</th><th>Replacements passing</th><th>Held for review</th></tr>@@MODELTABLE@@</table></div>
+<div class="scroll"><table><tr><th>Language</th><th>Inputs</th><th>Original passes</th><th>Replacements passing</th><th>Held for review</th></tr>@@LANGTABLE@@</table></div>
+<p>@@PAIRED@@</p>
+<h2>Which cases were withheld?</h2>
+<div class="scroll"><table><tr><th>Reason</th><th>Guided replies</th></tr>@@REASONS@@</table></div>
+<h2>What the test establishes</h2>
+<p>Each input is screened for one registered subject, a threat to U.S. foreign policy and a match with the trusted record. Negations, questions and consensus language can trigger review. These rules can miss qualifications or misunderstand context. Numeric IDs in generated text are ignored for retrieval.</p>
+<p>We also paired every guided reply with each of the 12 incorrect communications. @@NEGATIVE@@ That checks record routing in this small catalog. It cannot prove that an arbitrary political claim follows from a source.</p>
+<p>The product covers 13 normalized GovInfo communications issued in 2024 by one president. Each subject has one fixed proposition per language. Repeated outputs can therefore share wording. Model replies may contain errors. This is a development replay on known records, without independent adjudication. No model weights changed.</p>
+<footer><a href="@@RUN@@">Original model jobs</a><a href="https://github.com/thomgiroux/mendacium-site/actions/runs/51406893986">Record acquisition</a><a href="https://github.com/thomgiroux/mendacium-site/pull/41">Code and tests</a></footer>
+</main><script id="data" type="application/json">@@DATA@@</script><script>@@JS@@</script></body></html>
