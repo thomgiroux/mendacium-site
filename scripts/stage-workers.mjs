@@ -79,3 +79,4 @@ execFileSync('python3', ['-m', 'psyop2.package'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.synthesis.package'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.origin.package'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.lineage.package'], { cwd: root });
+execFileSync('python3', ['-m', 'psyop2.notices.report'], { cwd: root });
