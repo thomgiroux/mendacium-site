@@ -30,3 +30,28 @@ class Design(unittest.TestCase):
         self.assertEqual(len(r),3)
         with self.assertRaises(ValueError):
             shortlist([x])
+
+    def test_receipt(self):
+        from psyop2.lineage.score import evaluate
+        a,data,result=evaluate()
+        self.assertEqual(len(a),192)
+        self.assertEqual(len(data),768)
+        for key,n in [('lexical',77),('semantic',80),('hybrid',93)]:
+            s=result[key]
+            self.assertEqual(s['all']['top1']*128,n)
+            self.assertLessEqual(s['dev']['fp']*10,s['dev']['negatives'])
+            self.assertEqual(s['all']['positives'],128)
+            self.assertEqual(s['all']['negatives'],384)
+            self.assertEqual(s['cross']['n'],64)
+            self.assertEqual(s['words']['n'],64)
+        h=result['hybrid']['all']
+        self.assertEqual((h['tp'],h['fp'],h['alt']),(38,41,16))
+        different=[r for r in data if r['topic']>=4 and {r['a'],r['b']} in ({'A','C'},{'C','D'})]
+        self.assertEqual(len(different),128)
+        self.assertEqual(sum(r['hybrid']>=result['hybrid']['threshold'] for r in different),5)
+
+    def test_combination(self):
+        x=['A council of 12 voted', 'A council of 13 voted']
+        r=shortlist(x,[[1,.7],[.7,1]])[0]
+        self.assertAlmostEqual(r['hybrid'],.42+.4*r['lexical']-.25,places=5)
+        self.assertEqual(grams('École'),grams('E\u0301COLE'))

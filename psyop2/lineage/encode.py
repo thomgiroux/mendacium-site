@@ -48,7 +48,11 @@ if __name__=='__main__':
         archive=load()
         index={k:i for i,k in enumerate(archive)}
         texts=[v['text'] for v in archive.values()]
-        info=download(Path(d))
+        receipt=Path(__file__).with_name('scores.json')
+        pin=json.loads(receipt.read_bytes()) if receipt.exists() else {}
+        info=download(Path(d),pin.get('revision'))
+        if pin and any(info[k]!=pin[k] for k in info):
+            raise ValueError('Weights changed')
         m=matrix(Path(d),texts)
         scores=[m[index[a]][index[b]] for a,b in pairs()]
         info.update(suite=digest(texts),scores=scores)
