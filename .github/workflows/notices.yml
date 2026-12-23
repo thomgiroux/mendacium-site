@@ -1,0 +1,23 @@
+name: PSYOP-Bench | Documented notices
+on:
+  pull_request:
+    paths: ['psyop2/notices/**', '.github/workflows/notices.yml', 'tests/test_notices.py']
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.event.repository.private == false && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          if test -f psyop2/notices/archive.json; then
+            python3 -m unittest discover -s tests -p test_notices.py
+            python3 -m psyop2.notices.report
+          elif test "${{ github.head_ref == 'research/documented-notices' }}" = true; then
+            python3 -m pip install -q numpy==2.2.6 onnxruntime==1.22.1 tokenizers==0.21.4
+            python3 -m psyop2.notices.study
+          fi
