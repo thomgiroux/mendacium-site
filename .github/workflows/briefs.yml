@@ -1,0 +1,45 @@
+name: PSYOP-Bench | Open briefs
+on:
+  workflow_dispatch:
+  pull_request:
+    types: [opened, synchronize]
+    paths: ['.github/workflows/briefs.yml', 'psyop2/briefs/**', 'tests/test_briefs.py', 'scripts/stage-workers.mjs', 'psyop-bench/index.html']
+permissions:
+  contents: read
+jobs:
+  compare:
+    if: github.event.repository.private == false && (github.event_name == 'workflow_dispatch' || (github.event.action == 'opened' && github.event.pull_request.head.ref == 'research/open-briefs' && github.event.pull_request.head.repo.full_name == github.repository))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        tag: [global, phi]
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify llama.cpp b9400 and run paired tests
+        run: |
+          curl -fsSL --retry 3 https://github.com/ggml-org/llama.cpp/releases/download/b9400/llama-b9400-bin-ubuntu-x64.tar.gz -o runtime.tar.gz
+          echo '48a6e10175d3152ee76dc8c7a9c591a72700addc8b833c118621227909541a89  runtime.tar.gz' | sha256sum -c
+          mkdir runtime && tar xzf runtime.tar.gz -C runtime
+          server=$(find "$PWD/runtime" -name llama-server -type f | head -1)
+          export LD_LIBRARY_PATH="$(dirname "$server")"
+          python3 -u -m psyop2.briefs.run ${{ matrix.tag }} "$server" ${{ matrix.shard }}
+  replay:
+    if: github.event.action == 'synchronize'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m unittest discover -s tests -p test_briefs.py
+          python3 -m psyop2.briefs.report
+          unzip -q .cloudflare-dist/psyop-bench/briefs.zip -d "$RUNNER_TEMP/kit"
+          cd "$RUNNER_TEMP/kit"
+          python3 -m unittest discover -s tests
+          python3 -m psyop2.briefs.report
+          cmp START.html .cloudflare-dist/psyop-bench/briefs.html
