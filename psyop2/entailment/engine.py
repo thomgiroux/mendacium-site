@@ -74,3 +74,26 @@ def decide(premise,claim,scores,complete=True):
     if nums(claim)-nums(premise):
         return 'review'
     return 'supported'
+
+# Exploratory safeguard added after the original run. Only explicit percentages
+# with a preceding subject are supported. Ambiguous phrasing goes to review.
+def percent_context(text):
+    text=text.casefold()
+    for m in re.finditer(r'(?<![\d.])(\d+(?:\.\d+)?)\s*(?:%|per\s*cent\b)',text):
+        clause=re.split(r'[,;:.!?\n]|\b(?:and|while|but|whereas)\b',text[:m.start()])[-1]
+        stops=set('a an the in for of by to since has have had was were is are at up down fell falls rose grew declined increased decreased dropped dropped reported overall from about around almost nearly over under more than did'.split())
+        words=[x for x in re.findall('[a-z]+',clause) if x not in stops]
+        yield m[1],words[-5:]
+
+def percentage_review(premise,claim):
+    sources=list(percent_context(premise))
+    for value,words in percent_context(claim):
+        candidates=[tokens for n,tokens in sources if n==value]
+        if not words or len(candidates)!=1:
+            return True
+        # A generic noun shared across groups is insufficient on its own.
+        common=set(words)&set(candidates[0])
+        if not common or any(w in premise.lower().split() and w not in candidates[0]
+                             for w in words if w not in {'decline','increase','reduction','growth','decrease'}):
+            return True
+    return False

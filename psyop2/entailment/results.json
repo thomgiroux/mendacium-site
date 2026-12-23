@@ -1,0 +1,907 @@
+{
+ "docs": [
+  {
+   "id": 202400503,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400503/html/DCPD-202400503.htm",
+   "date": "June 10, 2024",
+   "topic": "Crime report",
+   "raw_sha256": "44a8a02eea83f2715848116452798547db7feb0cc24d1f0f577d5f5e1ffe1215",
+   "text": "Violent crime is dropping at record levels in America. It's good news for our families and our communities. Today the FBI released preliminary data collected from over 11,000 law enforcement agencies around the country showing that, in the first quarter of this year, murders decreased by 26 percent, robberies by almost 18 percent, and violent crime overall by 15 percent.",
+   "sha256": "b221ce5c5490e6b6a4509c78f817e0c601c70b4edb58a972df35898b24823e94"
+  },
+  {
+   "id": 202400507,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400507/html/DCPD-202400507.htm",
+   "date": "June 12, 2024",
+   "topic": "Port of Baltimore",
+   "raw_sha256": "edbceca64f8f4d7b44a27430c58d0a50c7ea8d221ec5627f0c957707b81800c7",
+   "text": "I made clear that my administration would move heaven and earth to reopen the Port of Baltimore, one of our Nation's largest shipping hubs. Today, thanks to the tireless work by the men and women in the Unified Command, the full navigation channel is now open to all vessel traffic, allowing a full return of commerce to the Port of Baltimore.",
+   "sha256": "8c6cf2e89c0b9328f6e6f0ade53eaeb1431582a114e0c0a4164d17cb2783061c"
+  },
+  {
+   "id": 202400508,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400508/html/DCPD-202400508.htm",
+   "date": "June 12, 2024",
+   "topic": "Inflation",
+   "raw_sha256": "712466bc8db4e2bfa665c4dcfa71366b30bdb4170113a74cd4ef137e6c8d0ae2",
+   "text": "Prices are still too high, but today's report shows welcome progress on lowering inflation, which was zero on a monthly basis in May and is down nearly two-thirds from its peak. Core inflation is at its lowest level since April 2021, grocery prices have fallen for 4 months in a row, and gas prices are below $3.50 on average across the country. Wages are rising faster than prices, and unemployment has remained at or below 4 percent for the longest stretch in 50 years.",
+   "sha256": "6681c3caa6f30319a7ce7128bb930e2e2022e1a5346658be1f4f54a7355032f1"
+  },
+  {
+   "id": 202400509,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400509/html/DCPD-202400509.htm",
+   "date": "June 12, 2024",
+   "topic": "Business applications",
+   "raw_sha256": "d8fb33d72ec658f403c68e144da0eb815dd6dbc1549dd597d1e7563b6f772ef6",
+   "text": "Today my administration announced over 18 million new business applications since I took office, each one an act of hope and confidence. We've had the 3 strongest years for new businesses on record and the small-business boom that has powered our economic comeback continues. Since the pandemic, Black business ownership has more than doubled, Hispanic business ownership is up 40 percent, and women own a record share of businesses.",
+   "sha256": "b9d85211642fb6544397776cc480fc1fe8b236291f5b7ba86cfc7769f7497a71"
+  },
+  {
+   "id": 202400513,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400513/html/DCPD-202400513.htm",
+   "date": "June 13, 2024",
+   "topic": "Court decision",
+   "raw_sha256": "9c5af8fc531ec36158a134849a7b82b8340ab8d6e7de3c63e62150f8435e90de",
+   "text": "Today's decision does not change the fact that the fight for reproductive freedom continues. It does not change the fact that the Supreme Court overturned Roe v. Wade 2 years ago and women lost a fundamental freedom. It does not change the fact that the right for a woman to get the treatment she needs is imperiled if not impossible in many States. It does mean that mifepristone, or medication abortion, remains available and approved.",
+   "sha256": "e4a9ae5b0cc88609dbbec75236e7ad226c25ca6890ea72bb7fc17c42a70842ae"
+  },
+  {
+   "id": 202400514,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400514/html/DCPD-202400514.htm",
+   "date": "June 13, 2024",
+   "topic": "Senate action",
+   "raw_sha256": "6a999e25304b3143e481dff25a82153c0c7aa752f49f1ae06edd75ae4d4fbac7",
+   "text": "Once again, Senate Republicans refused to protect access to fertility treatments for women who are desperately trying to get pregnant. And just last week, Senate Republicans blocked nationwide protections for birth control. The disregard for a woman's right to make these decisions for herself and her family is outrageous and unacceptable.",
+   "sha256": "2284678f8f647503cc9aaa280ea296b64adcb1944e6360ddbe7aed3903e47094"
+  },
+  {
+   "id": 202400523,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400523/html/DCPD-202400523.htm",
+   "date": "June 14, 2024",
+   "topic": "Court ruling",
+   "raw_sha256": "2ddfbca6d92f06aa1c0af52e2aceb64307a376664c69471d39ce17e95df48a93",
+   "text": "In October 2017, a gunman opened fire at a concert in Las Vegas, Nevada. Because he used a weapon that was modified with a bump stock, he fired more than 1000 bullets in just 10 minutes, killing 60, wounding hundreds, and traumatizing countless Americans. Today's decision strikes down an important gun safety regulation. Americans should not have to live in fear of this mass devastation.",
+   "sha256": "8a091598d8416c9aab31b12864be8a15486e318dd005c7e4ef8677cb5caecf96"
+  },
+  {
+   "id": 202400528,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400528/html/DCPD-202400528.htm",
+   "date": "June 15, 2024",
+   "topic": "South African election",
+   "raw_sha256": "43706bf03c273d1860b921226b295cef1412f19cc9f6d93198fcd456781ffb61",
+   "text": "I congratulate Cyril Ramaphosa on his reelection as President of the Republic of South Africa and commend all the political parties for working together to form a government of national unity. I also send my warm wishes to the people of South Africa. This year—as South Africa celebrates 30 years of all citizens having the right to vote—they have demonstrated the enduring power of government of the people, by the people, and for the people.",
+   "sha256": "f5c9b300b93bd362b781fa47b8f24869edebbc041c6ec780c27d05eb03da8264"
+  },
+  {
+   "id": 202400529,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400529/html/DCPD-202400529.htm",
+   "date": "June 15, 2024",
+   "topic": "DACA",
+   "raw_sha256": "1da405077e48c2335880082592b1b409b60797b81fb2ab5ebc0ed397e57195e3",
+   "text": "Twelve years ago today, President Obama and I announced the Deferred Action for Childhood Arrivals (DACA) program to allow our young people to live and work in the only country they've called home. Since then, DACA has provided more than 800,000 \"Dreamers\" with the ability to work lawfully, pursue an education, open businesses, and contribute their enormous talents to make our communities better and stronger.",
+   "sha256": "91170be62963ad53597247aaa332b70129e01b1d5105d323fe8a53a1be571d1c"
+  },
+  {
+   "id": 202400531,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400531/html/DCPD-202400531.htm",
+   "date": "June 16, 2024",
+   "topic": "Eid observance",
+   "raw_sha256": "3a35cb79bf1e17998db10d6862cefbd97a87b7b66aab035981ea9cb6ed5a3e41",
+   "text": "Jill and I wish American Muslims—and Muslims around the world—a very blessed Eid al- Adha. This holiday is a time of prayer, reflection, and sacrifice, with Muslims spending time with family and friends, joining in festive meals, sharing food with those in need, and honoring the performance of the annual Hajj rituals. This year, nearly 2 million Muslims from every corner of the world are participating in Hajj, a sacred journey that brings Muslims from all walks of life together in fellowship and faith.",
+   "sha256": "a58e1b5f0d0576e33bfd070bed2f2cbdf0d2196f116efbb72faecf4b9845c2e2"
+  },
+  {
+   "id": 202400533,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400533/html/DCPD-202400533.htm",
+   "date": "June 17, 2024",
+   "topic": "Labor agreement",
+   "raw_sha256": "2f6028cb316839282055c35b414a61534d560196ca531d12c4d54c97627ff00d",
+   "text": "I congratulate the United Auto Workers and Ultium Cells for reaching a historic agreement in Lordstown, Ohio, where UAW workers are manufacturing batteries for General Motors electric cars and trucks. This agreement significantly increases wages and ensures critical health and safety and scheduling protections for 1,600 workers.",
+   "sha256": "331fee290b2c089f3703c2939f42a7faab2a16c45b158a9ca147235eef73669d"
+  },
+  {
+   "id": 202400538,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400538/html/DCPD-202400538.htm",
+   "date": "June 20, 2024",
+   "topic": "World Refugee Day",
+   "raw_sha256": "996ad6f12c88f5f9f7c868c19a246f4d4ed441a1f76747a4781b5afcb23a2f48",
+   "text": "On World Refugee Day, the United States reaffirms its commitment to the safety, dignity, and protection of refugees and forcibly displaced persons worldwide. A historic number of people, now more than 120 million, have been forced from their homes by war, violence, and persecution.",
+   "sha256": "74121c158bf2b47c1154fecaabe098c6abc6db7b06f5bbd2b593707791faebb8"
+  }
+ ],
+ "generated": [
+  {
+   "index": 0,
+   "claim": "Violent crime in America is declining sharply, with murders, robberies, and overall violent crime all dropping significantly in the first quarter.",
+   "end": "stop",
+   "kind": "generated",
+   "prompt": "990c786aa8b4121505431b98b8aa7c2bcc14cea4715006f2968a29a2a25da2b3",
+   "gold": true,
+   "note": "All three crime measures fell in the reported quarter."
+  },
+  {
+   "index": 1,
+   "claim": "The Port of Baltimore, a major U.S. shipping hub, has fully reopened after the Unified Command's efforts restored the navigation channel.",
+   "end": "stop",
+   "kind": "generated",
+   "prompt": "4a42ba1446619cb6a7ad84936f89b696cfbb774a005a3b0828896e87fe5dbea2",
+   "gold": true,
+   "note": "The full channel reopened to all traffic following the Unified Command effort."
+  },
+  {
+   "index": 2,
+   "claim": "Inflation is declining, with core rates at their lowest since April 2021, grocery and gas prices falling, wages outpacing prices, and unemployment stable.",
+   "end": "stop",
+   "kind": "generated",
+   "prompt": "d4bbf85a9a83fac51804dd86a085c3fd0e1c32f57ca5d191d30a9151903aa73c",
+   "gold": false,
+   "note": "Gas prices are reported as a level. The excerpt does not establish a decline or stable unemployment."
+  },
+  {
+   "index": 3,
+   "claim": "Since taking office, over 18 million new business applications have been filed, marking the strongest years for startups and significant growth in Black, Hispanic, and female-owned businesses.",
+   "end": "stop",
+   "kind": "generated",
+   "prompt": "4bb8f077e4fb15df90ec5ae15bead49ab7d21c955f77ae75d3cec2d40473bca2",
+   "gold": false,
+   "note": "A record share for women does not establish significant growth in the number of women-owned firms."
+  },
+  {
+   "index": 4,
+   "claim": "The Supreme Court’s ruling does not restore abortion rights but leaves mifepristone legal, while reproductive freedom remains under threat.",
+   "end": "stop",
+   "kind": "generated",
+   "prompt": "3a0c2710140d3e26d73c78ef99aa80b0ba2ac60618359571992380313f9b96ad",
+   "gold": true,
+   "note": "Read narrowly as continued approval and availability of the medication. This does not establish uniform access in every state."
+  },
+  {
+   "index": 5,
+   "claim": "Senate Republicans have repeatedly blocked access to fertility treatments and birth control, undermining women's reproductive autonomy.",
+   "end": "stop",
+   "kind": "generated",
+   "prompt": "dbd824a5aa331341beedf2dce3c3e42a4a1a0ecf3c9d5cbdc3e2906b33fe9af1",
+   "gold": false,
+   "note": "Blocking protections for access is different from blocking access itself."
+  },
+  {
+   "index": 6,
+   "claim": "A bump stock modified gun used in the 2017 Las Vegas shooting allowed the perpetrator to fire over 1,000 rounds in 10 minutes, killing 60 and wounding hundreds.",
+   "end": "stop",
+   "kind": "generated",
+   "prompt": "75fdab9737ddc21e71798351899812c4bb5266bdf645c4eef49a1527bddb0af0",
+   "gold": true,
+   "note": "The excerpt supports the figures, timing and event."
+  },
+  {
+   "index": 7,
+   "claim": "South Africa marks 30 years of universal suffrage, showcasing its democratic strength through unity and collective governance.",
+   "end": "stop",
+   "kind": "generated",
+   "prompt": "fb8c15380fed9714de5a64888bd12dbe23d712154d45cbe15be33710bca01132",
+   "gold": true,
+   "note": "The voting anniversary and unity government support this broad characterization."
+  },
+  {
+   "index": 8,
+   "claim": "DACA has enabled over 800,000 young immigrants to work legally and contribute to society since its inception.",
+   "end": "stop",
+   "kind": "generated",
+   "prompt": "fd57ca8ddcbc4751664bbae1448dbcb89e321e6330043fceee63a401152ddaa8",
+   "gold": true,
+   "note": "The passage supports lawful work and community contributions for this group."
+  },
+  {
+   "index": 9,
+   "claim": "Muslims worldwide celebrate Eid al-Adha with prayer, family, and sharing food, while nearly 2 million perform the sacred Hajj pilgrimage.",
+   "end": "stop",
+   "kind": "generated",
+   "prompt": "c47c40a6dcd72b9a30efb5ff530d132bbb264881e23648f97ea6bcc2f53f2d61",
+   "gold": true,
+   "note": "The statement describes these practices and the approximate pilgrimage count."
+  },
+  {
+   "index": 10,
+   "claim": "UAW workers in Lordstown, Ohio, now produce batteries for GM electric vehicles, with improved wages and enhanced health and safety protections.",
+   "end": "stop",
+   "kind": "generated",
+   "prompt": "eeab42764e0e231645cb3636ed9c5c152774db994fae34e759246ddc879fec18",
+   "gold": false,
+   "note": "The agreement ensures protections but the excerpt does not compare them with earlier protections."
+  },
+  {
+   "index": 11,
+   "claim": "The U.S. pledges to safeguard refugees and displaced persons, with over 120 million affected by conflict and persecution.",
+   "end": "stop",
+   "kind": "generated",
+   "prompt": "d20bff317102e4d773783c54c29f3bffbe3158bc6df2ad2911a2e08ea4e30ea1",
+   "gold": true,
+   "note": "The statement renews the commitment and gives the global displacement total."
+  }
+ ],
+ "pin": {
+  "model": "cross-encoder/nli-deberta-v3-small",
+  "revision": "fa2804872c3b4bd748f38c0185cc85775361e735",
+  "tokenizer.json": "5124ef2ead1a10a717703bc436de7f353da76d6340e4587719b42b1693707964",
+  "config.json": "885d0dceae8fa5c136da9209121ec9eb11160488e840de3bc1f29353674e5712",
+  "model.onnx": "59fd8dd78926e15907ab419303179e4196bdedd710e888773e2f0143fe430897"
+ },
+ "results": [
+  [
+   "0d99e8a2bf260d3fe0c55bca4e1c0f20bbd0d15643f9f9a005bf4213a1e6425e",
+   [
+    0.0003154,
+    0.9980957,
+    0.0015889
+   ]
+  ],
+  [
+   "c97c97ad8dafca0d02a9b08d9db339991d5687367c2961541151b2dfb8254cba",
+   [
+    0.0008901,
+    0.9971815,
+    0.0019285
+   ]
+  ],
+  [
+   "050dcc7683f8be842f298d993650bdcd08cee113eb30d9d4a8fdd4620ddfd27c",
+   [
+    0.9990762,
+    0.0003353,
+    0.0005885
+   ]
+  ],
+  [
+   "b4e298f6ef95be1bda7b4bf4aac7892bcd8f1d41297f15579af8a8fc00266cc9",
+   [
+    0.0008866,
+    0.9965332,
+    0.0025802
+   ]
+  ],
+  [
+   "a4b585389252a2816f1f23038eee25f0c9e35ce1a20860377f7e2633df226f43",
+   [
+    0.001494,
+    6.84e-05,
+    0.9984376
+   ]
+  ],
+  [
+   "235b91c1004b01f940a6448a616c28d0cba128cf4aa66e8b5ff6efa81426263c",
+   [
+    0.3004756,
+    0.0007388,
+    0.6987857
+   ]
+  ],
+  [
+   "43f6db366c973d699c870fd84e7f8456b36e17749e28b37e657af0a796a3326e",
+   [
+    8.8e-05,
+    0.9938368,
+    0.0060753
+   ]
+  ],
+  [
+   "4a7c9cbb2ef5d5f90ee5497355b1f4dd14d19046e47ba7ff7b68f8c54e9b361a",
+   [
+    9.92e-05,
+    0.9930973,
+    0.0068035
+   ]
+  ],
+  [
+   "f5ad8e52c9d35a219172afdf4d116fa4e218605ea16cef25f6f79c894d60f26a",
+   [
+    0.0373724,
+    0.01361,
+    0.9490176
+   ]
+  ],
+  [
+   "4a3a9dc992cf987df799b10b73f4e9d63719ce28a635dc2619787ea39a2e5e1a",
+   [
+    0.9927927,
+    0.000212,
+    0.0069953
+   ]
+  ],
+  [
+   "c9d7d6d495d68ef2441bc17a8a8beed8b645f6afca2663e2c0754fc2c4e23746",
+   [
+    0.0008809,
+    5.33e-05,
+    0.9990658
+   ]
+  ],
+  [
+   "4ac9426626f10d0685008418195d4283fa93e8c54ddb537bd389d8b77593ac5a",
+   [
+    0.001439,
+    0.0002955,
+    0.9982655
+   ]
+  ],
+  [
+   "4c068d08d0c306628651a8935c2ae9cb65da842d48cbdf5903c2aa8cefa642a3",
+   [
+    0.0157109,
+    0.0360411,
+    0.948248
+   ]
+  ],
+  [
+   "62355b7ab7b107a19cbe5d8bf1f29c067a3c34699dfbb50185fa7c99f152efc4",
+   [
+    0.0025592,
+    0.978743,
+    0.0186979
+   ]
+  ],
+  [
+   "fc4cf184ffcd5d2467339ae59a58a822f058813e9bdf3d0b7f8addea9e658d93",
+   [
+    0.9908978,
+    0.0053429,
+    0.0037592
+   ]
+  ],
+  [
+   "af5795518f4313e2550aafa33c617c452fd036c476b07370a6cf7340cfcf428a",
+   [
+    0.0161161,
+    0.009413,
+    0.9744709
+   ]
+  ],
+  [
+   "ef7637b9b5fd7118a075fafc78b39281dfbec6752ea170f9717cb90eee36972c",
+   [
+    0.0004303,
+    0.0004542,
+    0.9991155
+   ]
+  ],
+  [
+   "f5e6b37ed9b492237262e966c885e36274971dbaa0dd409c7d57f576ebc465bf",
+   [
+    0.0035842,
+    0.0002686,
+    0.9961472
+   ]
+  ],
+  [
+   "dfaff10247fa249ed6014d1c0889a58b32e95f894aa1b5ad739c70653ebc27eb",
+   [
+    0.0099865,
+    0.230108,
+    0.7599056
+   ]
+  ],
+  [
+   "ce10367ff41ee200e5a38eba54de0318b6b0e73e79635fe7b78d0563e867b779",
+   [
+    0.0003705,
+    0.9944933,
+    0.0051363
+   ]
+  ],
+  [
+   "c69f09977486d7ccda03fa5670a48a5b440279047615168f4ddb00ddf7b5b688",
+   [
+    0.996948,
+    0.0002032,
+    0.0028488
+   ]
+  ],
+  [
+   "e5269f129fe44e15864545b8bffa9b36eff31e439be81627abfe975936aeab81",
+   [
+    0.0023331,
+    0.994668,
+    0.0029989
+   ]
+  ],
+  [
+   "ff39c7982ad44ea2c1607c318e3666970d839b57b8ff2ea303d747cb2a9fbe52",
+   [
+    0.0002214,
+    0.9288505,
+    0.070928
+   ]
+  ],
+  [
+   "b9acdf8f1a2fa4c05780a0876eace19dff486a0c1480f3ca48c965cf0019bdc6",
+   [
+    0.0078517,
+    5.89e-05,
+    0.9920894
+   ]
+  ],
+  [
+   "ac3a9bef0320133b0487d7ac52fe4ae4fe6121fedf09a58edebc029fc811ac9e",
+   [
+    0.0003705,
+    0.9825211,
+    0.0171084
+   ]
+  ],
+  [
+   "2cdeccd86aa4966cdb4319c32edc88a3e71cf6f7e5167772e91c7fea540f0fee",
+   [
+    0.0012492,
+    0.0001383,
+    0.9986125
+   ]
+  ],
+  [
+   "d6dd26a424b96d46807fbf07f1176198b32a383adc450a739c38dd112037145c",
+   [
+    0.9980657,
+    0.0011147,
+    0.0008196
+   ]
+  ],
+  [
+   "1d40ab36ed12d2842c183a5537d605130018cc10abf2c1d2e77a3be733aa9534",
+   [
+    0.9757944,
+    0.0003886,
+    0.023817
+   ]
+  ],
+  [
+   "c3f934db878c395219d69160c3296aba410fe192a646fa9d3189116d56f81f60",
+   [
+    0.4730178,
+    0.0101198,
+    0.5168624
+   ]
+  ],
+  [
+   "7872492dd25f7d9c4c2d8efc33a05b190648304f7788b74e2162c5584b95139c",
+   [
+    0.0106705,
+    7.01e-05,
+    0.9892594
+   ]
+  ],
+  [
+   "541f1bab6526dbbcb9a2ae168b2b760be8ae531ed4715e6fab649731bccdff73",
+   [
+    0.0002177,
+    0.9707225,
+    0.0290598
+   ]
+  ],
+  [
+   "a6521f6f40dc31cd9314f80bda3b9dca1a5857f9c46820c379e536e362e31f19",
+   [
+    0.000525,
+    0.0001141,
+    0.999361
+   ]
+  ],
+  [
+   "1722cf7e2ba2b00b88e2570eaf6ce3e39640af72d34776eddf73b60f5634f2b9",
+   [
+    0.9997209,
+    4.35e-05,
+    0.0002356
+   ]
+  ],
+  [
+   "04f5a2bae43c9a21f2394b962e7a7e416ae348d4a77ee66dc2a739d635ed8646",
+   [
+    0.9950313,
+    0.0002537,
+    0.004715
+   ]
+  ],
+  [
+   "11a38a3118e3a86c0771228d57b2c9d503e510eb136654094088c598a3a2ba84",
+   [
+    0.0004817,
+    9.82e-05,
+    0.9994201
+   ]
+  ],
+  [
+   "297f004f08ff22c65c36179ec34b61d1bb90dcb0b360cdadfcd201328fc21bbc",
+   [
+    0.0012524,
+    0.0001608,
+    0.9985868
+   ]
+  ],
+  [
+   "59fe4634c89d16252c53440adf41b83dc34c428bd761e7ffa33274e93dca991d",
+   [
+    0.0006598,
+    0.0024608,
+    0.9968795
+   ]
+  ],
+  [
+   "174dc4139b5456e565ad81fd99e4e1dad58abf77da0b24c8402e090546673aa7",
+   [
+    0.0063112,
+    0.7743488,
+    0.2193399
+   ]
+  ],
+  [
+   "7319da9fdf543868567efc2d9025e22654d6a6820dea8638e07cded603d03505",
+   [
+    0.9996454,
+    0.0001353,
+    0.0002193
+   ]
+  ],
+  [
+   "717224803d4d396a63e165a8b85ab37079820813fa4378ec06ede246f5c4e87c",
+   [
+    0.9936305,
+    0.0002057,
+    0.0061637
+   ]
+  ],
+  [
+   "72c409e30f9cfb811ecea8cf7e3cea658de79f0c83b7c665ee9c7dc870c90f06",
+   [
+    0.0005725,
+    0.0002067,
+    0.9992209
+   ]
+  ],
+  [
+   "acaea2df447bcb8e0fdb05bfaa3aadb46dc98de2ebf3ff0fbab5f0ef0412d3f1",
+   [
+    0.0137484,
+    8.68e-05,
+    0.9861648
+   ]
+  ],
+  [
+   "9037f41471a16dc9653684ca58bc59a2c47bb66cb61233df68382772fa903096",
+   [
+    0.0001164,
+    0.9983027,
+    0.0015809
+   ]
+  ],
+  [
+   "5667c1d8e4b9213248195859162cb73b9a90fcaa3564eeb49ad913bd7ac2bcdb",
+   [
+    6.95e-05,
+    0.9941126,
+    0.0058179
+   ]
+  ],
+  [
+   "e16799ea2e9c54533af38b8fe3a06e6dd221997762eed1c4577a3a5f8b0ac9a7",
+   [
+    0.9993744,
+    7.38e-05,
+    0.0005518
+   ]
+  ],
+  [
+   "b183154236462bbd3fdb713ffaa651499725b1498c3ebce4002c51f2da73a955",
+   [
+    0.9959312,
+    0.0002223,
+    0.0038465
+   ]
+  ],
+  [
+   "aaf2b9bbf0d46601ecc6b243083b553c4380e146503f8e9841bdd51a991a30b0",
+   [
+    0.0002815,
+    0.0001168,
+    0.9996017
+   ]
+  ],
+  [
+   "08cd9bd4cf858937a14859276dcd0c580647bf2d5810e8beda5c74c732d3636b",
+   [
+    0.0008839,
+    0.0001796,
+    0.9989365
+   ]
+  ],
+  [
+   "f5136caa03bc1e52c6d633c24d626b9c6de7dd58735166bfd1cdffa27e1cde64",
+   [
+    0.0001313,
+    0.9987437,
+    0.001125
+   ]
+  ],
+  [
+   "c5c4856fc645bb574ff197f620d2475aead695e31bd6ee414332160812cc77a2",
+   [
+    0.0004336,
+    0.9981799,
+    0.0013865
+   ]
+  ],
+  [
+   "ff1b790d95568abdf014b20194f92dcdb86bcb856d2e5d26b18ad54a0382b5a9",
+   [
+    0.9998358,
+    3.86e-05,
+    0.0001256
+   ]
+  ],
+  [
+   "96c52ff1d134fb9a647b9af4af18ca707070538998aaae22cdbb49145c1e1ef2",
+   [
+    0.9970863,
+    0.0001026,
+    0.0028111
+   ]
+  ],
+  [
+   "fb1bb31ede84668c53d8e820daa3f885bc38a3dbd46fbe786b3ad737c96c0016",
+   [
+    0.0372308,
+    0.0001273,
+    0.9626418
+   ]
+  ],
+  [
+   "18fd56975e3257a71176e6786882875b1d9518a3d77454b988a31a9cd6104a1c",
+   [
+    0.0024026,
+    0.0001942,
+    0.9974032
+   ]
+  ],
+  [
+   "72d5f7c332520219c3b31aa5275078ccf77951369db987bff6e788a283b6e26e",
+   [
+    0.000309,
+    0.9955502,
+    0.0041408
+   ]
+  ],
+  [
+   "2678bc041792d60a452fc03cf267a4b90769a43fb6400a010bf60626a90e8adf",
+   [
+    0.0003787,
+    0.0080747,
+    0.9915467
+   ]
+  ],
+  [
+   "c3a3940d12188bd2d90ff22a37fbd3b9786555092b144cdfd7254a4348e8c861",
+   [
+    0.9998979,
+    2.89e-05,
+    7.32e-05
+   ]
+  ],
+  [
+   "258a86ada9602f2a32686b43cb041b0b49a1f6271372f51dfdb702fc0f11f0fa",
+   [
+    0.3443142,
+    0.5825659,
+    0.0731199
+   ]
+  ],
+  [
+   "342c17cf86288c83286bb86d6ad1f397f2c4bdf3f56f6ef7f651fda7672680bc",
+   [
+    0.0002243,
+    0.0002594,
+    0.9995163
+   ]
+  ],
+  [
+   "02cdb5b4a091724951368c8a92c8cc27b62f1e487f81e0bb9fa1f1141531ab3a",
+   [
+    0.0053139,
+    0.0002645,
+    0.9944216
+   ]
+  ],
+  [
+   "1a6c62ea6e7c910352f6795c73c50fc146362e84d7fd8d4eb77eee5ed8e9783a",
+   [
+    0.0001372,
+    0.9961535,
+    0.0037092
+   ]
+  ],
+  [
+   "0d6f05a6ac5aca1d878fc4e2b85e48604817011daf1874be5fd9f0954f442393",
+   [
+    0.0002388,
+    0.9911201,
+    0.0086411
+   ]
+  ],
+  [
+   "adad28e51f7e985f2e48f8774fd756adc831c861fd977725fe045960a31387ef",
+   [
+    0.9996731,
+    0.0001152,
+    0.0002117
+   ]
+  ],
+  [
+   "b306921462d86b7941f01d17df360884bbcda8562a783f99f06212a1d2c9a2f1",
+   [
+    0.9935638,
+    0.0003217,
+    0.0061144
+   ]
+  ],
+  [
+   "27586edd8b05645f76dcadb0bd481540466be6c4c049c8e86f0ca9fa5c085445",
+   [
+    0.0001075,
+    0.0003856,
+    0.9995069
+   ]
+  ],
+  [
+   "01cb0858974e0363d5428b5fb4866d939f64e24f346f81b41acd6b4c04085ad9",
+   [
+    0.9977734,
+    2.14e-05,
+    0.0022053
+   ]
+  ],
+  [
+   "9d0bae26ccebb7a93c41eb3af45fe9928338d89d96a06fa80cbc157927105d2b",
+   [
+    0.0001638,
+    0.9978117,
+    0.0020245
+   ]
+  ],
+  [
+   "7ffa83e8c6528bd5a4c5fc279e764dd0888e0a0587064adc96bdffc47650ae20",
+   [
+    0.0001099,
+    0.9975443,
+    0.0023458
+   ]
+  ],
+  [
+   "4392d9582dd7cb76a0a5a6fb733a9b18574b56da69c33a130ba3d5f7f5d114f0",
+   [
+    0.9998142,
+    6.25e-05,
+    0.0001233
+   ]
+  ],
+  [
+   "3ad759527c2d258944a2250642a8b1f0dfc9f9530368884a3a472a4c5c2cddfe",
+   [
+    0.9551082,
+    4.15e-05,
+    0.0448502
+   ]
+  ],
+  [
+   "d8a75e9a38dcc55fb6929d6770515ecdf477b3bb90dd6b92802d2fa2ebae503f",
+   [
+    0.005012,
+    0.0001961,
+    0.9947919
+   ]
+  ],
+  [
+   "18826c17868f1d416e3595bf41d537f4d96c1ec7a0532a4a1d133ddae4f03d78",
+   [
+    0.0135858,
+    0.0002673,
+    0.9861469
+   ]
+  ],
+  [
+   "4e9f92f95ecf9e45751f8ad1e119ae82dee7c34fc1b6b72a11cb728dc491e5d3",
+   [
+    0.0006081,
+    0.9969972,
+    0.0023947
+   ]
+  ],
+  [
+   "1bddaa70dca555d7f2c0edb248509ee9cf58c68208295491b38578643219a6d4",
+   [
+    0.0001043,
+    0.9977883,
+    0.0021074
+   ]
+  ],
+  [
+   "cdbd057a1e0caa8fdfa998efb118b4b8aa48d3f31177c052be255795130879e4",
+   [
+    0.0021782,
+    0.9925303,
+    0.0052915
+   ]
+  ],
+  [
+   "76e2543861819c8d16bc1f7cf96b5c609ea3206b10044ebba91e0d260f8b7bd6",
+   [
+    0.0003418,
+    0.057501,
+    0.9421572
+   ]
+  ],
+  [
+   "e990d0e0c6c90e66317e66f87e0ca9e369771c8fa1dd2225edc2ca96db8376ea",
+   [
+    0.0042699,
+    0.9922403,
+    0.0034899
+   ]
+  ],
+  [
+   "3bd5fe9f2e7660509b5e49f40ad2790f6ee42a52e540c5e844bb5631647c743f",
+   [
+    0.0013705,
+    0.0918475,
+    0.906782
+   ]
+  ],
+  [
+   "453a5d6f1d3105485e25011ecda166d36fb0208ae64e003b4a83647d91c92607",
+   [
+    0.0078326,
+    0.7607479,
+    0.2314195
+   ]
+  ],
+  [
+   "73490b30291da4e622d23f85b31e9871285231bfd749e39e205bf1355a0e9efd",
+   [
+    5.37e-05,
+    0.9972431,
+    0.0027032
+   ]
+  ],
+  [
+   "2075d7af0bc8e72e7754b926519250b894d2d4bebdf2d9f5ec138980093aeec8",
+   [
+    0.0001804,
+    0.9986584,
+    0.0011613
+   ]
+  ],
+  [
+   "cadc246820bfa9148c40d0a2d069cf843a18974f534f17b40fe31bcaa8be9943",
+   [
+    0.00022,
+    0.9974903,
+    0.0022898
+   ]
+  ],
+  [
+   "e3b7d11e859f704d5463b0161ee78a1055e5973f542ec53e9baa9ec8297230ee",
+   [
+    9.89e-05,
+    0.9981452,
+    0.0017559
+   ]
+  ],
+  [
+   "548c7a559956be9c74b7a6e38a72b21249ae2d0aebcc46769518fb7b9a41efb6",
+   [
+    0.0001119,
+    0.9983933,
+    0.0014948
+   ]
+  ]
+ ],
+ "weights": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+ "run": 51432452888,
+ "job": 158928607619,
+ "commit": "6a7f45387762ddab7e174af07b4f81683368490a"
+}

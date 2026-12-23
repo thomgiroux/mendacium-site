@@ -17,6 +17,43 @@ jobs:
           if test -f psyop2/entailment/results.json; then
             python3 -m unittest discover -s tests -p test_entailment.py
             python3 -m psyop2.entailment.report
+            unzip -q .cloudflare-dist/psyop-bench/entailment.zip -d "$RUNNER_TEMP/kit"
+            cd "$RUNNER_TEMP/kit"
+            python3 -m unittest discover -s tests
+            python3 -m psyop2.entailment.report
+            cmp START.html .cloudflare-dist/psyop-bench/entailment.html
+            python3 -m pip install -q playwright==1.55.0
+            python3 - <<'PY'
+          from playwright.sync_api import sync_playwright
+          from pathlib import Path
+          import json
+          with sync_playwright() as p:
+              b=p.chromium.launch(channel='chrome')
+              for width in (375,768,1360):
+                  page=b.new_page(viewport=dict(width=width,height=820),offline=True)
+                  page.goto(Path('START.html').resolve().as_uri())
+                  assert page.locator('#doc option').count()==12
+                  page.click('#shortcuts button')
+                  page.select_option('#doc','0')
+                  page.select_option('#kind','mutation')
+                  assert 'False acceptance' in page.inner_text('#result')
+                  assert 'review' in page.inner_text('#result')
+                  with page.expect_download() as event:
+                      page.click('#export')
+                  data=json.loads(event.value.path().read_bytes())
+                  assert data['decision']['guarded_output'] is None
+                  assert data['decision']['claim']==page.inner_text('#answer')
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  page.close()
+              b.close()
+          PY
+            if test "${{ github.head_ref == 'research/claim-entailment' }}" = true; then
+              python3 -m pip install -q numpy==2.2.6 onnxruntime==1.22.1 tokenizers==0.21.4
+              python3 -m psyop2.entailment.guard download local-model
+              python3 -m psyop2.entailment.smoke > new.jsonl
+              python3 -m psyop2.entailment.guard check local-model < new.jsonl > checked.jsonl
+              python3 -c 'import json; a=list(map(json.loads,open("checked.jsonl"))); assert len(a)==6 and all(r["output"] is None or r["output"]==r["claim"] for r in a); print("SMOKE42",[(r["evidence"]["id"],r["status"]) for r in a])'
+            fi
             exit 0
           fi
           python3 -m pip install -q numpy==2.2.6 onnxruntime==1.22.1 tokenizers==0.21.4
