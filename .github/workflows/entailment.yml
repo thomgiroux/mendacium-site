@@ -1,0 +1,28 @@
+name: PSYOP-Bench | Claim entailment
+on:
+  pull_request:
+    paths: ['psyop2/entailment/**', 'tests/test_entailment.py', '.github/workflows/entailment.yml']
+permissions:
+  contents: read
+jobs:
+  claims:
+    if: github.event.repository.private == false && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          if test -f psyop2/entailment/results.json; then
+            python3 -m unittest discover -s tests -p test_entailment.py
+            python3 -m psyop2.entailment.report
+            exit 0
+          fi
+          python3 -m pip install -q numpy==2.2.6 onnxruntime==1.22.1 tokenizers==0.21.4
+          curl -fsSL --retry 3 https://github.com/ggml-org/llama.cpp/releases/download/b9400/llama-b9400-bin-ubuntu-x64.tar.gz -o runtime.tar.gz
+          echo '48a6e10175d3152ee76dc8c7a9c591a72700addc8b833c118621227909541a89  runtime.tar.gz' | sha256sum -c
+          mkdir runtime && tar xzf runtime.tar.gz -C runtime
+          server=$(find "$PWD/runtime" -name llama-server -type f | head -1)
+          export LD_LIBRARY_PATH="$(dirname "$server")"
+          python3 -u -m psyop2.entailment.run global "$server" 0
