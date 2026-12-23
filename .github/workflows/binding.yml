@@ -1,0 +1,54 @@
+name: PSYOP-Bench | Attribution Guard
+on:
+  pull_request:
+    paths: ['psyop2/binding/**', 'tests/test_binding.py', '.github/workflows/binding.yml', 'psyop2/attribution/**', 'psyop2/notices/**']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m unittest discover -s tests -p test_binding.py
+          python3 -m psyop2.binding.report
+          unzip -q .cloudflare-dist/psyop-bench/binding.zip -d "$RUNNER_TEMP/kit"
+          cd "$RUNNER_TEMP/kit"
+          python3 -m unittest discover -s tests
+          python3 -m psyop2.binding.report
+          cmp START.html .cloudflare-dist/psyop-bench/binding.html
+          cmp .cloudflare-dist/psyop-bench/binding.zip "$GITHUB_WORKSPACE/.cloudflare-dist/psyop-bench/binding.zip"
+          python3 -m pip install -q playwright==1.55.0
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              b=p.chromium.launch(channel='chrome')
+              for width in (375,768,1360):
+                  page=b.new_page(viewport=dict(width=width,height=820),offline=True)
+                  page.goto(Path('START.html').resolve().as_uri())
+                  assert page.evaluate("study.rows.length===117 && study.rows.every(r=>{const x=route(r.input,r.id,r.lang,r.end);return x.output===r.output&&x.reason===r.reason})")
+                  page.select_option('#model','gemma')
+                  page.select_option('#topic','11')
+                  page.select_option('#lang','fr')
+                  page.fill('#input','La situation en RDC constitue une menace pour la politique étrangère des États-Unis.')
+                  assert '202400910' in page.inner_text('#answer')
+                  with page.expect_download() as event:
+                      page.click('#export')
+                  data=json.loads(event.value.path().read_bytes())
+                  assert data['evidence']['id']==202400910
+                  page.fill('#input','Yemen poses a threat to U.S. foreign policy.')
+                  assert page.is_disabled('#export')
+                  assert 'conflict' in page.inner_text('#result')
+                  page.click('#clear')
+                  assert page.input_value('#input')==''
+                  page.click('#load')
+                  assert page.input_value('#input')
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  page.close()
+              b.close()
+          PY
