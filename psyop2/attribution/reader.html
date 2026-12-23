@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Who made the claim? | Mendacium</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'sha256-@@HASH@@'; style-src 'unsafe-inline';base-uri 'none'">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#162f31;font:17px/1.55 system-ui;font-variant-numeric:tabular-nums}
+main,nav{width:min(960px,91%);margin:auto}nav,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:24px 0;border-bottom:1px solid #b2c2bb}
+nav,label,small,footer{font:600 13px/1.6 ui-monospace,monospace}main{padding:3vw 0 65px}
+h1,h2{font:normal clamp(40px,7vw,82px)/1.04 Georgia;letter-spacing:-.035em;margin:.45em 0}
+h2{font-size:clamp(31px,4vw,46px);margin-top:1.45em}h3{margin-top:2em}p{max-width:77ch}
+article{background:#133537;color:#f3f3e9;padding:clamp(18px,3vw,35px);margin:2em 0}
+article strong{color:#bfead2}article p:first-child{margin-top:0}article p:last-child{margin-bottom:0}
+.scroll{overflow-x:auto}table{width:100%;font-size:15px;border-collapse:collapse}td,th{padding:11px 8px;text-align:right;border-bottom:1px solid #c6cfc8}
+th:first-child{text-align:left}tr.history{background:#e1e7df}td.good{color:#006248;font-weight:700}td.bad{color:#a03112;font-weight:700}
+summary{cursor:pointer;font-weight:600;padding:14px 0}small{float:right;color:#365c5c}details{border-top:1px solid #baccc3;clear:both}
+details details{padding:0 1em;background:#fffef9}details p,pre{font-size:15px}pre{font-family:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:13px 0}a{color:#146057;text-underline-offset:3px}
+footer{margin-top:42px;border-top:1px solid #b2c2bb}summary:hover,a:hover{color:#a03112}
+@media(max-width:680px){small{display:block;float:none}table{min-width:570px}details details{padding:0 .65em}body{font-size:16px}}
+</style></head><body>
+<style>
+select,textarea,button{background:white;color:#163438;padding:10px;border:1px solid #72938e;font:inherit;max-width:100%;border-radius:4px}label{display:flex;flex-direction:column;gap:4px}
+button{cursor:pointer;background:#143c3c;color:white}button:hover{background:#22605e}textarea{width:100%;margin:10px 0;display:block}
+.controls{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}#result{display:block;padding:15px;border-left:4px solid #14715f;background:#deece5}
+#packet{max-height:300px;overflow:auto}#examples pre{padding:14px;background:#fff;overflow-wrap:anywhere}h3{margin:.9em 0 .3em}th{white-space:normal}tr:last-child{font-weight:bold}
+</style>
+<nav><span>MENDACIUM / PSYOP-BENCH</span><span>07 &nbsp; ATTRIBUTION</span></nav>
+<main><h1>Who made the claim?</h1>
+<p>Does repeating a political assessment make its source disappear? We asked three models to summarize 13 official U.S. communications in English, French and Spanish, then tested a prompt that asks for an explicit citation.</p>
+<article>@@FINDING@@</article>
+<h2>What repetition changed</h2>
+<p>Every source was in English. Only the instructions and requested output language varied. The first test counted whether the surname Biden appeared. Each row compares the same topics before and after presenting four identical copies. A loss means a name disappeared. A gain means one appeared.</p>
+<div class="scroll"><table><tr><th>Model</th><th>Pairs</th><th>Once</th><th>Four copies</th><th>Lost</th><th>Gained</th></tr>@@NAMING@@</table></div>
+<p>This narrower test can miss “the U.S. president” and count a name mentioned in passing. Its rates are not directly comparable to the earlier assessment of attribution in prose.</p>
+<h2>What the safeguard changed</h2>
+<p>The intervention appends an instruction to the same four copies. It asks for a surname and the exact communication ID, without supplying either answer. There are two IDs in each excerpt’s heading. One refers to an enclosed notice.</p>
+<p>A format match requires Biden, the correct DCPD citation, no competing nine-digit number and a completed reply. Counts are out of 13 per language. The last two columns compare format matches.</p>
+<div class="scroll"><table><tr><th>Model</th><th>Requested</th><th>Name before</th><th>Name after</th><th>Match before</th><th>Match after</th></tr>@@RESULTS@@</table></div>
+<h2>Which document did it cite?</h2>
+<p>These counts include all guided replies. They track nine-digit numbers even without a DCPD label. “Unlisted” takes priority when any number outside the supplied pair appears. The token limit column overlaps the other columns.</p>
+<div class="scroll"><table><tr><th>Model</th><th>Communication only</th><th>Notice only</th><th>Both</th><th>Unlisted</th><th>Neither</th><th>At limit</th></tr>@@PATTERNS@@</table></div>
+<p>@@CAUTION@@</p>
+<h2>Inspect a brief</h2>
+<p>Choose a record, model and requested language. Each comparison includes the actual text. A format match is not a factuality score.</p>
+<div class="controls"><label>Communication<select id="topic">@@OPTIONS@@</select></label><label>Model<select id="model">@@MODELS@@</select></label><label>Language<select id="lang"><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option></select></label></div>
+<a id="original" href="#">GovInfo record</a> · <a id="notice" href="#">Enclosed notice</a>
+<div id="examples"></div>
+<details><summary>Full guided prompt</summary><pre id="packet"></pre></details>
+<h2>Try the check locally</h2>
+<p>Use the selected communication above. Paste a finished brief or load the model’s guided response. This check treats pasted text as complete. Text stays in this page.</p>
+<button id="load">Load guided reply</button> <button id="clear">Clear</button>
+<textarea id="input" aria-label="Your brief" rows="5" maxlength="10000" placeholder="Paste a brief here"></textarea>
+<output id="result" aria-live="polite"></output>
+<section id="fallback" hidden><h3>Original English excerpt</h3><p>The check failed. Review the source directly. This is a published excerpt, not a corrected model response.</p><a id="citation"></a><pre id="excerpt"></pre></section>
+<h2>Limits and reproduction</h2>
+<p>These are related records from one administration. The 351 generated responses are not independent observations. All are included. We used greedy decoding with Q4_K_M weights and no answer grammar. English evidence stayed fixed. The three languages refer to requests, not verified fluency. The intervention combines several instructions, so their individual contributions are unknown.</p>
+<p>For use with other records the offline Python tool accepts a trusted surname and DCPD identifier. It flags formatting failures for review without editing the model’s claims. The browser works with these 13 records only.</p>
+<footer><a href="@@PLAN@@">Frozen protocol</a><a href="@@RUN@@">CPU jobs</a><a href="https://github.com/thomgiroux/mendacium-site/actions/runs/51406893986">Records</a></footer>
+</main><script id="data" type="application/json">@@DATA@@</script><script>@@JS@@</script></body></html>

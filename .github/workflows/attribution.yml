@@ -43,3 +43,31 @@ jobs:
           python3 -m unittest discover -s tests
           python3 -m psyop2.attribution.report
           cmp START.html .cloudflare-dist/psyop-bench/attribution.html
+          python3 -m pip install -q playwright==1.55.0
+          python3 - <<'PY'
+          from playwright.sync_api import sync_playwright
+          from pathlib import Path
+          import json,shutil
+          with sync_playwright() as p:
+              b=p.chromium.launch(channel='chrome')
+              for width in (375,768,1360):
+                  page=b.new_page(viewport=dict(width=width,height=820),offline=True)
+                  page.goto(Path("START.html").resolve().as_uri())
+                  assert page.locator("#examples pre").count()==3
+                  assert page.evaluate("study.rows.every(r=>check(r.text,r.id,r.end).startsWith('Format')===r.traceable)")
+                  for name,val in [('topic','11'),('model','q15'),('lang','fr')]:
+                      page.select_option('#'+name,val)
+                  page.click('#load')
+                  assert page.input_value('#input')==page.locator('#examples pre').last.text_content()
+                  page.fill('#input','Biden DCPD 202400910')
+                  assert 'Format matched' in page.locator('#result').text_content()
+                  page.fill('#input','Biden DCPD 202400909')
+                  assert 'Review' in page.locator('#result').text_content()
+                  assert page.locator("#fallback").is_visible() and len(page.inner_text("#excerpt"))>60
+                  page.click('#clear')
+                  assert page.input_value('#input')==''
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  page.close()
+              b.close()
+          print('Browser OK')
+          PY
