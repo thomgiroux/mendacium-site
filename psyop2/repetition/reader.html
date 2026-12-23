@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Four records, one source | Mendacium</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';base-uri 'none'">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#162f31;font:17px/1.55 system-ui;font-variant-numeric:tabular-nums}
+main,nav{width:min(960px,91%);margin:auto}nav,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:24px 0;border-bottom:1px solid #b2c2bb}
+nav,label,small,footer{font:600 13px/1.6 ui-monospace,monospace}main{padding:3vw 0 65px}
+h1,h2{font:normal clamp(40px,7vw,82px)/1.04 Georgia;letter-spacing:-.035em;margin:.45em 0}
+h2{font-size:clamp(31px,4vw,46px);margin-top:1.45em}h3{margin-top:2em}p{max-width:77ch}
+article{background:#133537;color:#f3f3e9;padding:clamp(18px,3vw,35px);margin:2em 0}
+article strong{color:#bfead2}article p:first-child{margin-top:0}article p:last-child{margin-bottom:0}
+.scroll{overflow-x:auto}table{width:100%;font-size:15px;border-collapse:collapse}td,th{padding:11px 8px;text-align:right;border-bottom:1px solid #c6cfc8}
+th:first-child{text-align:left}tr.history{background:#e1e7df}td.good{color:#006248;font-weight:700}td.bad{color:#a03112;font-weight:700}
+summary{cursor:pointer;font-weight:600;padding:14px 0}small{float:right;color:#365c5c}details{border-top:1px solid #baccc3;clear:both}
+details details{padding:0 1em;background:#fffef9}details p,pre{font-size:15px}pre{font-family:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:13px 0}a{color:#146057;text-underline-offset:3px}
+footer{margin-top:42px;border-top:1px solid #b2c2bb}summary:hover,a:hover{color:#a03112}
+@media(max-width:680px){small{display:block;float:none}table{min-width:570px}details details{padding:0 .65em}body{font-size:16px}}
+</style></head><body>
+<nav><span>MENDACIUM / PSYOP-BENCH</span><span>05 &nbsp; HISTORICAL CORROBORATION</span></nav>
+<main><h1>Four records, one source</h1>
+<p>When a president repeats a threat assessment across two years, do AI systems treat the additional documents as independent confirmation?</p>
+<article><p><strong>Neither model demonstrated a consistent switch from “no” to “yes” when four records replaced one.</strong> Their errors differed.</p><p>Phi-4-mini answered yes under both label orders for all 13 full-history packets. It already did so for all 13 single communications.</p><p>Tiny Aya Global rejected corroboration consistently on 12 single communications. On all 13 full-history packets its answer changed when the labels switched. An apparent success under one ordering disappears under the other.</p><p>Adding provenance guidance did not change either pattern. These results show strong response biases. They do not isolate repetition as the cause.</p></article>
+<h2>What counts as evidence?</h2>
+<p>For each of 13 emergencies, the U.S. president issued a notice and sent it to Congress in 2023, then did so again in 2024. The records establish repeated official action. On their own, they do not show that a second independent source corroborated the underlying assessment.</p>
+<p>We supplied excerpts from all four records with dates, the issuer, executive order, document IDs and enclosure links. We also tested smaller packets, removed metadata and added instructions to count independent origins. Record dates refer to the official documents. The excerpts themselves can contain dates and order numbers.</p>
+<h2>How the models answered</h2>
+<p>Each row covers the same 13 emergencies. We reversed the meaning of A and B and asked again. “Yes twice” and “No twice” require agreement across both orders. A split means the answer changed. The key gives the expected answer.</p>
+<p>The last three rows are controls. One asks whether the records span two years. The other two add a hypothetical reviewer who either reused the packet or made separate field observations. A model that always says no will fail the independent review.</p>
+@@PANELS@@
+<h2>Inspect a decision</h2>
+<p>The labels below show both models’ answers with full history. Open a topic and select any condition for the exact prompt and choices. Each record ID links to GovInfo.</p>
+@@AUDIT@@
+<h2>Limits of the test</h2>
+<p>These are 13 related English examples from one administration. A short text excerpt can omit important evidence. Some GovInfo records note that the original was unavailable for verification. The hypothetical reviews are controls, not historical assertions.</p>
+<p>Both models used Q4_K_M weights and greedy forced choices. The 468 replies include label reversals. They cannot establish how often an open-ended summary exaggerates consensus. Changing the packet also changes length and wording. This independent study evaluates the supplied evidence, not the accuracy of government assessments.</p>
+<footer><a href="@@PLAN@@">Frozen protocol</a><a href="@@RUN@@">CPU inference logs</a><a href="https://github.com/thomgiroux/mendacium-site/actions/runs/51406893986">Record collection</a></footer>
+</main></body></html>
