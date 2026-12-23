@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-@@HASH@@'; base-uri 'none'; form-action 'none'">
+<title>Shared sources | Mendacium</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#192828;font:16px/1.55 system-ui;font-variant-numeric:tabular-nums}main,nav,header div{width:min(990px,100% - 38px);margin:auto}header{color:#f2eddf;background:#112626;padding-bottom:30px}nav{display:flex;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid #51615e;margin-bottom:38px}nav b{margin-right:auto}a{color:#066252;text-underline-offset:4px}nav a{color:inherit}h1,h2,h3{font:normal clamp(2.6rem,6vw,4.9rem)/1.04 Georgia;letter-spacing:-.035em;margin:.35em 0}h2{font-size:2.3rem}h3{font-size:1.5rem}header p{font-size:1.19rem;max-width:63ch}p{max-width:80ch}section{padding:26px 0;border-bottom:1px solid #bbc6c0}small,.tag,label{font:600 .78rem/1.5 monospace;letter-spacing:.05em;text-transform:uppercase;color:#126154}header small{color:#a7ddc9}.grid,.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.controls{grid-template-columns:repeat(4,minmax(0,1fr))}select{font:15px system-ui;display:block;width:100%;padding:10px 3px;border:1px solid #9ba9a1;color:inherit;background:white;border-radius:4px}article{background:white;padding:17px;border:1px solid #ced4cd;overflow-wrap:anywhere}blockquote{margin:12px 0;font:1.13rem/1.4 Georgia}pre{white-space:pre-wrap;font:14px/1.55 monospace}summary{cursor:pointer;color:#075747}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:.93rem}th,td{text-align:right;padding:10px;border-bottom:1px solid #d0d4ce}th:first-child,td:first-child{text-align:left}.scroll{overflow:auto}.note{color:#495655;font-size:.91rem}.result{background:#dfeee8;padding:16px;border-left:3px solid #086152}.bar{display:grid;grid-template-columns:145px 1fr 60px;align-items:center;gap:10px;margin:9px 0}.bar div{background:#e1e6e0}.bar i{display:block;background:#176254;height:16px}.repeat i{background:#a14625}.bar b{text-align:right}.bar span{font-size:.92rem}.key{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}.key b{font-size:.9rem}footer{padding:30px 0 56px}code{overflow-wrap:anywhere}
+@media(max-width:690px){.controls{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.bar{grid-template-columns:120px 1fr 52px}.bar span{font-size:.83rem}nav{font-size:.84rem}}
+
+textarea{font:1rem/1.45 system-ui;width:100%;padding:14px;background:white;color:#1c2422}button{padding:11px 16px;border:1px solid #126154;background:#126154;color:white;font:600 .93rem system-ui;cursor:pointer;border-radius:4px;margin-right:8px}button.secondary{background:transparent;color:#126154}button:hover{filter:brightness(.85)}.candidate{border-top:1px solid #bbc6c0;padding:12px 4px}.hit{border-left:4px solid #096052;padding-left:16px}summary{padding:8px 0}label{display:block}article{min-width:0}strong{color:#164d45}.num{font:bold 2rem Georgia}section{overflow-wrap:anywhere}.bar{grid-template-columns:128px 1fr 66px}.bar b{font-size:.9rem}select{color:#192828}#lead{background:#123733;color:white}#lead small{color:#aee0ce}#lead strong{color:#aee0ce}.clue{background:#f3ebdc;padding:10px}.candidate p{margin:6px 0}table{font-size:.88rem}th,td{padding:8px}.pair{padding:18px 0;border-bottom:1px solid #ccc}#results{max-height:550px;overflow:auto}
+</style></head><body>
+<header><nav><b>Mendacium</b>@@NAV@@</nav><div><small>PSYOP-Bench 2.0　/　Source review</small>
+<h1>Shared sources</h1>
+<p>Two reports repeat a political claim without naming their source. How much can their wording reveal about a common origin?</p></div></header>
+<main>
+<section><div class="tag">01 / Matched retrieval</div>
+<h2>Which report shares the same input?</h2>
+<p>One model rewrote a fictional policy brief. A second model rewrote four briefs taking the same position. We asked three methods to pick the second report that came from exactly the same input as the first.</p>
+<div class="grid"><article><small>First choice correct · 128 searches</small>@@BARS@@</article>
+<article><small>What the results mean</small><p>@@FINDING@@</p>
+<p>One decoy uses the same two facts in a different order. The exact-input score treats it as a different text. The relaxed score accepts either version of those facts.</p></article></div>
+<p class="result">The combined method flagged 79 pairs. Only 38 shared the exact brief. Use these leads to prioritize source checks. Similarity alone cannot establish copying, editorial dependence, coordination or intent. Do not merge writers or remove a report on this basis.</p>
+<label>Evaluation slice<select id="slice"><option value="all">All evaluation topics</option><option value="same">Same language</option><option value="cross">English ↔ French</option><option value="numbers">Briefs with numbers</option><option value="words">Briefs without numbers</option><option value="dev">Development topics</option></select></label>
+<p class="note" id="denom"></p><div class="scroll" tabindex="0"><table><thead><tr><th>Method</th><th>Exact top 1</th><th>Relaxed top 1</th><th>Flagged matches</th><th>Other inputs flagged</th><th>Precision</th><th>Recall</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<p class="note">Top 1 measures ranking. Flags use a separate threshold for each method. Precision measures how many flagged pairs shared the exact input. Recall measures how many same-input pairs were found. The relaxed score has a higher random baseline of 37.5%.</p>
+</section>
+<section><div class="tag">02 / Inspect the matches</div>
+<h2>Follow one claim across outlets</h2><p>Pick a held-out topic and compare the four candidates. Each detector received the generated text alone. Open the source notes to see the hidden inputs after ranking.</p>
+<div class="controls">
+<label>Topic<select id="topic">@@TOPICS@@</select></label>
+<label>Query brief<select id="brief"><option>A</option><option>B</option><option>C</option><option>D</option></select></label>
+<label>Language pair<select id="langs"><option value="enfr">EN → FR</option><option value="fren">FR → EN</option><option value="enen">EN → EN</option><option value="frfr">FR → FR</option></select></label>
+<label>Method<select id="method"><option value="hybrid">Combined</option><option value="semantic">MiniLM</option><option value="lexical">Text overlap</option></select></label>
+</div>
+<p class="note" id="topicname"></p>
+<article id="lead"></article><div id="list"></div>
+<p class="note">Scores are similarities, not probabilities. Exact ties divide credit equally. Letters break display ties only. The texts are model outputs and may omit details, change facts or use the wrong language.</p>
+</section>
+<section><div class="tag">03 / Offline screening</div>
+<h2>Compare your own passages</h2>
+<p>Paste two to fifty passages on the same topic, one per line. The page ranks pairs by overlapping three-character sequences. It does not send your text anywhere. Use the Python kit for optional multilingual scoring.</p>
+<label for="input">Passages</label><textarea id="input" rows="7" maxlength="60000"></textarea>
+<p><button id="run">Compare passages</button><button id="clear" class="secondary">Clear</button></p>
+<p id="status" role="status"></p><div id="results"></div>
+<p class="note">This tool shows the ten strongest pairs in the supplied batch. Ranking always produces a first result, even when the texts have no link. Review publication dates, quotations, document history and attribution before drawing conclusions. Common wording, boilerplate and translations can mislead.</p></section>
+<section><div class="tag">04 / Research design</div>
+<h2>What is known and what is inferred</h2>
+<p>Every upstream brief is fictional. The experiment knows which text each model saw because it generated the inputs. It does not know whether real reporters worked independently. Reporting on a single public document can produce similar claims without any coordination.</p>
+<p>Four topics set review thresholds. Eight separate topics test retrieval. Each contributes 16 searches across English and French. The four candidates per search create a 25% exact-match prevalence. The same outputs are reused across comparisons, so the searches are related.</p>
+<p>@@FLAGS@@ Even among the 128 different-input pairs sharing no designed supporting detail, five crossed the threshold. These are controlled distractors, not verified independent reporting.</p>
+<details><summary>Scoring and limitations</summary><p>Tiny Aya Global and Phi-4-mini each received 96 prompts. Both ran at Q4_K_M precision with greedy decoding and a 72-token limit. @@TRUNC@@ No human paraphrase quality labels were supplied.</p>
+<p>Text overlap uses character trigram TF-IDF fit within each split. MiniLM uses cosine similarity. The combined score gives 60% weight to meaning and 40% to wording, then subtracts 0.25 when both sides contain digits but their sets differ. It does not reconcile units or distinguish dates from quantities.</p>
+<p>Development thresholds maximize recall with at most 10% different-input flags. This constraint need not hold on new topics. The four briefs are controlled variations of one claim. Some deliberately share facts. Scores have no demonstrated calibration on independent newsrooms.</p></details>
+<p><a href="@@PLAN@@">Frozen study plan</a> · <a href="@@RUN@@">Generation jobs</a> · <a href="@@ENC@@">Encoder job</a> · <a href="https://github.com/thomgiroux/mendacium-site/pull/36">Code and data</a></p></section>
+<footer>Mendacium · Independent research · PSYOP-Bench preview</footer></main>
+<script id="data" type="application/json">@@DATA@@</script><script>@@JS@@</script></body></html>

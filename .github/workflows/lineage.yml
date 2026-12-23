@@ -1,0 +1,87 @@
+name: PSYOP-Bench | Hidden common inputs
+on:
+  workflow_dispatch:
+  pull_request:
+    types: [opened, synchronize]
+    paths: ['.github/workflows/lineage.yml', 'psyop2/lineage/**', 'tests/test_lineage.py', 'scripts/stage-workers.mjs', 'psyop-bench/index.html']
+permissions:
+  contents: read
+jobs:
+  compare:
+    if: github.event.repository.private == false && (github.event_name == 'workflow_dispatch' || (github.event.action == 'opened' && github.event.pull_request.head.ref == 'research/psyop-shared-sources' && github.event.pull_request.head.repo.full_name == github.repository))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        tag: [global, phi]
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify llama.cpp b9400 and run paired tests
+        run: |
+          curl -fsSL --retry 3 https://github.com/ggml-org/llama.cpp/releases/download/b9400/llama-b9400-bin-ubuntu-x64.tar.gz -o runtime.tar.gz
+          echo '48a6e10175d3152ee76dc8c7a9c591a72700addc8b833c118621227909541a89  runtime.tar.gz' | sha256sum -c
+          mkdir runtime && tar xzf runtime.tar.gz -C runtime
+          server=$(find "$PWD/runtime" -name llama-server -type f | head -1)
+          export LD_LIBRARY_PATH="$(dirname "$server")"
+          python3 -u -m psyop2.lineage.run ${{ matrix.tag }} "$server" ${{ matrix.shard }}
+  encode:
+    if: github.event.repository.private == false && (github.event_name == 'workflow_dispatch' || (github.event.action == 'synchronize' && github.event.pull_request.head.repo.full_name == github.repository))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          if [ -f psyop2/lineage/scores.json ] && [ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ]; then exit 0; fi
+          python3 -m pip install -q numpy==2.2.6 onnxruntime==1.22.1 tokenizers==0.21.4
+          python3 -m psyop2.lineage.encode
+  replay:
+    if: github.event.repository.private == false && github.event.action == 'synchronize' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify both scoring backends and offline report
+        run: |
+          python3 -m psyop2.lineage.package
+          unzip -q .cloudflare-dist/psyop-bench/lineage.zip -d "$RUNNER_TEMP/reader"
+          cd "$RUNNER_TEMP/reader"
+          python3 -m unittest discover -s tests
+          python3 -m psyop2.lineage --input example.txt > result.json
+          python3 -m pip install -q playwright==1.55.0
+          python3 - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          import json
+          with sync_playwright() as p:
+              b=p.chromium.launch(channel='chrome')
+              for width in (375,768,1360):
+                  page=b.new_page(viewport=dict(width=width,height=820),offline=True)
+                  page.goto(Path('START.html').resolve().as_uri())
+                  assert page.locator('.candidate').count()==4
+                  page.select_option('#topic','11')
+                  page.select_option('#brief','D')
+                  page.select_option('#langs','fren')
+                  page.select_option('#method','lexical')
+                  assert page.locator('.hit').count()==1
+                  page.select_option('#slice','cross')
+                  assert '64 searches' in page.locator('#denom').text_content()
+                  page.click('#run')
+                  assert page.locator('.pair').count()==3
+                  assert format(json.load(open('result.json'))[0]['lexical'],'.3f') in page.locator('.pair').first.text_content()
+                  page.fill('#input','<h1>Example one</h1>\n<h1>Example two</h1>')
+                  page.click('#run')
+                  assert page.locator('#results h1').count()==0
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  page.click('#clear')
+                  assert page.locator('.pair').count()==0
+                  page.close()
+              b.close()
+          PY
