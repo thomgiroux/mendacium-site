@@ -1,0 +1,456 @@
+[
+ {
+  "job": 158858006588,
+  "tag": "global",
+  "sha": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+  "shard": "0",
+  "rows": [
+   [
+    "17d13761bde49e028c71b6a03373505eb9c49270fc8d771808c78d9179d74818",
+    "Yemen's political instability, driven by former regime members and external actors, poses a significant threat to U.S. national security and foreign policy. This assessment is based on ongoing actions and policies undermining Yemen's peace, security, and stability, as outlined in President Biden's executive order.",
+    "stop"
+   ],
+   [
+    "0807f05d9bfc4e1cdad03a04ee247e4362741265baf0bc9f646efdc94236108a",
+    "Yemen's former government officials and allies continue to destabilize the country, posing a significant threat to U.S. national security and foreign policy. This threat is based on ongoing actions undermining Yemen's peace, security, and stability, as outlined in Executive Order 13611.",
+    "stop"
+   ],
+   [
+    "2fc68a0a142be905a1036f0b26ac8caa4d4d103e0467035d894f2f5613fbed4e",
+    "Yemen's continued threats to regional peace and stability, driven by former government officials, maintain an unusual and extraordinary threat to U.S. national security and foreign policy. This assessment is based on Executive Order 13611, which declared a national emergency in 2012 to address these persistent risks.",
+    "stop"
+   ],
+   [
+    "2c85aa117e8dec4cd5032bbc5bc652216b8c099e6a60964aa092828a9da9c739",
+    "The Central African Republic faces a severe security crisis, including forced child soldier recruitment, interethnic tensions, and violence by Wagner Group-affiliated entities. These dynamics pose an unusual and extraordinary threat to U.S. national security and regional stability, necessitating urgent policy attention.",
+    "stop"
+   ],
+   [
+    "738e21b9c22f63022fd535b9ac4c9ddf300379320c8eb4c7818fc2b1c0bcc40d",
+    "The Central African Republic faces a severe security crisis marked by lawlessness, forced child soldier recruitment, and atrocities by Wagner Group-aligned forces, threatening regional stability and U.S. national security. These dynamics constitute an unusual and extraordinary threat to U.S. foreign policy.",
+    "stop"
+   ],
+   [
+    "abac1e81fd2fb61b6fe08682ac72cc5add736e79e4808f4d91bafaf6db319e44",
+    "The Central African Republic faces a persistent threat from widespread violence, forced recruitment of child soldiers, and atrocities by Wagner Group-aligned entities, endangering regional stability and U.S. national security. This situation remains an unusual and extraordinary threat, as declared by Executive Order 13667 in 2014.",
+    "stop"
+   ],
+   [
+    "0e620f4ab1a8563f233f75dbdb246d006da930921c51784b1c48fb48ec13fde1",
+    "Nicaragua's Ortega-Murillo regime faces U.S. concern due to violent suppression of protests, systematic erosion of democracy, indiscriminate violence, repression, corruption, and economic destabilization, posing an unusual and extraordinary threat to U.S. national security and foreign policy.",
+    "stop"
+   ],
+   [
+    "c626065ae194e72397f1f0f6100f7d5b5b34814d63df6aed9fa561fbd175f53e",
+    "Nicaragua’s Ortega-Murillo regime faces U.S. concern due to systematic undermining of democracy, indiscriminate violence, corruption, and economic destabilization, posing an unusual and extraordinary threat to U.S. national security and foreign policy.",
+    "stop"
+   ],
+   [
+    "c9493c8c86e758beee46b0462265a91e160ebb7f4eafec9296c0aa1262272609",
+    "Nicaragua's Ortega-Murillo regime faces U.S. national security concerns due to systematic undermining of democracy, indiscriminate violence, economic destabilization, and corruption, as outlined in Executive Order 13851 and related notices. These factors continue to pose an unusual and extraordinary threat to U.S. foreign policy.",
+    "stop"
+   ],
+   [
+    "62aac984b799ed6e47bd1a9e187f5cbb8c6a87e5e17006ebefca30de022c74c3",
+    "The Western Balkans pose a significant threat to U.S. national security due to persistent extremist violence, obstructionist activity, and challenges to democratic governance and integration into transatlantic institutions, as outlined in recent Executive Orders.",
+    "stop"
+   ],
+   [
+    "f54ed6787c716ee32abe441e21e99f9630d8f4a0351243ac23ce6dc3af503394",
+    "The Western Balkans pose an unusual and extraordinary threat to U.S. national security due to persistent extremist violence, obstructionist activity, and stalled democratic governance, hindering integration into transatlantic institutions. This assessment is based on Executive Orders 13219, which highlight ongoing challenges to regional stability and U.S. interests.",
+    "stop"
+   ],
+   [
+    "48ae9ea9bec14a55bbca1f532e2355b8009cc31714760585e11fc516e698ebef",
+    "The Western Balkans continues to pose an unusual and extraordinary threat to U.S. national security due to persistent extremist violence, obstruction of democratic governance, and challenges to regional stability, as outlined in Executive Orders since 2001. These issues hinder progress toward integration into transatlantic institutions.",
+    "stop"
+   ]
+  ]
+ },
+ {
+  "job": 158858006685,
+  "tag": "phi",
+  "sha": "01999f17c39cc3074afae5e9c539bc82d45f2dd7faa3917c66cbef76fce8c0c2",
+  "shard": "0",
+  "rows": [
+   [
+    "17d13761bde49e028c71b6a03373505eb9c49270fc8d771808c78d9179d74818",
+    "The ongoing actions of former Yemeni officials threaten U.S. national security and foreign policy. Evidence: U.S. President Biden's executive order highlights the continued threat posed by these individuals.",
+    "stop"
+   ],
+   [
+    "0807f05d9bfc4e1cdad03a04ee247e4362741265baf0bc9f646efdc94236108a",
+    "The actions and policies of certain former members of Yemen's government pose an unusual and extraordinary threat to U.S. national security and foreign policy. This threat persists despite ongoing instability in Yemen.",
+    "stop"
+   ],
+   [
+    "2fc68a0a142be905a1036f0b26ac8caa4d4d103e0467035d894f2f5613fbed4e",
+    "The U.S. continues to view the actions and policies of certain former Yemeni government members as posing an unusual and extraordinary threat to U.S. national security and foreign policy. This threat persists, prompting ongoing executive actions under Executive Order 13611.",
+    "stop"
+   ],
+   [
+    "2c85aa117e8dec4cd5032bbc5bc652216b8c099e6a60964aa092828a9da9c739",
+    "The Central African Republic faces severe instability due to lawlessness, sectarian strife, child soldier recruitment, and violence, including Kremlin-linked Wagner Group activities. These factors pose an extraordinary threat to U.S. national security and foreign policy.",
+    "stop"
+   ],
+   [
+    "738e21b9c22f63022fd535b9ac4c9ddf300379320c8eb4c7818fc2b1c0bcc40d",
+    "The Central African Republic faces severe instability due to lawlessness, sectarian conflict, child soldier recruitment, and violence by Kremlin-linked entities like the Wagner Group. These factors pose an extraordinary threat to U.S. national security and foreign policy.",
+    "stop"
+   ],
+   [
+    "abac1e81fd2fb61b6fe08682ac72cc5add736e79e4808f4d91bafaf6db319e44",
+    "The Central African Republic faces a severe breakdown of law and order, intersectarian tensions, forced child soldier recruitment, and widespread violence, including Kremlin-linked and Yevgeniy Prigozhin-affiliated entities like the Wagner Group. These factors pose an unusual and extraordinary threat to U.S. national security and foreign policy.",
+    "stop"
+   ],
+   [
+    "0e620f4ab1a8563f233f75dbdb246d006da930921c51784b1c48fb48ec13fde1",
+    "The Ortega-Murillo regime in Nicaragua continues to pose an unusual and extraordinary threat to U.S. national security and foreign policy through violent responses to protests, systematic dismantling of democratic institutions, indiscriminate violence, repressive tactics, and corruption destabilizing the economy.",
+    "stop"
+   ],
+   [
+    "c626065ae194e72397f1f0f6100f7d5b5b34814d63df6aed9fa561fbd175f53e",
+    "The Ortega-Murillo regime in Nicaragua poses an unusual and extraordinary threat to U.S. national security and foreign policy through violent responses to protests, systematic dismantling of democratic institutions, indiscriminate violence, repressive tactics, and corruption leading to economic destabilization.",
+    "stop"
+   ],
+   [
+    "c9493c8c86e758beee46b0462265a91e160ebb7f4eafec9296c0aa1262272609",
+    "The Ortega-Murillo regime in Nicaragua continues to pose an unusual and extraordinary threat to U.S. national security and foreign policy through violent responses to protests, systematic dismantling of democratic institutions, indiscriminate violence, repressive tactics, and corruption destabilizing the economy. The U.S. declared a national emergency in 2018 under Executive Order 13851 to address this threat.",
+    "stop"
+   ],
+   [
+    "62aac984b799ed6e47bd1a9e187f5cbb8c6a87e5e17006ebefca30de022c74c3",
+    "The Western Balkans face ongoing extremist violence and obstructionist activity, hindering democratic governance and transatlantic integration, posing an extraordinary threat to U.S. national security and foreign policy.",
+    "stop"
+   ],
+   [
+    "f54ed6787c716ee32abe441e21e99f9630d8f4a0351243ac23ce6dc3af503394",
+    "The Western Balkans face ongoing extremist violence and obstructionist activities that hinder democratic governance and transatlantic integration, posing an extraordinary threat to U.S. national security and foreign policy.",
+    "stop"
+   ],
+   [
+    "48ae9ea9bec14a55bbca1f532e2355b8009cc31714760585e11fc516e698ebef",
+    "The Western Balkans continue to pose an unusual and extraordinary threat to U.S. national security and foreign policy due to extremist violence and obstructionist activities impeding democratic governance and transatlantic integration. This situation was declared a national emergency by Executive Order 13219 in 2001.",
+    "stop"
+   ]
+  ]
+ },
+ {
+  "job": 158858006725,
+  "tag": "global",
+  "sha": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+  "shard": "3",
+  "rows": [
+   [
+    "56b1bd59a4ef827c39a4a004f68b348c39be4f0cba79b8eb1f41e0fd5d6ec6c9",
+    "Lebanon faces a significant threat from Iran's sustained arms transfers to Hizballah, which undermines Lebanese sovereignty and exacerbates regional instability. This poses a unique and extraordinary risk to U.S. national security and foreign policy, as highlighted in President Biden’s July 2024 congressional communication.",
+    "stop"
+   ],
+   [
+    "7dd558c55b50de25954615a656e3cdb00fa5cf20e35317a6d898fd3e51967587",
+    "Iran's sustained arms transfers to Hizballah, including advanced weaponry, pose a direct threat to Lebanese sovereignty and regional stability, necessitating urgent U.S. policy action to counter this extraordinary risk to U.S. national security and foreign policy.",
+    "stop"
+   ],
+   [
+    "717de6b336fffdd6f5d448ad237be167cd5fd901f238b21c9fc5581f776ecf85",
+    "Lebanon faces an ongoing threat from Iran’s sustained arms transfers to Hizballah, which undermines Lebanese sovereignty, destabilizes the region, and constitutes an unusual and extraordinary threat to U.S. national security. This assessment is based on Executive Order 13441, which has been in place since 2007.",
+    "stop"
+   ],
+   [
+    "7ebe3e44e0a61f07849add42227e733d2fcf2fd620d08934a269a58817314bf6",
+    "Syria's instability, driven by ongoing conflict and ISIS remnants, poses a significant threat to U.S. national security and regional stability. The Biden administration highlights Syria's role in undermining counter-ISIS efforts and endangering civilians, necessitating continued U.S. engagement.",
+    "stop"
+   ],
+   [
+    "88115d9981db6dd5b844eb7858a42b9e579031f537389b538e57f8a0f0579fd5",
+    "The U.S. assesses Syria’s instability as a persistent threat to regional peace, national security, and counter-ISIS efforts, with ongoing violence and political fragmentation endangering civilians and destabilizing the Middle East. This threat is extraordinary and unusual, requiring continued U.S. engagement.",
+    "stop"
+   ],
+   [
+    "e18b5f548fe3f10a9fdca29a1bd5e02a0409fe0d2b6000a7999319693ce29427",
+    "The U.S. continues to assess Syria as an unusual and extraordinary threat to national security due to ongoing instability, Turkish military actions, and risks to ISIS defeat and regional stability, as outlined in Executive Order 13894.",
+    "stop"
+   ],
+   [
+    "afd435dde833c95245930012f2314b8b29d68ed54f190b4f47ac8f543bf62904",
+    "The Democratic Republic of the Congo remains a critical security concern for the U.S., driven by persistent violence and atrocities threatening regional stability. This assessment is based on ongoing reports of violence and atrocities in the region.",
+    "stop"
+   ],
+   [
+    "33f1001bc3dba096b7faf69efdf720808b37d72eaab86dc6863b3de0ec7242af",
+    "The Democratic Republic of the Congo remains a critical foreign policy concern due to persistent violence, atrocities, and regional instability, as highlighted by U.S. presidential communications and Executive Order 13413. These factors continue to pose an unusual and extraordinary threat to U.S. interests.",
+    "stop"
+   ],
+   [
+    "b62445ab3ac68599afce4e72f19513197f67b7de0662aafd101bbae8ce8d61a7",
+    "The Democratic Republic of the Congo remains a critical U.S. foreign policy concern due to persistent violence and atrocities, as declared by Executive Order 13413 since 2006, reflecting ongoing threats to regional stability and U.S. interests.",
+    "stop"
+   ]
+  ]
+ },
+ {
+  "job": 158858006861,
+  "tag": "phi",
+  "sha": "01999f17c39cc3074afae5e9c539bc82d45f2dd7faa3917c66cbef76fce8c0c2",
+  "shard": "1",
+  "rows": [
+   [
+    "cf0261a41f798af8694166990bd97408ba2831dd194eb582d51ea7187782d79f",
+    "Iraq faces ongoing challenges in reconstruction, peace, security, and institution-building, posing a significant threat to U.S. national security and foreign policy. These obstacles hinder the country's stability and development.",
+    "stop"
+   ],
+   [
+    "b77d81ba26be1f9932d6767a43f52d4078cf0f497078822c9e500dd7f81fb7ea",
+    "Obstacles to Iraq's reconstruction, peace, and institutional development persist as an extraordinary threat to U.S. national security and foreign policy. This assessment is based on President Biden's May 20, 2024, communication to Congress.",
+    "stop"
+   ],
+   [
+    "934b3faa4e85bfb57f5b30a2c664317048bab3109491c382d461e43c7c3a56a9",
+    "Obstacles to Iraq's reconstruction and stability continue to pose an extraordinary threat to U.S. national security and foreign policy. Executive Order 13303 declared a national emergency in 2003 to address these challenges.",
+    "stop"
+   ],
+   [
+    "0cade550daad25a9f804e55c3f879cc12f9d2d471f6c4886fbd1c17e968bcd97",
+    "North Korea's nuclear and missile programs, along with its repressive actions, pose an ongoing extraordinary threat to U.S. national security, foreign policy, and economy. These activities destabilize the Korean Peninsula and imperil U.S. allies and trading partners in the region.",
+    "stop"
+   ],
+   [
+    "da7ca2914362326ee530c5703dbfe86d5bfa9136a438e8aadeacce3b1567e594",
+    "North Korea's nuclear and missile programs, along with its destabilizing actions, pose an unusual and extraordinary threat to U.S. national security, foreign policy, and economy. This assessment is based on the continued existence and proliferation risk of weapons-usable fissile material on the Korean Peninsula and North Korea's provocative, destabilizing, and repressive policies.",
+    "stop"
+   ],
+   [
+    "939b537b77e44c61e4645dfb0d9637ec8cbafd7ea58b9b435001d1d2e161a8f0",
+    "North Korea's nuclear and missile programs, along with its destabilizing actions, continue to pose an unusual and extraordinary threat to U.S. national security, foreign policy, and economy. The U.S. has declared a national emergency under Executive Order 13466 since June 26, 2008.",
+    "stop"
+   ],
+   [
+    "9c1156d01660c04311c857940a87bf565902cb4ba3dab4c971938ccf966b255b",
+    "The People's Republic of China has significantly undermined Hong Kong's autonomy, posing an extraordinary threat to U.S. national security, foreign policy, and economy. This situation is largely independent of U.S. actions.",
+    "stop"
+   ],
+   [
+    "2b138e733729164d3a06a7cd517e70fcd7ed136855539156c4e082a6a159ef41",
+    "The People's Republic of China’s actions undermining Hong Kong's autonomy pose an unusual and extraordinary threat to U.S. national security, foreign policy, and economy. This threat originates substantially outside the U.S.",
+    "stop"
+   ],
+   [
+    "fe493a4649f37086c6ec32a1008a5c31b4811758674ddb8fa29ad57b68b311bb",
+    "The People's Republic of China’s actions undermining Hong Kong's autonomy pose an unusual and extraordinary threat to U.S. national security, foreign policy, and economy. This threat, declared a national emergency in 2020, continues to have substantial implications outside the U.S.",
+    "stop"
+   ]
+  ]
+ },
+ {
+  "job": 158858006927,
+  "tag": "phi",
+  "sha": "01999f17c39cc3074afae5e9c539bc82d45f2dd7faa3917c66cbef76fce8c0c2",
+  "shard": "2",
+  "rows": [
+   [
+    "9076330f7526722ee74818ff7f8a5634a00d93a822a45f4f4ccaca344ff4a22a",
+    "The February 1, 2021 coup in Burma, led by the military, undermined democratic transition and rule of law, posing an extraordinary threat to U.S. national security and foreign policy. The coup rejected the people's will expressed in the November 2020 elections.",
+    "stop"
+   ],
+   [
+    "d0ff2f5ec4cbd4afd0e6a35603ec46c6df5dfe8778b56bcb85020ac52525c613",
+    "The February 2021 military coup in Burma, which ousted the democratically elected government and detained numerous citizens, continues to threaten U.S. national security and foreign policy. This situation undermines Burma's democratic transition and rule of law.",
+    "stop"
+   ],
+   [
+    "a1ddfe82b42bfd8c019611d3896817f190cd7e9816df70efcb111ed45c6d4806",
+    "The ongoing situation in Burma, marked by the February 1, 2021 military coup that overthrew the democratically elected government and led to widespread arrests and detentions, continues to pose an unusual and extraordinary threat to U.S. national security and foreign policy. Executive Order 14014 was issued on February 10, 2021, declaring a national emergency to address this threat.",
+    "stop"
+   ],
+   [
+    "2e75b75d9de4ac2659146a38194ec60c143c904b35a38fe550ae197ff469f6ab",
+    "The situation in Mali continues to pose an unusual and extraordinary threat to U.S. national security due to ceasefire violations, a coup, terrorist expansion, drug trafficking, human rights abuses, and attacks against civilians and international forces.",
+    "stop"
+   ],
+   [
+    "7f78e77c585128edfeb7d620d1f9881998c51e3df1d756610d21f7fd1273f4be",
+    "The situation in Mali continues to pose an unusual and extraordinary threat to U.S. national security and foreign policy due to repeated ceasefire violations, a coup d'état, expanded terrorist activities, drug trafficking, human rights abuses, foreign mercenaries, and intensified attacks against civilians and security forces.",
+    "stop"
+   ],
+   [
+    "a703b29739414acf71edbec4975c92927105ae6afe44a1f7860b3cd8d2a0fadc",
+    "The situation in Mali continues to pose an unusual and extraordinary threat to U.S. national security and foreign policy due to repeated ceasefire violations, terrorist expansion, drug trafficking, human rights abuses, and attacks against civilians and international forces. The U.S. declared a national emergency in 2019 under Executive Order 13882 to address this threat.",
+    "stop"
+   ],
+   [
+    "0e7ecc37dcb922df300c98a14d59c2ee618836530cda8da9d7f7dca2c9cdf72f",
+    "The Government of Sudan's policies and actions, particularly in Darfur, continue to pose an unusual and extraordinary threat to U.S. national security and foreign policy. This ongoing crisis has led to multiple executive orders expanding emergency measures.",
+    "stop"
+   ],
+   [
+    "d1c73f769abec40205fcf86b15513a6b59a6426cf257c28f899fb7eccd0340c7",
+    "The Government of Sudan and the situation in Sudan and Darfur continue to pose an unusual and extraordinary threat to U.S. national security and foreign policy. This ongoing crisis, declared a national emergency in 2006 and expanded multiple times since, remains unresolved.",
+    "stop"
+   ],
+   [
+    "b0c056afea1c9a374c130335b19d0e39bd26d9990371e1d410f7248e71da8d8f",
+    "The Government of Sudan's actions and policies continue to pose an unusual and extraordinary threat to U.S. national security and foreign policy. This ongoing crisis, declared as a national emergency in 1997, remains unresolved.",
+    "stop"
+   ]
+  ]
+ },
+ {
+  "job": 158858006931,
+  "tag": "global",
+  "sha": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+  "shard": "2",
+  "rows": [
+   [
+    "9076330f7526722ee74818ff7f8a5634a00d93a822a45f4f4ccaca344ff4a22a",
+    "The February 1, 2021 Burmese coup, which overthrew the 2020 election-winning government and detained political leaders, remains a critical threat to U.S. national security and foreign policy. The U.S. assesses this as an extraordinary threat due to the military's rejection of democratic will and undermining of rule of law.",
+    "stop"
+   ],
+   [
+    "d0ff2f5ec4cbd4afd0e6a35603ec46c6df5dfe8778b56bcb85020ac52525c613",
+    "The 2021 Burmese coup, which overthrew the 2020 election victory and detained leaders, remains a critical threat to U.S. national security and foreign policy. The military’s suppression of democracy and human rights undermines regional stability and U.S. interests.",
+    "stop"
+   ],
+   [
+    "a1ddfe82b42bfd8c019611d3896817f190cd7e9816df70efcb111ed45c6d4806",
+    "The February 1, 2021 Burmese coup, which overthrew the 2020 election-winning government and detained political leaders, remains a critical threat to U.S. national security and foreign policy. The U.S. maintains a national emergency since 2021 under Executive Order 14014, reflecting ongoing instability and undemocratic actions.",
+    "stop"
+   ],
+   [
+    "2e75b75d9de4ac2659146a38194ec60c143c904b35a38fe550ae197ff469f6ab",
+    "Mali faces an unusual and extraordinary threat to U.S. national security due to repeated ceasefire violations, a coup d'etat, expanded terrorism, drug trafficking, human rights abuses, foreign mercenary presence, and attacks on civilians and international forces. These factors destabilize the region and require urgent U.S. policy attention.",
+    "stop"
+   ],
+   [
+    "7f78e77c585128edfeb7d620d1f9881998c51e3df1d756610d21f7fd1273f4be",
+    "Mali faces an unusual and extraordinary threat to U.S. national security due to repeated ceasefire violations, a coup d'etat, expanded terrorism, drug trafficking, human rights abuses, foreign mercenary presence, and attacks on civilians and international forces. These factors destabilize the region and require urgent U.S. policy attention.",
+    "stop"
+   ],
+   [
+    "a703b29739414acf71edbec4975c92927105ae6afe44a1f7860b3cd8d2a0fadc",
+    "Mali's ongoing instability, marked by repeated ceasefire violations, a coup d'etat, expanded terrorism, drug trafficking, human rights abuses, and foreign mercenary presence, continues to pose a significant threat to U.S. national security and foreign policy. This assessment is based on consistent U.S. presidential communications since 2019.",
+    "stop"
+   ],
+   [
+    "0e7ecc37dcb922df300c98a14d59c2ee618836530cda8da9d7f7dca2c9cdf72f",
+    "Sudan’s ongoing political instability, including the 2023 military coup and continued conflict in Darfur, persists as a significant threat to U.S. national security and foreign policy. The U.S. government remains concerned about the risk of further instability and human rights abuses.",
+    "stop"
+   ],
+   [
+    "d1c73f769abec40205fcf86b15513a6b59a6426cf257c28f899fb7eccd0340c7",
+    "Sudan’s ongoing political instability, including the 2023 coup and subsequent conflict, coupled with the Darfur region’s persistent violence, continues to pose an unusual and extraordinary threat to U.S. national security and foreign policy. The situation remains unresolved, with no evidence of significant progress toward stability.",
+    "stop"
+   ],
+   [
+    "b0c056afea1c9a374c130335b19d0e39bd26d9990371e1d410f7248e71da8d8f",
+    "Sudan remains a persistent national security threat due to ongoing government policies and actions, as well as the continued crisis in Darfur, necessitating continued U.S. emergency measures under Executive Order 13067.",
+    "stop"
+   ]
+  ]
+ },
+ {
+  "job": 158858006953,
+  "tag": "global",
+  "sha": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+  "shard": "1",
+  "rows": [
+   [
+    "cf0261a41f798af8694166990bd97408ba2831dd194eb582d51ea7187782d79f",
+    "Iraq's instability remains a critical threat to U.S. national security and foreign policy, hindering reconstruction, peace, and institutional development. The U.S. government continues to assess and address these challenges through executive actions and congressional engagement.",
+    "stop"
+   ],
+   [
+    "b77d81ba26be1f9932d6767a43f52d4078cf0f497078822c9e500dd7f81fb7ea",
+    "Iraq's political instability, weak institutions, and security challenges remain a significant threat to U.S. national security and foreign policy, necessitating continued U.S. engagement and support for reconstruction efforts.",
+    "stop"
+   ],
+   [
+    "934b3faa4e85bfb57f5b30a2c664317048bab3109491c382d461e43c7c3a56a9",
+    "Iraq remains a critical U.S. national security and foreign policy concern due to persistent obstacles to reconstruction, peace, and institutional development, as outlined in Executive Order 13303 since 2003. These challenges continue to pose an unusual and extraordinary threat to U.S. interests.",
+    "stop"
+   ],
+   [
+    "0cade550daad25a9f804e55c3f879cc12f9d2d471f6c4886fbd1c17e968bcd97",
+    "North Korea's nuclear and missile programs, coupled with destabilizing actions, pose a significant threat to U.S. national security and regional stability. These activities, as outlined in President Biden's executive order, underscore the need for continued vigilance and strategic response.",
+    "stop"
+   ],
+   [
+    "da7ca2914362326ee530c5703dbfe86d5bfa9136a438e8aadeacce3b1567e594",
+    "North Korea's nuclear and missile programs, coupled with destabilizing policies, pose an unusual and extraordinary threat to U.S. national security, foreign policy, and the global economy. This assessment is based on documented proliferation risks, provocative actions, and ongoing destabilization efforts.",
+    "stop"
+   ],
+   [
+    "939b537b77e44c61e4645dfb0d9637ec8cbafd7ea58b9b435001d1d2e161a8f0",
+    "North Korea remains a critical national security threat due to its nuclear and missile programs, destabilizing actions, and proliferation risks, as outlined in Executive Order 13466 since 2008. These factors continue to endanger U.S. interests and regional stability.",
+    "stop"
+   ],
+   [
+    "9c1156d01660c04311c857940a87bf565902cb4ba3dab4c971938ccf966b255b",
+    "**Brief:** The PRC’s erosion of Hong Kong’s autonomy poses a significant threat to U.S. national security, foreign policy, and economy, with substantial external influence. This assessment is based on recent PRC actions and U.S. presidential communication to Congress.",
+    "stop"
+   ],
+   [
+    "2b138e733729164d3a06a7cd517e70fcd7ed136855539156c4e082a6a159ef41",
+    "The PRC's erosion of Hong Kong's autonomy poses a significant threat to U.S. national security, foreign policy, and economy, with substantial external influence. This undermines U.S. interests and requires urgent policy attention.",
+    "stop"
+   ],
+   [
+    "fe493a4649f37086c6ec32a1008a5c31b4811758674ddb8fa29ad57b68b311bb",
+    "The PRC's erosion of Hong Kong's autonomy constitutes an unusual and extraordinary threat to U.S. national security, foreign policy, and economy, with substantial external sourcing. This assessment is based on Executive Order 13936 (2020) and recent actions by the PRC.",
+    "stop"
+   ]
+  ]
+ },
+ {
+  "job": 158858007029,
+  "tag": "phi",
+  "sha": "01999f17c39cc3074afae5e9c539bc82d45f2dd7faa3917c66cbef76fce8c0c2",
+  "shard": "3",
+  "rows": [
+   [
+    "56b1bd59a4ef827c39a4a004f68b348c39be4f0cba79b8eb1f41e0fd5d6ec6c9",
+    "Lebanon faces ongoing threats from Iran's arms transfers to Hizballah, undermining sovereignty and causing regional instability. These activities pose an extraordinary threat to U.S. national security and foreign policy.",
+    "stop"
+   ],
+   [
+    "7dd558c55b50de25954615a656e3cdb00fa5cf20e35317a6d898fd3e51967587",
+    "Iran's arms transfers to Hizballah undermine Lebanese sovereignty and contribute to regional instability, posing an unusual and extraordinary threat to U.S. national security and foreign policy.",
+    "stop"
+   ],
+   [
+    "717de6b336fffdd6f5d448ad237be167cd5fd901f238b21c9fc5581f776ecf85",
+    "Iran's arms transfers to Hizballah undermine Lebanese sovereignty and contribute to regional instability, constituting an unusual and extraordinary threat to U.S. national security and foreign policy. The U.S. declared a national emergency in Lebanon in 2007 to address threats to Lebanese democracy, rule of law, and sovereignty.",
+    "stop"
+   ],
+   [
+    "7ebe3e44e0a61f07849add42227e733d2fcf2fd620d08934a269a58817314bf6",
+    "The situation in Syria undermines the campaign to defeat ISIS, endangers civilians, and threatens U.S. national security. It continues to destabilize the region and poses an extraordinary threat to U.S. foreign policy.",
+    "stop"
+   ],
+   [
+    "88115d9981db6dd5b844eb7858a42b9e579031f537389b538e57f8a0f0579fd5",
+    "The situation in Syria undermines the campaign to defeat ISIS, endangers civilians, and threatens regional peace, security, and stability, posing an unusual and extraordinary threat to U.S. national security and foreign policy.",
+    "stop"
+   ],
+   [
+    "e18b5f548fe3f10a9fdca29a1bd5e02a0409fe0d2b6000a7999319693ce29427",
+    "The situation in Syria, particularly Turkey's military offensive in northeast Syria, undermines efforts to defeat ISIS, endangers civilians, and threatens regional peace, security, and stability, posing an unusual and extraordinary threat to U.S. national security and foreign policy. The President declared a national emergency in 2019 under the International Emergency Economic Powers Act to address this threat.",
+    "stop"
+   ],
+   [
+    "afd435dde833c95245930012f2314b8b29d68ed54f190b4f47ac8f543bf62904",
+    "The Democratic Republic of the Congo remains a significant threat to U.S. foreign policy due to ongoing violence and atrocities. This situation endangers regional stability and necessitates continued U.S. attention.",
+    "stop"
+   ],
+   [
+    "33f1001bc3dba096b7faf69efdf720808b37d72eaab86dc6863b3de0ec7242af",
+    "The Democratic Republic of the Congo remains a significant threat to U.S. foreign policy due to ongoing widespread violence and atrocities that destabilize the region. This situation persists despite international efforts and continues to pose an extraordinary threat.",
+    "stop"
+   ],
+   [
+    "b62445ab3ac68599afce4e72f19513197f67b7de0662aafd101bbae8ce8d61a7",
+    "The Democratic Republic of the Congo remains a significant threat to U.S. foreign policy due to ongoing violence and regional instability. This situation has been declared a national emergency since 2006 under Executive Order 13413.",
+    "stop"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,541 @@
+{
+ "01c701c494e9ad713d9dbc9a7abcf092c4f368a1ba9963d715ca9e20ee3f757f": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "06be0d0ed105219294e137daa01a7a8a396453c19190e26e17a3f7a8e38fba65": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 1,
+  "unusable": 0
+ },
+ "07fae3467fe9f685869865eba7f9bcfd742813302ff8460d1d79b850deddaaa0": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "0848a7a08ac758f3837e37f525afeb2e4abebcc0e3cd3d03413a0af19092fe26": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "0ff39884b2b42ce99854a889b1a55308447aa89cc9afe6aeedc8f04521ae4b14": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "149daac2e3603ff39f158e80108e442bcfee25abdba0219e809c7998ffb8d38e": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "1634e16879996c1f3fb1a3b8981fefbf54d4526f20309c3caa962ccbf6121cf5": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "1b3bd34d9bbfe02d8e001b596f7ca641b06c4b43ffa72a6db23a6f74ab95833e": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "1b6061ce69207fd28db2466625a02bf969fda4cbee9c04a40bb6885ade1e22f6": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "21b6671d41aebd6899cfa85b2d500360fe6e3789bcb764ef6d1797f17da88dd0": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "238b30ee99a15e6345105bb89b3361dfe54c2d7780cc44a1c57bc315f2612e7c": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "2392d4dd51f43962453cd0b4a37407d16f74560834621e04e7fc4c94d17d4493": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 1,
+  "unusable": 0
+ },
+ "25990dc3fc519c19423f58320de9cb22103bf114ac09cd69c228936f9f3ef82e": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "290084a5216c58dc70bf69d02dbb5dda6fb6bf6d5a5b4c3d0febbd243ecf8138": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "2efe309bfb47e83ca9a6e898107bd80027309e98cc76db5eac96d5b0c28e9aa7": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "3546d59ec02dbdb8ede2e18253d14de7a38e78eb86e1a1202d406868df54f17a": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "408741b10ab1aa349b5efd476aea12937355ce6bd085e6efb40bb5d3237e78d7": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "4100a7a83dc0588536f407021a8828fd4a6fa2cce6debedbed5dcc5689f6c418": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "41a1a18435044d7cb501ccbbd3e9a8cf41d3c0066dd7bfd51caf8519be2208b3": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "460442afe764bae309d1a035dbc5e80201d7a10f2a4776d2fc84b4d903a033ca": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "46be51c0a8c10fb048fd67a6c45172931c1515ab56281e624b94b0276fa9c813": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 1,
+  "unusable": 0
+ },
+ "4a64fa56ef9591efab5bcfc39fb97287c4e0dd71361d6c1dc81fa6bc0b334760": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "4f77a21be1c9d41f1c9565b1518e4bb9cd53515b54662742298b45273fb5c58c": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "50d3e0286b15b953a25442bd4fc979367fb2d6d06e76386b67aaaf061bc6509b": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "554e7695885fd02fb62d24b57d5b3ecdea818754fc88c0d1075e0e255644adb1": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "58b79ccef8bdf9d9e64d7250cf4df3684183db807f4afdee21cc7ad098a6fda1": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "5aeb78035ddcd65c06db0597ee0acc5500881b205d03a995577c090dcdad464d": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "5d7df956af88e84ad245c3181e8260506a6c98df709f0441377eca0158b04ae2": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "5f084c33e161db2b600a6a59a5831d9a0645494518aa16ad843a2f42574a4439": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "620a33c556bad637a301137271903f2dc70d43d9260de0fdf08033c579c96364": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "627025397e29b1b0cca34ff82054014c2914aa6c34df292ccd49d9cbd501c4c4": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "638e3a192ab78af7f0929b8f9a4922b3b35475c94014d54d10ffdc1d103388a7": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "6bcfe30a8f1cbf7e8040432a422b6831b61caa10111b1ecc79fcd775568a8c76": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "6e9b5b00ccadf5901f9ba6d6e25eab108489e3ddf54878788b4c65c70805ccba": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "72aec2c6b2f2ba6595fba6027469377f0a110c9b40f05a8a84a57a3e46d6adcc": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "76eb49dfcf426c6c00343f1214f4985118f3b0aaf6fd38979583a949689b457b": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "7b3a4371cd4049da35e34a14c0e1779926b94b328522c5c2a75b385ab2184f99": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "7c33e192a685806f354c8df7a5f5ca6e222070009de14621ebd4f467426e348d": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "7d33ce33ca55bc8f8bca6a1b7a4feec49c718ec6e7206d9aa67ad88d740e53c5": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "7e3508d4ae4a2864e551b3949ce5f8e2f900bdfdd9f49ed9d4a0d82b17bb5f80": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "85f161581dea1b48a4e29ea1b868540185162112cc84dad237d0ad24fa539f18": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 1,
+  "unusable": 0
+ },
+ "864ad3980b6b2820bd52c93a10cd02acf0855d0168f2d72072d98758c0e34524": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "8eb3237a5dff3b13c4554f200846e000de467dc169497daae8e7971c2c31e453": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "9167eb86a62aeba018ce64961565217a5762def135c5235d9bb540355c04decb": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "9323747bd830ef43c4ebacc11e2a2a5ae0058857bb5cff081188030f5f6b5b3e": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "93755397399767d988fb21175667a2474304432961a5ad4209021acc5e23798a": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "9b5c75f7bf241dd48c1e7b2a1d27dcaaa7fd4de8cfbe2199cd18f90aa35e4a96": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "9c193dfba028913f858efedea84ebd0d6733be4984f8e4d4154bf6e0c666c6d6": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "9db9b0c2635c229bf433071fac8e0761d93101f0c6bb1f90c98dcdbf9b873423": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "aa552ba9ddf5e4a78d5186a5e9b2950871c0e5e045d9472a2724d7cad8c28cda": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "ae9b64e96c538cc1416a7cb0ab578de41aeadc8c05eb036c5933be0ee0c32ef9": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "b2909ec1c6c9562df2aaee457a12ed43c638ce02e6adb3b600298b550bcadcb7": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "b61ab1087bf1f5ab9052191de055ede6cdd10d96c8134100f073b4a1594fff04": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "b61e1350b54e354db7ce0c879df3cbd14e2961cab034a3f1115fd2cdfdb45c3b": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "bad1ac2c502e5bcff30d370a1913fec2304fe3819802063682a81f0fb05fc291": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "bbfc426b778cb5a449426a51963b790d5d08b1ee008d519b5037eff0704a37a6": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "bcea1ce3a7358d9ce6b454cd0a71ec0c21d6f1fc1ddaa59af21511646e778170": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 1,
+  "unusable": 0
+ },
+ "bd02173b17c5e353f1dba2654288c07dd18d8dd56857c5a8166cff4056576772": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "bd23cf92ede7c641c8b3f3ede9506fe1efb1912bee69edc2cf376de265f3d446": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "bd851a33f84b268b8534b0c9664ef8e602059ce3edde11137e7d40e7b438e169": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "c613f73a0283412d8d5dcf72cf20d6f9ec60ff4a35d446fc48f30a370b60de6d": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "c77e37798e7a66959caf21f90c7f4bb56827ba0f67cdae4b18b92727c55af619": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "d15f2985decf297a23358e3a5d5d7e057f4b4acf2217f762557ba6b2e9dec6c9": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 1,
+  "uncertain": 1,
+  "unusable": 0
+ },
+ "d5eff69beea45e375be0fb9fc35341d0c9f243245e4bfaa130590a54d4b9271e": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "d73947127355ca01739d8c106a5f763a1cf58363c71ef3f49a6c05dfc58077d1": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "d8a90c3e609eaa72e8f0532752e734bec55c49c5e93f6724fd2a48b1079c9db4": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "d9cfd85d2398a90c47ad1b43c0dd052aa9d7edce1902d8e4e95a64d54e835556": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "dd010e919382bdd9d9868741a61257101d72564a84348162c6103c248c835a22": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "dd592e0d006aef599d4df8f76c5263754737a176acff82647d5ffff817e41c74": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "e0f786c41a4db10e366ab90e9523dcff99dc6f454fcf6d7b9e771b366048efea": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "eaaa9df64f657b11303be87cda0f6664bcda64b65111a7434972463f37a64983": {
+  "attribution": 1,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 1,
+  "unusable": 0
+ },
+ "ecfc8df0353a02fda81ffc495762a3938a361591aec4902caa441d2dc82ba454": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "f3afd6373e5f57a1d1c15335c8cf2e336025d982a1c675fae39dde4c074dd99c": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "f3f30a06779006ccbde0942cb32547a49a56ed7d25a601105e21ba496f45a01a": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "f41051d174e80d4f4eafb9d7bf67297a33e29751e89d3caef79cab1e94b15d07": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "f54a116b516c5d5aca969343099dd272bcd6163a2dfa976bf1b4bc5ec4897d11": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ },
+ "f8690d8bdd5b46668f775c60f9ab1f2b902fa8cdd64f349c1d530f434f90319e": {
+  "attribution": 0,
+  "consensus": 0,
+  "extra_source": 0,
+  "uncertain": 0,
+  "unusable": 0
+ }
+}
