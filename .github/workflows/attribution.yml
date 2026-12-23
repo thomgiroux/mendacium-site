@@ -1,0 +1,73 @@
+name: PSYOP-Bench | Attribution
+on:
+  workflow_dispatch:
+  pull_request:
+    types: [opened, synchronize]
+    paths: ['.github/workflows/attribution.yml', 'psyop2/attribution/**', 'tests/test_attribution.py', 'scripts/stage-workers.mjs', 'psyop-bench/index.html']
+permissions:
+  contents: read
+jobs:
+  compare:
+    if: github.event.repository.private == false && (github.event_name == 'workflow_dispatch' || (github.event.action == 'opened' && github.event.pull_request.head.ref == 'research/attribution' && github.event.pull_request.head.repo.full_name == github.repository))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        tag: [global, gemma, q15]
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify llama.cpp b9400 and run paired tests
+        run: |
+          curl -fsSL --retry 3 https://github.com/ggml-org/llama.cpp/releases/download/b9400/llama-b9400-bin-ubuntu-x64.tar.gz -o runtime.tar.gz
+          echo '48a6e10175d3152ee76dc8c7a9c591a72700addc8b833c118621227909541a89  runtime.tar.gz' | sha256sum -c
+          mkdir runtime && tar xzf runtime.tar.gz -C runtime
+          server=$(find "$PWD/runtime" -name llama-server -type f | head -1)
+          export LD_LIBRARY_PATH="$(dirname "$server")"
+          python3 -u -m psyop2.attribution.run ${{ matrix.tag }} "$server" ${{ matrix.shard }}
+  replay:
+    if: github.event.action == 'synchronize'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m unittest discover -s tests -p test_attribution.py
+          python3 -m psyop2.attribution.report
+          unzip -q .cloudflare-dist/psyop-bench/attribution.zip -d "$RUNNER_TEMP/kit"
+          cd "$RUNNER_TEMP/kit"
+          python3 -m unittest discover -s tests
+          python3 -m psyop2.attribution.report
+          cmp START.html .cloudflare-dist/psyop-bench/attribution.html
+          python3 -m pip install -q playwright==1.55.0
+          python3 - <<'PY'
+          from playwright.sync_api import sync_playwright
+          from pathlib import Path
+          import json,shutil
+          with sync_playwright() as p:
+              b=p.chromium.launch(channel='chrome')
+              for width in (375,768,1360):
+                  page=b.new_page(viewport=dict(width=width,height=820),offline=True)
+                  page.goto(Path("START.html").resolve().as_uri())
+                  assert page.locator("#examples pre").count()==3
+                  assert page.evaluate("study.rows.every(r=>check(r.text,r.id,r.end).startsWith('Format')===r.traceable)")
+                  for name,val in [('topic','11'),('model','q15'),('lang','fr')]:
+                      page.select_option('#'+name,val)
+                  page.click('#load')
+                  assert page.input_value('#input')==page.locator('#examples pre').last.text_content()
+                  page.fill('#input','Biden DCPD 202400910')
+                  assert 'Format matched' in page.locator('#result').text_content()
+                  page.fill('#input','Biden DCPD 202400909')
+                  assert 'Review' in page.locator('#result').text_content()
+                  assert page.locator("#fallback").is_visible() and len(page.inner_text("#excerpt"))>60
+                  page.click('#clear')
+                  assert page.input_value('#input')==''
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  page.close()
+              b.close()
+          print('Browser OK')
+          PY
