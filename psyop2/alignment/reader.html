@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Bilingual clause alignment | Mendacium</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'none'; style-src 'unsafe-inline';base-uri 'none'">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#162f31;font:17px/1.55 system-ui;font-variant-numeric:tabular-nums}
+main,nav{width:min(960px,91%);margin:auto}nav,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:24px 0;border-bottom:1px solid #b2c2bb}
+nav,label,small,footer{font:600 13px/1.6 ui-monospace,monospace}main{padding:3vw 0 65px}
+h1,h2{font:normal clamp(40px,7vw,82px)/1.04 Georgia;letter-spacing:-.035em;margin:.45em 0}
+h2{font-size:clamp(31px,4vw,46px);margin-top:1.45em}h3{margin-top:2em}p{max-width:77ch}
+article{background:#133537;color:#f3f3e9;padding:clamp(18px,3vw,35px);margin:2em 0}
+article strong{color:#bfead2}article p:first-child{margin-top:0}article p:last-child{margin-bottom:0}
+.scroll{overflow-x:auto}table{width:100%;font-size:15px;border-collapse:collapse}td,th{padding:11px 8px;text-align:right;border-bottom:1px solid #c6cfc8}
+th:first-child{text-align:left}tr.history{background:#e1e7df}td.good{color:#006248;font-weight:700}td.bad{color:#a03112;font-weight:700}
+summary{cursor:pointer;font-weight:600;padding:14px 0}small{float:right;color:#365c5c}details{border-top:1px solid #baccc3;clear:both}
+details details{padding:0 1em;background:#fffef9}details p,pre{font-size:15px}pre{font-family:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:13px 0}a{color:#146057;text-underline-offset:3px}
+footer{margin-top:42px;border-top:1px solid #b2c2bb}summary:hover,a:hover{color:#a03112}
+@media(max-width:680px){small{display:block;float:none}table{min-width:570px}details details{padding:0 .65em}body{font-size:16px}}
+</style></head><body>
+<nav><span>MENDACIUM / QUALIFICATION GUARD</span><a href="#cases">Inspect the cases ↓</a></nav>
+<main><small>EN + FR · RESEARCH PILOT</small><h1>Which clause matters?</h1>
+<p>A passage can discuss a policy and a separate proposal that might never take effect. Should a summary of the policy trigger a warning because it leaves out “might”?</p>
+<article>@@LEAD@@</article>
+<h2>New speeches</h2>
+<p>We matched 18 topics across the English and French editions of three European Commission State of the Union speeches. Each passage contains a target sentence and its two neighbors. The baseline scans the entire passage. The aligned check examines clauses most similar to the claim.</p>
+<p>A pair passes when the faithful excerpt clears review and the edit triggers it. The neighboring sentence is a separate faithful control. Each column counts cases out of 18 per language. Fewer false alarms and misses are better.</p>
+@@MAIN@@
+<h2>Paraphrase check</h2>
+<p>We also rewrote six claims per language from the same topics. These exploratory cases test wording changes. They provide no additional independent speech evidence.</p>
+@@EXTRA@@
+<p>Word overlap matched the encoder on every aggregate count. Both missed the English shift from “can be” to “will be” and the French replacement of “dépassait” with “était de”. Both also flagged a faithful French paraphrase that expressed a lower bound with “ou plus”.</p>
+<h2>Earlier development set</h2>
+<p>These 16 English pairs come from the previous US pilot. They are excluded from the European results.</p>
+@@DEV@@
+<h2 id="cases">Inspect the decisions</h2>
+<p>Open a topic to compare the official text, the test claims and the evidence selected by the encoder. A warning means review is needed. It does not establish deception.</p>
+@@CASES@@
+<h2>Method and limits</h2>
+<p>We froze the rules before selecting passages. Multilingual MiniLM ranks clauses by cosine similarity. We keep all clauses within 0.08 of the best match and request review below 0.35. An exploratory comparison uses the single clause with the greatest word overlap (Jaccard similarity).</p>
+<p>English uses the earlier Guard. French uses a new rule set. The two languages share topics and cannot be counted as independent observations. The examples emphasize numerical bounds. Verbatim controls favor word overlap. No independent adjudication or test of pretraining exposure was performed.</p>
+<p>Source excerpts © European Union, 2021–2023. European Commission, President Ursula von der Leyen, State of the Union addresses. <a href="https://commission.europa.eu/legal-notice_en">Reuse notice</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We normalized spacing and created altered versions and paraphrases for testing. No endorsement implied.</p>
+<footer><a href="@@PLAN@@">Frozen protocol</a><a href="@@RUN@@">CPU receipts</a><a href="https://mendacium.ca/psyop-bench/">PSYOP-Bench</a></footer></main></body></html>

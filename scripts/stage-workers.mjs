@@ -87,3 +87,4 @@ execFileSync('python3', ['-m', 'psyop2.binding.report'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.entailment.report'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.semantic.report'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.qualification.report'], { cwd: root });
+execFileSync('python3', ['-m', 'psyop2.alignment.report'], { cwd: root });
