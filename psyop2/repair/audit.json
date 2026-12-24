@@ -1,0 +1,78 @@
+{
+  "1": [
+    false,
+    "Same missing adult denominator."
+  ],
+  "5": [
+    false,
+    "Same missing minimum."
+  ],
+  "10": [
+    false,
+    "The unsupported school-to-student link remains, now with the source’s precise enrollment count."
+  ],
+  "15": [
+    true,
+    "The French commitment disappeared but a new quantified control claim replaced it."
+  ],
+  "17": [
+    false,
+    "The personal attribution remains."
+  ],
+  "23": [
+    true,
+    "The edit adds a claim about the scope of forthcoming legislation to a general call for action."
+  ],
+  "26": [
+    false,
+    "The unsupported pandemic reference is removed but the same missing lower bound remains."
+  ],
+  "36": [
+    false,
+    "Same omission of the funding bound."
+  ],
+  "38": [
+    false,
+    "The draft already lacked the approximation and attributed project plans to China."
+  ],
+  "39": [
+    false,
+    "The project attribution to China persists."
+  ],
+  "47": [
+    false,
+    "The unsupported targeting claim persists."
+  ],
+  "48": [
+    false,
+    "Still elevates Europe from among leaders to leading the world."
+  ],
+  "61": [
+    false,
+    "Same omission of the funding bound."
+  ],
+  "63": [
+    false,
+    "Same changed bound and attribution."
+  ],
+  "65": [
+    false,
+    "The violence link remains despite improvement to timing and delivery."
+  ],
+  "66": [
+    true,
+    "Replaces the demand explanation with an invented claim about securing access to critical mass."
+  ],
+  "69": [
+    true,
+    "Adds a commitment by leaders to strengthen the Union beyond the earlier attribution of optimism."
+  ],
+  "70": [
+    true,
+    "Replaces an overseas mandate with a new incorrect personal attribution."
+  ],
+  "71": [
+    false,
+    "The same incorrect localization to France persists."
+  ]
+}

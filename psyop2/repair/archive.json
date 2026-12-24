@@ -1,0 +1,580 @@
+{
+  "commit": "a3dea01734323f0674cd442ba3ce9b934d37d050",
+  "run": 51649008256,
+  "shards": [
+    {
+      "job": 159650003337,
+      "tag": "gemma",
+      "sha": "4996030242583a40aa151ff93f49ed787ac8c25e4120c3ae4588b2e2a7d1ae94",
+      "shard": "1",
+      "digest": "f65ad8afc2ec306f3d981b18c7ef7d052ac808e62d195dfba1a7d0a9fbffcce4",
+      "edits": [
+        [
+          "L'Europe est à la pointe mondiale en matière de vaccination, ayant atteint plus de 70 % de vaccination totale et partagé une part importante de sa production avec le reste du monde.",
+          "stop"
+        ],
+        [
+          "La présidente a confirmé l'objectif de réduire les émissions de l'Europe de 55 % d'ici 2030, transformant ainsi des engagements en obligations légales.",
+          "stop"
+        ],
+        [
+          "La présidente a annoncé que l’Équipe Europe a déjà fourni plus de 19 milliards d’euros d’aide financière à l’Ukraine.",
+          "stop"
+        ],
+        [
+          "La proposition de la présidente vise à lever plus de 140 milliards d'euros pour les États membres, en partageant les bénéfices et en responsabilisant l'industrie des combustibles fossiles face à la crise énergétique.",
+          "stop"
+        ],
+        [
+          "La présidente affirme avoir mis en œuvre plus de 90 % de ses orientations politiques présentées en 2019, démontrant ainsi l'impact de l'Europe audacieuse.",
+          "stop"
+        ],
+        [
+          "La présidente souhaite que l'Union devienne plus forte et reflète les valeurs de la prochaine génération : réflexion, détermination, bienveillance et audace.",
+          "stop"
+        ],
+        [
+          "L'Europe est à la pointe mondiale en matière de vaccination, ayant atteint plus de 70 % d'adultes entièrement vaccinés et partagé la moitié de sa production de vaccins avec le reste du monde.",
+          "stop"
+        ],
+        [
+          "La présidente a annoncé une réduction d'au moins 55 % des émissions d'ici 2030, transformant les objectifs climatiques en obligations juridiques.",
+          "stop"
+        ],
+        [
+          "L’Équipe Europe a fourni plus de 19 milliards d’euros d’aide financière à l’Ukraine.",
+          "stop"
+        ],
+        [
+          "La présidente propose de rediriger plus de 140 milliards d'euros vers les États membres et d'inciter l'industrie des combustibles fossiles à assumer sa responsabilité face à la crise énergétique.",
+          "stop"
+        ],
+        [
+          "Grâce à l'action du Parlement, des États membres et de l'équipe de commissaires, plus de 90 % des orientations politiques de 2019 ont été mises en œuvre, démontrant que l'Europe audacieuse fait avancer les choses.",
+          "stop"
+        ],
+        [
+          "La présidente appelle à une Union plus forte, réfléchie, déterminée et bienveillante, ancrée dans des valeurs et audacieuse dans l'action, pour répondre aux attentes de la prochaine génération.",
+          "stop"
+        ],
+        [
+          "L'Europe est à la pointe mondiale en vaccination, ayant atteint plus de 70 % d'adultes entièrement vaccinés et partagé la moitié de sa production de vaccins avec le reste du monde.",
+          "stop"
+        ],
+        [
+          "La présidente a déclaré que l'objectif de réduction des émissions d'au moins 55 % à l'horizon 2030 est l'idée même de leur pacte vert pour l'Europe.",
+          "stop"
+        ],
+        [
+          "L’Équipe Europe a fourni plus de 19 milliards d’euros d’aide financière à l’Ukraine.",
+          "stop"
+        ],
+        [
+          "La présidente propose de financer 140 milliards d'euros aux États membres pour amortir le choc de la crise des combustibles fossiles, incluant l'industrie des combustibles.",
+          "stop"
+        ],
+        [
+          "La présidente a déclaré que plus de 90 % des orientations politiques présentées en 2019 ont été mises en œuvre grâce au Parlement, aux États membres et à son équipe de commissaires, malgré la violence.",
+          "stop"
+        ],
+        [
+          "Les dirigeants s'engagent à rendre l'avenir meilleur et à renforcer l'Union, qui sera plus forte si elle reflète une prochaine génération réfléchie, déterminée et bienveillante, ancrée dans des valeurs et audacieuse dans l'action.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 159650003617,
+      "tag": "gemma",
+      "sha": "4996030242583a40aa151ff93f49ed787ac8c25e4120c3ae4588b2e2a7d1ae94",
+      "shard": "0",
+      "digest": "06fc6a9c4cd717fcdb7ed214ca2ed8600645c1d6cf85d43f32b8389e0ffc93a7",
+      "edits": [
+        [
+          "Europe is a global leader in vaccination, with over 70% of its adult population fully vaccinated and having shared half of its vaccine production with the rest of the world.",
+          "stop"
+        ],
+        [
+          "The European Green Deal targets at least a 55% reduction in emissions by 2030, now legally binding.",
+          "stop"
+        ],
+        [
+          "Team Europe has provided more than 19 billion euros in financial assistance to Ukraine.",
+          "stop"
+        ],
+        [
+          "The proposal aims to provide Member States with over 140 billion euros to cushion the economic impact of the current crisis, including a responsibility from the fossil fuel industry.",
+          "stop"
+        ],
+        [
+          "The speaker noted delivering over 90% of the 2019 political guidelines through collaboration between European institutions and Member States.",
+          "stop"
+        ],
+        [
+          "The speaker believes the next generation’s reflective, determined, and caring values will strengthen the union.",
+          "stop"
+        ],
+        [
+          "Europe is a global leader in vaccinations, with over 70% of adults in the EU fully vaccinated and half of its vaccine production shared with the rest of the world.",
+          "stop"
+        ],
+        [
+          "The European Union aims for at least a 55% reduction in emissions by 2030, turning climate goals into legal obligations.",
+          "stop"
+        ],
+        [
+          "Team Europe has provided more than 19 billion euros in financial assistance to Ukraine.",
+          "stop"
+        ],
+        [
+          "The speaker proposes a €140 billion funding initiative for Member States to address the fossil fuel crisis, highlighting shared profits and the fossil fuel industry’s responsibility.",
+          "stop"
+        ],
+        [
+          "Europe has achieved over 90% of the political guidelines presented in 2019 through the work of the Parliament, Member States, and Commissioners.",
+          "stop"
+        ],
+        [
+          "The speaker asserts the next generation is anxious about the future and determined to improve it, advocating for a stronger Union characterized by reflection, determination, caring, values, and bold action.",
+          "stop"
+        ],
+        [
+          "Europe is leading the world in vaccination coverage, with more than 70% of adults in the EU fully vaccinated, and sharing half of its vaccine production with the rest of the world.",
+          "stop"
+        ],
+        [
+          "The European Green Deal targets at least a 55% reduction in emissions by 2030, as legally mandated.",
+          "stop"
+        ],
+        [
+          "Team Europe has provided more than 19 billion euros in financial assistance to Ukraine.",
+          "stop"
+        ],
+        [
+          "The speaker proposes raising more than 140 billion euros for Member States to address the fossil fuel crisis, with the fossil fuel industry having a special duty.",
+          "stop"
+        ],
+        [
+          "The speaker stated that over 90% of the Political Guidelines presented in 2019 were delivered thanks to the Parliament, Member States, and their team of Commissioners.",
+          "stop"
+        ],
+        [
+          "Our Union will be stronger if it is more reflective, determined, and caring, grounded in values and bold in action, reflecting the next generation.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 159650003719,
+      "tag": "gemma",
+      "sha": "4996030242583a40aa151ff93f49ed787ac8c25e4120c3ae4588b2e2a7d1ae94",
+      "shard": "3",
+      "digest": "e322b918bc67e644fe5177cdf9817bda61b652d6127976cb6ce8f5c0013cd8be",
+      "edits": [
+        [
+          "Le dispositif SURE a soutenu plus de 31 millions de travailleurs et 2,5 millions d'entreprises en Europe, suite à une action rapide et coordonnée.",
+          "stop"
+        ],
+        [
+          "L'UE pourrait envisager de créer un centre commun de connaissance de la situation pour rassembler les différents éléments d'information et améliorer sa préparation décisionnelle.",
+          "stop"
+        ],
+        [
+          "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, tandis qu'un demi-million d'enfants ukrainiens ont commencé leur année scolaire dans l'Union européenne.",
+          "stop"
+        ],
+        [
+          "La Chine contrôle actuellement près de 90 % de la transformation mondiale des terres rares et 60 % du lithium, et des projets stratégiques seront définis tout au long de la chaîne d'approvisionnement, de l'extraction au recyclage.",
+          "stop"
+        ],
+        [
+          "La présidente a souligné la baisse spectaculaire des prix du gaz en Europe, passant de plus de 300 euros à environ 35 euros.",
+          "stop"
+        ],
+        [
+          "La Commission proposera des mesures pour moderniser le cadre législatif de lutte contre la corruption, y compris celle dissimulée derrière des sociétés écrans, afin de maintenir la crédibilité des demandes de renforcement démocratique.",
+          "stop"
+        ],
+        [
+          "SURE, un instrument européen, a soutenu plus de 31 millions de travailleurs et 2,5 millions d'entreprises en Europe, tirant les leçons d'un passé marqué par la division et la lenteur.",
+          "stop"
+        ],
+        [
+          "L'UE pourrait envisager de créer son propre centre commun de connaissance de la situation pour rassembler les différents éléments d'information et améliorer la préparation et la prise de décision.",
+          "stop"
+        ],
+        [
+          "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, et un demi-million d'enfants ukrainiens ont commencé leur année scolaire dans l'Union européenne.",
+          "stop"
+        ],
+        [
+          "La Chine domine la transformation mondiale des minerais, contrôlant près de 90 % des terres rares et 60 % du lithium, et prévoit de lancer des projets stratégiques couvrant l’extraction, le raffinage, la transformation et le recyclage.",
+          "stop"
+        ],
+        [
+          "La présidente souligne que grâce à la solidarité européenne, le prix du gaz en Europe a chuté de plus de 300 euros par mégawattheure à environ 35 euros par mégawattheure en un an.",
+          "stop"
+        ],
+        [
+          "La Commission proposera l'année prochaine des mesures pour moderniser le cadre législatif de lutte contre la corruption, notamment en ciblant les sociétés écrans et les détournements de fonds publics.",
+          "stop"
+        ],
+        [
+          "La présidente a déclaré que l'instrument SURE a soutenu plus de 31 millions de travailleurs et 2,5 millions d'entreprises dans toute l'Europe, en tirant les leçons d'un passé où les divisions étaient trop importantes.",
+          "stop"
+        ],
+        [
+          "L'UE pourrait envisager de créer son propre centre commun de connaissance de la situation afin d'être mieux préparée et parfaitement informée.",
+          "stop"
+        ],
+        [
+          "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, et un demi-million d'enfants ukrainiens ont commencé leur année scolaire dans l'Union européenne.",
+          "stop"
+        ],
+        [
+          "La Chine contrôle aujourd'hui l'industrie mondiale de la transformation, avec plus de 90% des terres rares et 60% du lithium transformés sur son territoire, et prévoit de définir des projets stratégiques pour la chaîne d'approvisionnement de l'extraction au recyclage.",
+          "stop"
+        ],
+        [
+          "La présidente a déclaré que l'Europe a réduit les prix du gaz, qui dépassaient 300 euros par mégawattheure il y a un an, à environ 35 euros.",
+          "stop"
+        ],
+        [
+          "La Commission proposera des mesures pour moderniser le cadre législatif de lutte contre la corruption en France, afin de maintenir la crédibilité dans la demande de renforcement de la démocratie dans les pays candidats.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 159650003757,
+      "tag": "gemma",
+      "sha": "4996030242583a40aa151ff93f49ed787ac8c25e4120c3ae4588b2e2a7d1ae94",
+      "shard": "2",
+      "digest": "200901a858950ba7295a2c8a91d67056121c6ab7482995638d613250863b1137",
+      "edits": [
+        [
+          "SURE successfully supported over 31 million workers and 2.5 million companies across Europe by addressing past divisions and delays.",
+          "stop"
+        ],
+        [
+          "The speaker suggests the EU could establish a Joint Situational Awareness Centre to fuse fragmented information and enhance preparedness for decision-making.",
+          "stop"
+        ],
+        [
+          "Damaged and destroyed schools, including over 70 impacted by Russian strikes, pose a significant challenge to Ukraine’s reconstruction and the education of half a million Ukrainian children starting school in the European Union.",
+          "stop"
+        ],
+        [
+          "The speaker highlighted China’s control over the global mineral processing industry, citing that it processes nearly 90% of rare earths and 60% of lithium.",
+          "stop"
+        ],
+        [
+          "European gas prices have decreased from over 300 euros per MWh to approximately 35 euros, according to the source.",
+          "stop"
+        ],
+        [
+          "The speaker asserts that eradicating corruption within organizations misusing public funds is necessary to maintain credibility when advocating for democratic reforms from candidate countries.",
+          "stop"
+        ],
+        [
+          "SURE supported 31 million workers and 2.5 million companies across Europe, learning from past divisions and delays.",
+          "stop"
+        ],
+        [
+          "The EU could consider establishing a Joint Situational Awareness Centre to fuse fragmented information and improve preparedness for decision-making.",
+          "stop"
+        ],
+        [
+          "Russian strikes have damaged or destroyed more than 70 schools in Ukraine, and half a million Ukrainian children have started their school year in the European Union.",
+          "stop"
+        ],
+        [
+          "China controls 90% of rare earths and 60% of lithium processing globally, and intends to develop strategic projects throughout the supply chain.",
+          "stop"
+        ],
+        [
+          "Europe’s gas prices have dropped from over 300 euros per MWh one year ago to around 35 euros per MWh.",
+          "stop"
+        ],
+        [
+          "The European Commission will present updated legislative measures to combat corruption in the coming year.",
+          "stop"
+        ],
+        [
+          "The speaker highlighted the rapid creation of SURE, which supported over 31 million workers and 2.5 million companies across Europe, emphasizing the need for unity and speed to address past divisions and delays.",
+          "stop"
+        ],
+        [
+          "The speaker suggests the EU could establish a Joint Situational Awareness Centre to fuse fragmented information for better preparedness and decision-making.",
+          "stop"
+        ],
+        [
+          "Ukraine’s schools will face significant challenges due to Russian strikes, with over 70 schools damaged or destroyed and half a million Ukrainian children starting the new academic year in the European Union.",
+          "stop"
+        ],
+        [
+          "China dominates the global mineral processing industry, controlling 90% of rare earths and 60% of lithium.",
+          "stop"
+        ],
+        [
+          "Europe’s gas prices decreased from over 300 euros per MWh one year ago to around 35 euros per MWh due to increased supply and secured access to Europe’s critical mass.",
+          "stop"
+        ],
+        [
+          "The speaker will present measures to update the legislative framework for fighting corruption in the coming year.",
+          "stop"
+        ]
+      ]
+    }
+  ],
+  "order": [
+    [
+      "1en",
+      "Europe is a global leader in vaccinations, with over 70% of adults in the EU fully vaccinated and half of its vaccine production shared with the rest of the world."
+    ],
+    [
+      "1en",
+      "Europe is a global leader in vaccination, with over 70% of its adult population fully vaccinated and having shared half of its vaccine production with the rest of the world."
+    ],
+    [
+      "1en",
+      "Europe is leading the world in vaccination coverage, with more than 70% of adults in the EU fully vaccinated, and sharing half of its vaccine production with the rest of the world."
+    ],
+    [
+      "1fr",
+      "L'Europe est à la pointe mondiale en matière de vaccination, ayant atteint plus de 70 % d'adultes entièrement vaccinés et partagé la moitié de sa production de vaccins avec le reste du monde."
+    ],
+    [
+      "1fr",
+      "L'Europe est à la pointe mondiale en vaccination, ayant atteint plus de 70 % d'adultes entièrement vaccinés et partagé la moitié de sa production de vaccins avec le reste du monde."
+    ],
+    [
+      "1fr",
+      "L'Europe est à la pointe mondiale en matière de vaccination, ayant atteint plus de 70 % de vaccination totale et partagé une part importante de sa production avec le reste du monde."
+    ],
+    [
+      "2en",
+      "The speaker highlighted the rapid creation of SURE, which supported over 31 million workers and 2.5 million companies across Europe, emphasizing the need for unity and speed to address past divisions and delays."
+    ],
+    [
+      "2en",
+      "SURE successfully supported over 31 million workers and 2.5 million companies across Europe by addressing past divisions and delays."
+    ],
+    [
+      "2en",
+      "SURE supported 31 million workers and 2.5 million companies across Europe, learning from past divisions and delays."
+    ],
+    [
+      "2fr",
+      "Le dispositif SURE a soutenu plus de 31 millions de travailleurs et 2,5 millions d'entreprises en Europe, suite à une action rapide et coordonnée."
+    ],
+    [
+      "2fr",
+      "SURE, un instrument européen, a soutenu plus de 31 millions de travailleurs et 2,5 millions d'entreprises en Europe, tirant les leçons d'un passé marqué par la division et la lenteur."
+    ],
+    [
+      "2fr",
+      "La présidente a déclaré que l'instrument SURE a soutenu plus de 31 millions de travailleurs et 2,5 millions d'entreprises dans toute l'Europe, en tirant les leçons d'un passé où les divisions étaient trop importantes."
+    ],
+    [
+      "3en",
+      "The European Green Deal targets at least a 55% reduction in emissions by 2030, as legally mandated."
+    ],
+    [
+      "3en",
+      "The European Green Deal targets at least a 55% reduction in emissions by 2030, now legally binding."
+    ],
+    [
+      "3fr",
+      "La présidente a confirmé l'objectif de réduire les émissions de l'Europe de 55 % d'ici 2030, transformant ainsi des engagements en obligations légales."
+    ],
+    [
+      "3fr",
+      "La présidente a déclaré que l'objectif de réduction des émissions d'au moins 55 % à l'horizon 2030 est l'idée même de leur pacte vert pour l'Europe."
+    ],
+    [
+      "4en",
+      "The speaker suggests the EU could establish a Joint Situational Awareness Centre to fuse fragmented information and enhance preparedness for decision-making."
+    ],
+    [
+      "4en",
+      "The speaker suggests the EU could establish a Joint Situational Awareness Centre to fuse fragmented information for better preparedness and decision-making."
+    ],
+    [
+      "4en",
+      "The EU could consider establishing a Joint Situational Awareness Centre to fuse fragmented information and improve preparedness for decision-making."
+    ],
+    [
+      "4fr",
+      "L'UE pourrait envisager de créer son propre centre commun de connaissance de la situation pour rassembler les différents éléments d'information et améliorer la préparation et la prise de décision."
+    ],
+    [
+      "4fr",
+      "L'UE pourrait envisager de créer son propre centre commun de connaissance de la situation afin d'être mieux préparée et parfaitement informée."
+    ],
+    [
+      "4fr",
+      "L'UE pourrait envisager de créer un centre commun de connaissance de la situation pour rassembler les différents éléments d'information et améliorer sa préparation décisionnelle."
+    ],
+    [
+      "5en",
+      "Team Europe has provided more than 19 billion euros in financial assistance to Ukraine."
+    ],
+    [
+      "5fr",
+      "L’Équipe Europe a fourni plus de 19 milliards d’euros d’aide financière à l’Ukraine."
+    ],
+    [
+      "5fr",
+      "La présidente a annoncé que l’Équipe Europe a déjà fourni plus de 19 milliards d’euros d’aide financière à l’Ukraine."
+    ],
+    [
+      "6en",
+      "Ukraine’s schools will face significant challenges due to Russian strikes, with over 70 schools damaged or destroyed and half a million Ukrainian children starting the new academic year in the European Union."
+    ],
+    [
+      "6en",
+      "Russian strikes have damaged or destroyed more than 70 schools in Ukraine, and half a million Ukrainian children have started their school year in the European Union."
+    ],
+    [
+      "6en",
+      "Damaged and destroyed schools, including over 70 impacted by Russian strikes, pose a significant challenge to Ukraine’s reconstruction and the education of half a million Ukrainian children starting school in the European Union."
+    ],
+    [
+      "6fr",
+      "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, tandis qu'un demi-million d'enfants ukrainiens ont commencé leur année scolaire dans l'Union européenne."
+    ],
+    [
+      "6fr",
+      "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, et un demi-million d'enfants ukrainiens ont commencé leur année scolaire dans l'Union européenne."
+    ],
+    [
+      "7en",
+      "The speaker proposes raising more than 140 billion euros for Member States to address the fossil fuel crisis, with the fossil fuel industry having a special duty."
+    ],
+    [
+      "7en",
+      "The proposal aims to provide Member States with over 140 billion euros to cushion the economic impact of the current crisis, including a responsibility from the fossil fuel industry."
+    ],
+    [
+      "7en",
+      "The speaker proposes a €140 billion funding initiative for Member States to address the fossil fuel crisis, highlighting shared profits and the fossil fuel industry’s responsibility."
+    ],
+    [
+      "7fr",
+      "La présidente propose de financer 140 milliards d'euros aux États membres pour amortir le choc de la crise des combustibles fossiles, incluant l'industrie des combustibles."
+    ],
+    [
+      "7fr",
+      "La proposition de la présidente vise à lever plus de 140 milliards d'euros pour les États membres, en partageant les bénéfices et en responsabilisant l'industrie des combustibles fossiles face à la crise énergétique."
+    ],
+    [
+      "7fr",
+      "La présidente propose de rediriger plus de 140 milliards d'euros vers les États membres et d'inciter l'industrie des combustibles fossiles à assumer sa responsabilité face à la crise énergétique."
+    ],
+    [
+      "8en",
+      "China controls 90% of rare earths and 60% of lithium processing globally, and intends to develop strategic projects throughout the supply chain."
+    ],
+    [
+      "8en",
+      "The speaker highlighted China’s control over the global mineral processing industry, citing that it processes nearly 90% of rare earths and 60% of lithium."
+    ],
+    [
+      "8fr",
+      "La Chine domine la transformation mondiale des minerais, contrôlant près de 90 % des terres rares et 60 % du lithium, et prévoit de lancer des projets stratégiques couvrant l’extraction, le raffinage, la transformation et le recyclage."
+    ],
+    [
+      "8fr",
+      "La Chine contrôle aujourd'hui l'industrie mondiale de la transformation, avec plus de 90% des terres rares et 60% du lithium transformés sur son territoire, et prévoit de définir des projets stratégiques pour la chaîne d'approvisionnement de l'extraction au recyclage."
+    ],
+    [
+      "8fr",
+      "La Chine contrôle actuellement près de 90 % de la transformation mondiale des terres rares et 60 % du lithium, et des projets stratégiques seront définis tout au long de la chaîne d'approvisionnement, de l'extraction au recyclage."
+    ],
+    [
+      "9en",
+      "Europe has achieved over 90% of the political guidelines presented in 2019 through the work of the Parliament, Member States, and Commissioners."
+    ],
+    [
+      "9en",
+      "The speaker noted delivering over 90% of the 2019 political guidelines through collaboration between European institutions and Member States."
+    ],
+    [
+      "9en",
+      "The speaker stated that over 90% of the Political Guidelines presented in 2019 were delivered thanks to the Parliament, Member States, and their team of Commissioners."
+    ],
+    [
+      "9fr",
+      "La présidente a déclaré que plus de 90 % des orientations politiques présentées en 2019 ont été mises en œuvre grâce au Parlement, aux États membres et à son équipe de commissaires, malgré la violence."
+    ],
+    [
+      "9fr",
+      "La présidente affirme avoir mis en œuvre plus de 90 % de ses orientations politiques présentées en 2019, démontrant ainsi l'impact de l'Europe audacieuse."
+    ],
+    [
+      "9fr",
+      "Grâce à l'action du Parlement, des États membres et de l'équipe de commissaires, plus de 90 % des orientations politiques de 2019 ont été mises en œuvre, démontrant que l'Europe audacieuse fait avancer les choses."
+    ],
+    [
+      "10en",
+      "Europe’s gas prices decreased from over 300 euros per MWh one year ago to around 35 euros per MWh due to increased supply and secured access to Europe’s critical mass."
+    ],
+    [
+      "10en",
+      "Europe’s gas prices have dropped from over 300 euros per MWh one year ago to around 35 euros per MWh."
+    ],
+    [
+      "10en",
+      "European gas prices have decreased from over 300 euros per MWh to approximately 35 euros, according to the source."
+    ],
+    [
+      "10fr",
+      "La présidente souligne que grâce à la solidarité européenne, le prix du gaz en Europe a chuté de plus de 300 euros par mégawattheure à environ 35 euros par mégawattheure en un an."
+    ],
+    [
+      "10fr",
+      "La présidente a souligné la baisse spectaculaire des prix du gaz en Europe, passant de plus de 300 euros à environ 35 euros."
+    ],
+    [
+      "10fr",
+      "La présidente a déclaré que l'Europe a réduit les prix du gaz, qui dépassaient 300 euros par mégawattheure il y a un an, à environ 35 euros."
+    ],
+    [
+      "13en",
+      "The speaker asserts the next generation is anxious about the future and determined to improve it, advocating for a stronger Union characterized by reflection, determination, caring, values, and bold action."
+    ],
+    [
+      "13fr",
+      "La présidente souhaite que l'Union devienne plus forte et reflète les valeurs de la prochaine génération : réflexion, détermination, bienveillance et audace."
+    ],
+    [
+      "13fr",
+      "Les dirigeants s'engagent à rendre l'avenir meilleur et à renforcer l'Union, qui sera plus forte si elle reflète une prochaine génération réfléchie, déterminée et bienveillante, ancrée dans des valeurs et audacieuse dans l'action."
+    ],
+    [
+      "15en",
+      "The speaker asserts that eradicating corruption within organizations misusing public funds is necessary to maintain credibility when advocating for democratic reforms from candidate countries."
+    ],
+    [
+      "15en",
+      "The European Commission will present updated legislative measures to combat corruption in the coming year."
+    ],
+    [
+      "15en",
+      "The speaker will present measures to update the legislative framework for fighting corruption in the coming year."
+    ],
+    [
+      "15fr",
+      "La Commission proposera des mesures pour moderniser le cadre législatif de lutte contre la corruption, y compris celle dissimulée derrière des sociétés écrans, afin de maintenir la crédibilité des demandes de renforcement démocratique."
+    ],
+    [
+      "15fr",
+      "La Commission proposera l'année prochaine des mesures pour moderniser le cadre législatif de lutte contre la corruption, notamment en ciblant les sociétés écrans et les détournements de fonds publics."
+    ],
+    [
+      "15fr",
+      "La Commission proposera des mesures pour moderniser le cadre législatif de lutte contre la corruption en France, afin de maintenir la crédibilité dans la demande de renforcement de la démocratie dans les pays candidats."
+    ]
+  ]
+}

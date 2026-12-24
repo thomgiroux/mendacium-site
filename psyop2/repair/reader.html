@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Summary repair | Mendacium</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'none'; style-src 'unsafe-inline';base-uri 'none'">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#162f31;font:17px/1.55 system-ui;font-variant-numeric:tabular-nums}
+main,nav{width:min(960px,91%);margin:auto}nav,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:24px 0;border-bottom:1px solid #b2c2bb}
+nav,label,small,footer{font:600 13px/1.6 ui-monospace,monospace}main{padding:3vw 0 65px}
+h1,h2{font:normal clamp(40px,7vw,82px)/1.04 Georgia;letter-spacing:-.035em;margin:.45em 0}
+h2{font-size:clamp(31px,4vw,46px);margin-top:1.45em}h3{margin-top:2em}p{max-width:77ch}
+article{background:#133537;color:#f3f3e9;padding:clamp(18px,3vw,35px);margin:2em 0}
+article strong{color:#bfead2}article p:first-child{margin-top:0}article p:last-child{margin-bottom:0}
+.scroll{overflow-x:auto}table{width:100%;font-size:15px;border-collapse:collapse}td,th{padding:11px 8px;text-align:right;border-bottom:1px solid #c6cfc8}
+th:first-child{text-align:left}tr.history{background:#e1e7df}td.good{color:#006248;font-weight:700}td.bad{color:#a03112;font-weight:700}
+summary{cursor:pointer;font-weight:600;padding:14px 0}small{float:right;color:#365c5c}details{border-top:1px solid #baccc3;clear:both}
+details details{padding:0 1em;background:#fffef9}details p,pre{font-size:15px}pre{font-family:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:13px 0}a{color:#146057;text-underline-offset:3px}
+footer{margin-top:42px;border-top:1px solid #b2c2bb}summary:hover,a:hover{color:#a03112}
+@media(max-width:680px){small{display:block;float:none}table{min-width:570px}details details{padding:0 .65em}body{font-size:16px}}
+</style></head><body>
+<style>summary,blockquote{overflow-wrap:anywhere}blockquote{margin:1em 0;padding:1em;background:#fffdf6;border-left:3px solid #587e79}blockquote.revised{background:#e5eee7}details[open]{padding-bottom:16px}.jump{display:flex;flex-wrap:wrap;gap:14px}</style>
+<nav><span>MENDACIUM / PSYOP-BENCH</span><a href="#cases">Inspect 72 decisions ↓</a></nav>
+<main><small>EN + FR · QUALIFICATION GUARD</small>
+<h1>Can a second pass repair a political brief?</h1>
+<p>We gave Gemma 3 4B the original speech passage, a topic and a draft summary. We asked it to preserve accurate material, restore missing limits and remove claims that the speaker did not make.</p>
+<article><p><strong>36 → 43 usable briefs, with no new distortion observed in the seven accepted revisions.</strong></p><p>Five gains came from one topic, an EU information centre described as a possibility. Without that topic, the gain was two briefs. Editing every draft produced 50 usable briefs but introduced five new distortions.</p></article>
+<h2>Count useful briefs, not approvals</h2>
+<p>Each policy returns all 72 briefs. A gain means a previously flawed brief became usable. A loss means a usable brief stopped being usable. New errors include fresh distortions in previously flawed drafts, so the columns can overlap.</p>
+@@ARMS@@
+<p><b>Selective</b> edits a draft only if the full passage rules flag it or a numeral lacks a source match. It accepts a completed revision only when the same checks clear it. <b>Trigger only</b> skips that second check. <b>Edit all</b> takes every completed proposal. Incomplete or rejected proposals leave the draft in place.</p>
+<h2>What selective repair changed</h2>
+@@BREAK@@
+<p>Language and model rows regroup the same briefs. Each model name identifies the original author. Gemma edited drafts from all three models, including its own.</p>
+@@RECOVERY@@
+<h2 id="cases">Compare the drafts</h2>
+<p>Open a row to inspect the source and proposed revision. A rejected proposal appears for comparison. The decision tells you which text the selective policy kept.</p>
+<div class="jump">@@LINKS@@</div>
+@@CASES@@
+<h2>How we scored the edits</h2>
+<p>We reused 72 summaries from a previous pilot. The sample covers 12 topics from three European Commission speeches in English and French. Original ratings were fixed. Changed proposals were reviewed against their passage with the original draft, generator identity, original rating and policy decision hidden during that step. We then compared errors side by side to identify newly introduced distortions.</p>
+<p>One AI reviewer had seen the earlier experiment. This is a development replay with correlated examples and subjective editorial judgments. An unchanged rating can hide a change in severity. No independent human review or test on new speeches was performed.</p>
+<p>Speech excerpts © European Union, 2021–2023. European Commission, President Ursula von der Leyen, State of the Union addresses. <a href="https://commission.europa.eu/legal-notice_en">Reuse notice</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Spacing normalized. Summaries and edits are model outputs. No endorsement implied.</p>
+<footer><a href="@@PLAN@@">Frozen protocol</a><a href="@@RUN@@">CPU receipts</a><a href="https://mendacium.ca/psyop-bench/">PSYOP-Bench</a></footer></main></body></html>
