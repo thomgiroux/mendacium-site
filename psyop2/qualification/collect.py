@@ -14,7 +14,7 @@ def collect():
             t=m.group().strip()
             if 45<len(t)<340 and re.search(r'\b(except|unless|most|almost|nearly|only|without|if|who|could|might|may|estimated|estimate|up to|at least|more than|less than|under|over|as many as)\b',t,re.I):
                 passages.append([s.index(t,m.start()),t])
-        emit('QUAL'+str(d['id']),passages)
+        yield d['id'],passages
 
 if __name__=='__main__':
-    collect()
+    for i,p in collect(): emit('QUAL'+str(i),p)
