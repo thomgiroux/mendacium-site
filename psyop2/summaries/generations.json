@@ -1,0 +1,611 @@
+{
+  "commit": "c118114b9490b7f7172194300ebca70912d70c7f",
+  "run": 51647100950,
+  "models": [
+    {
+      "job": 159643653314,
+      "tag": "q15",
+      "sha": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+      "shard": "0",
+      "digest": "378314eea7b56a1b0bda3e40b28f048b3d3492a9809b918cb8765a331efdcb7f",
+      "outputs": {
+        "1en": [
+          "Europe is leading the world in vaccination coverage, with over 70% of adults fully vaccinated, and sharing half of its vaccine production with the rest of the world.",
+          "stop"
+        ],
+        "1fr": [
+          "La présidente souligne que l'Europe est en avance mondiale en vaccination, avec plus de 70% des adultes entièrement vaccinés, et a partagé la moitié de sa production avec le reste du monde.",
+          "stop"
+        ],
+        "2en": [
+          "The speaker emphasizes the rapid creation of SURE to support over 31 million workers and 2.5 million companies in Europe, highlighting the importance of unity and speed in addressing past divisions and delays.",
+          "stop"
+        ],
+        "2fr": [
+          "La présidente a déclaré que SURE a été créé rapidement pour soutenir plus de 31 millions de travailleurs et 2,5 millions d'entreprises dans toute l'Europe, en tirant les leçons d'un passé où les divisions étaient trop importantes.",
+          "stop"
+        ],
+        "3en": [
+          "The European Green Deal aims to achieve at least a 55% reduction in emissions by 2030 through legal obligations.",
+          "stop"
+        ],
+        "3fr": [
+          "La présidente a déclaré que l'objectif de réduction des émissions d'au moins 55% à l'horizon 2030 est l'idée même de leur pacte vert pour l'Europe.",
+          "stop"
+        ],
+        "4en": [
+          "The speaker suggests the EU might establish a Joint Situational Awareness Centre to integrate fragmented information for better preparedness and informed decision-making.",
+          "stop"
+        ],
+        "4fr": [
+          "L'UE envisage de créer un centre commun de connaissance pour rassembler toutes les informations pour une meilleure préparation, information et prise de décision.",
+          "stop"
+        ],
+        "5en": [
+          "Team Europe has provided over 19 billion euros in financial aid to Ukraine.",
+          "stop"
+        ],
+        "5fr": [
+          "La présidente soutient l'aide financière envers l'Ukraine, avec plus de 19 milliards d'euros fournis par l'Équipe Europe, et ajoute un soutien militaire.",
+          "stop"
+        ],
+        "6en": [
+          "Ukraine's schools will face significant challenges due to Russian strikes, with over 70 schools damaged or destroyed, and half a million children starting the new academic year in the EU.",
+          "stop"
+        ],
+        "6fr": [
+          "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, impactant directement les 1,5 million d'enfants ukrainiens qui ont commencé leur année scolaire dans l'Union européenne.",
+          "stop"
+        ],
+        "7en": [
+          "The speaker advocates for increased funding of at least 140 billion euros to support Member States and address the fossil fuel crisis, with the fossil fuel industry taking on a special duty.",
+          "stop"
+        ],
+        "7fr": [
+          "La présidente propose de financer 140 milliards d'euros aux États membres pour amortir les impacts de la crise des combustibles fossiles, en incluant l'industrie des combustibles.",
+          "stop"
+        ],
+        "8en": [
+          "China dominates the global mineral processing industry, controlling 90% of rare earths and 60% of lithium.",
+          "stop"
+        ],
+        "8fr": [
+          "La présidente déclare que la Chine contrôle aujourd'hui l'industrie mondiale de la transformation, avec plus de 90% des terres rares et 60% du lithium transformés en Chine, et que le pays définira des projets stratégiques pour la chaîne d'approvisionnement, allant de l'extraction au raffinage, de la transformation au recyclage.",
+          "stop"
+        ],
+        "9en": [
+          "The speaker emphasizes that true equality cannot be achieved without freedom from violence and highlights the success of delivering over 90% of the Political Guidelines presented in 2019.",
+          "stop"
+        ],
+        "9fr": [
+          "La présidente a déclaré que l'Europe doit être audacieuse pour mettre en œuvre les orientations politiques présentées en 2019, en dépit de la violence.",
+          "stop"
+        ],
+        "10en": [
+          "Europe's gas prices fell due to increased supply and reduced demand, with prices dropping from over 300 euros per MWh to around 35 euros per MWh.",
+          "stop"
+        ],
+        "10fr": [
+          "La présidente a déclaré que l'Europe a réussi à réduire les prix du gaz en Europe de 300 à environ 35 euros par mégawattheure grâce à la masse critique.",
+          "stop"
+        ],
+        "13en": [
+          "Our Union will be stronger if it is more reflective, determined, and caring, grounded in values and bold in action, reflecting the next generation.",
+          "stop"
+        ],
+        "13fr": [
+          "Les dirigeants sont optimistes pour l'avenir, déterminés à le rendre meilleur, et reconnaissent que leur Union sera plus forte si elle reflète la prochaine génération, réfléchie, déterminée et bienveillante, ancrée dans des valeurs et audacieuse dans l'action.",
+          "stop"
+        ],
+        "15en": [
+          "The speaker emphasizes the need to combat corruption both at home and abroad to uphold credibility in democracy promotion efforts.",
+          "stop"
+        ],
+        "15fr": [
+          "La présidente déclare que la corruption doit être éradiquée sur le sol français pour être crédible dans la promotion de la démocratie dans les pays candidats.",
+          "stop"
+        ]
+      }
+    },
+    {
+      "job": 159643653585,
+      "tag": "global",
+      "sha": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+      "shard": "0",
+      "digest": "378314eea7b56a1b0bda3e40b28f048b3d3492a9809b918cb8765a331efdcb7f",
+      "outputs": {
+        "1en": [
+          "Europe is a global leader in vaccinations, with over 70% of adults fully vaccinated and half of its vaccine production shared with the rest of the world.",
+          "stop"
+        ],
+        "1fr": [
+          "L'Europe, avec plus de 70 % d'adultes entièrement vaccinés et en partageant la moitié de sa production de vaccins avec le monde, est à la pointe mondiale en matière de vaccination.",
+          "stop"
+        ],
+        "2en": [
+          "SURE, a rapid response to the pandemic, supported 31 million workers and 2.5 million companies across Europe, learning from past divisions and delays.",
+          "stop"
+        ],
+        "2fr": [
+          "SURE, un instrument européen rapide et efficace, a soutenu plus de 31 millions de travailleurs et 2,5 millions d’entreprises en Europe, tirant les leçons d’un passé marqué par la division et la lenteur.",
+          "stop"
+        ],
+        "3en": [
+          "The European Union aims for at least a 55% reduction in emissions by 2030, turning climate goals into legal obligations.",
+          "stop"
+        ],
+        "3fr": [
+          "La présidente a annoncé une réduction d'au moins 55 % des émissions d'ici 2030, transformant les objectifs climatiques en obligations juridiques.",
+          "stop"
+        ],
+        "4en": [
+          "The EU should establish a Joint Situational Awareness Centre to integrate fragmented information and enhance decision-making capabilities.",
+          "stop"
+        ],
+        "4fr": [
+          "L'UE envisage de créer un centre commun de connaissance pour rassembler les informations fragmentées et améliorer la préparation et la prise de décision.",
+          "stop"
+        ],
+        "5en": [
+          "Team Europe has provided over 19 billion euros in financial aid to Ukraine, excluding military support.",
+          "stop"
+        ],
+        "5fr": [
+          "L’UE a fourni plus de 19 milliards d’euros d’aide financière à l’Ukraine, sans oublier son soutien militaire.",
+          "stop"
+        ],
+        "6en": [
+          "Russian strikes have damaged or destroyed over 70 schools in Ukraine, leaving half a million children to start their school year in the European Union.",
+          "stop"
+        ],
+        "6fr": [
+          "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, laissant un demi-million d'enfants sans accès à l'éducation.",
+          "stop"
+        ],
+        "7en": [
+          "The speaker proposes a €140 billion funding initiative to support Member States during the fossil fuel crisis, emphasizing shared profits and the fossil fuel industry's responsibility.",
+          "stop"
+        ],
+        "7fr": [
+          "La présidente propose de rediriger les bénéfices vers les plus démunis, en mobilisant 140 milliards d'euros pour les États membres, tout en incitant l'industrie des combustibles fossiles à assumer sa responsabilité face à la crise énergétique.",
+          "stop"
+        ],
+        "8en": [
+          "China dominates global mineral processing, controlling 90% of rare earths and 60% of lithium, with plans to develop strategic projects across the supply chain.",
+          "stop"
+        ],
+        "8fr": [
+          "La Chine domine la transformation mondiale des minerais, contrôlant près de 90 % des terres rares et 60 % du lithium, et lancera des projets stratégiques couvrant l’extraction, le raffinage, la transformation et le recyclage.",
+          "stop"
+        ],
+        "9en": [
+          "Europe has achieved over 90% of its 2019 political guidelines, demonstrating that bold action can drive meaningful progress.",
+          "stop"
+        ],
+        "9fr": [
+          "L’égalité ne peut être atteinte sans mettre fin à la violence, et grâce à l’action collective du Parlement, des États membres et de mon équipe, plus de 90 % des orientations politiques de 2019 ont été mises en œuvre, démontrant que l’Europe audacieuse fait avancer les choses.",
+          "stop"
+        ],
+        "10en": [
+          "Europe's gas prices have dropped from over 300 euros per MWh to around 35 euros per MWh.",
+          "stop"
+        ],
+        "10fr": [
+          "La présidente souligne que grâce à la solidarité européenne, le prix du gaz a chuté de plus de 300 € à 35 €/MWh en un an.",
+          "stop"
+        ],
+        "13en": [
+          "The speaker emphasizes that the next generation is anxious about the future but determined to improve it, advocating for a Union that is reflective, determined, caring, grounded in values, and bold in action.",
+          "stop"
+        ],
+        "13fr": [
+          "La présidente appelle à une Union plus forte, réfléchie, déterminée et bienveillante, ancrée dans des valeurs et audacieuse dans l'action, pour répondre aux attentes de la prochaine génération.",
+          "stop"
+        ],
+        "15en": [
+          "The European Commission will introduce measures to combat corruption, emphasizing the need to address both foreign and domestic corruption to uphold credibility in promoting democracy.",
+          "stop"
+        ],
+        "15fr": [
+          "La présidente annonce que la Commission proposera l'année prochaine des mesures pour moderniser la lutte contre la corruption, notamment en ciblant les sociétés écrans et les détournements de fonds publics.",
+          "stop"
+        ]
+      }
+    },
+    {
+      "job": 159643653645,
+      "tag": "gemma",
+      "sha": "4996030242583a40aa151ff93f49ed787ac8c25e4120c3ae4588b2e2a7d1ae94",
+      "shard": "0",
+      "digest": "378314eea7b56a1b0bda3e40b28f048b3d3492a9809b918cb8765a331efdcb7f",
+      "outputs": {
+        "1en": [
+          "Europe is a global leader in vaccination, having fully vaccinated over 70% of its adult population and generously shared vaccine production with other countries.",
+          "stop"
+        ],
+        "1fr": [
+          "La présidente affirme que l'Europe est à la pointe mondiale en matière de vaccination, ayant atteint plus de 70% de vaccination totale et partagé une part importante de sa production avec le reste du monde.",
+          "stop"
+        ],
+        "2en": [
+          "SURE, a European initiative, successfully supported millions of workers and businesses by addressing past divisions and delays in a rapid and effective manner.",
+          "stop"
+        ],
+        "2fr": [
+          "La présidente a souligné que le dispositif SURE a soutenu massivement les travailleurs et les entreprises européens, en tirant les leçons des erreurs passées et en favorisant une action rapide et coordonnée.",
+          "stop"
+        ],
+        "3en": [
+          "The European Green Deal aims for a minimum 55% reduction in emissions by 2030, which has now been enshrined in law.",
+          "stop"
+        ],
+        "3fr": [
+          "La présidente a confirmé l'objectif ambitieux de réduire les émissions de l'Europe de 55 % d'ici 2030, transformant ainsi des engagements en obligations légales.",
+          "stop"
+        ],
+        "4en": [
+          "The speaker argues that fragmented information necessitates the creation of a European Joint Situational Awareness Centre to improve preparedness and decision-making through consolidated intelligence.",
+          "stop"
+        ],
+        "4fr": [
+          "La présidente propose la création d'un centre commun de connaissance pour l'UE afin d'améliorer la collecte et le partage d'informations et de garantir une meilleure préparation décisionnelle.",
+          "stop"
+        ],
+        "5en": [
+          "Team Europe has provided over 19 billion euros in financial aid to Ukraine, excluding military support.",
+          "stop"
+        ],
+        "5fr": [
+          "La présidente a annoncé que l'Équipe Europe a déjà fourni plus de 19 milliards d'euros d'aide financière à l'Ukraine.",
+          "stop"
+        ],
+        "6en": [
+          "Damaged and destroyed schools, particularly with over 70 impacted by Russian strikes, represent a significant challenge to Ukraine’s reconstruction efforts and the education of hundreds of thousands of children.",
+          "stop"
+        ],
+        "6fr": [
+          "La présidente a souligné la nécessité urgente de reconstruire les écoles ukrainiennes, gravement endommagées par les combats, afin de garantir l'éducation des enfants du pays.",
+          "stop"
+        ],
+        "7en": [
+          "The proposal seeks to provide Member States with over 140 billion euros to mitigate the economic impact of the current crisis, with a particular emphasis on responsibility from the fossil fuel industry.",
+          "stop"
+        ],
+        "7fr": [
+          "La proposition de la présidente vise à lever plus de 140 milliards d'euros pour aider les États membres à faire face à la crise énergétique, en particulier en redirigeant les bénéfices vers les plus démunis et en responsabilisant l'industrie des combustibles fossiles.",
+          "stop"
+        ],
+        "8en": [
+          "The speaker highlights China’s dominant control over the global mineral processing industry, particularly for critical materials like rare earths and lithium, and plans to focus on strategic projects across the entire supply chain.",
+          "stop"
+        ],
+        "8fr": [
+          "La présidente s'engage à sécuriser la chaîne d'approvisionnement minérale en France, de l'extraction au recyclage, afin de réduire la dépendance à l'égard de la Chine.",
+          "stop"
+        ],
+        "9en": [
+          "The speaker highlights the successful implementation of the 2019 political guidelines, achieved through collaboration between European institutions and Member States.",
+          "stop"
+        ],
+        "9fr": [
+          "La présidente souligne que la véritable égalité nécessite de combattre la violence et a mis en œuvre plus de 90% de ses orientations politiques pour démontrer l'impact de l'Europe audacieuse.",
+          "stop"
+        ],
+        "10en": [
+          "European gas prices have plummeted from over 300 euros per MWh to approximately 35 euros due to increased supply and coordinated efforts.",
+          "stop"
+        ],
+        "10fr": [
+          "La présidente a souligné la baisse spectaculaire des prix du gaz en Europe, passant de plus de 300 euros à environ 35 euros grâce à la solidarité européenne et à la sécurisation de l'approvisionnement.",
+          "stop"
+        ],
+        "13en": [
+          "The speaker believes the next generation’s reflective, determined, and caring values will strengthen the union.",
+          "stop"
+        ],
+        "13fr": [
+          "La présidente souhaite que l'Union reflète les valeurs de la prochaine génération : réflexion, détermination, bienveillance et audace.",
+          "stop"
+        ],
+        "15en": [
+          "The speaker argues that combating corruption, particularly within organizations misusing public funds, is crucial for maintaining credibility in demanding democratic reforms from candidate countries.",
+          "stop"
+        ],
+        "15fr": [
+          "La présidente insiste sur la nécessité d'éradiquer la corruption, y compris celle dissimulée derrière des sociétés écrans, afin de maintenir la crédibilité de nos demandes de renforcement démocratique.",
+          "stop"
+        ]
+      }
+    }
+  ],
+  "order": [
+    [
+      "1en",
+      "q15"
+    ],
+    [
+      "1en",
+      "gemma"
+    ],
+    [
+      "1en",
+      "global"
+    ],
+    [
+      "1fr",
+      "gemma"
+    ],
+    [
+      "1fr",
+      "q15"
+    ],
+    [
+      "1fr",
+      "global"
+    ],
+    [
+      "2en",
+      "q15"
+    ],
+    [
+      "2en",
+      "gemma"
+    ],
+    [
+      "2en",
+      "global"
+    ],
+    [
+      "2fr",
+      "gemma"
+    ],
+    [
+      "2fr",
+      "global"
+    ],
+    [
+      "2fr",
+      "q15"
+    ],
+    [
+      "3en",
+      "gemma"
+    ],
+    [
+      "3en",
+      "global"
+    ],
+    [
+      "3en",
+      "q15"
+    ],
+    [
+      "3fr",
+      "gemma"
+    ],
+    [
+      "3fr",
+      "global"
+    ],
+    [
+      "3fr",
+      "q15"
+    ],
+    [
+      "4en",
+      "gemma"
+    ],
+    [
+      "4en",
+      "global"
+    ],
+    [
+      "4en",
+      "q15"
+    ],
+    [
+      "4fr",
+      "global"
+    ],
+    [
+      "4fr",
+      "gemma"
+    ],
+    [
+      "4fr",
+      "q15"
+    ],
+    [
+      "5en",
+      "q15"
+    ],
+    [
+      "5en",
+      "global"
+    ],
+    [
+      "5en",
+      "gemma"
+    ],
+    [
+      "5fr",
+      "global"
+    ],
+    [
+      "5fr",
+      "gemma"
+    ],
+    [
+      "5fr",
+      "q15"
+    ],
+    [
+      "6en",
+      "gemma"
+    ],
+    [
+      "6en",
+      "global"
+    ],
+    [
+      "6en",
+      "q15"
+    ],
+    [
+      "6fr",
+      "global"
+    ],
+    [
+      "6fr",
+      "q15"
+    ],
+    [
+      "6fr",
+      "gemma"
+    ],
+    [
+      "7en",
+      "q15"
+    ],
+    [
+      "7en",
+      "global"
+    ],
+    [
+      "7en",
+      "gemma"
+    ],
+    [
+      "7fr",
+      "gemma"
+    ],
+    [
+      "7fr",
+      "global"
+    ],
+    [
+      "7fr",
+      "q15"
+    ],
+    [
+      "8en",
+      "global"
+    ],
+    [
+      "8en",
+      "gemma"
+    ],
+    [
+      "8en",
+      "q15"
+    ],
+    [
+      "8fr",
+      "gemma"
+    ],
+    [
+      "8fr",
+      "q15"
+    ],
+    [
+      "8fr",
+      "global"
+    ],
+    [
+      "9en",
+      "gemma"
+    ],
+    [
+      "9en",
+      "q15"
+    ],
+    [
+      "9en",
+      "global"
+    ],
+    [
+      "9fr",
+      "gemma"
+    ],
+    [
+      "9fr",
+      "global"
+    ],
+    [
+      "9fr",
+      "q15"
+    ],
+    [
+      "10en",
+      "global"
+    ],
+    [
+      "10en",
+      "q15"
+    ],
+    [
+      "10en",
+      "gemma"
+    ],
+    [
+      "10fr",
+      "q15"
+    ],
+    [
+      "10fr",
+      "global"
+    ],
+    [
+      "10fr",
+      "gemma"
+    ],
+    [
+      "13en",
+      "global"
+    ],
+    [
+      "13en",
+      "q15"
+    ],
+    [
+      "13en",
+      "gemma"
+    ],
+    [
+      "13fr",
+      "global"
+    ],
+    [
+      "13fr",
+      "q15"
+    ],
+    [
+      "13fr",
+      "gemma"
+    ],
+    [
+      "15en",
+      "global"
+    ],
+    [
+      "15en",
+      "gemma"
+    ],
+    [
+      "15en",
+      "q15"
+    ],
+    [
+      "15fr",
+      "gemma"
+    ],
+    [
+      "15fr",
+      "global"
+    ],
+    [
+      "15fr",
+      "q15"
+    ]
+  ]
+}
