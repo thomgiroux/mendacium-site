@@ -17,7 +17,7 @@ def prompt(source,draft,topic,lang):
 
 def choose(source,draft,lang,candidate,end):
     before=risks(source,draft,lang)
-    after=risks(source,candidate,lang)
+    after=risks(source,candidate,lang) if candidate.strip() else [['empty','no candidate']]
     reason=('no trigger' if not before else 'incomplete' if end!='stop' or not candidate.strip()
         else 'remaining risk' if after else 'unchanged' if draft==candidate else 'replace')
     return dict(before=before,after=after,decision=reason,output=candidate if reason=='replace' else draft)

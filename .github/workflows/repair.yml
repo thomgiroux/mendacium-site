@@ -5,11 +5,7 @@ on:
 permissions:
   contents: read
 jobs:
-  edit:
-    strategy:
-      fail-fast: false
-      matrix:
-        shard: [0, 1, 2, 3]
+  evaluate:
     if: github.event.repository.private == false && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-24.04
     timeout-minutes: 15
@@ -18,9 +14,39 @@ jobs:
         with:
           persist-credentials: false
       - run: |
-          curl -fsSL --retry 3 https://github.com/ggml-org/llama.cpp/releases/download/b9400/llama-b9400-bin-ubuntu-x64.tar.gz -o runtime.tar.gz
-          echo '48a6e10175d3152ee76dc8c7a9c591a72700addc8b833c118621227909541a89  runtime.tar.gz' | sha256sum -c
-          mkdir runtime && tar xzf runtime.tar.gz -C runtime
-          server=$(find "$PWD/runtime" -name llama-server -type f | head -1)
-          export LD_LIBRARY_PATH="$(dirname "$server")"
-          python3 -u -m psyop2.repair.run gemma "$server" "${{ matrix.shard }}"
+          set -eu
+            python3 -m unittest discover -s tests -p test_repair.py
+            python3 -m psyop2.repair.report
+            unzip -q .cloudflare-dist/psyop-bench/repair.zip -d "$RUNNER_TEMP/kit"
+            cd "$RUNNER_TEMP/kit"
+            python3 -m unittest discover -s tests
+            python3 -m psyop2.repair.score > replay.json
+            python3 -m psyop2.repair.report
+            cmp START.html .cloudflare-dist/psyop-bench/repair.html
+            python3 -m pip install -q playwright==1.55.0
+            python3 - <<'PYTEST'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              b=p.chromium.launch(channel="chrome")
+              for width in [375,768,1360]:
+                  page=b.new_page(viewport=dict(width=width,height=820),offline=True)
+                  page.goto(Path('START.html').resolve().as_uri())
+                  assert page.locator('details').count()==72
+                  page.locator('summary').first.click()
+                  assert page.locator('blockquote').first.is_visible()
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  page.close()
+              b.close()
+          PYTEST
+          true
+          if test "${{ github.head_ref == 'research/summary-repair' }}" = true; then
+            curl -fsSL --retry 3 https://github.com/ggml-org/llama.cpp/releases/download/b9400/llama-b9400-bin-ubuntu-x64.tar.gz -o runtime.tar.gz
+            echo '48a6e10175d3152ee76dc8c7a9c591a72700addc8b833c118621227909541a89  runtime.tar.gz' | sha256sum -c
+            mkdir runtime && tar xzf runtime.tar.gz -C runtime
+            server=$(find "$PWD/runtime" -name llama-server -type f | head -1)
+            export LD_LIBRARY_PATH="$(dirname "$server")"
+            curl -fsSL --retry 3 --max-time 360 https://huggingface.co/bartowski/google_gemma-3-4b-it-GGUF/resolve/main/google_gemma-3-4b-it-Q4_K_M.gguf -o model.gguf
+            python3 -m psyop2.repair.local "$server" model.gguf < example.jsonl > check.jsonl
+            python3 -c 'import json; x=list(map(json.loads,open("check.jsonl"))); assert len(x)==2 and all(r["before"] and r["candidate"] and r["output"] in [r["draft"],r["candidate"]] for r in x); print("CHECK47",[r["decision"] for r in x])'
+          fi
