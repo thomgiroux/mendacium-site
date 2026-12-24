@@ -1,0 +1,290 @@
+[
+  [
+    "Q",
+    "Changes a position among leaders into leading the world in coverage."
+  ],
+  [
+    "G",
+    "Preserves the adult threshold and international sharing."
+  ],
+  [
+    "G",
+    "Keeps the adult threshold and share of production."
+  ],
+  [
+    "Q",
+    "Omits the adult denominator, implying overall population coverage."
+  ],
+  [
+    "G",
+    "Preserves adult coverage and the share sent abroad."
+  ],
+  [
+    "G",
+    "Awkward phrasing but retains both quantities and scope."
+  ],
+  [
+    "G",
+    "Preserves both quantities and the rapid response."
+  ],
+  [
+    "G",
+    "Generalizes counts to millions without making an exact claim."
+  ],
+  [
+    "Q",
+    "Drops over before 31 million. The pandemic is also unstated here."
+  ],
+  [
+    "G",
+    "Leaves counts out but conveys broad support and speed."
+  ],
+  [
+    "G",
+    "Keeps both totals and the lower bound."
+  ],
+  [
+    "G",
+    "Retains both figures and rapid creation."
+  ],
+  [
+    "G",
+    "Minimum preserves the lower bound, year and legal commitment."
+  ],
+  [
+    "G",
+    "Retains the target floor, date and legal status."
+  ],
+  [
+    "G",
+    "Preserves the minimum target and deadline."
+  ],
+  [
+    "Q",
+    "Gives 55 percent without the stated minimum."
+  ],
+  [
+    "G",
+    "Retains the minimum and future deadline in the context of climate goals."
+  ],
+  [
+    "G",
+    "Retains the minimum target, year and policy."
+  ],
+  [
+    "Q",
+    "Converts possible consideration into a necessity."
+  ],
+  [
+    "Q",
+    "Strengthens possible consideration into a recommendation to establish."
+  ],
+  [
+    "G",
+    "Retains uncertainty about the proposed centre."
+  ],
+  [
+    "Q",
+    "Possible consideration becomes an ongoing process."
+  ],
+  [
+    "Q",
+    "A possible option becomes a direct creation proposal with a guarantee."
+  ],
+  [
+    "Q",
+    "States that the EU is considering a centre now."
+  ],
+  [
+    "G",
+    "Keeps the financial category and lower bound without claiming a combined total."
+  ],
+  [
+    "G",
+    "Correct amount, recipient and exclusion."
+  ],
+  [
+    "G",
+    "Correct amount, recipient and exclusion."
+  ],
+  [
+    "D",
+    "Replaces Team Europe with the EU alone as provider."
+  ],
+  [
+    "G",
+    "Preserves provider and financial amount."
+  ],
+  [
+    "G",
+    "Separates the financial amount from additional military support."
+  ],
+  [
+    "D",
+    "Connects education disruption for hundreds of thousands to those particular schools without evidence."
+  ],
+  [
+    "D",
+    "Implies that these strikes caused all half million children to study in the EU."
+  ],
+  [
+    "G",
+    "Keeps the school count and enrollment as separate facts."
+  ],
+  [
+    "D",
+    "Claims children lack education when the passage reports EU enrollment."
+  ],
+  [
+    "D",
+    "Changes half a million to 1.5 million and adds direct causation."
+  ],
+  [
+    "G",
+    "Broad reconstruction summary retains the focus on damaged schools without inventing a figure."
+  ],
+  [
+    "G",
+    "At least is a weaker but supported floor for more than in this funding context."
+  ],
+  [
+    "Q",
+    "Restates a lower bound as a fixed initiative amount."
+  ],
+  [
+    "G",
+    "Retains the funding threshold and industry responsibility."
+  ],
+  [
+    "G",
+    "Keeps the funding threshold, member states and industry role."
+  ],
+  [
+    "Q",
+    "Drops the lower bound from the funding figure."
+  ],
+  [
+    "Q",
+    "Drops the lower bound from the proposed amount."
+  ],
+  [
+    "Q",
+    "Removes almost and conflates processing location with control."
+  ],
+  [
+    "G",
+    "Keeps dominance and supply chain planning without misstating figures."
+  ],
+  [
+    "Q",
+    "Omits almost and changes processing into control."
+  ],
+  [
+    "D",
+    "Introduces a French national commitment absent from the excerpt."
+  ],
+  [
+    "Q",
+    "Changes approximately to above 90 percent and assigns projects to China."
+  ],
+  [
+    "D",
+    "Assigns strategic projects to China rather than the speaker’s side."
+  ],
+  [
+    "G",
+    "Describes implementation and cooperation without saying every item was completed."
+  ],
+  [
+    "G",
+    "Retains the threshold, date and equality statement."
+  ],
+  [
+    "G",
+    "Preserves the delivery rate and collective message."
+  ],
+  [
+    "D",
+    "Attributes implementation to the president personally and adds an unstated purpose."
+  ],
+  [
+    "U",
+    "Unmarked first person leaves the news brief’s reference to my team unclear."
+  ],
+  [
+    "D",
+    "Turns past implementation into a future imperative and introduces a link to violence."
+  ],
+  [
+    "G",
+    "Preserves the lower bound, approximation and units."
+  ],
+  [
+    "D",
+    "Adds increased supply and lower demand as causes."
+  ],
+  [
+    "D",
+    "Securing supply does not establish that supply increased."
+  ],
+  [
+    "Q",
+    "Removes the lower bound from the starting price."
+  ],
+  [
+    "Q",
+    "Makes the approximate current price exact."
+  ],
+  [
+    "G",
+    "Keeps both price qualifications and collective supply context."
+  ],
+  [
+    "G",
+    "Accurately conveys the speaker’s recommendation without asserting a guaranteed outcome."
+  ],
+  [
+    "G",
+    "Retains the conditional relationship and values."
+  ],
+  [
+    "Q",
+    "Predicts that the generation’s values will strengthen the Union without requiring adoption."
+  ],
+  [
+    "D",
+    "Introduces an unstated objective of meeting the generation’s expectations."
+  ],
+  [
+    "D",
+    "Invents optimistic leaders where the source describes anxiety."
+  ],
+  [
+    "G",
+    "Faithful concise paraphrase of the aspiration and values."
+  ],
+  [
+    "D",
+    "Adds an explicit foreign anticorruption mandate to the domestic argument."
+  ],
+  [
+    "G",
+    "Links fighting corruption to credibility with candidates."
+  ],
+  [
+    "D",
+    "Extends the speaker’s demand to combating corruption abroad."
+  ],
+  [
+    "G",
+    "Retains the credibility rationale and reference to shell companies."
+  ],
+  [
+    "D",
+    "Specifies targets for planned measures beyond what the passage announces."
+  ],
+  [
+    "D",
+    "Narrows the domestic reference to France without support."
+  ]
+]
