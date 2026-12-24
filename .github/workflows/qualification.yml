@@ -1,0 +1,17 @@
+name: PSYOP-Bench | Qualification guard
+on:
+  pull_request:
+    paths: ['psyop2/qualification/**', 'tests/test_qualification.py', '.github/workflows/qualification.yml']
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    if: github.event.repository.private == false && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m psyop2.qualification.collect
