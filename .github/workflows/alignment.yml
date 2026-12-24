@@ -1,0 +1,18 @@
+name: PSYOP-Bench | Bilingual alignment
+on:
+  pull_request:
+    paths: ['psyop2/alignment/**', 'tests/test_alignment.py', '.github/workflows/alignment.yml']
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    if: github.event.repository.private == false && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m pip install -q pypdf==5.9.0
+          python3 -u -m psyop2.alignment.collect
