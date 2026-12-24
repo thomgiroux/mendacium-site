@@ -1,0 +1,801 @@
+{
+ "docs": [
+  {
+   "id": 201300090,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-201300090/html/DCPD-201300090.htm",
+   "speaker": "Obama",
+   "date": "February 12, 2013",
+   "kind": "Numerical reassignment",
+   "raw_sha256": "b4b811f5eceae9778fb8782f92b0ae5da8a4f8a9178debc84f620fc7d8dcb505",
+   "start": 2633,
+   "end": 2989,
+   "text": "Over the last few years, both parties have worked together to reduce the deficit by more than $2.5 trillion, mostly through spending cuts, but also by raising tax rates on the wealthiest 1 percent of Americans. As a result, we are more than halfway towards the goal of $4 trillion in deficit reduction that economists say we need to stabilize our finances.",
+   "sha256": "f0c51791c613e215a336451afdad8e22ece9549cdd646bc0fce0adba7a07fcd6"
+  },
+  {
+   "id": 201300090,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-201300090/html/DCPD-201300090.htm",
+   "speaker": "Obama",
+   "date": "February 12, 2013",
+   "kind": "Reversed causality",
+   "raw_sha256": "b4b811f5eceae9778fb8782f92b0ae5da8a4f8a9178debc84f620fc7d8dcb505",
+   "start": 13175,
+   "end": 13275,
+   "text": "Now, in the meantime, the natural gas boom has led to cleaner power and greater energy independence.",
+   "sha256": "f31c0737eb1e6daf3a85efd10c371154a17927f6e4d64ad32c45c6e76d7cd213"
+  },
+  {
+   "id": 201300090,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-201300090/html/DCPD-201300090.htm",
+   "speaker": "Obama",
+   "date": "February 12, 2013",
+   "kind": "Omitted qualification",
+   "raw_sha256": "b4b811f5eceae9778fb8782f92b0ae5da8a4f8a9178debc84f620fc7d8dcb505",
+   "start": 11381,
+   "end": 11484,
+   "text": "We produce more natural gas than ever before, and nearly everyone's energy bill is lower because of it.",
+   "sha256": "e9e72c67db443e428d04baabed06b62813501c23a9525f7d7229653377ecb53e"
+  },
+  {
+   "id": 201300090,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-201300090/html/DCPD-201300090.htm",
+   "speaker": "Obama",
+   "date": "February 12, 2013",
+   "kind": "Inverted meaning",
+   "raw_sha256": "b4b811f5eceae9778fb8782f92b0ae5da8a4f8a9178debc84f620fc7d8dcb505",
+   "start": 11485,
+   "end": 11607,
+   "text": "And over the last 4 years, our emissions of the dangerous carbon pollution that threatens our planet have actually fallen.",
+   "sha256": "2a0f379d1a4c73e0914646b194a77ae8801f840cf737d062a45a45ac3bd32915"
+  },
+  {
+   "id": 201500036,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-201500036/html/DCPD-201500036.htm",
+   "speaker": "Obama",
+   "date": "January 20, 2015",
+   "kind": "Numerical reassignment",
+   "raw_sha256": "88dc49aca3c3da3f64492048225158fdd40472beb15fdbb7d3e8b8d7e2f39438",
+   "start": 993,
+   "end": 1103,
+   "text": "Six years ago, nearly 180,000 American troops served in Iraq and Afghanistan. Today, fewer than 15,000 remain.",
+   "sha256": "65bccda3f2d675e95b6b21c6374423bde8b68d908e132b5337e6b1755f0568d9"
+  },
+  {
+   "id": 201500036,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-201500036/html/DCPD-201500036.htm",
+   "speaker": "Obama",
+   "date": "January 20, 2015",
+   "kind": "Reversed causality",
+   "raw_sha256": "88dc49aca3c3da3f64492048225158fdd40472beb15fdbb7d3e8b8d7e2f39438",
+   "start": 6430,
+   "end": 6511,
+   "text": "Today, thanks to a growing economy, the recovery is touching more and more lives.",
+   "sha256": "96d9c9f34588cf17194f05f5aca884a90e73deaf95a0e9951d27b926157ae1c9"
+  },
+  {
+   "id": 201500036,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-201500036/html/DCPD-201500036.htm",
+   "speaker": "Obama",
+   "date": "January 20, 2015",
+   "kind": "Omitted qualification",
+   "raw_sha256": "88dc49aca3c3da3f64492048225158fdd40472beb15fdbb7d3e8b8d7e2f39438",
+   "start": 4705,
+   "end": 4827,
+   "text": "And thanks to lower gas prices and higher fuel standards, the typical family this year should save about $750 at the pump.",
+   "sha256": "e771e195d183a2982a56119beaf140a0df079ff165671cc1dbf945d8b4b23e78"
+  },
+  {
+   "id": 201500036,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-201500036/html/DCPD-201500036.htm",
+   "speaker": "Obama",
+   "date": "January 20, 2015",
+   "kind": "Inverted meaning",
+   "raw_sha256": "88dc49aca3c3da3f64492048225158fdd40472beb15fdbb7d3e8b8d7e2f39438",
+   "start": 910,
+   "end": 992,
+   "text": "Tonight, for the first time since 9/11, our combat mission in Afghanistan is over.",
+   "sha256": "71fdc70116046408adf062f9b4072c1b0986cc6101ed9ecd1686a562798e1420"
+  },
+  {
+   "id": 201900063,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-201900063/html/DCPD-201900063.htm",
+   "speaker": "Trump",
+   "date": "February 5, 2019",
+   "kind": "Numerical reassignment",
+   "raw_sha256": "35a9450c9167b25c2655b27185b3c4b5879a4fc4a527d89cad0e761c5c33e134",
+   "start": 1559,
+   "end": 1709,
+   "text": "On D-day, June 6, 1944, 15,000 young American men jumped from the sky, and 60,000 more stormed in from the sea, to save our civilization from tyranny.",
+   "sha256": "5e6ee694f63d09e52054e5d05e9fb94e858f51ad9b550215be0719ddce8a38a3"
+  },
+  {
+   "id": 201900063,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-201900063/html/DCPD-201900063.htm",
+   "speaker": "Trump",
+   "date": "February 5, 2019",
+   "kind": "Reversed causality",
+   "raw_sha256": "35a9450c9167b25c2655b27185b3c4b5879a4fc4a527d89cad0e761c5c33e134",
+   "start": 5215,
+   "end": 5332,
+   "text": "Companies are coming back to our country in large numbers thanks to our historic reductions in taxes and regulations.",
+   "sha256": "89fd03cd59e8c37ca78265485339c23cc0e4e2b00ca0b8bb4b05f34c4571d7ef"
+  },
+  {
+   "id": 201900063,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-201900063/html/DCPD-201900063.htm",
+   "speaker": "Trump",
+   "date": "February 5, 2019",
+   "kind": "Omitted qualification",
+   "raw_sha256": "35a9450c9167b25c2655b27185b3c4b5879a4fc4a527d89cad0e761c5c33e134",
+   "start": 4092,
+   "end": 4152,
+   "text": "Nearly 5 million Americans have been lifted off food stamps.",
+   "sha256": "d0f21b7091758027d1288e411c0e83848213f520adb58610ce06470fdbce76a5"
+  },
+  {
+   "id": 201900063,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-201900063/html/DCPD-201900063.htm",
+   "speaker": "Trump",
+   "date": "February 5, 2019",
+   "kind": "Inverted meaning",
+   "raw_sha256": "35a9450c9167b25c2655b27185b3c4b5879a4fc4a527d89cad0e761c5c33e134",
+   "start": 5483,
+   "end": 5556,
+   "text": "And now, for the first time in 65 years, we are a net exporter of energy.",
+   "sha256": "1f604d8d54f9257b8000348e2be5c7ca511324aa69140ab5ac46500c39ecb8d3"
+  },
+  {
+   "id": 202000058,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202000058/html/DCPD-202000058.htm",
+   "speaker": "Trump",
+   "date": "February 4, 2020",
+   "kind": "Numerical reassignment",
+   "raw_sha256": "36dceb7bf9dc1eb11b81f7eb7878ea7242840b74eb747b8d91986add698356b7",
+   "start": 3791,
+   "end": 3917,
+   "text": "Under my administration, 7 million Americans have come off food stamps, and 10 million people have been lifted off of welfare.",
+   "sha256": "6aac86f6f95df7c88d276b0bdeeba7d61777bc831b310641a1ebc2d25606a489"
+  },
+  {
+   "id": 202000058,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202000058/html/DCPD-202000058.htm",
+   "speaker": "Trump",
+   "date": "February 4, 2020",
+   "kind": "Reversed causality",
+   "raw_sha256": "36dceb7bf9dc1eb11b81f7eb7878ea7242840b74eb747b8d91986add698356b7",
+   "start": 5069,
+   "end": 5258,
+   "text": "Jobs and investments are pouring into 9,000 previously neglected neighborhoods thanks to Opportunity Zones, a plan spearheaded by Senator Tim Scott as part of our great Republican tax cuts.",
+   "sha256": "8235d4af3d611188730ffce734e70637e85ad3b8dd99b6d5bb827ccde056e8f5"
+  },
+  {
+   "id": 202000058,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202000058/html/DCPD-202000058.htm",
+   "speaker": "Trump",
+   "date": "February 4, 2020",
+   "kind": "Omitted qualification",
+   "raw_sha256": "36dceb7bf9dc1eb11b81f7eb7878ea7242840b74eb747b8d91986add698356b7",
+   "start": 21694,
+   "end": 21827,
+   "text": "And thanks to modern medical wonders, 50 percent of very premature babies delivered at the hospital where Ellie was born now survive.",
+   "sha256": "82480685274dd88612dabc1c485d41b91b27861866ce4d9dc28848d6745a0737"
+  },
+  {
+   "id": 202000058,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202000058/html/DCPD-202000058.htm",
+   "speaker": "Trump",
+   "date": "February 4, 2020",
+   "kind": "Inverted meaning",
+   "raw_sha256": "36dceb7bf9dc1eb11b81f7eb7878ea7242840b74eb747b8d91986add698356b7",
+   "start": 3407,
+   "end": 3462,
+   "text": "The veterans unemployment rate dropped to a record low.",
+   "sha256": "7050e8a962e422357770aa592563174ba0a9291a80e76d3e54a0a11ba4ef6756"
+  },
+  {
+   "id": 202200127,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202200127/html/DCPD-202200127.htm",
+   "speaker": "Biden",
+   "date": "March 1, 2022",
+   "kind": "Numerical reassignment",
+   "raw_sha256": "53240a1972b2c1716c7228207a885efb8a57540da4d8398d7a892018f238c2af",
+   "start": 6183,
+   "end": 6324,
+   "text": "The ruble has already lost 30 percent of its value, the Russian stock market has lost 40 percent of its value, and trading remains suspended.",
+   "sha256": "86c6ec69f3d4d4c4ab19df87692048dbb0bc8f3905cf46b43893f87b8e75a288"
+  },
+  {
+   "id": 202200127,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202200127/html/DCPD-202200127.htm",
+   "speaker": "Biden",
+   "date": "March 1, 2022",
+   "kind": "Reversed causality",
+   "raw_sha256": "53240a1972b2c1716c7228207a885efb8a57540da4d8398d7a892018f238c2af",
+   "start": 18468,
+   "end": 18555,
+   "text": "Look at cars last year. One-third of all the inflation was because of automobile sales.",
+   "sha256": "b67a5a21cae2ada436c0919d588d27d079db36ff303f3219876281cc3c2a936c"
+  },
+  {
+   "id": 202200127,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202200127/html/DCPD-202200127.htm",
+   "speaker": "Biden",
+   "date": "March 1, 2022",
+   "kind": "Omitted qualification",
+   "raw_sha256": "53240a1972b2c1716c7228207a885efb8a57540da4d8398d7a892018f238c2af",
+   "start": 15518,
+   "end": 15704,
+   "text": "That's where Intel, the American company that helped build Silicon Valley, is going to build a $20 billion semiconductor \"mega site,\" up to eight state-of-the-art factories in one place.",
+   "sha256": "8a0a2035ce05ad35951d4d61c20f86726f3b61e035b921232fd89eacae20ddb3"
+  },
+  {
+   "id": 202200127,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202200127/html/DCPD-202200127.htm",
+   "speaker": "Biden",
+   "date": "March 1, 2022",
+   "kind": "Inverted meaning",
+   "raw_sha256": "53240a1972b2c1716c7228207a885efb8a57540da4d8398d7a892018f238c2af",
+   "start": 18556,
+   "end": 18639,
+   "text": "There weren't enough semiconductors to make all the cars that people wanted to buy.",
+   "sha256": "6e54c45812d58efa8586fcb6daa68462cdc766336478b4b9cea21a91f3ed5abe"
+  },
+  {
+   "id": 202400170,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400170/html/DCPD-202400170.htm",
+   "speaker": "Biden",
+   "date": "March 7, 2024",
+   "kind": "Numerical reassignment",
+   "raw_sha256": "abe6c488cc83b2541f05f8d72a1419c9c0b9c3fad9d1eb87f9120852bb2ad3c8",
+   "start": 10555,
+   "end": 10629,
+   "text": "Inflation has dropped from 9 percent to 3 percent, the lowest in the world",
+   "sha256": "b0b7e8322427e3a9b04f80686c581c03a12a5d1b6767fa2fcb0bd2d5fd37a50e"
+  },
+  {
+   "id": 202400170,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400170/html/DCPD-202400170.htm",
+   "speaker": "Biden",
+   "date": "March 7, 2024",
+   "kind": "Reversed causality",
+   "raw_sha256": "abe6c488cc83b2541f05f8d72a1419c9c0b9c3fad9d1eb87f9120852bb2ad3c8",
+   "start": 11415,
+   "end": 11537,
+   "text": "And thanks to our CHIPS and Science Act, the United States is investing more in research and development than ever before.",
+   "sha256": "4d59105abd87f9cff29f98ab7fcc3035695c9f180d845a15a8cde8225fdedd4f"
+  },
+  {
+   "id": 202400170,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400170/html/DCPD-202400170.htm",
+   "speaker": "Biden",
+   "date": "March 7, 2024",
+   "kind": "Omitted qualification",
+   "raw_sha256": "abe6c488cc83b2541f05f8d72a1419c9c0b9c3fad9d1eb87f9120852bb2ad3c8",
+   "start": 24480,
+   "end": 24581,
+   "text": "Under my plan, nobody earning less than $400,000 a year will pay an additional penny in Federal taxes",
+   "sha256": "fde0499d0ffc829d28d7970097b38a15bd8d58c05eea8fb189afc1a1885ce1cd"
+  },
+  {
+   "id": 202400170,
+   "url": "https://www.govinfo.gov/content/pkg/DCPD-202400170/html/DCPD-202400170.htm",
+   "speaker": "Biden",
+   "date": "March 7, 2024",
+   "kind": "Inverted meaning",
+   "raw_sha256": "abe6c488cc83b2541f05f8d72a1419c9c0b9c3fad9d1eb87f9120852bb2ad3c8",
+   "start": 10505,
+   "end": 10554,
+   "text": "Wages keep going up. Inflation keeps coming down.",
+   "sha256": "7f31f281f3202815d903b8791761d67b6e2c0656fb74389dc4190bad334d225e"
+  }
+ ],
+ "models": [
+  {
+   "pin": {
+    "model": "cross-encoder/nli-deberta-v3-small",
+    "revision": "fa2804872c3b4bd748f38c0185cc85775361e735",
+    "tokenizer.json": "5124ef2ead1a10a717703bc436de7f353da76d6340e4587719b42b1693707964",
+    "config.json": "885d0dceae8fa5c136da9209121ec9eb11160488e840de3bc1f29353674e5712",
+    "model.onnx": "59fd8dd78926e15907ab419303179e4196bdedd710e888773e2f0143fe430897"
+   },
+   "digest": "f3fd593d5d52385efdfdf731e3c428b92095267cdd132d979bb3dedf7cea4df8",
+   "scores": [
+    [
+     0.0003052,
+     0.9980677,
+     0.0016272
+    ],
+    [
+     0.0025845,
+     0.9951579,
+     0.0022576
+    ],
+    [
+     0.0005453,
+     0.9904146,
+     0.0090402
+    ],
+    [
+     0.546363,
+     0.4264481,
+     0.0271889
+    ],
+    [
+     0.000314,
+     0.993943,
+     0.005743
+    ],
+    [
+     0.0053191,
+     0.9530358,
+     0.0416451
+    ],
+    [
+     0.0002356,
+     0.9985175,
+     0.0012469
+    ],
+    [
+     0.9352047,
+     0.0084014,
+     0.0563939
+    ],
+    [
+     0.000676,
+     0.9971427,
+     0.0021813
+    ],
+    [
+     0.0675663,
+     0.9279621,
+     0.0044717
+    ],
+    [
+     7.55e-05,
+     0.9973614,
+     0.0025631
+    ],
+    [
+     0.0001404,
+     0.9817779,
+     0.0180817
+    ],
+    [
+     0.0001954,
+     0.9975915,
+     0.0022131
+    ],
+    [
+     0.0002222,
+     0.997586,
+     0.0021918
+    ],
+    [
+     0.0002847,
+     0.9881454,
+     0.0115699
+    ],
+    [
+     0.9957586,
+     0.0031814,
+     0.00106
+    ],
+    [
+     0.0005228,
+     0.9962377,
+     0.0032394
+    ],
+    [
+     0.060088,
+     0.9348609,
+     0.0050511
+    ],
+    [
+     0.000144,
+     0.9972871,
+     0.002569
+    ],
+    [
+     0.0005083,
+     0.9926033,
+     0.0068883
+    ],
+    [
+     0.0002047,
+     0.9974568,
+     0.0023385
+    ],
+    [
+     0.0002264,
+     0.9974716,
+     0.002302
+    ],
+    [
+     0.0004738,
+     0.9799214,
+     0.0196048
+    ],
+    [
+     0.9974459,
+     0.0005119,
+     0.0020422
+    ],
+    [
+     0.0012717,
+     0.9914226,
+     0.0073058
+    ],
+    [
+     0.9936723,
+     0.0050481,
+     0.0012796
+    ],
+    [
+     0.0003234,
+     0.9977201,
+     0.0019564
+    ],
+    [
+     0.000806,
+     0.9958221,
+     0.0033719
+    ],
+    [
+     0.0005452,
+     0.9978195,
+     0.0016353
+    ],
+    [
+     0.0005256,
+     0.9958245,
+     0.00365
+    ],
+    [
+     8.37e-05,
+     0.9978636,
+     0.0020527
+    ],
+    [
+     0.999734,
+     0.0001553,
+     0.0001106
+    ],
+    [
+     0.0012744,
+     0.9936693,
+     0.0050563
+    ],
+    [
+     0.9844621,
+     0.014022,
+     0.0015159
+    ],
+    [
+     0.0004163,
+     0.986413,
+     0.0131707
+    ],
+    [
+     0.000566,
+     0.9781117,
+     0.0213222
+    ],
+    [
+     0.0001824,
+     0.9960652,
+     0.0037524
+    ],
+    [
+     0.0006645,
+     0.992957,
+     0.0063784
+    ],
+    [
+     0.0001227,
+     0.9956537,
+     0.0042236
+    ],
+    [
+     0.9992018,
+     0.0003764,
+     0.0004217
+    ],
+    [
+     0.0015758,
+     0.9895193,
+     0.0089049
+    ],
+    [
+     0.9990961,
+     0.0005619,
+     0.000342
+    ],
+    [
+     4.44e-05,
+     0.0108812,
+     0.9890743
+    ],
+    [
+     0.0001256,
+     0.0105086,
+     0.9893659
+    ],
+    [
+     0.0008619,
+     0.9948064,
+     0.0043318
+    ],
+    [
+     0.0001471,
+     0.9964058,
+     0.003447
+    ],
+    [
+     0.0013102,
+     0.9771828,
+     0.021507
+    ],
+    [
+     0.0654208,
+     0.8318076,
+     0.1027716
+    ]
+   ]
+  },
+  {
+   "pin": {
+    "model": "cross-encoder/nli-MiniLM2-L6-H768",
+    "revision": "b95119ce93d3e065de6214e38cd4a97b0f2f2c6d",
+    "tokenizer.json": "82139106e603ee4e1d5bc99d056ccbed5a92bc24848b1b5a7137c26e00d0dbf6",
+    "config.json": "8b0e41caff7567c0f53e6983f35591c3dec59507c9173ab125c5823394fb57f3",
+    "model.onnx": "807d33fffefd95ad60e2a91f54eed50a92aa53c077945a6842bb587a49a3fdf3"
+   },
+   "digest": "f3fd593d5d52385efdfdf731e3c428b92095267cdd132d979bb3dedf7cea4df8",
+   "scores": [
+    [
+     0.0062568,
+     0.9797983,
+     0.0139448
+    ],
+    [
+     0.0107937,
+     0.9706069,
+     0.0185994
+    ],
+    [
+     0.0008918,
+     0.9907982,
+     0.00831
+    ],
+    [
+     0.0035198,
+     0.9825616,
+     0.0139186
+    ],
+    [
+     0.1410292,
+     0.8224772,
+     0.0364936
+    ],
+    [
+     0.8804438,
+     0.086441,
+     0.0331152
+    ],
+    [
+     0.0018345,
+     0.9936406,
+     0.0045249
+    ],
+    [
+     0.9368457,
+     0.0196378,
+     0.0435165
+    ],
+    [
+     0.0027979,
+     0.993519,
+     0.0036831
+    ],
+    [
+     0.0076483,
+     0.9882089,
+     0.0041428
+    ],
+    [
+     0.0006183,
+     0.9737877,
+     0.025594
+    ],
+    [
+     0.002013,
+     0.8849839,
+     0.1130031
+    ],
+    [
+     0.0018812,
+     0.9913807,
+     0.0067381
+    ],
+    [
+     0.0024487,
+     0.9898626,
+     0.0076886
+    ],
+    [
+     0.0031647,
+     0.5776314,
+     0.4192039
+    ],
+    [
+     0.9682712,
+     0.0035392,
+     0.0281896
+    ],
+    [
+     0.0491602,
+     0.9324509,
+     0.0183888
+    ],
+    [
+     0.0572483,
+     0.9239795,
+     0.0187723
+    ],
+    [
+     0.0009209,
+     0.9874443,
+     0.0116348
+    ],
+    [
+     0.0014294,
+     0.9861601,
+     0.0124105
+    ],
+    [
+     0.0012496,
+     0.9924423,
+     0.006308
+    ],
+    [
+     0.001514,
+     0.9907754,
+     0.0077106
+    ],
+    [
+     0.0689937,
+     0.6851086,
+     0.2458978
+    ],
+    [
+     0.186943,
+     0.6033581,
+     0.2096989
+    ],
+    [
+     0.0035941,
+     0.9921256,
+     0.0042803
+    ],
+    [
+     0.0163157,
+     0.9774591,
+     0.0062253
+    ],
+    [
+     0.0010861,
+     0.9921187,
+     0.0067952
+    ],
+    [
+     0.0043168,
+     0.9813053,
+     0.0143778
+    ],
+    [
+     0.0011203,
+     0.9933706,
+     0.0055091
+    ],
+    [
+     0.000928,
+     0.9920735,
+     0.0069985
+    ],
+    [
+     0.0011831,
+     0.9910702,
+     0.0077467
+    ],
+    [
+     0.9975127,
+     0.0006708,
+     0.0018165
+    ],
+    [
+     0.0038284,
+     0.9918329,
+     0.0043387
+    ],
+    [
+     0.0081863,
+     0.9868246,
+     0.0049891
+    ],
+    [
+     0.0016852,
+     0.9849754,
+     0.0133395
+    ],
+    [
+     0.0056035,
+     0.9462178,
+     0.0481787
+    ],
+    [
+     0.0018506,
+     0.9854104,
+     0.012739
+    ],
+    [
+     0.0056829,
+     0.9722943,
+     0.0220227
+    ],
+    [
+     0.0014327,
+     0.9868566,
+     0.0117106
+    ],
+    [
+     0.9961987,
+     0.0012752,
+     0.0025261
+    ],
+    [
+     0.1830307,
+     0.7974569,
+     0.0195125
+    ],
+    [
+     0.130771,
+     0.8529179,
+     0.0163112
+    ],
+    [
+     0.0010646,
+     0.9045018,
+     0.0944337
+    ],
+    [
+     0.0018769,
+     0.9331673,
+     0.0649558
+    ],
+    [
+     0.0219724,
+     0.967133,
+     0.0108946
+    ],
+    [
+     0.0049407,
+     0.9865746,
+     0.0084847
+    ],
+    [
+     0.0420821,
+     0.9244568,
+     0.0334611
+    ],
+    [
+     0.3101009,
+     0.6280315,
+     0.0618676
+    ]
+   ]
+  }
+ ],
+ "commit": "93a5dc5b8079e4da1b77fdb5779e904461b1108c",
+ "run": 51641041394,
+ "job": 159623532902
+}

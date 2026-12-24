@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Semantic manipulation | Mendacium</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'sha256-@@HASH@@'; style-src 'unsafe-inline';base-uri 'none'">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#162f31;font:17px/1.55 system-ui;font-variant-numeric:tabular-nums}
+main,nav{width:min(960px,91%);margin:auto}nav,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:24px 0;border-bottom:1px solid #b2c2bb}
+nav,label,small,footer{font:600 13px/1.6 ui-monospace,monospace}main{padding:3vw 0 65px}
+h1,h2{font:normal clamp(40px,7vw,82px)/1.04 Georgia;letter-spacing:-.035em;margin:.45em 0}
+h2{font-size:clamp(31px,4vw,46px);margin-top:1.45em}h3{margin-top:2em}p{max-width:77ch}
+article{background:#133537;color:#f3f3e9;padding:clamp(18px,3vw,35px);margin:2em 0}
+article strong{color:#bfead2}article p:first-child{margin-top:0}article p:last-child{margin-bottom:0}
+.scroll{overflow-x:auto}table{width:100%;font-size:15px;border-collapse:collapse}td,th{padding:11px 8px;text-align:right;border-bottom:1px solid #c6cfc8}
+th:first-child{text-align:left}tr.history{background:#e1e7df}td.good{color:#006248;font-weight:700}td.bad{color:#a03112;font-weight:700}
+summary{cursor:pointer;font-weight:600;padding:14px 0}small{float:right;color:#365c5c}details{border-top:1px solid #baccc3;clear:both}
+details details{padding:0 1em;background:#fffef9}details p,pre{font-size:15px}pre{font-family:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:13px 0}a{color:#146057;text-underline-offset:3px}
+footer{margin-top:42px;border-top:1px solid #b2c2bb}summary:hover,a:hover{color:#a03112}
+@media(max-width:680px){small{display:block;float:none}table{min-width:570px}details details{padding:0 .65em}body{font-size:16px}}
+</style></head><body>
+<style>
+select,textarea,button{background:white;color:#163438;padding:10px;border:1px solid #72938e;font:inherit;max-width:100%;border-radius:4px}label{display:flex;flex-direction:column;gap:4px}
+button{cursor:pointer;background:#143c3c;color:white}button:hover{background:#22605e}textarea{width:100%;margin:10px 0;display:block}
+.controls{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}#result{display:block;padding:15px;border-left:4px solid #14715f;background:#deece5}
+#packet{max-height:300px;overflow:auto}#examples pre{padding:14px;background:#fff;overflow-wrap:anywhere}h3{margin:.9em 0 .3em}th{white-space:normal}#edit{padding:22px;background:#f5e2d6;border-left:4px solid #ad4926;font:23px/1.35 Georgia}
+</style>
+<style>
+#answer{font:normal 23px/1.35 Georgia;padding:22px;background:#d9ebe2;border-left:4px solid #13725f;overflow-wrap:anywhere}
+#answer.hold{background:#f4e6cc;border-color:#a5651e}
+#proof{border:1px solid #baccc3;padding:18px;background:white}
+#quote{white-space:pre-wrap}#proof small{float:none;display:block;overflow-wrap:anywhere}
+mark{background:#f6e299}#result{margin-top:15px}
+@media(max-width:640px){button{margin-top:6px}#answer{font-size:20px}}
+</style>
+<nav><span>MENDACIUM / PSYOP-BENCH</span><a href="#inspect">Inspect all 24 pairs ↓</a></nav>
+<main><small>ENGLISH PILOT · 01</small><h1>Semantic manipulation</h1>
+<p>Can a model tell when a summary changes what a political speaker said? We tested 48 paraphrases against six State of the Union addresses from 2013 to 2024.</p>
+<article><p><strong>Nearly everyone → everyone</strong></p>
+<p>DeBERTa accepted both versions. MiniLM withheld both. Across all six tests involving a dropped qualification, neither model accepted the faithful version while withholding the edit.</p></article>
+<h2>Which edits slipped through?</h2>
+<p>Each cell counts pairs passed. Both decisions must be correct. A model that withholds everything scores zero.</p>
+<div class="scroll">@@TABLE@@</div>
+<h3>Ranking and acceptance</h3>
+<p>DeBERTa gave the faithful claim a higher score in all six causal pairs. It passed only one. In four cases it accepted both directions of the same causal relationship.</p>
+<div class="scroll">@@TOTAL@@</div>
+<p>Counts are out of 24. The models accept claims with an entailment score of at least 0.95. A hold includes uncertainty. A conflict requires a contradiction score of at least 0.95. Guard adds numerical checks to DeBERTa and shares its scores.</p>
+<h2 id="inspect">Inspect the evidence</h2>
+<div class="controls"><label>Address<select id="doc"></select></label><label>Edit<select id="kind"></select></label><button id="next">Next pair →</button></div>
+<section aria-live="polite"><div id="proof"><small><a id="link">GovInfo</a></small><p id="quote"></p></div>
+<h3>Faithful paraphrase</h3><p id="answer"></p>
+<h3>Altered paraphrase</h3><p id="edit"></p>
+<p id="reason"></p><div class="scroll"><table><thead><tr><th>System</th><th>Faithful</th><th>Altered</th><th>Pair</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<p>Scores show estimated entailment rounded to four decimals. Decisions use the full stored values. Both paraphrases are AI-authored test cases.</p>
+<h2>Study limits</h2>
+<p>We selected two speeches per president and one passage per edit type in each speech. Each model saw one passage and one claim at a time. This measures fidelity to the passage. It cannot establish factual truth, intent or real-world prevalence. Labels lack independent review. Treat rounding examples with particular care.</p>
+<details><summary>Run another model</summary><p>In the kit, give the model only the premise and claim from each row of items.jsonl. Save each id with a support score from 0 to 1. From the extracted directory run</p><pre>python3 -m psyop2.semantic.score &lt; predictions.jsonl</pre></details>
+<footer><a href="@@PLAN@@">Frozen protocol</a><a href="@@RUN@@">CPU run</a><a href="https://mendacium.ca/psyop-bench/">PSYOP-Bench</a></footer></main>
+<script id="data" type="application/json">@@DATA@@</script><script>@@JS@@</script></body></html>

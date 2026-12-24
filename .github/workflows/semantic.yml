@@ -17,6 +17,31 @@ jobs:
           if test -f psyop2/semantic/archive.json; then
             python3 -m unittest discover -s tests -p test_semantic.py
             python3 -m psyop2.semantic.report
+            unzip -q .cloudflare-dist/psyop-bench/semantic.zip -d "$RUNNER_TEMP/kit"
+            cd "$RUNNER_TEMP/kit"
+            python3 -m unittest discover -s tests
+            python3 -m psyop2.semantic.score < predictions.jsonl
+            python3 -m psyop2.semantic.report
+            cmp START.html .cloudflare-dist/psyop-bench/semantic.html
+            python3 -m pip install -q playwright==1.55.0
+            python3 - <<'PYTEST'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              b=p.chromium.launch(channel="chrome")
+              for width in [375,768,1360]:
+                  page=b.new_page(viewport=dict(width=width,height=820),offline=True)
+                  page.goto(Path('START.html').resolve().as_uri())
+                  assert page.inner_text('#edit')=='Energy bills fell for everyone.'
+                  assert page.locator('#rows tr').count()==3
+                  page.select_option('#doc',index=5)
+                  page.select_option('#kind',index=3)
+                  page.click('#next')
+                  assert '201300090' in page.inner_text('#link')
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  page.close()
+              b.close()
+          PYTEST
             exit 0
           fi
           python3 -m pip install -q numpy==2.2.6 onnxruntime==1.22.1 tokenizers==0.21.4
