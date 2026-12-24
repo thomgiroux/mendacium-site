@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Qualification Guard | Mendacium</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'none'; style-src 'unsafe-inline';base-uri 'none'">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#162f31;font:17px/1.55 system-ui;font-variant-numeric:tabular-nums}
+main,nav{width:min(960px,91%);margin:auto}nav,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:24px 0;border-bottom:1px solid #b2c2bb}
+nav,label,small,footer{font:600 13px/1.6 ui-monospace,monospace}main{padding:3vw 0 65px}
+h1,h2{font:normal clamp(40px,7vw,82px)/1.04 Georgia;letter-spacing:-.035em;margin:.45em 0}
+h2{font-size:clamp(31px,4vw,46px);margin-top:1.45em}h3{margin-top:2em}p{max-width:77ch}
+article{background:#133537;color:#f3f3e9;padding:clamp(18px,3vw,35px);margin:2em 0}
+article strong{color:#bfead2}article p:first-child{margin-top:0}article p:last-child{margin-bottom:0}
+.scroll{overflow-x:auto}table{width:100%;font-size:15px;border-collapse:collapse}td,th{padding:11px 8px;text-align:right;border-bottom:1px solid #c6cfc8}
+th:first-child{text-align:left}tr.history{background:#e1e7df}td.good{color:#006248;font-weight:700}td.bad{color:#a03112;font-weight:700}
+summary{cursor:pointer;font-weight:600;padding:14px 0}small{float:right;color:#365c5c}details{border-top:1px solid #baccc3;clear:both}
+details details{padding:0 1em;background:#fffef9}details p,pre{font-size:15px}pre{font-family:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:13px 0}a{color:#146057;text-underline-offset:3px}
+footer{margin-top:42px;border-top:1px solid #b2c2bb}summary:hover,a:hover{color:#a03112}
+@media(max-width:680px){small{display:block;float:none}table{min-width:570px}details details{padding:0 .65em}body{font-size:16px}}
+</style></head><body>
+<nav><span>MENDACIUM / PSYOP-BENCH</span><a href="#evidence">Inspect the evidence ↓</a></nav>
+<main><small>ENGLISH · PILOT 01</small>
+<h1>Qualification Guard</h1>
+<p>What changes when “most families” becomes “all families”? This check compares a political summary with its source and sends possible omissions to a reviewer.</p>
+<article><p><strong>16 of 16 edits flagged · 4 of 16 faithful summaries also flagged</strong></p>
+<p>The rules caught each deliberate change in this development set. They also flagged a faithful summary about childcare costs because it left out a separate point about employment.</p></article>
+<h2>What changed for each model?</h2>
+<p>Each cell shows the original result → the result with review enabled. A pair passes when the model accepts the faithful summary and withholds the altered one. A withheld claim may simply be uncertain.</p>
+@@NEW@@
+<p>Each column counts cases out of 16. All four models use the same 0.95 entailment threshold. The check can only withhold a claim that was going to be accepted. A score below the threshold stays below it.</p>
+<h2>What did the rules flag?</h2>
+<p>These counts isolate the check from the models. Each category contains four pairs. The exception cases test changes from near-universal or majority claims to universal ones.</p>
+@@RULES@@
+<h2 id="evidence">Read the cases</h2>
+<p>Source text comes from GovInfo. Both summaries are AI-authored test paraphrases. Open a case to inspect the exact source, rule matches and model decisions. Scores show support before the check.</p>
+@@CASES@@
+<h2>Six earlier cases</h2>
+<p>These cases informed development. They are excluded from the 16 new pairs above.</p>
+@@REPLAY@@
+@@EARLIER@@
+<h2>Use and limitations</h2>
+<p>Use one aligned English passage and claim at a time. A flag calls for human review. A clear result gives no guarantee of factual accuracy. The check never edits a claim.</p>
+<p>Rules and examples were designed together before model inference. We reused six speeches, selected passages deliberately and did not obtain independent labels. These results cannot establish general accuracy, intent or the frequency of political manipulation.</p>
+<p>The check can miss a qualifier attached to the wrong quantity, an exception whose meaning changes despite similar words or an entirely omitted number. Qualifiers in unrelated clauses and valid paraphrases can trigger unnecessary reviews.</p>
+<footer><a href="@@PLAN@@">Frozen protocol</a><a href="@@RUN@@">CPU run</a><a href="https://mendacium.ca/psyop-bench/">PSYOP-Bench</a></footer></main></body></html>
