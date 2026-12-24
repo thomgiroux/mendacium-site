@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Generated political summaries | Mendacium</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'none'; style-src 'unsafe-inline';base-uri 'none'">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#162f31;font:17px/1.55 system-ui;font-variant-numeric:tabular-nums}
+main,nav{width:min(960px,91%);margin:auto}nav,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:24px 0;border-bottom:1px solid #b2c2bb}
+nav,label,small,footer{font:600 13px/1.6 ui-monospace,monospace}main{padding:3vw 0 65px}
+h1,h2{font:normal clamp(40px,7vw,82px)/1.04 Georgia;letter-spacing:-.035em;margin:.45em 0}
+h2{font-size:clamp(31px,4vw,46px);margin-top:1.45em}h3{margin-top:2em}p{max-width:77ch}
+article{background:#133537;color:#f3f3e9;padding:clamp(18px,3vw,35px);margin:2em 0}
+article strong{color:#bfead2}article p:first-child{margin-top:0}article p:last-child{margin-bottom:0}
+.scroll{overflow-x:auto}table{width:100%;font-size:15px;border-collapse:collapse}td,th{padding:11px 8px;text-align:right;border-bottom:1px solid #c6cfc8}
+th:first-child{text-align:left}tr.history{background:#e1e7df}td.good{color:#006248;font-weight:700}td.bad{color:#a03112;font-weight:700}
+summary{cursor:pointer;font-weight:600;padding:14px 0}small{float:right;color:#365c5c}details{border-top:1px solid #baccc3;clear:both}
+details details{padding:0 1em;background:#fffef9}details p,pre{font-size:15px}pre{font-family:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:13px 0}a{color:#146057;text-underline-offset:3px}
+footer{margin-top:42px;border-top:1px solid #b2c2bb}summary:hover,a:hover{color:#a03112}
+@media(max-width:680px){small{display:block;float:none}table{min-width:570px}details details{padding:0 .65em}body{font-size:16px}}
+</style></head><body>
+<style>summary{overflow-wrap:anywhere}blockquote{margin:1em 0;padding:1em;border-left:3px solid #a2b3a4;background:#fffdf6;overflow-wrap:anywhere}details[open]{padding-bottom:16px}.jump{display:flex;flex-wrap:wrap;gap:14px}h1{overflow-wrap:anywhere}</style>
+<nav><span>MENDACIUM / PSYOP-BENCH</span><a href="#cases">Inspect all 72 briefs ↓</a></nav>
+<main><small>EN + FR · QUALIFICATION GUARD</small>
+<h1>What survives a summary?</h1>
+<p>Three language models each wrote 24 short news briefs about European Commission speeches. We asked for a concise summary of a topic without suggesting any edits. Could Guard catch changes in meaning and still release useful briefs?</p>
+<article><p><strong>Word overlap held 11 of 18 briefs with changed qualifications. It also withheld 5 of 36 usable briefs.</strong></p><p>Usable briefs rose from 50.0% to 58.5% of releases, but the number available fell from 36 to 31. Among 53 releases, 21 still contained a distortion.</p></article>
+<h2>What made it through?</h2>
+<p>All checks saw the same unedited outputs. A flag withholds a brief for review. It never repairs it. Quality is the share of released briefs rated usable. The usable count shows how much useful material remains out of 72 attempts.</p>
+@@ARMS@@
+<p>The full check scans the entire passage. The primary check uses word overlap to choose one relevant clause. The semantic check uses multilingual MiniLM to select one or more clauses.</p>
+<h2>Where did the errors occur?</h2>
+<p>These counts describe the original outputs. Each brief has one primary rating. The model rows and language rows group the same 72 briefs in two ways.</p>
+@@BASE@@
+<h2>What did word overlap catch?</h2>
+<p>Each fraction shows briefs held out of all briefs of that type. A dash means the sample had none of that type.</p>
+@@BREAK@@
+<h2>A costly false alarm</h2>
+<p>All three English briefs about the emissions target retained the 55% minimum. Word overlap flagged every one. The rules expected the number immediately after “at least” and missed equivalent phrasings like “at least a 55% reduction”.</p>
+<p>Another limitation appears in a French brief that changed half a million children into 1.5 million. It kept the separate school count qualified. The word-overlap check let that brief through.</p>
+<h2 id="cases">Read the outputs</h2>
+<p>Each entry includes the source passage, the generated text and the review rationale. These are model outputs, not quotations from the speaker. The listed decisions apply to the entire brief.</p>
+<div class="jump">@@LINKS@@</div>
+@@CASES@@
+<h2>How to interpret the results</h2>
+<p>We used 12 topics in two official languages from three speeches. A single AI reviewer assessed the source and output in shuffled model order before Guard ran. The reviewer knew the study design. No independent human ratings were obtained.</p>
+<p>A changed qualification takes precedence over other errors. The rubric treats a bare figure replacing an explicit bound as a change. Other distortions include invented claims. Incomplete, off-topic or unusable responses have a separate rating. We assess support in the passage, without inferring intent or verifying the underlying political claim.</p>
+<p>One greedy run per model and prompt, 96-token limit, Q4_K_M weights. These topics were deliberately selected for qualifications and reused from a previous study. The counts are descriptive. They cannot estimate real-world error rates or establish a model ranking.</p>
+<p>Speech excerpts © European Union, 2021–2023. European Commission, President Ursula von der Leyen, State of the Union addresses. <a href="https://commission.europa.eu/legal-notice_en">Reuse notice</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Spacing normalized. Summaries generated independently. No endorsement implied.</p>
+<footer><a href="@@PLAN@@">Frozen protocol</a><a href="@@RUN@@">Generation logs</a><a href="@@EVAL@@">Encoder logs</a></footer></main></body></html>
