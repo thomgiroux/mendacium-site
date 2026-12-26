@@ -1,0 +1,22 @@
+name: PSYOP-Bench | Semantic recovery
+on:
+  pull_request:
+    paths: ['psyop2/recovery/**', 'tests/test_recovery.py', '.github/workflows/recovery.yml']
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    if: github.event.repository.private == false && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      HF_HUB_DISABLE_XET: '1'
+      HF_HUB_DOWNLOAD_TIMEOUT: '120'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m pip install -q torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          python3 -m pip install -q transformers==4.55.4 sentencepiece protobuf
+          python3 -m psyop2.recovery.infer
