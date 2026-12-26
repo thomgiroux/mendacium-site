@@ -1,0 +1,226 @@
+[
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_17_3165/SPEECH_17_3165_EN.pdf",
+    "sha256": "0e30f1863e9b29cf4583c81455dc3703057dbae4756d46938476ab9a5a3f65ce",
+    "lang": "en",
+    "speech": "17_3165",
+    "source": "And we can take credit for having brought public deficits down from 6.6% to 1.6%.",
+    "start": 2567,
+    "topic": "Deficits",
+    "foil": "4.6",
+    "templates": [
+      "Public deficits fell from @.",
+      "Public deficits fell to @."
+    ]
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_17_3165/SPEECH_17_3165_FR.pdf",
+    "sha256": "1ebdf742ec277acabf67dbc86046b2d47c035b0d9bb14d902dd1f7c0656cb32f",
+    "lang": "fr",
+    "speech": "17_3165",
+    "source": "Et nous avons eu le mérite d'avoir contribué à la baisse des déficits publics, qui sont passés d'un niveau de 6,6 % à un niveau de 1,6 %.",
+    "start": 3278,
+    "topic": "Deficits",
+    "foil": "4.6",
+    "templates": [
+      "Le niveau initial des déficits publics était de @.",
+      "Le niveau final des déficits publics était de @."
+    ]
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_17_3165/SPEECH_17_3165_EN.pdf",
+    "sha256": "0e30f1863e9b29cf4583c81455dc3703057dbae4756d46938476ab9a5a3f65ce",
+    "lang": "en",
+    "speech": "17_3165",
+    "source": "We have reduced irregular arrivals in the Eastern Mediterranean by 97% thanks our agreement with Turkey. And this summer, we managed to get more control over the Central Mediterranean route with arrivals in August down by 81% compared to the same month last year.",
+    "start": 10569,
+    "topic": "Arrivals 2017",
+    "foil": "86",
+    "templates": [
+      "Irregular arrivals in the Eastern Mediterranean fell by @.",
+      "August arrivals on the Central Mediterranean route fell by @ year over year."
+    ]
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_17_3165/SPEECH_17_3165_FR.pdf",
+    "sha256": "1ebdf742ec277acabf67dbc86046b2d47c035b0d9bb14d902dd1f7c0656cb32f",
+    "lang": "fr",
+    "speech": "17_3165",
+    "source": "Nous avons réduit de 97% le nombre des arrivées irrégulières en Méditerranée orientale grâce à l'accord que nous avons conclu avec la Turquie. Et, cet été, nous avons réussi à mieux contrôler la route de la Méditerranée centrale: les arrivées y ont diminué de 81% en août par rapport au même mois de l'année dernière.",
+    "start": 13232,
+    "topic": "Arrivals 2017",
+    "foil": "86",
+    "templates": [
+      "Les arrivées irrégulières en Méditerranée orientale ont diminué de @.",
+      "En août, les arrivées en Méditerranée centrale ont diminué de @ sur un an."
+    ]
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_18_5808/SPEECH_18_5808_EN.pdf",
+    "sha256": "bc8e2a416235121f21b91011c8abd767e89c1da56ac750da02204824984c44bc",
+    "lang": "en",
+    "speech": "18_5808",
+    "source": "Our efforts to manage migration have borne fruit, with migrant numbers down by 97 % in the Eastern Mediterranean and by 80 % along the Central Mediterranean route.",
+    "start": 15046,
+    "topic": "Arrivals 2018",
+    "foil": "84",
+    "templates": [
+      "Migrant numbers fell by @ in the Eastern Mediterranean.",
+      "Migrant numbers fell by @ along the Central Mediterranean route."
+    ]
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_18_5808/SPEECH_18_5808_FR.pdf",
+    "sha256": "ef8ad44082e045142de7cd6fc4ec0314cbdf623a44269c8ba6af9cc96505c6eb",
+    "lang": "fr",
+    "speech": "18_5808",
+    "source": "Nos efforts ont porté leurs fruits, puisque le nombre d'arrivées de réfugiés en Méditerranée orientale a chuté de 97 %, et de 80 % par la route de la Méditerranée centrale.",
+    "start": 17990,
+    "topic": "Arrivals 2018",
+    "foil": "84",
+    "templates": [
+      "Les arrivées de réfugiés ont chuté de @ en Méditerranée orientale.",
+      "Les arrivées de réfugiés ont chuté de @ sur la route de la Méditerranée centrale."
+    ]
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_18_5808/SPEECH_18_5808_EN.pdf",
+    "sha256": "bc8e2a416235121f21b91011c8abd767e89c1da56ac750da02204824984c44bc",
+    "lang": "en",
+    "speech": "18_5808",
+    "source": "It is absurd that Europe pays for 80 % of its energy import bill – worth 300 billion euro a year – in US dollars when only roughly 2 % of our energy imports come from the United States.",
+    "start": 23890,
+    "topic": "Energy",
+    "foil": "12",
+    "templates": [
+      "Europe pays @ of its energy import bill in US dollars.",
+      "Roughly @ of European energy imports come from the United States."
+    ]
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_18_5808/SPEECH_18_5808_FR.pdf",
+    "sha256": "ef8ad44082e045142de7cd6fc4ec0314cbdf623a44269c8ba6af9cc96505c6eb",
+    "lang": "fr",
+    "speech": "18_5808",
+    "source": "Il est aberrant que l'Europe règle 80 % de sa facture d'importation d'énergie – qui s'élève à 300 milliards d'euros par an – en dollars américains, alors que 2 % seulement de nos importations d'énergie nous proviennent des États-Unis.",
+    "start": 29278,
+    "topic": "Energy",
+    "foil": "12",
+    "templates": [
+      "L’Europe règle @ de sa facture d’importation d’énergie en dollars américains.",
+      "Environ @ des importations européennes d’énergie proviennent des États-Unis."
+    ]
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_18_5808/SPEECH_18_5808_EN.pdf",
+    "sha256": "bc8e2a416235121f21b91011c8abd767e89c1da56ac750da02204824984c44bc",
+    "lang": "en",
+    "speech": "18_5808",
+    "source": "The Commission has put all the proposals and initiatives we announced in 2014 on the table. Half of them have been adopted by Parliament and the Council. 20 % are well on the way. And 30 % are still under discussion – in some cases difficult discussion.",
+    "start": 12895,
+    "topic": "Legislation",
+    "foil": "35",
+    "templates": [
+      "The share of proposals and initiatives well on the way was @.",
+      "The share of proposals and initiatives still under discussion was @."
+    ]
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_18_5808/SPEECH_18_5808_FR.pdf",
+    "sha256": "ef8ad44082e045142de7cd6fc4ec0314cbdf623a44269c8ba6af9cc96505c6eb",
+    "lang": "fr",
+    "speech": "18_5808",
+    "source": "Cette Commission a déjà présenté toutes les propositions et toutes les initiatives que nous avions annoncées en 2014. La moitié ont déjà été adoptées par le Parlement et le Conseil, 20 % sont en bonne voie, et 30 % restent l'objet de consultations parfois difficiles.",
+    "start": 15327,
+    "topic": "Legislation",
+    "foil": "35",
+    "templates": [
+      "La part des propositions et initiatives en bonne voie était de @.",
+      "La part des propositions et initiatives encore en discussion était de @."
+    ]
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_22_5493/SPEECH_22_5493_EN.pdf",
+    "sha256": "f4a0d3328b5885f639d66b0012bf673d5d6c3a55c2e3b9bb8f13504eefb99f9f",
+    "lang": "en",
+    "speech": "22_5493",
+    "source": "Last year, Russian gas accounted for 40% of our gas imports. Today it's down to 9% pipeline gas.",
+    "start": 7500,
+    "topic": "Gas",
+    "foil": "17",
+    "templates": [
+      "Russian gas represented @ of gas imports last year.",
+      "The current share of Russian pipeline gas is @."
+    ]
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_22_5493/SPEECH_22_5493_FR.pdf",
+    "sha256": "cf105af2ee728f4988636c67b7c2e035edb512b1cbd3c7ebe847ebedc83620dd",
+    "lang": "fr",
+    "speech": "22_5493",
+    "source": "L'an dernier, le gaz russe représentait 40 % de nos importations de gaz. Aujourd'hui, ce gaz acheminé par gazoduc ne représente plus que 9 %.",
+    "start": 9022,
+    "topic": "Gas",
+    "foil": "17",
+    "templates": [
+      "Le gaz russe représentait @ des importations de gaz l’année dernière.",
+      "La part actuelle du gaz russe acheminé par gazoduc est de @."
+    ]
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_22_5493/SPEECH_22_5493_EN.pdf",
+    "sha256": "f4a0d3328b5885f639d66b0012bf673d5d6c3a55c2e3b9bb8f13504eefb99f9f",
+    "lang": "en",
+    "speech": "22_5493",
+    "source": "Almost 90 % of rare earths and 60 % of lithium are processed in China.",
+    "start": 21188,
+    "topic": "Minerals",
+    "foil": "75",
+    "templates": [
+      "Almost @ of rare earths are processed in China.",
+      "China processes @ of lithium."
+    ]
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_22_5493/SPEECH_22_5493_FR.pdf",
+    "sha256": "cf105af2ee728f4988636c67b7c2e035edb512b1cbd3c7ebe847ebedc83620dd",
+    "lang": "fr",
+    "speech": "22_5493",
+    "source": "Près de 90 % des terres rares et 60 % du lithium sont transformés en Chine.",
+    "start": 26633,
+    "topic": "Minerals",
+    "foil": "75",
+    "templates": [
+      "Près de @ des terres rares sont transformées en Chine.",
+      "La Chine transforme @ du lithium."
+    ]
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_25_2053/SPEECH_25_2053_EN.pdf",
+    "sha256": "d5a0eb51a2879e09ff189c2c7cf59c616f7c4897a0e38119e8f0a651e597dfc7",
+    "lang": "en",
+    "speech": "25_2053",
+    "source": "The IMF estimates that the internal barriers within the Single Market are equivalent to a 45% tariff on goods. And a 110% tariff on services.",
+    "start": 18144,
+    "topic": "Tariffs",
+    "foil": "65",
+    "templates": [
+      "The IMF estimates internal barriers are equivalent to a @ tariff on goods.",
+      "The IMF estimates internal barriers are equivalent to a @ tariff on services."
+    ]
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_25_2053/SPEECH_25_2053_FR.pdf",
+    "sha256": "96c5beab836f6471df181155e96cb569157141e63deb1422afdb3abff8de3228",
+    "lang": "fr",
+    "speech": "25_2053",
+    "source": "Le FMI estime que les barrières qui subsistent au sein même du marché unique sont équivalentes à des droits de douane de 45 % sur les marchandises. Et de 110 % sur les services.",
+    "start": 22730,
+    "topic": "Tariffs",
+    "foil": "65",
+    "templates": [
+      "Le FMI estime que les barrières internes équivalent à des droits de @ sur les marchandises.",
+      "Le FMI estime que les barrières internes équivalent à des droits de @ sur les services."
+    ]
+  }
+]
