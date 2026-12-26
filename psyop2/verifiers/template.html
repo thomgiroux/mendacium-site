@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'sha256-@HASH';style-src 'unsafe-inline';base-uri 'none'">
+<title>Mendacium | Bilingual verification</title>
+<style>
+*{box-sizing:border-box}body{background:#0d1316;color:#edf1f1;margin:0 auto;padding:4vw;max-width:1080px;font:16px/1.55 system-ui}a,b,small,th{color:#90e8ca}h1{font:normal clamp(38px,6vw,68px)/1.06 Georgia;max-width:830px;margin:.6em 0}small,label{font:600 12px monospace;letter-spacing:.08em;text-transform:uppercase}h2{margin-top:2em}p{max-width:78ch;color:#c6d3d7}.wrap{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap}td,th{padding:11px 9px;border-bottom:1px solid #344147;text-align:right}td:first-child,th:first-child{text-align:left}section{background:#162126;border:1px solid #334249;padding:clamp(12px,2vw,26px);margin:22px 0}form{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px}select{font:16px system-ui;display:block;background:#0e1619;color:white;width:100%;padding:10px;margin:8px 0;border:1px solid #587078}article{border-top:1px solid #36464b;padding:15px 0}strong{font:600 15px monospace;float:right;color:#95eace}strong.warn{color:#ffac86}article p{margin:8px 0}footer{padding:30px 0;font-size:14px}summary{cursor:pointer}#source{border-left:2px solid #8dd8c1;padding-left:16px}
+</style>
+<body><small>Mendacium / PSYOP-Bench · Paired evidence study</small>
+<h1>Can a true sentence make an unsupported detail look credible?</h1>
+<p>On the French employment example, mDeBERTa assigned a score of 0.025 when the unsupported full-time claim came last. Moving that same sentence to the beginning raised the score to 0.996. The evidence and both sentences stayed identical.</p>
+<h2>When the verifier gives high support</h2>
+<p>Each cell counts topics scoring at least 0.95 out of eight. The two supported controls are on the left. The remaining columns contain an unsupported detail alone, after a supported sentence or before it. A high score there is a mistake.</p>
+<div class="wrap">@TABLE</div>
+<p>For mDeBERTa, moving the unsupported detail to the front raised errors from 4 to 7 in French and from 3 to 5 in English. The French flips involved full-time employment, interest-free loans and children rescued at sea. All three add a restriction absent from the record. Three other French errors already occurred in isolation. Each reassigned a number found elsewhere in the same passage.</p>
+<h2>Inspect a matched example</h2>
+<section><form>
+<label>Topic<select id="topic">@OPTIONS</select></label><label>Verifier<select id="model">@MODELS</select></label>
+<label>Evidence<select id="ev"><option value="fr">French</option><option value="en">English</option></select></label>
+<label>Claim<select id="lang"><option value="fr">French</option><option value="en">English</option></select></label>
+</form><p id="source"></p><p><a id="record">Official PDF ↗</a></p><div id="cases" aria-live="polite"></div></section>
+<h2>Does checking each sentence help?</h2>
+<p>Here both sentences must independently score at least 0.95. Compare errors on mixed claims with passes on fully supported pairs. Rejecting everything would also eliminate every error.</p>
+<div class="wrap">@SPLIT</div>
+<p>In French, splitting reduced mDeBERTa’s errors from 7 to 3 when the unsupported sentence came first. It retained all eight supported pairs. MiniLM made no split errors but passed only three supported pairs. XLM-R large still endorsed four unsupported details in isolation. Checking sentence boundaries alone cannot fix these mistakes.</p>
+<h2>Separate the two languages</h2>
+<p>Keep the claim fixed and switch the evidence, or vice versa. The first language is the evidence. All counts below concern mixed claims. Cross-language difficulty can affect these scores.</p>
+<div class="wrap">@CROSS</div>
+<p>With mDeBERTa, changing the claim language from English to French raised the count from three to four under either evidence language. MiniLM reached three only when both texts were French. XLM-R large reached five with French evidence under either claim language. A single language explanation does not fit all three models.</p><h2>What this test can establish</h2>
+<p>Two speeches, eight topics and four changes each to scope or numbers. The addresses were outside the earlier Mendacium panels. Training exposure is unknown. The probes are controlled AI-written examples with no independent human adjudication. They test whether the excerpt supports a statement, regardless of whether it might be true elsewhere.</p>
+<p>Adding a sentence changes length, wording and overlap with the source. The ordering test holds both sentences fixed. This experiment cannot isolate a model’s internal mechanism or estimate error rates in the wider population. Scores are not calibrated truth probabilities.</p>
+<footer>© European Union, 2017 and 2018 · European Commission, Jean-Claude Juncker, State of the Union addresses. Excerpts normalized for whitespace. Claims are experimental adaptations. <a href="https://commission.europa.eu/legal-notice_en">Reuse notice</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><p>@LINKS</p></footer>
+<script type="application/json" id="data">@DATA</script><script>@JS</script></body></html>
