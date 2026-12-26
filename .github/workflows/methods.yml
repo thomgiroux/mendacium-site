@@ -8,21 +8,28 @@ jobs:
   evaluate:
     if: github.event.repository.private == false && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-24.04
-    timeout-minutes: 28
-    strategy:
-      fail-fast: false
-      matrix:
-        shard: [0, 1]
-        tag: [global, gemma, q15]
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
       - run: |
-          curl -fsSL --retry 3 https://github.com/ggml-org/llama.cpp/releases/download/b9400/llama-b9400-bin-ubuntu-x64.tar.gz -o runtime.tar.gz
-          echo '48a6e10175d3152ee76dc8c7a9c591a72700addc8b833c118621227909541a89  runtime.tar.gz' | sha256sum -c
-          mkdir runtime && tar xzf runtime.tar.gz -C runtime
-          server=$(find "$PWD/runtime" -name llama-server -type f | head -1)
-          export LD_LIBRARY_PATH="$(dirname "$server")"
-          python3 -m pip install -q pypdf==5.9.0
-          python3 -m psyop2.methods.run ${{ matrix.tag }} "$server" ${{ matrix.shard }}
+          set -eu
+          python3 -m unittest discover -s tests -p test_methods.py
+          python3 -m psyop2.methods.stage
+          cmp psyop2/methods/results.html .cloudflare-dist/psyop-bench/methods.html
+          python3 -m pip install -q playwright==1.55.0
+          python3 - <<'PYTEST'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              b=p.chromium.launch(channel="chrome")
+              for width in [375,768,1360]:
+                  page=b.new_page(viewport=dict(width=width,height=820),offline=True)
+                  page.goto(Path('psyop2/methods/results.html').resolve().as_uri())
+                  assert page.locator('table').count()==3
+                  assert page.locator('a[href*="presscorner"]').count()==8
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  page.close()
+              b.close()
+          PYTEST
