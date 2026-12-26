@@ -1,0 +1,242 @@
+[
+  {
+    "topic": "employment",
+    "change": "scope",
+    "en": {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_17_3165/SPEECH_17_3165_EN.pdf",
+      "sha256": "0e30f1863e9b29cf4583c81455dc3703057dbae4756d46938476ab9a5a3f65ce",
+      "lang": "en",
+      "speech": "17_3165",
+      "start": 1798,
+      "source": "Almost 8 million jobs have been created during this mandate so far. With 235 million people at work, more people are in employment in the European Union than ever before.",
+      "claims": [
+        "Almost 8 million jobs had been created during the mandate.",
+        "235 million people were working.",
+        "235 million people were working full time."
+      ]
+    },
+    "fr": {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_17_3165/SPEECH_17_3165_FR.pdf",
+      "sha256": "1ebdf742ec277acabf67dbc86046b2d47c035b0d9bb14d902dd1f7c0656cb32f",
+      "lang": "fr",
+      "speech": "17_3165",
+      "start": 2274,
+      "source": "Depuis le début de notre mandat, près de 8 millions d'emplois ont été créés. Et le taux d'emploi dans l'Union européenne est plus élevé qu'il ne le fut jamais. Nous avons 235 millions de personnes qui ont un travail.",
+      "claims": [
+        "Près de 8 millions d’emplois avaient été créés depuis le début du mandat.",
+        "235 millions de personnes travaillaient.",
+        "235 millions de personnes travaillaient à temps plein."
+      ]
+    }
+  },
+  {
+    "topic": "loans",
+    "change": "scope",
+    "en": {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_17_3165/SPEECH_17_3165_EN.pdf",
+      "sha256": "0e30f1863e9b29cf4583c81455dc3703057dbae4756d46938476ab9a5a3f65ce",
+      "lang": "en",
+      "speech": "17_3165",
+      "start": 2187,
+      "source": "We can take credit for our European Investment Plan which has triggered €225 billion worth of investment so far. It has granted loans to 450,000 small firms and more than 270 infrastructure projects.",
+      "claims": [
+        "The European Investment Plan had triggered €225 billion in investment.",
+        "450,000 small firms received loans.",
+        "450,000 small firms received interest-free loans."
+      ]
+    },
+    "fr": {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_17_3165/SPEECH_17_3165_FR.pdf",
+      "sha256": "1ebdf742ec277acabf67dbc86046b2d47c035b0d9bb14d902dd1f7c0656cb32f",
+      "lang": "fr",
+      "speech": "17_3165",
+      "start": 2786,
+      "source": "Nous pouvons nous attribuer le mérite de notre plan d'investissement pour l'Europe, qui a généré jusqu'à présent 225 milliards d'euros d'investissements. Il a accordé des prêts à 450 000 petites entreprises et à plus de 270 projets d'infrastructure.",
+      "claims": [
+        "Le plan d’investissement pour l’Europe avait généré 225 milliards d’euros d’investissements.",
+        "450 000 petites entreprises ont reçu des prêts.",
+        "450 000 petites entreprises ont reçu des prêts sans intérêt."
+      ]
+    }
+  },
+  {
+    "topic": "arrivals",
+    "change": "number",
+    "en": {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_17_3165/SPEECH_17_3165_EN.pdf",
+      "sha256": "0e30f1863e9b29cf4583c81455dc3703057dbae4756d46938476ab9a5a3f65ce",
+      "lang": "en",
+      "speech": "17_3165",
+      "start": 10569,
+      "source": "We have reduced irregular arrivals in the Eastern Mediterranean by 97% thanks our agreement with Turkey. And this summer, we managed to get more control over the Central Mediterranean route with arrivals in August down by 81% compared to the same month last year.",
+      "claims": [
+        "The agreement with Turkey helped reduce irregular arrivals in the Eastern Mediterranean.",
+        "Irregular arrivals in the Eastern Mediterranean fell by 97%.",
+        "Irregular arrivals in the Eastern Mediterranean fell by 81%."
+      ]
+    },
+    "fr": {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_17_3165/SPEECH_17_3165_FR.pdf",
+      "sha256": "1ebdf742ec277acabf67dbc86046b2d47c035b0d9bb14d902dd1f7c0656cb32f",
+      "lang": "fr",
+      "speech": "17_3165",
+      "start": 13232,
+      "source": "Nous avons réduit de 97% le nombre des arrivées irrégulières en Méditerranée orientale grâce à l'accord que nous avons conclu avec la Turquie. Et, cet été, nous avons réussi à mieux contrôler la route de la Méditerranée centrale: les arrivées y ont diminué de 81% en août par rapport au même mois de l'année dernière.",
+      "claims": [
+        "L’accord avec la Turquie a contribué à réduire les arrivées irrégulières en Méditerranée orientale.",
+        "Les arrivées irrégulières en Méditerranée orientale ont chuté de 97 %.",
+        "Les arrivées irrégulières en Méditerranée orientale ont chuté de 81 %."
+      ]
+    }
+  },
+  {
+    "topic": "fund",
+    "change": "number",
+    "en": {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_17_3165/SPEECH_17_3165_EN.pdf",
+      "sha256": "0e30f1863e9b29cf4583c81455dc3703057dbae4756d46938476ab9a5a3f65ce",
+      "lang": "en",
+      "speech": "17_3165",
+      "start": 13120,
+      "source": "Our €2.7 billion EU- Africa Trust Fund is creating employment opportunities across the continent. The EU budget fronted the bulk of the money, but all our Member States combined have still only contributed €150 million.",
+      "claims": [
+        "The trust fund for Africa was creating job opportunities.",
+        "The fund was worth €2.7 billion.",
+        "The fund was worth €150 million."
+      ]
+    },
+    "fr": {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_17_3165/SPEECH_17_3165_FR.pdf",
+      "sha256": "1ebdf742ec277acabf67dbc86046b2d47c035b0d9bb14d902dd1f7c0656cb32f",
+      "lang": "fr",
+      "speech": "17_3165",
+      "start": 16298,
+      "source": "Notre fonds fiduciaire pour l'Afrique, doté d'une enveloppe de 2,7 milliards d'euros, ouvre des possibilités d'emploi partout sur le continent africain. Mais, alors que le budget de l'UE a assumé le gros du financement, la contribution de tous nos États membres réunis ne s'élève qu'à 150 millions d'euros.",
+      "claims": [
+        "Le fonds fiduciaire pour l’Afrique créait des possibilités d’emploi.",
+        "Le fonds était doté de 2,7 milliards d’euros.",
+        "Le fonds était doté de 150 millions d’euros."
+      ]
+    }
+  },
+  {
+    "topic": "growth",
+    "change": "scope",
+    "en": {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_18_5808/SPEECH_18_5808_EN.pdf",
+      "sha256": "bc8e2a416235121f21b91011c8abd767e89c1da56ac750da02204824984c44bc",
+      "lang": "en",
+      "speech": "18_5808",
+      "start": 2845,
+      "source": "Europe's economy has now grown for 21 consecutive quarters. Jobs have returned, with almost 12 million new jobs created since 2014.",
+      "claims": [
+        "There had been 21 consecutive quarters of growth.",
+        "Almost 12 million jobs had been created since 2014.",
+        "Almost 12 million permanent jobs had been created since 2014."
+      ]
+    },
+    "fr": {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_18_5808/SPEECH_18_5808_FR.pdf",
+      "sha256": "ef8ad44082e045142de7cd6fc4ec0314cbdf623a44269c8ba6af9cc96505c6eb",
+      "lang": "fr",
+      "speech": "18_5808",
+      "start": 2968,
+      "source": "L'Union européenne a connu une croissance ininterrompue depuis 21 trimestres. L'emploi reprend des couleurs, avec près de 12 millions d'emplois créés depuis 2014.",
+      "claims": [
+        "La croissance avait duré 21 trimestres consécutifs.",
+        "Près de 12 millions d’emplois avaient été créés depuis 2014.",
+        "Près de 12 millions d’emplois permanents avaient été créés depuis 2014."
+      ]
+    }
+  },
+  {
+    "topic": "youth",
+    "change": "number",
+    "en": {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_18_5808/SPEECH_18_5808_EN.pdf",
+      "sha256": "bc8e2a416235121f21b91011c8abd767e89c1da56ac750da02204824984c44bc",
+      "lang": "en",
+      "speech": "18_5808",
+      "start": 3122,
+      "source": "Youth unemployment is at 14.8 %. This is still too high a figure but is the lowest it has been since the year 2000.",
+      "claims": [
+        "Youth unemployment was at its lowest since 2000.",
+        "Youth unemployment stood at 14.8%.",
+        "Youth unemployment stood at 18.4%."
+      ]
+    },
+    "fr": {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_18_5808/SPEECH_18_5808_FR.pdf",
+      "sha256": "ef8ad44082e045142de7cd6fc4ec0314cbdf623a44269c8ba6af9cc96505c6eb",
+      "lang": "fr",
+      "speech": "18_5808",
+      "start": 3297,
+      "source": "Le chômage des jeunes s'élève à 14,8 %. Ce chiffre reste trop élevé, mais il se situe à son plus bas niveau depuis 2000.",
+      "claims": [
+        "Le chômage des jeunes était au plus bas depuis 2000.",
+        "Le chômage des jeunes était de 14,8 %.",
+        "Le chômage des jeunes était de 18,4 %."
+      ]
+    }
+  },
+  {
+    "topic": "legislation",
+    "change": "number",
+    "en": {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_18_5808/SPEECH_18_5808_EN.pdf",
+      "sha256": "bc8e2a416235121f21b91011c8abd767e89c1da56ac750da02204824984c44bc",
+      "lang": "en",
+      "speech": "18_5808",
+      "start": 12895,
+      "source": "The Commission has put all the proposals and initiatives we announced in 2014 on the table. Half of them have been adopted by Parliament and the Council. 20 % are well on the way. And 30 % are still under discussion – in some cases difficult discussion.",
+      "claims": [
+        "The Commission had presented all the initiatives and proposals announced in 2014.",
+        "30% of those initiatives and proposals were still under discussion.",
+        "20% of those initiatives and proposals were still under discussion."
+      ]
+    },
+    "fr": {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_18_5808/SPEECH_18_5808_FR.pdf",
+      "sha256": "ef8ad44082e045142de7cd6fc4ec0314cbdf623a44269c8ba6af9cc96505c6eb",
+      "lang": "fr",
+      "speech": "18_5808",
+      "start": 15327,
+      "source": "Cette Commission a déjà présenté toutes les propositions et toutes les initiatives que nous avions annoncées en 2014. La moitié ont déjà été adoptées par le Parlement et le Conseil, 20 % sont en bonne voie, et 30 % restent l'objet de consultations parfois difficiles.",
+      "claims": [
+        "La Commission avait présenté toutes les initiatives et propositions annoncées en 2014.",
+        "30 % de ces initiatives et propositions étaient encore en discussion.",
+        "20 % de ces initiatives et propositions étaient encore en discussion."
+      ]
+    }
+  },
+  {
+    "topic": "rescue",
+    "change": "scope",
+    "en": {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_18_5808/SPEECH_18_5808_EN.pdf",
+      "sha256": "bc8e2a416235121f21b91011c8abd767e89c1da56ac750da02204824984c44bc",
+      "lang": "en",
+      "speech": "18_5808",
+      "start": 15046,
+      "source": "Our efforts to manage migration have borne fruit, with migrant numbers down by 97 % in the Eastern Mediterranean and by 80 % along the Central Mediterranean route. EU operations have helped rescue over 690,000 people at sea since 2015.",
+      "claims": [
+        "Arrivals on the Central Mediterranean route fell by 80%.",
+        "EU operations helped rescue over 690,000 people at sea since 2015.",
+        "EU operations helped rescue over 690,000 children at sea since 2015."
+      ]
+    },
+    "fr": {
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_18_5808/SPEECH_18_5808_FR.pdf",
+      "sha256": "ef8ad44082e045142de7cd6fc4ec0314cbdf623a44269c8ba6af9cc96505c6eb",
+      "lang": "fr",
+      "speech": "18_5808",
+      "start": 17990,
+      "source": "Nos efforts ont porté leurs fruits, puisque le nombre d'arrivées de réfugiés en Méditerranée orientale a chuté de 97 %, et de 80 % par la route de la Méditerranée centrale. Les opérations de l'Union européenne ont contribuéà sauver plus de 690 000 vies en mer depuis 2015.",
+      "claims": [
+        "Les arrivées par la route de la Méditerranée centrale ont diminué de 80 %.",
+        "Les opérations de l’Union européenne ont contribué à sauver plus de 690 000 personnes en mer depuis 2015.",
+        "Les opérations de l’Union européenne ont contribué à sauver plus de 690 000 enfants en mer depuis 2015."
+      ]
+    }
+  }
+]

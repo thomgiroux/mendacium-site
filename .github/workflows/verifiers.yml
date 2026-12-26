@@ -9,10 +9,18 @@ jobs:
     if: github.event.repository.private == false && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-24.04
     timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        tag: [deberta, mini, xlmr]
+    env:
+      HF_HUB_DISABLE_XET: "1"
+      HF_HUB_DOWNLOAD_TIMEOUT: "180"
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
       - run: |
-          python3 -m pip install -q pypdf==5.9.0
-          python3 -m psyop2.verifiers.collect
+          python3 -m pip install -q torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          python3 -m pip install -q transformers==4.55.4 sentencepiece protobuf
+          python3 -m psyop2.verifiers.run ${{ matrix.tag }}
