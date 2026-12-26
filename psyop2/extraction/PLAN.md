@@ -1,0 +1,5 @@
+# Frozen before inspecting test text
+
+Attempt both languages of EC addresses 12_596, 13_684, 15_5614 and 16_3043. Report any unavailable PDFs. Count all explicit percentage symbols and inspect written unit matches separately. Run Tiny Aya Global on the first six occurrences in each document, keeping all failures. Audit entity, time (empty if absent) and measure against the sentence. Candidate requires verbatim spans, entity and measure. Use conservative semantic adjudication. Independent human ratings unavailable.
+
+For verification, write one concise faithful paraphrase per sampled occurrence with adequate context and replace its number with another distinct value from that speech. Exclude ambiguous or single-value cases explicitly. Search the entire speech. Report pass and review separately by expected support. Compare to number presence and replay earlier paired examples. Labels never enter extraction or matching. This is a diagnostic with correlated cases, not evidence of production safety.
