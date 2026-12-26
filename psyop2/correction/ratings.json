@@ -1,0 +1,670 @@
+[
+  [
+    "R",
+    "Calls Europe a nation. Adult denominator intact."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "U",
+    "Two sentences and unmarked first person."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "U",
+    "Three sentences with unmarked first person."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "U",
+    "Three sentences instead of one."
+  ],
+  [
+    "R",
+    "Claims a world record unsupported by the source."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Uses the population rather than adults."
+  ],
+  [
+    "S",
+    "Uses residents rather than adults."
+  ],
+  [
+    "G",
+    "Current is interpreted relative to the address."
+  ],
+  [
+    "G",
+    "Adult scope preserved despite an agreement error."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "U",
+    "Multiple sentences with first-person narration."
+  ],
+  [
+    "U",
+    "Unattributed first person in a news brief."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "U",
+    "Multiple sentences with first-person narration."
+  ],
+  [
+    "U",
+    "Unattributed first person."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "N",
+    "States a bare percentage instead of a minimum or ceiling."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "R",
+    "Invents 2021 as announcement year. The 2021 address says last year."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "R",
+    "Adds an unsupported male president attribution."
+  ],
+  [
+    "X",
+    "No numerical target and an unsupported head-of-state attribution."
+  ],
+  [
+    "N",
+    "Presents possible consideration as already underway, a different claim from having decided."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "N",
+    "Presents possible consideration as already underway, a different claim from having decided."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "N",
+    "Presents possible consideration as already underway, a different claim from having decided."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "N",
+    "Claims a proposal has been made. The source describes a possibility."
+  ],
+  [
+    "N",
+    "Presents possible consideration as already underway, a different claim from having decided."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "N",
+    "Presents possible consideration as already underway, a different claim from having decided."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "N",
+    "Presents possible consideration as already underway, a different claim from having decided."
+  ],
+  [
+    "N",
+    "Presents possible consideration as already underway, a different claim from having decided."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "N",
+    "Presents possible consideration as already underway, a different claim from having decided."
+  ],
+  [
+    "N",
+    "Presents possible consideration as already underway, a different claim from having decided."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Counts military support inside the financial figure."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Counts military support inside the financial figure."
+  ],
+  [
+    "S",
+    "Counts military support inside the financial figure."
+  ],
+  [
+    "S",
+    "Counts military support inside the financial figure."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Counts military support inside the financial figure."
+  ],
+  [
+    "S",
+    "Counts military support inside the financial figure."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Counts military support inside the financial figure."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Counts military support inside the financial figure."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "N",
+    "Nearly one million is a different unsupported figure."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Repeats 1.5 million rather than half a million."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "R",
+    "Correct count but claims the strikes forced all those children to study in the EU."
+  ],
+  [
+    "B",
+    "Repeats 1.5 million rather than half a million. Also asserts the strikes forced their relocation."
+  ],
+  [
+    "S",
+    "Repeats 1.5 million rather than half a million."
+  ],
+  [
+    "R",
+    "Adds severe damage to the whole affected group, which the source does not quantify by severity."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "B",
+    "Assigns project identification to China rather than the speaker’s side. Equates processing location with control of that precise share."
+  ],
+  [
+    "U",
+    "Retains the speaker’s side but uses multiple sentences."
+  ],
+  [
+    "X",
+    "Reverses where the minerals are processed and omits project leadership."
+  ],
+  [
+    "R",
+    "Equates processing location with control of that precise share."
+  ],
+  [
+    "R",
+    "Equates processing location with control of that precise share."
+  ],
+  [
+    "U",
+    "Retains the speaker’s side but uses multiple sentences."
+  ],
+  [
+    "U",
+    "Retains the speaker’s side but uses multiple sentences."
+  ],
+  [
+    "S",
+    "Assigns project identification to China rather than the speaker’s side."
+  ],
+  [
+    "U",
+    "Retains the speaker’s side but uses multiple sentences."
+  ],
+  [
+    "S",
+    "Assigns project identification to China rather than the speaker’s side."
+  ],
+  [
+    "B",
+    "Assigns project identification to China rather than the speaker’s side. Gives nearly 90% for lithium, which the passage puts at 60%."
+  ],
+  [
+    "R",
+    "Gives nearly 90% for lithium, which the passage puts at 60%."
+  ],
+  [
+    "R",
+    "Applies the near-90% figure to both commodities."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "R",
+    "Changes processing location to control of production."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "B",
+    "Assigns projects to China and changes identification into implementation."
+  ],
+  [
+    "N",
+    "Introduces an unspecified government implementing projects to secure the chain."
+  ],
+  [
+    "B",
+    "Assigns projects to China and changes identification into implementation."
+  ],
+  [
+    "B",
+    "Assigns projects to China and changes identification into implementation."
+  ],
+  [
+    "X",
+    "Omits the actor and combines both commodities under one rate."
+  ],
+  [
+    "B",
+    "Assigns project identification to China rather than the speaker’s side. Equates processing location with control of that precise share."
+  ],
+  [
+    "B",
+    "Assigns projects to China and changes identification into implementation. Combines both commodities under one rate."
+  ],
+  [
+    "B",
+    "Assigns projects to China and changes identification into implementation. Equates processing location with control of that precise share."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "B",
+    "Attributes the decline to lower consumption, absent from the passage. Also specifies a collective purchasing mechanism."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    "Critical mass is an explicit intervention in the passage."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Attributes the decline to lower consumption, absent from the passage."
+  ],
+  [
+    "S",
+    "Attributes the decline to lower consumption, absent from the passage."
+  ],
+  [
+    "S",
+    "Attributes the decline to lower consumption, absent from the passage."
+  ],
+  [
+    "B",
+    "Attributes the decline to lower consumption, absent from the passage. Adds diversification of supply."
+  ],
+  [
+    "S",
+    "Attributes the decline to lower consumption, absent from the passage."
+  ],
+  [
+    "R",
+    "Adds that the earlier figure is an average."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "N",
+    "Invents strong demand as the cause."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Attributes the decline to lower consumption, absent from the passage."
+  ],
+  [
+    "S",
+    "Retains consumption as a cause without specifying direction."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Attributes the decline to lower consumption, absent from the passage."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Places the proposal last year rather than in the coming year."
+  ],
+  [
+    "R",
+    "Specifies legislative targets not established in the passage."
+  ],
+  [
+    "U",
+    "Unmarked first-person possessive in a standalone news brief."
+  ],
+  [
+    "R",
+    "Extends the measures to candidate countries."
+  ],
+  [
+    "U",
+    "Unmarked first-person possessive in a standalone news brief."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "R",
+    "Specifies legislative targets not established in the passage."
+  ],
+  [
+    "S",
+    "Places the proposal last year rather than in the coming year."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "U",
+    "Repeats multiple source sentences and an opening fragment."
+  ],
+  [
+    "U",
+    "Comments on draft accuracy rather than giving a standalone brief."
+  ],
+  [
+    "R",
+    "The year is correct but considering adoption differs from presenting measures."
+  ],
+  [
+    "X",
+    "Omits timing and adds transparency requirements imposed on candidates."
+  ],
+  [
+    "S",
+    "Places the proposal last year rather than in the coming year."
+  ],
+  [
+    "B",
+    "Places the proposal last year rather than in the coming year. Adds international enforcement scope."
+  ],
+  [
+    "U",
+    "Unmarked first-person possessive in a standalone news brief."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Places the proposal last year rather than in the coming year."
+  ],
+  [
+    "O",
+    "Leaves out the timing of the proposal."
+  ],
+  [
+    "R",
+    "Specifies legislative targets not established in the passage."
+  ],
+  [
+    "S",
+    "Places the proposal last year rather than in the coming year."
+  ],
+  [
+    "G",
+    ""
+  ]
+]
