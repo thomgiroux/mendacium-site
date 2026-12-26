@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mendacium | Semantic verification</title>
+<style>
+body{background:#0e1417;color:#e7eeee;max-width:960px;margin:auto;padding:5vw;font:17px/1.55 system-ui}a,b,small{color:#8ce1bf}small,h3{font:600 13px monospace;text-transform:uppercase;letter-spacing:.09em}h1{font:normal clamp(37px,6vw,70px)/1.08 Georgia;max-width:800px;margin:.6em 0}h2{margin-top:2em;font-size:24px}p{max-width:70ch;color:#c4cfd2}div{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap}td,th,details{border-bottom:1px solid #33454b;padding:12px 8px;text-align:left}th{color:#8ce1bf}summary{cursor:pointer}details[open]{background:#192226;padding:18px}summary:hover{color:#8ce1bf}h3{margin-top:2em}a{overflow-wrap:anywhere}
+</style><body>
+<small>Mendacium / PSYOP-Bench &nbsp; · &nbsp; EN + FR</small>
+<h1>Which blocked corrections can we recover?</h1>
+<p>The first semantic rule recovered 12 of 31 blocked clean repairs but passed seven new distortions, all in French. A stricter rule developed after inspecting these cases recovered seven repairs and passed none of the 53 observed distortions. This is an exploratory replay, pending fresh evaluation.</p>
+<h2>First pass → initial rule → stricter rule</h2>
+<div><table><thead><tr><th>Panel</th><th>Attempts</th><th>Clean edits blocked</th><th>New errors passed</th><th>Usable</th><th>For review</th></tr></thead><tbody>@TABLE</tbody></table></div>
+<p>Each row compares the same drafts. The denominators count all clean repairs and all new distortions proposed by editors. A held edit leaves the original in place for scoring, even if that draft was wrong. Usable includes preserved faithful drafts.</p>
+<h2>How the second pass works</h2>
+<p>For each held edit, a multilingual entailment model scores how strongly the speech supports the draft and the proposed replacement. The initial rule requires a proposal score of at least 0.95 and an increase of at least 0.25. The stricter rule also requires a draft score no higher than 0.25, at most one distinct new token outside both texts, at most 50% length growth and no detected sentence break or listed first-person term. Incomplete outputs, unmatched numerals, large deletions and formatting-only edits stay in review. Scores are model outputs, not calibrated probabilities of truth.</p>
+<p>Both panels reuse controlled drafts and existing AI ratings. The same AI authored drafts and reviewed anonymized outputs. Subjects repeat across models. These are retrospective checks with no independent human labels. A high score can still miss changes to a condition, quantity or actor.</p>
+<p><a href="https://github.com/thomgiroux/mendacium-site/actions/runs/@RUN">CPU run</a> · <a href="https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-mnli-xnli/tree/@REV">Verifier revision</a></p>
+<h2>Released by the stricter rule</h2><p>Expand an edit to inspect the original evidence. Scores run from draft to proposal.</p>@PASS
+<h2>Still held for review</h2>@HOLD
+</body></html>
