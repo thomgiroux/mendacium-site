@@ -94,3 +94,4 @@ execFileSync('python3', ['-m', 'psyop2.correction.report'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.transfer.report'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.recovery.report'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.verifiers.report'], { cwd: root });
+execFileSync('python3', ['-m', 'psyop2.numbers.report'], { cwd: root });

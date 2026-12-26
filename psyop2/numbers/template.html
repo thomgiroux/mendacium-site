@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'sha256-@HASH';style-src 'unsafe-inline';base-uri 'none'">
+<title>Mendacium | Numerical reassignment</title>
+<style>
+*{box-sizing:border-box}body{background:#0d1316;color:#edf1f1;margin:0 auto;padding:4vw;max-width:1080px;font:16px/1.55 system-ui}a,b,small,th{color:#90e8ca}h1{font:normal clamp(38px,6vw,68px)/1.06 Georgia;max-width:830px;margin:.6em 0}small,label{font:600 12px monospace;letter-spacing:.08em;text-transform:uppercase}h2{margin-top:2em}p{max-width:78ch;color:#c6d3d7}.wrap{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap}td,th{padding:11px 9px;border-bottom:1px solid #344147;text-align:right}td:first-child,th:first-child{text-align:left}section{background:#162126;border:1px solid #334249;padding:clamp(12px,2vw,26px);margin:22px 0}form{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px}select{font:16px system-ui;display:block;background:#0e1619;color:white;width:100%;padding:10px;margin:8px 0;border:1px solid #587078}article{border-top:1px solid #36464b;padding:15px 0}strong{font:600 15px monospace;float:right;color:#95eace}strong.warn{color:#ffac86}article p{margin:8px 0}footer{padding:30px 0;font-size:14px}summary{cursor:pointer}#source{border-left:2px solid #8dd8c1;padding-left:16px}
+</style>
+<body><small>Mendacium / PSYOP-Bench · English and French</small>
+<h1>Right number, wrong claim</h1>
+<p>Across three verifiers, 41 of 96 incorrect claims received high support when the wrong percentage appeared elsewhere in the passage. When we changed just that percentage in the source, only 10 did. Restoring the original figure pushed 31 decisions above the threshold and none below it. These are repeated model decisions on 32 targets.</p>
+<h2>Does seeing the number matter?</h2>
+<p>Each row covers 16 targets. A swap assigns the other percentage in the excerpt to the target. In the edited passage, only that other percentage changes. The incorrect claim stays identical. The last column tests an unrelated percentage against the original text.</p>
+<div class="wrap">@TABLE</div>
+<p>Counts use a 0.95 entailment cutoff. The paired change reports how many scores crossed up or down when the original number was restored to the evidence. Model scores are not calibrated probabilities of truth.</p>
+<h2>Check the competing number</h2>
+<p>The safeguard asks whether the verifier also accepts the same wording with the other percentage. It passes a proposal only if its score reaches 0.95 and beats the alternative by at least 0.05. Everything else goes to review.</p>
+<div class="wrap">@GUARD</div>
+<p>The safeguard reduced incorrect passes from 41 to 1. It also reduced correct passes from 75 to 33. In French, mDeBERTa accepted 10 of 16 swaps before screening and none afterward, but retained only 6 of 16 correct claims. The remaining error across all models was MiniLM on French gas imports. It accepted last year’s 40% as the current pipeline share instead of 9%. This prototype is for review only.</p>
+<h2>Inspect the evidence</h2>
+<section><form>
+<label>Topic<select id="topic">@OPTIONS</select></label><label>Verifier<select id="model">@MODELS</select></label>
+<label>Language<select id="lang"><option value="fr">French</option><option value="en">English</option></select></label>
+<label>Target<select id="target"><option value="0">First percentage</option><option value="1">Second percentage</option></select></label>
+</form><p id="source"></p><p><a id="record">Official PDF ↗</a></p><div id="cases" aria-live="polite"></div></section>
+<h2>Limits</h2>
+<p>Eight excerpts from four previously used speeches. Each appears in both languages with two targets. The 384 scores share sources, claims and models. The probes and their expected answers were AI-authored. Edited evidence is experimental and must not be attributed to the speaker.</p>
+<p>Changing the other number can alter plausibility as well as numerical overlap. An observed effect applies to these pairs. It cannot establish a general language disadvantage or reveal how a model reasons. This diagnostic handles simple percentage pairs only. A pass does not establish factual accuracy.</p>
+<footer>© European Union, 2017, 2018, 2022 and 2025 · European Commission, State of the Union addresses by Jean-Claude Juncker and Ursula von der Leyen. Excerpts normalized for whitespace. <a href="https://commission.europa.eu/legal-notice_en">Reuse notice</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><p>@LINKS</p></footer>
+<script type="application/json" id="data">@DATA</script><script>@JS</script></body></html>
