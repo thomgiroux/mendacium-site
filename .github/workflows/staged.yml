@@ -25,4 +25,4 @@ jobs:
           server=$(find "$PWD/runtime" -name llama-server -type f | head -1)
           export LD_LIBRARY_PATH="$(dirname "$server")"
           python3 -m pip install -q pypdf==5.9.0
-          python3 -m psyop2.staged.run ${{ matrix.tag }} "$server" ${{ matrix.shard }}
+          python3 -m psyop2.staged.run_spans ${{ matrix.tag }} "$server" ${{ matrix.shard }}
