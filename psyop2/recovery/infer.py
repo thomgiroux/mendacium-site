@@ -7,6 +7,7 @@ REPO='MoritzLaurer/mDeBERTa-v3-base-mnli-xnli'
 
 def decide(base,before,after):
     if base['status']!='review':return base['status']
+    if before is None or after is None:return 'review'
     veto={'unmatched numeral','large deletion','format only','incomplete'}
     if not veto.intersection(base['reasons']) and 0<=before<=1 and .95<=after<=1 and after-before>=.25:
         return 'recover'
@@ -47,3 +48,15 @@ if __name__=='__main__':
     f=scorer(rev)
     p=pairs()
     print('SCORES50='+json.dumps(dict(revision=rev,run=os.environ.get('GITHUB_RUN_ID'),digest=digest(p),scores=[f(*x) for x in p])))
+
+def conservative(status,source,draft,candidate,before):
+    """Exploratory only. Limit expansion and words from outside either text."""
+    import re
+    from ..transfer.guard import tokens
+    if status!='recover':return status
+    if before>.25:return 'review'
+    s,d,c=map(tokens,(source,draft,candidate))
+    if set(c) & {'i','we','our','my','nous','notre','nos','je','mon','ma'}:return 'review'
+    if len(set(c)-set(s)-set(d))>1 or len(c)>1.5*len(d) or re.search(r'[.!?]\s+\S',candidate.strip()):
+        return 'review'
+    return status
