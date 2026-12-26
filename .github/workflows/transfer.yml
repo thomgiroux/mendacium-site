@@ -1,0 +1,19 @@
+name: PSYOP-Bench | Correction transfer
+on:
+  pull_request:
+    paths: ['psyop2/transfer/**', 'tests/test_transfer.py', '.github/workflows/transfer.yml']
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    if: github.event.repository.private == false && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m pip install -q pypdf==5.9.0
+          python3 -u -m psyop2.transfer.collect
+          curl -fsSL --retry 2 'https://huggingface.co/api/models/bartowski/Llama-3.2-3B-Instruct-GGUF?blobs=true' | python3 -c 'import sys,json; a=json.load(sys.stdin);print("LLAMA49",a["sha"],[s for s in a["siblings"] if s["rfilename"].endswith("Q4_K_M.gguf")])'
