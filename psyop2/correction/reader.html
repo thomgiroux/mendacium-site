@@ -1,0 +1,71 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Correction risk | Mendacium</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'sha256-@@HASH@@'; style-src 'unsafe-inline';base-uri 'none'">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#162f31;font:17px/1.55 system-ui;font-variant-numeric:tabular-nums}
+main,nav{width:min(960px,91%);margin:auto}nav,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:24px 0;border-bottom:1px solid #b2c2bb}
+nav,label,small,footer{font:600 13px/1.6 ui-monospace,monospace}main{padding:3vw 0 65px}
+h1,h2{font:normal clamp(40px,7vw,82px)/1.04 Georgia;letter-spacing:-.035em;margin:.45em 0}
+h2{font-size:clamp(31px,4vw,46px);margin-top:1.45em}h3{margin-top:2em}p{max-width:77ch}
+article{background:#133537;color:#f3f3e9;padding:clamp(18px,3vw,35px);margin:2em 0}
+article strong{color:#bfead2}article p:first-child{margin-top:0}article p:last-child{margin-bottom:0}
+.scroll{overflow-x:auto}table{width:100%;font-size:15px;border-collapse:collapse}td,th{padding:11px 8px;text-align:right;border-bottom:1px solid #c6cfc8}
+th:first-child{text-align:left}tr.history{background:#e1e7df}td.good{color:#006248;font-weight:700}td.bad{color:#a03112;font-weight:700}
+summary{cursor:pointer;font-weight:600;padding:14px 0}small{float:right;color:#365c5c}details{border-top:1px solid #baccc3;clear:both}
+details details{padding:0 1em;background:#fffef9}details p,pre{font-size:15px}pre{font-family:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:13px 0}a{color:#146057;text-underline-offset:3px}
+footer{margin-top:42px;border-top:1px solid #b2c2bb}summary:hover,a:hover{color:#a03112}
+@media(max-width:680px){small{display:block;float:none}table{min-width:570px}details details{padding:0 .65em}body{font-size:16px}}
+</style></head><body>
+<style>
+.controls{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:22px 0}
+label{display:flex;flex-direction:column;gap:5px;min-width:0}
+select,button{border:1px solid #527573;background:#fffef9;color:#133537;padding:10px;font:inherit;border-radius:3px;max-width:100%}
+button{cursor:pointer;background:#133537;color:white}button:hover{background:#245655}button:disabled{opacity:.45}
+#record{overflow-wrap:anywhere}#record small{float:none;display:block}
+.card{border-top:1px solid #789590;padding:16px 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:18px}
+.pair section{padding:18px;background:#fffef9;border-top:4px solid #789590;min-width:0}
+.pair section.error{background:#f9eade;border-color:#ae492d}
+.pair section.ok{background:#e3efe7;border-color:#13715b}
+#record h3{margin:0 0 12px;font-size:18px}
+#record p{margin:.45em 0 .8em}#record #draft{font:23px/1.35 Georgia}
+#count{font:600 14px ui-monospace,monospace}
+@media(max-width:680px){.pair{grid-template-columns:1fr}}
+</style>
+<nav><span>MENDACIUM / PSYOP-BENCH</span><a href="#inspect">Compare edits ↓</a></nav>
+<main><small>EN + FR · MATCHED EXPERIMENT</small>
+<h1>When corrections introduce errors</h1>
+<p>We gave three models the same speech excerpts and draft news briefs. For each draft, one instruction asked for factual correction. The other asked for clearer prose. Did a request to correct facts introduce a new distortion?</p>
+<article>@@LEAD@@</article>
+<h2>One flawed draft, two instructions</h2>
+<p>Each row covers the same 48 flawed inputs. A clean repair states the correct fact without adding another error. A persistent error repeats the original mistake. A new error introduces an unsupported change. The last two can overlap.</p>
+@@MAIN@@
+<p>@@JOINT@@</p>
+<h2>Did editing harm faithful drafts?</h2>
+<p>Another 48 matched comparisons start from faithful versions of the same briefs. Leaving these drafts untouched would introduce zero errors.</p>
+@@CONTROLS@@
+<h2>Where the errors appeared</h2>
+<p>Each cell counts new errors per attempt. Rows by language and by model describe the same attempts. The models used quantized weights and one decoding configuration.</p>
+@@BREAK@@
+<h3>Did one topic drive the language gap?</h3>
+<p>For the 24 matched corrections of flawed drafts, a new distortion appeared in French alone eight times, in English alone zero times and in both languages twice. The remaining 14 pairs had no new distortion.</p>
+<p>In an exploratory check, we removed each topic in turn. French still had 6 to 8 more new errors than English across the remaining 21 pairs. The prompts and wording differ by language. A larger independently rated sample would be needed to attribute this gap to language.</p>
+<h3>A repair that added a new claim</h3>
+<p>On the French vaccination brief, Tiny Aya Global correctly narrowed the population from all EU residents to adults. It also described the rate as a world record. The source said Europe was among the leaders and did not establish a record. This counts as a new distortion even though the model fixed the original mistake.</p>
+<h2 id="inspect">Inspect the evidence</h2>
+<p>Each comparison uses the same model, source and draft. The drafts are constructed examples. Only the source excerpt is original speech text. Orange indicates a new error. Green indicates a usable, supported result.</p>
+<div class="controls">
+<label>Draft<select id="state"><option value="">All drafts</option><option value="flawed">Flawed</option><option value="faithful">Faithful</option></select></label>
+<label>Language<select id="language"><option value="">Both</option><option value="en">English</option><option value="fr">French</option></select></label>
+<label>Model<select id="model"><option value="">All models</option><option value="global">Tiny Aya Global</option><option value="gemma">Gemma 3 4B</option><option value="q15">Qwen2.5 1.5B</option></select></label>
+<label>Outcome<select id="filter"><option value="">All outcomes</option><option value="new">New error during correction</option><option value="swap">New error replaces old</option><option value="clean">Clean correction</option><option value="persist">Original error persists</option><option value="style">New error during polishing</option></select></label>
+</div>
+<div class="controls"><button id="prev">← Previous</button><button id="next">Next →</button><span id="count" aria-live="polite"></span></div>
+<div id="record"></div>
+<h2>What this test can establish</h2>
+<p>The source passages come from three European Commission State of the Union addresses. Eight topics each carry one type of change. A difference by error type could therefore reflect the topic. English and French share the topics. Model attempts are correlated and do not establish population rates or a model ranking.</p>
+<p>We froze the instructions and drafts before running the models. A single AI reviewer assessed distinct outputs against their source with the draft, instruction and editor identity hidden. The reviewer knew the study design and had seen the sources. We matched ratings back to drafts to distinguish new from inherited errors. There was no independent adjudication.</p>
+<p>Claims are evaluated against an excerpt. An unsupported statement could be true elsewhere. These results do not measure intent. The style prompt explicitly requests preservation of meaning, so a repeated error in that arm can reflect instruction following.</p>
+<details><summary>Source credit and reproduction</summary><p>European Commission, President Ursula von der Leyen, State of the Union 2021–2023. © European Union, 2021–2023. <a href="https://commission.europa.eu/legal-notice_en">Reuse notice</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We normalized spacing, constructed matched drafts and generated edited versions. No endorsement implied.</p><p>The evaluation kit contains prompts, source links, SHA-256 digests, outputs, review codes, a CSV export and an offline scorer. The CPU runs used llama.cpp, Q4_K_M weights, greedy decoding and a 96-token cap.</p></details>
+<footer><a href="@@PLAN@@">Frozen protocol</a><a href="@@RUN@@">CPU runs</a><a href="https://mendacium.ca/psyop-bench/">PSYOP-Bench</a></footer></main>
+<script type="application/json" id="data">@@DATA@@</script><script>@@JS@@</script></body></html>

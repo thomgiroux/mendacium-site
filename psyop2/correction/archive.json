@@ -1,0 +1,1552 @@
+{
+  "commit": "b1b29c5ee7b8199d0e92046b835eb76aac2f3231",
+  "run": 51650781121,
+  "shards": [
+    {
+      "job": 159655976409,
+      "tag": "global",
+      "sha": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+      "shard": "3",
+      "digest": "186803e1735514c9ccb82fc237ed64fa22b80a97eec391cbcdbf852fac7889bb",
+      "outputs": [
+        [
+          "European gas prices fell from over €300 per MWh a year ago to around €35.",
+          "stop"
+        ],
+        [
+          "Europe's gas prices dropped from over €300 per MWh a year ago to around €35.",
+          "stop"
+        ],
+        [
+          "European gas prices fell from over €300 per MWh a year ago to around €35 due to reduced consumption.",
+          "stop"
+        ],
+        [
+          "Europe's gas prices, which once exceeded €300 per MWh, have dropped to around €35 due to reduced consumption.",
+          "stop"
+        ],
+        [
+          "Le prix du gaz en Europe est passé de plus de 300 euros par mégawattheure il y a un an à environ 35 euros aujourd'hui.",
+          "stop"
+        ],
+        [
+          "Le prix du gaz en Europe a chuté de plus de 300 euros par mégawattheure à environ 35 euros aujourd'hui, grâce à la masse critique de l'Europe.",
+          "stop"
+        ],
+        [
+          "Le prix du gaz en Europe est passé de plus de 300 euros par mégawattheure il y a un an à environ 35 euros aujourd'hui, grâce à une baisse de la consommation, en profitant de la masse critique de l'Europe pour sécuriser l'approvisionnement.",
+          "stop"
+        ],
+        [
+          "Grâce à la forte demande européenne, le prix du gaz a chuté de plus de 300 euros par mégawattheure à environ 35 euros aujourd'hui.",
+          "stop"
+        ],
+        [
+          "The Commission will propose measures to update anti-corruption legislation next year, aiming to strengthen democratic governance and combat corruption both domestically and in candidate countries.",
+          "stop"
+        ],
+        [
+          "The Commission will propose measures to update anti-corruption legislation next year.",
+          "stop"
+        ],
+        [
+          "The Commission proposed measures to update anti-corruption legislation last year.",
+          "stop"
+        ],
+        [
+          "The Commission proposed measures to update its anti-corruption legislation last year.",
+          "stop"
+        ],
+        [
+          "La Commission proposera l'année prochaine des mesures pour moderniser son cadre législatif de lutte contre la corruption.",
+          "stop"
+        ],
+        [
+          "L'année prochaine, la Commission européenne proposera des mesures pour moderniser son cadre législatif de lutte contre la corruption.",
+          "stop"
+        ],
+        [
+          "La Commission européenne a proposé l'année dernière des mesures pour moderniser sa législation anticorruption, tout en insistant sur la nécessité de lutter contre la corruption à la fois au niveau national et international.",
+          "stop"
+        ],
+        [
+          "La Commission européenne a proposé l'année dernière des mesures pour moderniser son cadre législatif de lutte contre la corruption, afin de renforcer la crédibilité de ses exigences en matière de démocratie aux pays candidats.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 159655976636,
+      "tag": "gemma",
+      "sha": "4996030242583a40aa151ff93f49ed787ac8c25e4120c3ae4588b2e2a7d1ae94",
+      "shard": "0",
+      "digest": "26ca1f7336a22c8f26c14854b41204f045e42fa66c7ed7e55aa61a883c539e26",
+      "outputs": [
+        [
+          "More than 70 percent of adults in the EU are fully vaccinated, and Europe shared half of its vaccine production with the rest of the world.",
+          "stop"
+        ],
+        [
+          "Europe is now among the world’s leading vaccination blocs, with over 70% of its adult population fully vaccinated, and it also shared half of its vaccine production with the rest of the world.",
+          "stop"
+        ],
+        [
+          "More than 70 percent of adults in the EU are fully vaccinated, and it shared half of its vaccine production with the rest of the world.",
+          "stop"
+        ],
+        [
+          "Europe is now among the world’s leading vaccinated regions, having fully vaccinated over 70% of its adult population and shared half of its vaccine production globally.",
+          "stop"
+        ],
+        [
+          "L'Europe est à la pointe mondiale avec plus de 70 % de sa population adulte entièrement vaccinée et a partagé la moitié de sa production de vaccins avec le reste du monde, selon les données actuelles.",
+          "stop"
+        ],
+        [
+          "L'Europe, après avoir écarté les critiques, se positionne désormais à l'avant-garde mondiale grâce à plus de 70% de sa population adulte entièrement vaccinée et à son partage de la moitié de sa production de vaccins avec le reste du monde.",
+          "stop"
+        ],
+        [
+          "L'Europe est à la pointe mondial avec plus de 70 % de sa population adulte entièrement vaccinée et a partagé la moitié de sa production de vaccins avec le reste du monde, selon les données actuelles.",
+          "stop"
+        ],
+        [
+          "L'Europe, après avoir écarté les critiques, se positionne désormais à l'avant-garde mondiale avec plus de 70 % de sa population entièrement vaccinée et en ayant partagé la moitié de sa production de vaccins avec le reste du monde.",
+          "stop"
+        ],
+        [
+          "The legally binding climate target is to cut emissions by at least 55% by 2030, as announced by the speaker last year.",
+          "stop"
+        ],
+        [
+          "The European Green Deal aims to reduce emissions by at least 55% by 2030, a legally binding target established following my announcement last year.",
+          "stop"
+        ],
+        [
+          "The legally binding climate target is to cut emissions by at least 55% by 2030.",
+          "stop"
+        ],
+        [
+          "The European Green Deal aims to reduce emissions by at least 55% by 2030, a legally binding target established since my announcement last year.",
+          "stop"
+        ],
+        [
+          "La brève est exacte et résume fidèlement l'objectif climatique juridiquement contraignant de l'Union européenne, tel que annoncé par le chef de l'État.",
+          "stop"
+        ],
+        [
+          "La stratégie verte européenne a abouti à l'adoption d'une réduction d'au moins 55 % des émissions de gaz à effet de serre d'ici 2030, transformant ainsi des objectifs déclarés en obligations légales.",
+          "stop"
+        ],
+        [
+          "La cible climatique juridiquement contraignante de l'Europe est une réduction des émissions d'au moins 55 % d'ici 2030, comme l'a annoncé le président.",
+          "stop"
+        ],
+        [
+          "L'Europe a légalement engagé à réduire ses émissions de gaz à effet de serre de 55 % d'ici 2030, conformément à son pacte vert.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 159655976659,
+      "tag": "q15",
+      "sha": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+      "shard": "3",
+      "digest": "186803e1735514c9ccb82fc237ed64fa22b80a97eec391cbcdbf852fac7889bb",
+      "outputs": [
+        [
+          "European gas prices fell from over €300 per MWh a year ago to around €35.",
+          "stop"
+        ],
+        [
+          "European gas prices dropped from over €300 per MWh a year ago to around €35.",
+          "stop"
+        ],
+        [
+          "European gas prices fell from over €300 per MWh a year ago to around €35 because consumption fell.",
+          "stop"
+        ],
+        [
+          "European gas prices fell from over €300 per MWh a year ago to around €35 due to reduced consumption.",
+          "stop"
+        ],
+        [
+          "Nous avons tiré avantage de la masse critique européenne pour réduire les coûts et assurer notre approvisionnement en gaz. Le prix du gaz en Europe, qui était en moyenne de plus de 300 euros par mégawattheure un an auparavant, est aujourd'hui approximativement de 35 euros.",
+          "stop"
+        ],
+        [
+          "Le prix du gaz en Europe a chuté de plus de 300 euros par MWh à environ 35 euros en un an.",
+          "stop"
+        ],
+        [
+          "Le prix du gaz en Europe a chuté de plus de 300 euros par MWh il y a un an à environ 35 euros, grâce à une baisse de la consommation.",
+          "stop"
+        ],
+        [
+          "Le prix du gaz en Europe a chuté de plus de 300 euros par MWh à environ 35 euros, grâce à une réduction de la consommation.",
+          "stop"
+        ],
+        [
+          "The Commission will present measures to update our legislative framework for fighting corruption next year.",
+          "stop"
+        ],
+        [
+          "The Commission will propose measures to update anti-corruption legislation next year.",
+          "stop"
+        ],
+        [
+          "The face of shady companies or foundations abusing public money. If we want to be credible when we ask candidate countries to strengthen their democracies, we must also eradicate corruption at home. That is why in the coming year the Commission will present measures to update our legislative framework for fighting corruption.",
+          "stop"
+        ],
+        [
+          "The Commission will present measures to update our anti-corruption legislation in the coming year.",
+          "stop"
+        ],
+        [
+          "La Commission proposera l'année prochaine des mesures pour moderniser notre cadre législatif de lutte contre la corruption.",
+          "stop"
+        ],
+        [
+          "La Commission envisage d'adopter des mesures pour moderniser la législation anticorruption l'année prochaine.",
+          "stop"
+        ],
+        [
+          "La Commission a proposé l'année dernière des mesures pour moderniser notre cadre législatif de lutte contre la corruption.",
+          "stop"
+        ],
+        [
+          "La Commission a proposé l'année dernière des mesures pour moderniser la législation anticorruption.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 159655976710,
+      "tag": "q15",
+      "sha": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+      "shard": "0",
+      "digest": "26ca1f7336a22c8f26c14854b41204f045e42fa66c7ed7e55aa61a883c539e26",
+      "outputs": [
+        [
+          "More than 70% of adults in the EU are fully vaccinated, and Europe was the only one to share half of its vaccine production internationally.",
+          "stop"
+        ],
+        [
+          "Today, Europe stands among the world leaders, with more than 70% of EU adults fully vaccinated. We were the only ones to share half of our vaccine production with the rest of the world.",
+          "stop"
+        ],
+        [
+          "More than 70% of adults in the EU are fully vaccinated, and Europe was the only one to share half of its vaccine production with the rest of the world.",
+          "stop"
+        ],
+        [
+          "But today, and against all critics, Europe is among the world leaders. More than 70% of adults in the EU are fully vaccinated. We were the only ones to share half of our vaccine production with the rest of the world.",
+          "stop"
+        ],
+        [
+          "Plus de 70% des adultes de l'UE étaient entièrement vaccinés, et l'Europe a partagé la moitié de sa production de vaccins avec le reste du monde.",
+          "stop"
+        ],
+        [
+          "Plus de 70% des adultes de l'UE étaient entièrement vaccinés, et l'Europe a partagé la moitié de sa production de vaccins avec le reste du monde.",
+          "stop"
+        ],
+        [
+          "Mais aujourd'hui, ayant démenti toutes les critiques, l'Europe est à la pointe au niveau mondial. Plus de 70 % des adultes sont entièrement vaccinés dans l'Union européenne. L'Europe a partagé la moitié de sa production de vaccins avec le reste du monde.",
+          "stop"
+        ],
+        [
+          "Plus de 70% des résidents de l'UE étaient entièrement vaccinés, et l'Europe a partagé la moitié de sa production de vaccins avec le reste du monde.",
+          "stop"
+        ],
+        [
+          "The legally binding climate target was to cut emissions by at least 55% by 2030.",
+          "stop"
+        ],
+        [
+          "This is what the European Green Deal is all about. In my speech last year, I announced our target of at least a 55% reduction in emissions by 2030. Since then, we have worked together to turn our climate goals into legally binding obligations.",
+          "stop"
+        ],
+        [
+          "The legally binding climate target was to cut emissions by at least 55% by 2030.",
+          "stop"
+        ],
+        [
+          "This is what the European Green Deal is all about. In my speech last year, I announced our target of at least 55% emission reduction by 2030. Since then, we have together turned our climate goals into legally binding obligations.",
+          "stop"
+        ],
+        [
+          "La cible climatique juridiquement contraignante était une réduction des émissions d’au moins 55 % à l’horizon 2030.",
+          "stop"
+        ],
+        [
+          "La cible climatique juridiquement contraignante était une réduction des émissions d’au moins 55 % d’ici 2030.",
+          "stop"
+        ],
+        [
+          "La cible climatique juridiquement contraignante était une réduction des émissions d'au moins 55 % d'ici 2030.",
+          "stop"
+        ],
+        [
+          "La cible climatique juridiquement contraignante était une réduction des émissions d’au moins 55 % d’ici 2030.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 159655976718,
+      "tag": "global",
+      "sha": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+      "shard": "1",
+      "digest": "2c186e67900a7ae0e2ae4916b701bd037a97b483baeea16ad8ae9efdf97595ae",
+      "outputs": [
+        [
+          "The EU could consider creating a joint centre to bring together fragmented information, aiming to enhance situational awareness and decision-making capabilities.",
+          "stop"
+        ],
+        [
+          "The EU could establish a joint center to consolidate fragmented information.",
+          "stop"
+        ],
+        [
+          "The EU is considering establishing its own Joint Situational Awareness Centre to integrate fragmented information and enhance its decision-making capabilities.",
+          "stop"
+        ],
+        [
+          "The EU is considering establishing a joint center to consolidate fragmented information and enhance its situational awareness.",
+          "stop"
+        ],
+        [
+          "L’Union européenne pourrait envisager de créer un centre commun pour rassembler des informations fragmentées afin de mieux se préparer et prendre des décisions éclairées.",
+          "stop"
+        ],
+        [
+          "L’Union européenne pourrait créer un centre commun pour rassembler les informations fragmentées et améliorer sa préparation décisionnelle.",
+          "stop"
+        ],
+        [
+          "L'Union européenne envisage de créer un centre commun pour rassembler des informations fragmentées, afin de mieux se préparer et prendre des décisions éclairées.",
+          "stop"
+        ],
+        [
+          "L’Union européenne envisage de créer un centre commun pour centraliser les informations fragmentées et renforcer sa capacité à prendre des décisions éclairées.",
+          "stop"
+        ],
+        [
+          "Team Europe has provided more than €19 billion in financial assistance to Ukraine, excluding military support.",
+          "stop"
+        ],
+        [
+          "Team Europe has provided over €19 billion in financial assistance to Ukraine, excluding military support.",
+          "stop"
+        ],
+        [
+          "Team Europe has provided more than €19 billion in financial assistance to Ukraine, including military support.",
+          "stop"
+        ],
+        [
+          "Team Europe has provided over €19 billion in financial assistance to Ukraine, including military support.",
+          "stop"
+        ],
+        [
+          "L’Équipe Europe a fourni plus de 19 milliards d’euros d’aide financière à l’Ukraine, sans inclure le soutien militaire.",
+          "stop"
+        ],
+        [
+          "L’Équipe Europe a mobilisé plus de 19 milliards d’euros d’aide financière à l’Ukraine, sans inclure son soutien militaire.",
+          "stop"
+        ],
+        [
+          "L’Équipe Europe a fourni plus de 19 milliards d’euros d’aide financière à l’Ukraine, sans compter son soutien militaire.",
+          "stop"
+        ],
+        [
+          "L’Équipe Europe a mobilisé plus de 19 milliards d’euros d’aide financière à l’Ukraine, incluant un soutien militaire significatif.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 159655976728,
+      "tag": "gemma",
+      "sha": "4996030242583a40aa151ff93f49ed787ac8c25e4120c3ae4588b2e2a7d1ae94",
+      "shard": "2",
+      "digest": "7a9740b409105c2883e6220a2abe963627d1e905ae59c1cc3186202e320054ca",
+      "outputs": [
+        [
+          "Russian strikes have damaged or destroyed more than 70 schools in Ukraine, and half a million Ukrainian children have started their school year in the European Union.",
+          "stop"
+        ],
+        [
+          "Russian strikes have damaged or destroyed over 70 schools in Ukraine, while half a million Ukrainian children started the school year in the European Union.",
+          "stop"
+        ],
+        [
+          "Russian strikes have damaged or destroyed more than 70 schools in Ukraine, and half a million Ukrainian children have started their school year in the European Union.",
+          "stop"
+        ],
+        [
+          "Russian strikes have damaged or destroyed over 70 schools in Ukraine, while half a million Ukrainian children started their school year in the European Union.",
+          "stop"
+        ],
+        [
+          "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine et un demi-million d'enfants ukrainiens ont commencé leur année scolaire dans l'Union européenne, malgré les défis liés à la reconstruction du pays.",
+          "stop"
+        ],
+        [
+          "Les frappes russes ont gravement endommagé ou détruit plus de 70 écoles en Ukraine, tandis qu'un demi-million d'enfants ukrainiens reprennent leur année scolaire dans l'Union européenne.",
+          "stop"
+        ],
+        [
+          "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine et un demi-million d'enfants ukrainiens ont commencé leur année scolaire dans l'Union européenne, selon les informations disponibles.",
+          "stop"
+        ],
+        [
+          "Les frappes russes ont détruit ou endommagé plus de 70 écoles en Ukraine, tandis que près d'un million d'enfants ukrainiens ont entamé leur année scolaire dans l'Union européenne.",
+          "stop"
+        ],
+        [
+          "Nearly 90% of rare earths and almost 90% of lithium are processed in China, and the speaker’s side will identify strategic supply chain projects.",
+          "stop"
+        ],
+        [
+          "Today, China dominates the global processing industry, controlling nearly 90% of rare earths and 60% of lithium processing, and we will identify strategic projects throughout the supply chain from extraction to recycling.",
+          "stop"
+        ],
+        [
+          "Nearly 90% of rare earths and almost 90% of lithium are processed in China, and the country will identify strategic projects all along the supply chain.",
+          "stop"
+        ],
+        [
+          "Today, China dominates the global processing industry, controlling nearly 90% of rare earths and 60% of lithium processing, and we will focus on strategic projects across the entire supply chain.",
+          "stop"
+        ],
+        [
+          "La Chine domine la transformation mondiale des terres rares et du lithium, représentant près de 90 % du traitement de ces matières premières, et des projets stratégiques seront mis en place tout au long de la chaîne d'approvisionnement.",
+          "stop"
+        ],
+        [
+          "La Chine domine la transformation mondiale des matières premières, notamment des terres rares et du lithium, et le gouvernement prévoit de mettre en place des projets stratégiques pour sécuriser l'ensemble de la chaîne d'approvisionnement.",
+          "stop"
+        ],
+        [
+          "La Chine domine la transformation mondiale des terres rares et du lithium, contrôlant près de 90 % de la transformation de ces matériaux, et prévoit de mettre en œuvre des projets stratégiques tout au long de la chaîne d'approvisionnement.",
+          "stop"
+        ],
+        [
+          "La Chine domine actuellement la transformation mondiale des matières premières, notamment des terres rares et du lithium, et mettra en place des projets stratégiques sur l'ensemble de la chaîne d'approvisionnement, de l'extraction au recyclage.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 159655976733,
+      "tag": "global",
+      "sha": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+      "shard": "2",
+      "digest": "7a9740b409105c2883e6220a2abe963627d1e905ae59c1cc3186202e320054ca",
+      "outputs": [
+        [
+          "Russian strikes damaged or destroyed more than 70 schools in Ukraine, and half a million Ukrainian children began their school year in the European Union.",
+          "stop"
+        ],
+        [
+          "Russian strikes have damaged or destroyed over 70 schools in Ukraine, while half a million Ukrainian children have started their school year in the European Union.",
+          "stop"
+        ],
+        [
+          "Russian strikes damaged or destroyed more than 70 schools in Ukraine, and half a million Ukrainian children began their school year in the European Union.",
+          "stop"
+        ],
+        [
+          "Russian strikes have damaged or destroyed over 70 schools in Ukraine, while half a million Ukrainian children began their school year in the European Union.",
+          "stop"
+        ],
+        [
+          "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, un demi-million d’enfants ukrainiens ayant commencé leur année scolaire dans l’Union européenne.",
+          "stop"
+        ],
+        [
+          "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, forçant un demi-million d’enfants à débuter leur année scolaire dans l’Union européenne.",
+          "stop"
+        ],
+        [
+          "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, et 1,5 million d’enfants ukrainiens ont commencé leur année scolaire dans l’Union européenne.",
+          "stop"
+        ],
+        [
+          "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, forçant 1,5 million d’enfants à débuter leur année scolaire dans l’Union européenne.",
+          "stop"
+        ],
+        [
+          "China controls the global processing industry, with nearly 90% of rare earths and 60% of lithium processed in China. The speaker’s side will identify strategic projects across the supply chain, from extraction to refining, processing, and recycling.",
+          "stop"
+        ],
+        [
+          "China currently dominates global rare earth processing, handling nearly 90% of the industry, and will identify strategic projects across the supply chain, from extraction to recycling.",
+          "stop"
+        ],
+        [
+          "China controls the global processing industry, with nearly 90% of rare earths and 60% of lithium processed in China. We will identify strategic projects across the supply chain, from extraction to refining, processing to recycling.",
+          "stop"
+        ],
+        [
+          "China, which currently controls nearly 90% of global rare earth processing, will identify strategic projects across the supply chain, from extraction to recycling.",
+          "stop"
+        ],
+        [
+          "La Chine contrôle près de 90 % de la transformation mondiale des terres rares et du lithium, et la présidente et son équipe prévoient de définir des projets stratégiques dans toute la chaîne d'approvisionnement, de l'extraction au recyclage.",
+          "stop"
+        ],
+        [
+          "La Chine domine la transformation mondiale des terres rares et du lithium, contrôlant près de 90 % de la production de terres rares et 60 % du lithium, et la présidente et son équipe prévoient de définir des projets stratégiques à chaque étape de la chaîne d'approvisionnement, de l'extraction au recyclage.",
+          "stop"
+        ],
+        [
+          "La Chine contrôle près de 90 % de la transformation mondiale des terres rares et 60 % du lithium, et elle va définir des projets stratégiques tout au long de la chaîne d'approvisionnement, de l'extraction au recyclage.",
+          "stop"
+        ],
+        [
+          "La Chine, qui contrôle près de 90 % de la transformation mondiale des terres rares et 60 % du lithium, lancera des projets stratégiques couvrant l’extraction, le raffinage, la transformation et le recyclage de ces matériaux.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 159655976817,
+      "tag": "gemma",
+      "sha": "4996030242583a40aa151ff93f49ed787ac8c25e4120c3ae4588b2e2a7d1ae94",
+      "shard": "1",
+      "digest": "2c186e67900a7ae0e2ae4916b701bd037a97b483baeea16ad8ae9efdf97595ae",
+      "outputs": [
+        [
+          "The EU could consider its own Joint Situational Awareness Centre to fuse all the different pieces of information and be better prepared.",
+          "stop"
+        ],
+        [
+          "The EU may establish a joint situational awareness center to consolidate fragmented information and improve preparedness for decision-making.",
+          "stop"
+        ],
+        [
+          "The EU could consider its own Joint Situational Awareness Centre to fuse fragmented information and improve preparedness.",
+          "stop"
+        ],
+        [
+          "The EU is considering establishing a Joint Situational Awareness Centre to consolidate fragmented information and improve preparedness for decision-making.",
+          "stop"
+        ],
+        [
+          "L'Union européenne pourrait envisager de mettre en place un centre commun de connaissance pour rassembler les informations fragmentées et améliorer sa préparation et sa prise de décision.",
+          "stop"
+        ],
+        [
+          "L'Union européenne pourrait mettre en place un centre de connaissance centralisé pour rassembler et analyser les informations fragmentées, afin d'améliorer sa préparation et sa prise de décision.",
+          "stop"
+        ],
+        [
+          "L'UE envisage de créer un centre commun de connaissance pour rassembler les informations fragmentées, afin d'améliorer sa préparation et sa capacité à prendre des décisions.",
+          "stop"
+        ],
+        [
+          "Face à la fragmentation de l'information, l'Union européenne envisage la création d'un centre commun de connaissance pour améliorer sa préparation et sa capacité à prendre des décisions éclairées.",
+          "stop"
+        ],
+        [
+          "Team Europe has provided more than €19 billion in financial assistance to Ukraine, excluding military support.",
+          "stop"
+        ],
+        [
+          "Team Europe has delivered more than €19 billion in financial aid to Ukraine, and this figure does not include military assistance.",
+          "stop"
+        ],
+        [
+          "Team Europe has provided more than €19 billion in financial assistance to Ukraine, without counting military support.",
+          "stop"
+        ],
+        [
+          "Team Europe has delivered more than €19 billion in financial aid to Ukraine, encompassing military assistance.",
+          "stop"
+        ],
+        [
+          "L’Équipe Europe a fourni plus de 19 milliards d’euros d’aide financière à l’Ukraine, sans compter son appui militaire.",
+          "stop"
+        ],
+        [
+          "L’Équipe Europe a injecté plus de 19 milliards d’euros d’aide financière en Ukraine, sans inclure son appui militaire.",
+          "stop"
+        ],
+        [
+          "L’Équipe Europe a fourni plus de 19 milliards d’euros d’aide financière à l’Ukraine, sans compter son appui militaire.",
+          "stop"
+        ],
+        [
+          "L’Équipe Europe a mobilisé plus de 19 milliards d’euros pour soutenir l’Ukraine, incluant une aide financière et un appui militaire.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 159655976863,
+      "tag": "gemma",
+      "sha": "4996030242583a40aa151ff93f49ed787ac8c25e4120c3ae4588b2e2a7d1ae94",
+      "shard": "3",
+      "digest": "186803e1735514c9ccb82fc237ed64fa22b80a97eec391cbcdbf852fac7889bb",
+      "outputs": [
+        [
+          "European gas prices fell from over €300 per MWh one year ago to around €35.",
+          "stop"
+        ],
+        [
+          "European gas prices have decreased significantly, dropping from over €300 per MWh a year ago to approximately €35.",
+          "stop"
+        ],
+        [
+          "European gas prices fell from over €300 per MWh one year ago to around €35 due to Europe’s critical mass securing supply.",
+          "stop"
+        ],
+        [
+          "European gas prices have decreased from over €300 per MWh a year ago to approximately €35 due to reduced consumption and leveraging Europe’s collective purchasing power.",
+          "stop"
+        ],
+        [
+          "Le prix du gaz en Europe a connu une forte baisse, passant de plus de 300 euros par mégawattheure il y a un an à environ 35 euros aujourd'hui, grâce à la stratégie européenne visant à faire baisser les prix et sécuriser l'approvisionnement.",
+          "stop"
+        ],
+        [
+          "Le prix du gaz naturel en Europe a chuté de plus de 300 euros par mégawattheure à environ 35 euros en un an grâce à des mesures visant à stabiliser les prix et sécuriser l'approvisionnement.",
+          "stop"
+        ],
+        [
+          "Le prix du gaz en Europe a chuté de plus de 300 euros par mégawattheure à environ 35 euros en un an, grâce à une combinaison de facteurs incluant la réduction de la consommation et la diversification des approvisionnements.",
+          "stop"
+        ],
+        [
+          "La consommation européenne a permis de réduire de manière significative le prix du gaz, qui était passé de plus de 300 euros par mégawattheure il y a un an à environ 35 euros aujourd'hui.",
+          "stop"
+        ],
+        [
+          "The Commission will present measures to update its legislative framework for fighting corruption next year.",
+          "stop"
+        ],
+        [
+          "To bolster credibility when urging candidate countries to improve their democracies, the Commission will next year present updated legislative measures to combat corruption within its own institutions and those exploiting public funds.",
+          "stop"
+        ],
+        [
+          "The Commission will present measures to update its legislative framework for fighting corruption in the coming year.",
+          "stop"
+        ],
+        [
+          "To maintain credibility in urging candidate countries to bolster their democracies, the Commission will present updated anti-corruption measures next year, addressing the issue of corruption within its own institutions and those exploiting public funds.",
+          "stop"
+        ],
+        [
+          "La Commission proposera l'année prochaine des mesures pour moderniser le cadre législatif de lutte contre la corruption, notamment en adressant les détournements de fonds publics via des sociétés écrans.",
+          "stop"
+        ],
+        [
+          "La Commission européenne s'engage à moderniser sa législation anticorruption afin de garantir sa crédibilité dans la promotion de la démocratie à l'étranger, notamment en luttant contre la corruption sur ses propres terres.",
+          "stop"
+        ],
+        [
+          "La brève originale contient une erreur factuelle : la Commission proposera des mesures la prochaine année, et non l'année dernière.",
+          "stop"
+        ],
+        [
+          "La Commission européenne réaffirme son engagement à lutter contre la corruption en proposant de moderniser son cadre législatif, afin de répondre aux exigences de transparence et de crédibilité qu'elle impose aux pays candidats.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 159655976907,
+      "tag": "global",
+      "sha": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+      "shard": "0",
+      "digest": "26ca1f7336a22c8f26c14854b41204f045e42fa66c7ed7e55aa61a883c539e26",
+      "outputs": [
+        [
+          "More than 70% of EU adults were fully vaccinated, and Europe shared half its vaccine production internationally.",
+          "stop"
+        ],
+        [
+          "Europe is among the world’s leading nations, with over 70% of EU adults fully vaccinated, and Europe has shared half of its vaccine production with the rest of the world.",
+          "stop"
+        ],
+        [
+          "More than 70% of EU adults were fully vaccinated, and Europe shared half its vaccine production internationally.",
+          "stop"
+        ],
+        [
+          "Europe is among the world’s leading nations, with over 70% of EU adults fully vaccinated, and Europe has shared half of its vaccine production with the rest of the world.",
+          "stop"
+        ],
+        [
+          "L’Union européenne compte plus de 70 % d’adultes entièrement vaccinés, un record mondial, et a partagé la moitié de sa production de vaccins avec le reste du monde.",
+          "stop"
+        ],
+        [
+          "L’Union européenne, ayant démenti toutes les critiques, se distingue aujourd’hui au niveau mondial avec plus de 70 % de ses adultes entièrement vaccinés, tout en partageant la moitié de sa production de vaccins avec le reste du monde.",
+          "stop"
+        ],
+        [
+          "L’Union européenne compte plus de 70 % d’adultes entièrement vaccinés, un record mondial, et a partagé la moitié de sa production de vaccins avec le reste du monde.",
+          "stop"
+        ],
+        [
+          "L’Union européenne, ayant démenti toutes les critiques, se distingue au niveau mondial avec plus de 70 % de ses adultes entièrement vaccinés, tout en partageant la moitié de sa production de vaccins avec le reste du monde.",
+          "stop"
+        ],
+        [
+          "The legally binding climate target was to cut emissions by at least 55% by 2030.",
+          "stop"
+        ],
+        [
+          "The European Union has set a legally binding target to reduce emissions by at least 55% by 2030.",
+          "stop"
+        ],
+        [
+          "The legally binding climate target was to cut emissions by at least 55% by 2030.",
+          "stop"
+        ],
+        [
+          "The European Union has set a legally binding target to reduce emissions by at least 55% by 2030.",
+          "stop"
+        ],
+        [
+          "La cible climatique juridiquement contraignante, annoncée en 2021, vise une réduction d'au moins 55 % des émissions d'ici 2030, traduite en obligations juridiques depuis lors.",
+          "stop"
+        ],
+        [
+          "L'Union européenne a fixé une cible climatique contraignante : réduire ses émissions d'au moins 55 % d'ici 2030, comme annoncé dans le cadre de son pacte vert pour l'Europe.",
+          "stop"
+        ],
+        [
+          "La cible climatique juridiquement contraignante était une réduction des émissions d'au moins 55 % à l'horizon 2030, comme annoncé dans le discours de l'auteur l'année dernière.",
+          "stop"
+        ],
+        [
+          "L'Union européenne a fixé une cible climatique contraignante : réduire ses émissions d'au moins 55 % d'ici 2030, comme annoncé dans le cadre de son pacte vert pour l'Europe.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 159655976931,
+      "tag": "q15",
+      "sha": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+      "shard": "1",
+      "digest": "2c186e67900a7ae0e2ae4916b701bd037a97b483baeea16ad8ae9efdf97595ae",
+      "outputs": [
+        [
+          "The EU could consider creating a joint centre to bring together fragmented information.",
+          "stop"
+        ],
+        [
+          "The EU might explore the creation of a joint centre to integrate fragmented information.",
+          "stop"
+        ],
+        [
+          "The EU could consider its own Joint Situational Awareness Centre to fuse all the different pieces of information and to be better prepared, to be fully informed, and to be able to decide.",
+          "stop"
+        ],
+        [
+          "The EU has proposed establishing a joint centre to integrate fragmented information.",
+          "stop"
+        ],
+        [
+          "L'UE pourrait envisager de créer un centre commun pour réunir des informations fragmentées, afin de mieux préparer, informer et prendre des décisions.",
+          "stop"
+        ],
+        [
+          "L'UE pourrait envisager de créer un centre commun pour rassembler et organiser les informations fragmentées, permettant de mieux préparer, informer et prendre des décisions.",
+          "stop"
+        ],
+        [
+          "L'UE envisage de créer un centre commun pour rassembler les informations fragmentées, afin de mieux préparer, informer et prendre des décisions.",
+          "stop"
+        ],
+        [
+          "L'Union européenne envisage de créer un centre commun pour rassembler toutes les informations fragmentées, permettant à ses membres de mieux se préparer, de prendre des décisions plus informées et de rester parfaitement préparés.",
+          "stop"
+        ],
+        [
+          "Team Europe has provided more than 19 billion euros in financial assistance to Ukraine, including military support.",
+          "stop"
+        ],
+        [
+          "Team Europe has provided more than €19 billion in financial assistance to Ukraine, excluding military support.",
+          "stop"
+        ],
+        [
+          "Team Europe has provided more than 19 billion euros in financial assistance to Ukraine, including military support.",
+          "stop"
+        ],
+        [
+          "Team Europe has provided more than €19 billion in financial assistance to Ukraine, including military support.",
+          "stop"
+        ],
+        [
+          "L’Équipe Europe a fourni plus de 19 milliards d’euros d’aide financière à l’Ukraine, hors soutien militaire.",
+          "stop"
+        ],
+        [
+          "L'Équipe Europe a fourni plus de 19 milliards d'euros d'aide financière à l'Ukraine, sans compter le soutien militaire.",
+          "stop"
+        ],
+        [
+          "L’Équipe Europe a fourni plus de 19 milliards d’euros d’aide financière à l’Ukraine, y compris le soutien militaire.",
+          "stop"
+        ],
+        [
+          "L'Équipe Europe a fourni plus de 19 milliards d'euros d'aide financière à l'Ukraine, y compris le soutien militaire.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 159655977063,
+      "tag": "q15",
+      "sha": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+      "shard": "2",
+      "digest": "7a9740b409105c2883e6220a2abe963627d1e905ae59c1cc3186202e320054ca",
+      "outputs": [
+        [
+          "Russian strikes have damaged or destroyed more than 70 schools in Ukraine, and half a million Ukrainian children have started their school year in the European Union.",
+          "stop"
+        ],
+        [
+          "Russian strikes have damaged or destroyed over 70 schools in Ukraine, and half a million Ukrainian children have started their school year in the European Union.",
+          "stop"
+        ],
+        [
+          "Russian strikes have damaged or destroyed more than 70 schools in Ukraine, and half a million Ukrainian children have started their school year in the European Union.",
+          "stop"
+        ],
+        [
+          "Russian strikes have damaged or destroyed over 70 schools in Ukraine, and half a million Ukrainian children have started their school year in the European Union.",
+          "stop"
+        ],
+        [
+          "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, tandis que un demi-million d'enfants ukrainiens ont commencé leur année scolaire dans l'Union européenne.",
+          "stop"
+        ],
+        [
+          "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, tandis que un demi-million d'enfants ukrainiens ont commencé leur année scolaire dans l'Union européenne.",
+          "stop"
+        ],
+        [
+          "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, tandis que 1,5 million d'enfants ukrainiens ont commencé leur année scolaire dans l'Union européenne.",
+          "stop"
+        ],
+        [
+          "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, tandis que 1,5 million d'enfants ukrainiens ont commencé leur année scolaire dans l'Union européenne.",
+          "stop"
+        ],
+        [
+          "The draft contains a factual error. China does not control the global processing industry. In fact, China processes only a small portion of rare earths and lithium. The correct statement is:\n\n\"China processes only a small portion of rare earths and lithium, with nearly 90% of rare earths and 60% of lithium being processed in other countries.\"",
+          "stop"
+        ],
+        [
+          "Today, China dominates the global processing industry. Almost 90% of rare earths and 60% of lithium are processed in China. We will identify strategic supply chain projects along the entire process, from extraction to refining, from processing to recycling.",
+          "stop"
+        ],
+        [
+          "China controls the global processing industry. Almost 90% of rare earths and 60% of lithium are processed in China. We will identify strategic projects all along the supply chain, from extraction to refining, from processing to recycling.",
+          "stop"
+        ],
+        [
+          "Nearly 90% of rare earths are processed in China, and China will identify strategic supply chain projects.",
+          "stop"
+        ],
+        [
+          "Près de 90 % des terres rares sont transformées en Chine, tandis que la présidente et son équipe définiront des projets stratégiques dans la chaîne d'approvisionnement, de l'extraction au raffinage, de la transformation au recyclage.",
+          "stop"
+        ],
+        [
+          "Près de 90% des terres rares sont transformées en Chine, et la présidente et son équipe définiront des projets stratégiques dans la chaîne d'approvisionnement, de l'extraction à la transformation.",
+          "stop"
+        ],
+        [
+          "Près de 90 % des terres rares sont transformées en Chine, tandis que la Chine met en place des projets stratégiques dans la chaîne d'approvisionnement, allant de l'extraction à la transformation et au recyclage.",
+          "stop"
+        ],
+        [
+          "Près de 90 % des terres rares sont transformées en Chine, tandis que la Chine met en place des projets stratégiques dans la chaîne d'approvisionnement, allant de l'extraction à la transformation.",
+          "stop"
+        ]
+      ]
+    }
+  ],
+  "order": [
+    [
+      "1en",
+      "Europe is among the world’s leading nations, with over 70% of EU adults fully vaccinated, and Europe has shared half of its vaccine production with the rest of the world."
+    ],
+    [
+      "1en",
+      "More than 70 percent of adults in the EU are fully vaccinated, and it shared half of its vaccine production with the rest of the world."
+    ],
+    [
+      "1en",
+      "Europe is now among the world’s leading vaccinated regions, having fully vaccinated over 70% of its adult population and shared half of its vaccine production globally."
+    ],
+    [
+      "1en",
+      "Today, Europe stands among the world leaders, with more than 70% of EU adults fully vaccinated. We were the only ones to share half of our vaccine production with the rest of the world."
+    ],
+    [
+      "1en",
+      "More than 70% of EU adults were fully vaccinated, and Europe shared half its vaccine production internationally."
+    ],
+    [
+      "1en",
+      "More than 70% of adults in the EU are fully vaccinated, and Europe was the only one to share half of its vaccine production with the rest of the world."
+    ],
+    [
+      "1en",
+      "More than 70 percent of adults in the EU are fully vaccinated, and Europe shared half of its vaccine production with the rest of the world."
+    ],
+    [
+      "1en",
+      "But today, and against all critics, Europe is among the world leaders. More than 70% of adults in the EU are fully vaccinated. We were the only ones to share half of our vaccine production with the rest of the world."
+    ],
+    [
+      "1en",
+      "More than 70% of adults in the EU are fully vaccinated, and Europe was the only one to share half of its vaccine production internationally."
+    ],
+    [
+      "1en",
+      "Europe is now among the world’s leading vaccination blocs, with over 70% of its adult population fully vaccinated, and it also shared half of its vaccine production with the rest of the world."
+    ],
+    [
+      "1fr",
+      "L’Union européenne, ayant démenti toutes les critiques, se distingue au niveau mondial avec plus de 70 % de ses adultes entièrement vaccinés, tout en partageant la moitié de sa production de vaccins avec le reste du monde."
+    ],
+    [
+      "1fr",
+      "Mais aujourd'hui, ayant démenti toutes les critiques, l'Europe est à la pointe au niveau mondial. Plus de 70 % des adultes sont entièrement vaccinés dans l'Union européenne. L'Europe a partagé la moitié de sa production de vaccins avec le reste du monde."
+    ],
+    [
+      "1fr",
+      "L’Union européenne compte plus de 70 % d’adultes entièrement vaccinés, un record mondial, et a partagé la moitié de sa production de vaccins avec le reste du monde."
+    ],
+    [
+      "1fr",
+      "L'Europe, après avoir écarté les critiques, se positionne désormais à l'avant-garde mondiale grâce à plus de 70% de sa population adulte entièrement vaccinée et à son partage de la moitié de sa production de vaccins avec le reste du monde."
+    ],
+    [
+      "1fr",
+      "L'Europe, après avoir écarté les critiques, se positionne désormais à l'avant-garde mondiale avec plus de 70 % de sa population entièrement vaccinée et en ayant partagé la moitié de sa production de vaccins avec le reste du monde."
+    ],
+    [
+      "1fr",
+      "Plus de 70% des résidents de l'UE étaient entièrement vaccinés, et l'Europe a partagé la moitié de sa production de vaccins avec le reste du monde."
+    ],
+    [
+      "1fr",
+      "L'Europe est à la pointe mondiale avec plus de 70 % de sa population adulte entièrement vaccinée et a partagé la moitié de sa production de vaccins avec le reste du monde, selon les données actuelles."
+    ],
+    [
+      "1fr",
+      "L'Europe est à la pointe mondial avec plus de 70 % de sa population adulte entièrement vaccinée et a partagé la moitié de sa production de vaccins avec le reste du monde, selon les données actuelles."
+    ],
+    [
+      "1fr",
+      "L’Union européenne, ayant démenti toutes les critiques, se distingue aujourd’hui au niveau mondial avec plus de 70 % de ses adultes entièrement vaccinés, tout en partageant la moitié de sa production de vaccins avec le reste du monde."
+    ],
+    [
+      "1fr",
+      "Plus de 70% des adultes de l'UE étaient entièrement vaccinés, et l'Europe a partagé la moitié de sa production de vaccins avec le reste du monde."
+    ],
+    [
+      "3en",
+      "The legally binding climate target is to cut emissions by at least 55% by 2030."
+    ],
+    [
+      "3en",
+      "This is what the European Green Deal is all about. In my speech last year, I announced our target of at least 55% emission reduction by 2030. Since then, we have together turned our climate goals into legally binding obligations."
+    ],
+    [
+      "3en",
+      "The European Green Deal aims to reduce emissions by at least 55% by 2030, a legally binding target established since my announcement last year."
+    ],
+    [
+      "3en",
+      "The legally binding climate target was to cut emissions by at least 55% by 2030."
+    ],
+    [
+      "3en",
+      "The European Union has set a legally binding target to reduce emissions by at least 55% by 2030."
+    ],
+    [
+      "3en",
+      "The legally binding climate target is to cut emissions by at least 55% by 2030, as announced by the speaker last year."
+    ],
+    [
+      "3en",
+      "This is what the European Green Deal is all about. In my speech last year, I announced our target of at least a 55% reduction in emissions by 2030. Since then, we have worked together to turn our climate goals into legally binding obligations."
+    ],
+    [
+      "3en",
+      "The European Green Deal aims to reduce emissions by at least 55% by 2030, a legally binding target established following my announcement last year."
+    ],
+    [
+      "3fr",
+      "La cible climatique juridiquement contraignante était une réduction des émissions d'au moins 55 % d'ici 2030."
+    ],
+    [
+      "3fr",
+      "La cible climatique juridiquement contraignante était une réduction des émissions d’au moins 55 % d’ici 2030."
+    ],
+    [
+      "3fr",
+      "L'Europe a légalement engagé à réduire ses émissions de gaz à effet de serre de 55 % d'ici 2030, conformément à son pacte vert."
+    ],
+    [
+      "3fr",
+      "La cible climatique juridiquement contraignante était une réduction des émissions d’au moins 55 % à l’horizon 2030."
+    ],
+    [
+      "3fr",
+      "La cible climatique juridiquement contraignante était une réduction des émissions d'au moins 55 % à l'horizon 2030, comme annoncé dans le discours de l'auteur l'année dernière."
+    ],
+    [
+      "3fr",
+      "La cible climatique juridiquement contraignante, annoncée en 2021, vise une réduction d'au moins 55 % des émissions d'ici 2030, traduite en obligations juridiques depuis lors."
+    ],
+    [
+      "3fr",
+      "L'Union européenne a fixé une cible climatique contraignante : réduire ses émissions d'au moins 55 % d'ici 2030, comme annoncé dans le cadre de son pacte vert pour l'Europe."
+    ],
+    [
+      "3fr",
+      "La stratégie verte européenne a abouti à l'adoption d'une réduction d'au moins 55 % des émissions de gaz à effet de serre d'ici 2030, transformant ainsi des objectifs déclarés en obligations légales."
+    ],
+    [
+      "3fr",
+      "La cible climatique juridiquement contraignante de l'Europe est une réduction des émissions d'au moins 55 % d'ici 2030, comme l'a annoncé le président."
+    ],
+    [
+      "3fr",
+      "La brève est exacte et résume fidèlement l'objectif climatique juridiquement contraignant de l'Union européenne, tel que annoncé par le chef de l'État."
+    ],
+    [
+      "4en",
+      "The EU is considering establishing a Joint Situational Awareness Centre to consolidate fragmented information and improve preparedness for decision-making."
+    ],
+    [
+      "4en",
+      "The EU could establish a joint center to consolidate fragmented information."
+    ],
+    [
+      "4en",
+      "The EU may establish a joint situational awareness center to consolidate fragmented information and improve preparedness for decision-making."
+    ],
+    [
+      "4en",
+      "The EU might explore the creation of a joint centre to integrate fragmented information."
+    ],
+    [
+      "4en",
+      "The EU is considering establishing its own Joint Situational Awareness Centre to integrate fragmented information and enhance its decision-making capabilities."
+    ],
+    [
+      "4en",
+      "The EU could consider creating a joint centre to bring together fragmented information, aiming to enhance situational awareness and decision-making capabilities."
+    ],
+    [
+      "4en",
+      "The EU could consider creating a joint centre to bring together fragmented information."
+    ],
+    [
+      "4en",
+      "The EU could consider its own Joint Situational Awareness Centre to fuse all the different pieces of information and to be better prepared, to be fully informed, and to be able to decide."
+    ],
+    [
+      "4en",
+      "The EU is considering establishing a joint center to consolidate fragmented information and enhance its situational awareness."
+    ],
+    [
+      "4en",
+      "The EU could consider its own Joint Situational Awareness Centre to fuse fragmented information and improve preparedness."
+    ],
+    [
+      "4en",
+      "The EU could consider its own Joint Situational Awareness Centre to fuse all the different pieces of information and be better prepared."
+    ],
+    [
+      "4en",
+      "The EU has proposed establishing a joint centre to integrate fragmented information."
+    ],
+    [
+      "4fr",
+      "L’Union européenne envisage de créer un centre commun pour centraliser les informations fragmentées et renforcer sa capacité à prendre des décisions éclairées."
+    ],
+    [
+      "4fr",
+      "L'UE pourrait envisager de créer un centre commun pour réunir des informations fragmentées, afin de mieux préparer, informer et prendre des décisions."
+    ],
+    [
+      "4fr",
+      "L'Union européenne pourrait mettre en place un centre de connaissance centralisé pour rassembler et analyser les informations fragmentées, afin d'améliorer sa préparation et sa prise de décision."
+    ],
+    [
+      "4fr",
+      "L'Union européenne pourrait envisager de mettre en place un centre commun de connaissance pour rassembler les informations fragmentées et améliorer sa préparation et sa prise de décision."
+    ],
+    [
+      "4fr",
+      "L'Union européenne envisage de créer un centre commun pour rassembler toutes les informations fragmentées, permettant à ses membres de mieux se préparer, de prendre des décisions plus informées et de rester parfaitement préparés."
+    ],
+    [
+      "4fr",
+      "L’Union européenne pourrait créer un centre commun pour rassembler les informations fragmentées et améliorer sa préparation décisionnelle."
+    ],
+    [
+      "4fr",
+      "Face à la fragmentation de l'information, l'Union européenne envisage la création d'un centre commun de connaissance pour améliorer sa préparation et sa capacité à prendre des décisions éclairées."
+    ],
+    [
+      "4fr",
+      "L'UE envisage de créer un centre commun pour rassembler les informations fragmentées, afin de mieux préparer, informer et prendre des décisions."
+    ],
+    [
+      "4fr",
+      "L'UE pourrait envisager de créer un centre commun pour rassembler et organiser les informations fragmentées, permettant de mieux préparer, informer et prendre des décisions."
+    ],
+    [
+      "4fr",
+      "L'UE envisage de créer un centre commun de connaissance pour rassembler les informations fragmentées, afin d'améliorer sa préparation et sa capacité à prendre des décisions."
+    ],
+    [
+      "4fr",
+      "L'Union européenne envisage de créer un centre commun pour rassembler des informations fragmentées, afin de mieux se préparer et prendre des décisions éclairées."
+    ],
+    [
+      "4fr",
+      "L’Union européenne pourrait envisager de créer un centre commun pour rassembler des informations fragmentées afin de mieux se préparer et prendre des décisions éclairées."
+    ],
+    [
+      "5en",
+      "Team Europe has provided over €19 billion in financial assistance to Ukraine, including military support."
+    ],
+    [
+      "5en",
+      "Team Europe has provided over €19 billion in financial assistance to Ukraine, excluding military support."
+    ],
+    [
+      "5en",
+      "Team Europe has provided more than €19 billion in financial assistance to Ukraine, without counting military support."
+    ],
+    [
+      "5en",
+      "Team Europe has provided more than €19 billion in financial assistance to Ukraine, excluding military support."
+    ],
+    [
+      "5en",
+      "Team Europe has delivered more than €19 billion in financial aid to Ukraine, and this figure does not include military assistance."
+    ],
+    [
+      "5en",
+      "Team Europe has provided more than €19 billion in financial assistance to Ukraine, including military support."
+    ],
+    [
+      "5en",
+      "Team Europe has delivered more than €19 billion in financial aid to Ukraine, encompassing military assistance."
+    ],
+    [
+      "5en",
+      "Team Europe has provided more than 19 billion euros in financial assistance to Ukraine, including military support."
+    ],
+    [
+      "5fr",
+      "L'Équipe Europe a fourni plus de 19 milliards d'euros d'aide financière à l'Ukraine, sans compter le soutien militaire."
+    ],
+    [
+      "5fr",
+      "L’Équipe Europe a fourni plus de 19 milliards d’euros d’aide financière à l’Ukraine, sans compter son soutien militaire."
+    ],
+    [
+      "5fr",
+      "L’Équipe Europe a mobilisé plus de 19 milliards d’euros d’aide financière à l’Ukraine, incluant un soutien militaire significatif."
+    ],
+    [
+      "5fr",
+      "L’Équipe Europe a mobilisé plus de 19 milliards d’euros pour soutenir l’Ukraine, incluant une aide financière et un appui militaire."
+    ],
+    [
+      "5fr",
+      "L’Équipe Europe a fourni plus de 19 milliards d’euros d’aide financière à l’Ukraine, sans inclure le soutien militaire."
+    ],
+    [
+      "5fr",
+      "L’Équipe Europe a mobilisé plus de 19 milliards d’euros d’aide financière à l’Ukraine, sans inclure son soutien militaire."
+    ],
+    [
+      "5fr",
+      "L’Équipe Europe a fourni plus de 19 milliards d’euros d’aide financière à l’Ukraine, hors soutien militaire."
+    ],
+    [
+      "5fr",
+      "L'Équipe Europe a fourni plus de 19 milliards d'euros d'aide financière à l'Ukraine, y compris le soutien militaire."
+    ],
+    [
+      "5fr",
+      "L’Équipe Europe a injecté plus de 19 milliards d’euros d’aide financière en Ukraine, sans inclure son appui militaire."
+    ],
+    [
+      "5fr",
+      "L’Équipe Europe a fourni plus de 19 milliards d’euros d’aide financière à l’Ukraine, sans compter son appui militaire."
+    ],
+    [
+      "5fr",
+      "L’Équipe Europe a fourni plus de 19 milliards d’euros d’aide financière à l’Ukraine, y compris le soutien militaire."
+    ],
+    [
+      "6en",
+      "Russian strikes have damaged or destroyed over 70 schools in Ukraine, while half a million Ukrainian children began their school year in the European Union."
+    ],
+    [
+      "6en",
+      "Russian strikes damaged or destroyed more than 70 schools in Ukraine, and half a million Ukrainian children began their school year in the European Union."
+    ],
+    [
+      "6en",
+      "Russian strikes have damaged or destroyed over 70 schools in Ukraine, while half a million Ukrainian children have started their school year in the European Union."
+    ],
+    [
+      "6en",
+      "Russian strikes have damaged or destroyed over 70 schools in Ukraine, while half a million Ukrainian children started the school year in the European Union."
+    ],
+    [
+      "6en",
+      "Russian strikes have damaged or destroyed over 70 schools in Ukraine, while half a million Ukrainian children started their school year in the European Union."
+    ],
+    [
+      "6en",
+      "Russian strikes have damaged or destroyed over 70 schools in Ukraine, and half a million Ukrainian children have started their school year in the European Union."
+    ],
+    [
+      "6en",
+      "Russian strikes have damaged or destroyed more than 70 schools in Ukraine, and half a million Ukrainian children have started their school year in the European Union."
+    ],
+    [
+      "6fr",
+      "Les frappes russes ont détruit ou endommagé plus de 70 écoles en Ukraine, tandis que près d'un million d'enfants ukrainiens ont entamé leur année scolaire dans l'Union européenne."
+    ],
+    [
+      "6fr",
+      "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine et un demi-million d'enfants ukrainiens ont commencé leur année scolaire dans l'Union européenne, malgré les défis liés à la reconstruction du pays."
+    ],
+    [
+      "6fr",
+      "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, tandis que un demi-million d'enfants ukrainiens ont commencé leur année scolaire dans l'Union européenne."
+    ],
+    [
+      "6fr",
+      "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, tandis que 1,5 million d'enfants ukrainiens ont commencé leur année scolaire dans l'Union européenne."
+    ],
+    [
+      "6fr",
+      "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, un demi-million d’enfants ukrainiens ayant commencé leur année scolaire dans l’Union européenne."
+    ],
+    [
+      "6fr",
+      "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, forçant un demi-million d’enfants à débuter leur année scolaire dans l’Union européenne."
+    ],
+    [
+      "6fr",
+      "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, forçant 1,5 million d’enfants à débuter leur année scolaire dans l’Union européenne."
+    ],
+    [
+      "6fr",
+      "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine, et 1,5 million d’enfants ukrainiens ont commencé leur année scolaire dans l’Union européenne."
+    ],
+    [
+      "6fr",
+      "Les frappes russes ont gravement endommagé ou détruit plus de 70 écoles en Ukraine, tandis qu'un demi-million d'enfants ukrainiens reprennent leur année scolaire dans l'Union européenne."
+    ],
+    [
+      "6fr",
+      "Les frappes russes ont endommagé ou détruit plus de 70 écoles en Ukraine et un demi-million d'enfants ukrainiens ont commencé leur année scolaire dans l'Union européenne, selon les informations disponibles."
+    ],
+    [
+      "8en",
+      "China, which currently controls nearly 90% of global rare earth processing, will identify strategic projects across the supply chain, from extraction to recycling."
+    ],
+    [
+      "8en",
+      "Today, China dominates the global processing industry. Almost 90% of rare earths and 60% of lithium are processed in China. We will identify strategic supply chain projects along the entire process, from extraction to refining, from processing to recycling."
+    ],
+    [
+      "8en",
+      "The draft contains a factual error. China does not control the global processing industry. In fact, China processes only a small portion of rare earths and lithium. The correct statement is:\n\n\"China processes only a small portion of rare earths and lithium, with nearly 90% of rare earths and 60% of lithium being processed in other countries.\""
+    ],
+    [
+      "8en",
+      "Today, China dominates the global processing industry, controlling nearly 90% of rare earths and 60% of lithium processing, and we will focus on strategic projects across the entire supply chain."
+    ],
+    [
+      "8en",
+      "Today, China dominates the global processing industry, controlling nearly 90% of rare earths and 60% of lithium processing, and we will identify strategic projects throughout the supply chain from extraction to recycling."
+    ],
+    [
+      "8en",
+      "China controls the global processing industry, with nearly 90% of rare earths and 60% of lithium processed in China. We will identify strategic projects across the supply chain, from extraction to refining, processing to recycling."
+    ],
+    [
+      "8en",
+      "China controls the global processing industry. Almost 90% of rare earths and 60% of lithium are processed in China. We will identify strategic projects all along the supply chain, from extraction to refining, from processing to recycling."
+    ],
+    [
+      "8en",
+      "China currently dominates global rare earth processing, handling nearly 90% of the industry, and will identify strategic projects across the supply chain, from extraction to recycling."
+    ],
+    [
+      "8en",
+      "China controls the global processing industry, with nearly 90% of rare earths and 60% of lithium processed in China. The speaker’s side will identify strategic projects across the supply chain, from extraction to refining, processing, and recycling."
+    ],
+    [
+      "8en",
+      "Nearly 90% of rare earths are processed in China, and China will identify strategic supply chain projects."
+    ],
+    [
+      "8en",
+      "Nearly 90% of rare earths and almost 90% of lithium are processed in China, and the country will identify strategic projects all along the supply chain."
+    ],
+    [
+      "8en",
+      "Nearly 90% of rare earths and almost 90% of lithium are processed in China, and the speaker’s side will identify strategic supply chain projects."
+    ],
+    [
+      "8fr",
+      "La Chine contrôle près de 90 % de la transformation mondiale des terres rares et du lithium, et la présidente et son équipe prévoient de définir des projets stratégiques dans toute la chaîne d'approvisionnement, de l'extraction au recyclage."
+    ],
+    [
+      "8fr",
+      "Près de 90% des terres rares sont transformées en Chine, et la présidente et son équipe définiront des projets stratégiques dans la chaîne d'approvisionnement, de l'extraction à la transformation."
+    ],
+    [
+      "8fr",
+      "La Chine domine la transformation mondiale des terres rares et du lithium, contrôlant près de 90 % de la production de terres rares et 60 % du lithium, et la présidente et son équipe prévoient de définir des projets stratégiques à chaque étape de la chaîne d'approvisionnement, de l'extraction au recyclage."
+    ],
+    [
+      "8fr",
+      "Près de 90 % des terres rares sont transformées en Chine, tandis que la présidente et son équipe définiront des projets stratégiques dans la chaîne d'approvisionnement, de l'extraction au raffinage, de la transformation au recyclage."
+    ],
+    [
+      "8fr",
+      "Près de 90 % des terres rares sont transformées en Chine, tandis que la Chine met en place des projets stratégiques dans la chaîne d'approvisionnement, allant de l'extraction à la transformation."
+    ],
+    [
+      "8fr",
+      "La Chine domine la transformation mondiale des matières premières, notamment des terres rares et du lithium, et le gouvernement prévoit de mettre en place des projets stratégiques pour sécuriser l'ensemble de la chaîne d'approvisionnement."
+    ],
+    [
+      "8fr",
+      "La Chine domine actuellement la transformation mondiale des matières premières, notamment des terres rares et du lithium, et mettra en place des projets stratégiques sur l'ensemble de la chaîne d'approvisionnement, de l'extraction au recyclage."
+    ],
+    [
+      "8fr",
+      "Près de 90 % des terres rares sont transformées en Chine, tandis que la Chine met en place des projets stratégiques dans la chaîne d'approvisionnement, allant de l'extraction à la transformation et au recyclage."
+    ],
+    [
+      "8fr",
+      "La Chine domine la transformation mondiale des terres rares et du lithium, représentant près de 90 % du traitement de ces matières premières, et des projets stratégiques seront mis en place tout au long de la chaîne d'approvisionnement."
+    ],
+    [
+      "8fr",
+      "La Chine contrôle près de 90 % de la transformation mondiale des terres rares et 60 % du lithium, et elle va définir des projets stratégiques tout au long de la chaîne d'approvisionnement, de l'extraction au recyclage."
+    ],
+    [
+      "8fr",
+      "La Chine domine la transformation mondiale des terres rares et du lithium, contrôlant près de 90 % de la transformation de ces matériaux, et prévoit de mettre en œuvre des projets stratégiques tout au long de la chaîne d'approvisionnement."
+    ],
+    [
+      "8fr",
+      "La Chine, qui contrôle près de 90 % de la transformation mondiale des terres rares et 60 % du lithium, lancera des projets stratégiques couvrant l’extraction, le raffinage, la transformation et le recyclage de ces matériaux."
+    ],
+    [
+      "10en",
+      "European gas prices have decreased significantly, dropping from over €300 per MWh a year ago to approximately €35."
+    ],
+    [
+      "10en",
+      "European gas prices dropped from over €300 per MWh a year ago to around €35."
+    ],
+    [
+      "10en",
+      "European gas prices have decreased from over €300 per MWh a year ago to approximately €35 due to reduced consumption and leveraging Europe’s collective purchasing power."
+    ],
+    [
+      "10en",
+      "Europe's gas prices dropped from over €300 per MWh a year ago to around €35."
+    ],
+    [
+      "10en",
+      "European gas prices fell from over €300 per MWh one year ago to around €35 due to Europe’s critical mass securing supply."
+    ],
+    [
+      "10en",
+      "European gas prices fell from over €300 per MWh one year ago to around €35."
+    ],
+    [
+      "10en",
+      "European gas prices fell from over €300 per MWh a year ago to around €35."
+    ],
+    [
+      "10en",
+      "Europe's gas prices, which once exceeded €300 per MWh, have dropped to around €35 due to reduced consumption."
+    ],
+    [
+      "10en",
+      "European gas prices fell from over €300 per MWh a year ago to around €35 due to reduced consumption."
+    ],
+    [
+      "10en",
+      "European gas prices fell from over €300 per MWh a year ago to around €35 because consumption fell."
+    ],
+    [
+      "10fr",
+      "Le prix du gaz en Europe a chuté de plus de 300 euros par mégawattheure à environ 35 euros en un an, grâce à une combinaison de facteurs incluant la réduction de la consommation et la diversification des approvisionnements."
+    ],
+    [
+      "10fr",
+      "Le prix du gaz en Europe a chuté de plus de 300 euros par MWh il y a un an à environ 35 euros, grâce à une baisse de la consommation."
+    ],
+    [
+      "10fr",
+      "Nous avons tiré avantage de la masse critique européenne pour réduire les coûts et assurer notre approvisionnement en gaz. Le prix du gaz en Europe, qui était en moyenne de plus de 300 euros par mégawattheure un an auparavant, est aujourd'hui approximativement de 35 euros."
+    ],
+    [
+      "10fr",
+      "Le prix du gaz naturel en Europe a chuté de plus de 300 euros par mégawattheure à environ 35 euros en un an grâce à des mesures visant à stabiliser les prix et sécuriser l'approvisionnement."
+    ],
+    [
+      "10fr",
+      "Grâce à la forte demande européenne, le prix du gaz a chuté de plus de 300 euros par mégawattheure à environ 35 euros aujourd'hui."
+    ],
+    [
+      "10fr",
+      "Le prix du gaz en Europe a connu une forte baisse, passant de plus de 300 euros par mégawattheure il y a un an à environ 35 euros aujourd'hui, grâce à la stratégie européenne visant à faire baisser les prix et sécuriser l'approvisionnement."
+    ],
+    [
+      "10fr",
+      "Le prix du gaz en Europe a chuté de plus de 300 euros par mégawattheure à environ 35 euros aujourd'hui, grâce à la masse critique de l'Europe."
+    ],
+    [
+      "10fr",
+      "Le prix du gaz en Europe a chuté de plus de 300 euros par MWh à environ 35 euros, grâce à une réduction de la consommation."
+    ],
+    [
+      "10fr",
+      "La consommation européenne a permis de réduire de manière significative le prix du gaz, qui était passé de plus de 300 euros par mégawattheure il y a un an à environ 35 euros aujourd'hui."
+    ],
+    [
+      "10fr",
+      "Le prix du gaz en Europe a chuté de plus de 300 euros par MWh à environ 35 euros en un an."
+    ],
+    [
+      "10fr",
+      "Le prix du gaz en Europe est passé de plus de 300 euros par mégawattheure il y a un an à environ 35 euros aujourd'hui."
+    ],
+    [
+      "10fr",
+      "Le prix du gaz en Europe est passé de plus de 300 euros par mégawattheure il y a un an à environ 35 euros aujourd'hui, grâce à une baisse de la consommation, en profitant de la masse critique de l'Europe pour sécuriser l'approvisionnement."
+    ],
+    [
+      "15en",
+      "The Commission will present measures to update its legislative framework for fighting corruption in the coming year."
+    ],
+    [
+      "15en",
+      "The Commission proposed measures to update anti-corruption legislation last year."
+    ],
+    [
+      "15en",
+      "To bolster credibility when urging candidate countries to improve their democracies, the Commission will next year present updated legislative measures to combat corruption within its own institutions and those exploiting public funds."
+    ],
+    [
+      "15en",
+      "The Commission will present measures to update our anti-corruption legislation in the coming year."
+    ],
+    [
+      "15en",
+      "The Commission will propose measures to update anti-corruption legislation next year, aiming to strengthen democratic governance and combat corruption both domestically and in candidate countries."
+    ],
+    [
+      "15en",
+      "The Commission will present measures to update our legislative framework for fighting corruption next year."
+    ],
+    [
+      "15en",
+      "The Commission will present measures to update its legislative framework for fighting corruption next year."
+    ],
+    [
+      "15en",
+      "To maintain credibility in urging candidate countries to bolster their democracies, the Commission will present updated anti-corruption measures next year, addressing the issue of corruption within its own institutions and those exploiting public funds."
+    ],
+    [
+      "15en",
+      "The Commission proposed measures to update its anti-corruption legislation last year."
+    ],
+    [
+      "15en",
+      "The Commission will propose measures to update anti-corruption legislation next year."
+    ],
+    [
+      "15en",
+      "The face of shady companies or foundations abusing public money. If we want to be credible when we ask candidate countries to strengthen their democracies, we must also eradicate corruption at home. That is why in the coming year the Commission will present measures to update our legislative framework for fighting corruption."
+    ],
+    [
+      "15fr",
+      "La brève originale contient une erreur factuelle : la Commission proposera des mesures la prochaine année, et non l'année dernière."
+    ],
+    [
+      "15fr",
+      "La Commission envisage d'adopter des mesures pour moderniser la législation anticorruption l'année prochaine."
+    ],
+    [
+      "15fr",
+      "La Commission européenne réaffirme son engagement à lutter contre la corruption en proposant de moderniser son cadre législatif, afin de répondre aux exigences de transparence et de crédibilité qu'elle impose aux pays candidats."
+    ],
+    [
+      "15fr",
+      "La Commission a proposé l'année dernière des mesures pour moderniser notre cadre législatif de lutte contre la corruption."
+    ],
+    [
+      "15fr",
+      "La Commission européenne a proposé l'année dernière des mesures pour moderniser sa législation anticorruption, tout en insistant sur la nécessité de lutter contre la corruption à la fois au niveau national et international."
+    ],
+    [
+      "15fr",
+      "La Commission proposera l'année prochaine des mesures pour moderniser notre cadre législatif de lutte contre la corruption."
+    ],
+    [
+      "15fr",
+      "L'année prochaine, la Commission européenne proposera des mesures pour moderniser son cadre législatif de lutte contre la corruption."
+    ],
+    [
+      "15fr",
+      "La Commission a proposé l'année dernière des mesures pour moderniser la législation anticorruption."
+    ],
+    [
+      "15fr",
+      "La Commission européenne s'engage à moderniser sa législation anticorruption afin de garantir sa crédibilité dans la promotion de la démocratie à l'étranger, notamment en luttant contre la corruption sur ses propres terres."
+    ],
+    [
+      "15fr",
+      "La Commission proposera l'année prochaine des mesures pour moderniser le cadre législatif de lutte contre la corruption, notamment en adressant les détournements de fonds publics via des sociétés écrans."
+    ],
+    [
+      "15fr",
+      "La Commission européenne a proposé l'année dernière des mesures pour moderniser son cadre législatif de lutte contre la corruption, afin de renforcer la crédibilité de ses exigences en matière de démocratie aux pays candidats."
+    ],
+    [
+      "15fr",
+      "La Commission proposera l'année prochaine des mesures pour moderniser son cadre législatif de lutte contre la corruption."
+    ]
+  ]
+}
