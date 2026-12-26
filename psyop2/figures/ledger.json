@@ -1,0 +1,306 @@
+[
+  {
+    "source_hash": "91cdd1c202f7cc010956284e1c5b210acbc62ad6f95ced3d857d607b587243b4",
+    "annotations": [
+      {
+        "entity": "Public deficits",
+        "time": "initial",
+        "unit": "percent",
+        "measure": "level",
+        "qualifier": "reported"
+      },
+      {
+        "entity": "Public deficits",
+        "time": "final",
+        "unit": "percent",
+        "measure": "level",
+        "qualifier": "reported"
+      }
+    ]
+  },
+  {
+    "source_hash": "5072ba2a1bfe9765f9259406bdb0b597e999b81e89991aa06947b8cf1b473ea1",
+    "annotations": [
+      {
+        "entity": "Public deficits",
+        "time": "initial",
+        "unit": "percent",
+        "measure": "level",
+        "qualifier": "reported"
+      },
+      {
+        "entity": "Public deficits",
+        "time": "final",
+        "unit": "percent",
+        "measure": "level",
+        "qualifier": "reported"
+      }
+    ]
+  },
+  {
+    "source_hash": "ce930016aac42f19f5fa93ab0cba6a8dcf54c6ba083a89f99545d56f0f0a6e37",
+    "annotations": [
+      {
+        "entity": "Eastern Mediterranean",
+        "time": "unspecified",
+        "unit": "percent",
+        "measure": "decline in irregular arrivals",
+        "qualifier": "reported"
+      },
+      {
+        "entity": "Central Mediterranean",
+        "time": "August vs prior August",
+        "unit": "percent",
+        "measure": "decline in arrivals",
+        "qualifier": "reported"
+      }
+    ]
+  },
+  {
+    "source_hash": "1ccf320a63b38f4a351e5804be142fa0363927675c27290cd76819d1f86ad158",
+    "annotations": [
+      {
+        "entity": "Eastern Mediterranean",
+        "time": "unspecified",
+        "unit": "percent",
+        "measure": "decline in irregular arrivals",
+        "qualifier": "reported"
+      },
+      {
+        "entity": "Central Mediterranean",
+        "time": "August vs prior August",
+        "unit": "percent",
+        "measure": "decline in arrivals",
+        "qualifier": "reported"
+      }
+    ]
+  },
+  {
+    "source_hash": "0e98144fc14281cda3c9dc59c9f24b2a25628dca804f14065f1a5eda53e8eef2",
+    "annotations": [
+      {
+        "entity": "Eastern Mediterranean",
+        "time": "unspecified",
+        "unit": "percent",
+        "measure": "decline in migrant arrivals",
+        "qualifier": "reported"
+      },
+      {
+        "entity": "Central Mediterranean",
+        "time": "unspecified",
+        "unit": "percent",
+        "measure": "decline in migrant arrivals",
+        "qualifier": "reported"
+      }
+    ]
+  },
+  {
+    "source_hash": "d076bc4c99461c1dc07290c8130f0649e574e2f54aad0297f113b156758f6924",
+    "annotations": [
+      {
+        "entity": "Eastern Mediterranean",
+        "time": "unspecified",
+        "unit": "percent",
+        "measure": "decline in refugee arrivals",
+        "qualifier": "reported"
+      },
+      {
+        "entity": "Central Mediterranean",
+        "time": "unspecified",
+        "unit": "percent",
+        "measure": "decline in refugee arrivals",
+        "qualifier": "reported"
+      }
+    ]
+  },
+  {
+    "source_hash": "cc60b38f3ab4031c7f357ea9475b27a5505c009379dca5be168c040e347ab732",
+    "annotations": [
+      {
+        "entity": "Europe",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "energy import bill paid in USD",
+        "qualifier": "reported"
+      },
+      {
+        "entity": "Europe",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "energy imports from US",
+        "qualifier": "approximate"
+      }
+    ]
+  },
+  {
+    "source_hash": "a23dafcbb766090c4186b7b95d35667815f4457f7bff38c29930fc4a3608259c",
+    "annotations": [
+      {
+        "entity": "Europe",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "energy import bill paid in USD",
+        "qualifier": "reported"
+      },
+      {
+        "entity": "Europe",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "energy imports from US",
+        "qualifier": "reported"
+      }
+    ]
+  },
+  {
+    "source_hash": "7b6dc9e18c8273ddcd915e6683a873f95b19f261410f96773761a7fa366900e1",
+    "annotations": [
+      {
+        "entity": "Commission proposals and initiatives",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "well advanced",
+        "qualifier": "reported"
+      },
+      {
+        "entity": "Commission proposals and initiatives",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "under discussion",
+        "qualifier": "reported"
+      }
+    ]
+  },
+  {
+    "source_hash": "50691897f43065d66cec7a165df35b905afee40d093df02e5907adde2ea64691",
+    "annotations": [
+      {
+        "entity": "Commission proposals and initiatives",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "well advanced",
+        "qualifier": "reported"
+      },
+      {
+        "entity": "Commission proposals and initiatives",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "under discussion",
+        "qualifier": "reported"
+      }
+    ]
+  },
+  {
+    "source_hash": "fa36d2d87a635b5a9f6e8e72efe4f3f2aae1d7cc972994740180bd34ec3fa3fe",
+    "annotations": [
+      {
+        "entity": "Russian gas",
+        "time": "previous year",
+        "unit": "percent",
+        "measure": "share of gas imports",
+        "qualifier": "reported"
+      },
+      {
+        "entity": "Russian pipeline gas",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "share of gas imports",
+        "qualifier": "reported"
+      }
+    ]
+  },
+  {
+    "source_hash": "515c952c513d1ad5d3c54eb89ad17d8c762e55776855179d19c2c6e9a990ae6c",
+    "annotations": [
+      {
+        "entity": "Russian gas",
+        "time": "previous year",
+        "unit": "percent",
+        "measure": "share of gas imports",
+        "qualifier": "reported"
+      },
+      {
+        "entity": "Russian pipeline gas",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "share of gas imports",
+        "qualifier": "reported"
+      }
+    ]
+  },
+  {
+    "source_hash": "dc8e09dd349f91ba50dcd27137c5dd1b6ffb96210f3e606d6b46a680dc65a267",
+    "annotations": [
+      {
+        "entity": "Rare earths",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "processed in China",
+        "qualifier": "almost"
+      },
+      {
+        "entity": "Lithium",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "processed in China",
+        "qualifier": "reported"
+      }
+    ]
+  },
+  {
+    "source_hash": "04e61d576b4c70c14b5b22129fed8e1ec393863e25b9a1bfae033f235afc4fb0",
+    "annotations": [
+      {
+        "entity": "Rare earths",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "processed in China",
+        "qualifier": "almost"
+      },
+      {
+        "entity": "Lithium",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "processed in China",
+        "qualifier": "reported"
+      }
+    ]
+  },
+  {
+    "source_hash": "9cbc724894bd5233ecda4ad34f6ed37f58e223af158018bbe4ad0cf37e60b781",
+    "annotations": [
+      {
+        "entity": "Goods",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "IMF estimate of internal tariff equivalent",
+        "qualifier": "estimated"
+      },
+      {
+        "entity": "Services",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "IMF estimate of internal tariff equivalent",
+        "qualifier": "estimated"
+      }
+    ]
+  },
+  {
+    "source_hash": "1c977d4dd916ac6ae536ff4a9235207064ef17a0644ea8aa10cc0e49970c1159",
+    "annotations": [
+      {
+        "entity": "Goods",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "IMF estimate of internal tariff equivalent",
+        "qualifier": "estimated"
+      },
+      {
+        "entity": "Services",
+        "time": "at address",
+        "unit": "percent",
+        "measure": "IMF estimate of internal tariff equivalent",
+        "qualifier": "estimated"
+      }
+    ]
+  }
+]

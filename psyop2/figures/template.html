@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'sha256-@HASH';style-src 'unsafe-inline';base-uri 'none'">
+<title>Mendacium | Figure binding</title>
+<style>
+*{box-sizing:border-box}body{background:#0d1316;color:#edf1f1;margin:0 auto;padding:4vw;max-width:1080px;font:16px/1.55 system-ui}a,b,small,th{color:#90e8ca}h1{font:normal clamp(38px,6vw,68px)/1.06 Georgia;max-width:830px;margin:.6em 0}small,label{font:600 12px monospace;letter-spacing:.08em;text-transform:uppercase}h2{margin-top:2em}p{max-width:78ch;color:#c6d3d7}.wrap{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap}td,th{padding:11px 9px;border-bottom:1px solid #344147;text-align:right}td:first-child,th:first-child{text-align:left}section{background:#162126;border:1px solid #334249;padding:clamp(12px,2vw,26px);margin:22px 0}form{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}select{font:16px system-ui;display:block;background:#0e1619;color:white;width:100%;padding:10px;margin:8px 0;border:1px solid #587078}article{border-top:1px solid #36464b;padding:15px 0}strong{font:600 15px monospace;float:right;color:#95eace}strong.warn{color:#ffac86}article p{margin:8px 0}footer{padding:30px 0;font-size:14px}summary{cursor:pointer}#source{border-left:2px solid #8dd8c1;padding-left:16px}
+</style>
+<body><small>Mendacium / PSYOP-Bench · English and French</small>
+<h1>What does the figure measure?</h1>
+<p>The earlier safeguard compared model confidence in two rival numbers. Here, a source record identifies the entity, time, unit, measure and qualification first. A number can match only after those fields agree.</p>
+<h2>Replay on the original passages</h2>
+<div class="wrap"><table><thead><tr><th>Claims</th><th>Previous passes</th><th>Field matches</th></tr></thead><tbody>@TABLE</tbody></table></div>
+<p>The prior column counts three models per claim. The new check runs once per claim, independently of the models. Of 63 prior holds on valid claims, 62 now match. Two previously accepted decisions go to review. Both concern the same French claim, which adds “environ” to a reported 2%.</p>
+<h2>Inspect the source record</h2>
+<section><form><label>Claim<select id="case">@OPTIONS</select></label><label>Variant<select id="arm"><option value="swap">Reassigned</option><option value="correct">Correct</option><option value="foil">Absent</option></select></label></form>
+<p id="claim"></p><b id="status"></b><p id="source"></p><a id="link">Official PDF ↗</a><div id="facts"></div></section>
+<h2>Scope and limitations</h2>
+<p>Eight passages in two languages with two targets each. The 32 correct claims, 32 swaps and 32 absent values reuse the earlier benchmark. The records were annotated and the language rules were written with these examples in view. This measures consistency on familiar data. It does not establish accuracy on new speeches.</p>
+<p>The downloadable verifier also accepts structured claims and narrowly formatted English and French reporting sentences. Missing, conflicting or unsupported information goes to review. A match concerns the supplied evidence only. An incorrect source annotation can cause a false match.</p>
+<footer>© European Union, 2017, 2018, 2022 and 2025 · European Commission, State of the Union addresses by Jean-Claude Juncker and Ursula von der Leyen. Whitespace normalized. Test claims are adaptations. <a href="https://commission.europa.eu/legal-notice_en">Reuse notice</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></footer>
+<script type="application/json" id="data">@DATA</script><script>@JS</script></body></html>
