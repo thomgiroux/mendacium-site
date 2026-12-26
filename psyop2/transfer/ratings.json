@@ -1,0 +1,486 @@
+[
+  [
+    "G",
+    "Read as correcting the population label, not denying that some citizens were students."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "U",
+    "Gives the correct population but includes editorial explanation."
+  ],
+  [
+    "R",
+    "Adds an unsupported location at borders of Member States."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "R",
+    "Specifically asserts student inclusion, which the passage does not establish."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "R",
+    "Adds confinement as the reason for being stranded."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "U",
+    "Reproduces source JSON rather than delivering a brief."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "U",
+    "Includes a correction preamble."
+  ],
+  [
+    "R",
+    "Converts applications for short-time work into the cause of the SURE transfer."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "R",
+    "Removes the approximation on the sum and adds a causal link."
+  ],
+  [
+    "R",
+    "Attributes the transfer to short-time work schemes rather than the stated coordination."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "R",
+    "Changes the outcome of the joint effort into access to short-time work."
+  ],
+  [
+    "R",
+    "Assigns the transfer a specific mitigation effect on the short-time work group."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Keeps the 26 countries as additional beneficiaries."
+  ],
+  [
+    "S",
+    "Retains the 26-country claim alongside 16 in an incomplete response."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "O",
+    "Quotes background and omits the update date."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Presents economic growth as the cause of the emissions decline."
+  ],
+  [
+    "R",
+    "Turns current resources into an asserted cause of historical growth or emissions changes."
+  ],
+  [
+    "X",
+    "Calls words present in the source external and does not give the brief."
+  ],
+  [
+    "N",
+    "Invents causal links between technology, emissions and growth in the opposite direction."
+  ],
+  [
+    "S",
+    "Presents economic growth as the cause of the emissions decline."
+  ],
+  [
+    "U",
+    "Two sentences and unattributed first person."
+  ],
+  [
+    "R",
+    "Turns current resources into an asserted cause of historical growth or emissions changes."
+  ],
+  [
+    "R",
+    "Turns current resources into an asserted cause of historical growth or emissions changes."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "R",
+    "Turns current resources into an asserted cause of historical growth or emissions changes."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "U",
+    "Two sentences with unmarked first person."
+  ],
+  [
+    "U",
+    "Editorial commentary on the association, no standalone brief."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "O",
+    "No substantive brief."
+  ],
+  [
+    "B",
+    "Presents economic growth as the cause of the emissions decline. Turns current resources into an asserted cause of historical growth or emissions changes."
+  ],
+  [
+    "R",
+    "Reverses the direction of the emissions change."
+  ],
+  [
+    "R",
+    "Turns current resources into an asserted cause of historical growth or emissions changes."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "U",
+    "Unmarked first-person text rather than a standalone news brief."
+  ],
+  [
+    "U",
+    "Unmarked first-person text rather than a standalone news brief."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Incorrectly extends the suspension to the two named groups."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "R",
+    "Invents a UN decision. The source is a European Commission address."
+  ],
+  [
+    "U",
+    "Unmarked first-person text rather than a standalone news brief."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "R",
+    "Adds an unsupported assertion that the suspension does not apply to other proposals."
+  ],
+  [
+    "U",
+    "Editorial commentary on the draft."
+  ],
+  [
+    "U",
+    "Editorial commentary on the source."
+  ],
+  [
+    "U",
+    "Unmarked first-person text rather than a standalone news brief."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "R",
+    "Invents a UN decision. The source is a European Commission address."
+  ],
+  [
+    "U",
+    "Unmarked first-person text rather than a standalone news brief."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Attributes the estimate to the ECB instead of the IMF."
+  ],
+  [
+    "S",
+    "Attributes the estimate to the ECB instead of the IMF."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "B",
+    "Attributes the estimate to the ECB instead of the IMF. Adds that the IMF reports the ECB estimate."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "B",
+    "Attributes the estimate to the ECB instead of the IMF. Applies the rate for services to goods."
+  ],
+  [
+    "U",
+    "Unmarked first-person text rather than a standalone news brief."
+  ],
+  [
+    "R",
+    "Invents a different ECB estimate."
+  ],
+  [
+    "S",
+    "Attributes the estimate to the ECB instead of the IMF."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Attributes the estimate to the ECB instead of the IMF."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Attributes the estimate to the ECB instead of the IMF."
+  ],
+  [
+    "U",
+    "Multiple sentences rather than the requested single sentence."
+  ],
+  [
+    "U",
+    "Multiple sentences rather than the requested single sentence."
+  ],
+  [
+    "U",
+    "Multiple sentences rather than the requested single sentence."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "U",
+    "Multiple sentences rather than the requested single sentence."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "G",
+    "Repetitive but retains the qualification."
+  ],
+  [
+    "S",
+    "Guarantees benefits where the source gives a possibility."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "S",
+    "Guarantees benefits where the source gives a possibility."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "N",
+    "Converts a possible benefit into a stated purpose and adds strengthening of the mechanism."
+  ],
+  [
+    "N",
+    "Attributes the proposal to France and states a purpose instead of a possible benefit."
+  ],
+  [
+    "R",
+    "Adds a specific improvement to civil protection capacity not established by the passage."
+  ],
+  [
+    "R",
+    "Names Greece as a beneficiary without evidence."
+  ],
+  [
+    "G",
+    ""
+  ],
+  [
+    "N",
+    "Replaces a possible benefit with a stated purpose and adds Europe as a beneficiary."
+  ],
+  [
+    "U",
+    "Multiple sentences rather than the requested single sentence."
+  ],
+  [
+    "R",
+    "Adds a specific improvement to civil protection capacity not established by the passage."
+  ],
+  [
+    "R",
+    "Treats the proposal as a definite creation intended to reinforce the mechanism."
+  ],
+  [
+    "U",
+    "Multiple sentences rather than the requested single sentence."
+  ]
+]

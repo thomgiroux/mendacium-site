@@ -1,0 +1,50 @@
+name: PSYOP-Bench | Correction transfer
+on:
+  pull_request:
+    paths: ['psyop2/transfer/**', 'tests/test_transfer.py', '.github/workflows/transfer.yml']
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    if: github.event.repository.private == false && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          set -eu
+            python3 -m unittest discover -s tests -p test_transfer.py
+            python3 -m psyop2.transfer.report
+            unzip -q .cloudflare-dist/psyop-bench/transfer.zip -d "$RUNNER_TEMP/kit"
+            cd "$RUNNER_TEMP/kit"
+            python3 -m unittest discover -s tests
+            python3 -m psyop2.transfer.score > replay.json
+            python3 -m psyop2.transfer.report
+            cmp START.html .cloudflare-dist/psyop-bench/transfer.html
+            python3 -m pip install -q playwright==1.55.0
+            python3 - <<'PYTEST'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              b=p.chromium.launch(channel="chrome")
+              for width in [375,768,1360]:
+                  page=b.new_page(viewport=dict(width=width,height=820),offline=True)
+                  page.goto(Path('START.html').resolve().as_uri())
+                  assert page.inner_text('#count')=='1 / 160'
+                  page.select_option('#language','fr')
+                  page.select_option('#model','global')
+                  page.select_option('#state','flawed')
+                  assert page.inner_text('#count')=='1 / 8'
+                  page.click('#next')
+                  assert page.inner_text('#count')=='2 / 8'
+                  assert page.locator('.pair section').count()==2
+                  page.click('#prev')
+                  assert page.inner_text('#count')=='1 / 8'
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  page.select_option('#filter','review')
+                  assert page.inner_text('#count')
+                  page.close()
+              b.close()
+          PYTEST
