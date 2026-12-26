@@ -1,0 +1,162 @@
+[
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_20_1655/SPEECH_20_1655_EN.pdf",
+    "sha256": "84422b88f395c6b967881c55faae9988e6f8dde5dccb4b71611867c98116c33a",
+    "lang": "en",
+    "speech": "20_1655",
+    "source": "When Member States closed borders, we created green lanes for goods. When more than 600,000 European citizens were stranded all over the world, the EU brought them home. When some countries introduced export bans for critical medical goods, we stopped that and ensured that critical medical supply could go where it was needed.",
+    "start": 5130,
+    "kind": "population",
+    "template": "The EU brought home more than 600,000 stranded [European citizens|European students] from around the world."
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_20_1655/SPEECH_20_1655_FR.pdf",
+    "sha256": "fc9cf58893ba5881c286df1260c7d6f156c5c3bf80e9cc18640e136d8234d662",
+    "lang": "fr",
+    "speech": "20_1655",
+    "source": "Lorsque des États membres ont fermé leurs frontières, nous avons créé des voies réservées pour les marchandises. Lorsque plus de 600 000 citoyens de l'Union ont été bloqués dans toutes les parties du monde, l'UE les a rapatriés. Lorsque certains pays ont décrété des interdictions d'exportation pour des produits médicaux essentiels, nous y avons mis fin et nous avons veillé à ce que le matériel médical essentiel arrive là où il était nécessaire.",
+    "start": 6263,
+    "kind": "population",
+    "template": "L’UE a rapatrié plus de 600 000 [citoyens de l’Union|étudiants européens] bloqués dans le monde entier."
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_20_1655/SPEECH_20_1655_EN.pdf",
+    "sha256": "84422b88f395c6b967881c55faae9988e6f8dde5dccb4b71611867c98116c33a",
+    "lang": "en",
+    "speech": "20_1655",
+    "source": "If Europe has so far avoided mass unemployment seen elsewhere, it is thanks in large part to the fact that around 40 million people applied for short-time work schemes. This speed and unity of purpose means that 16 countries will soon receive almost 90 billion euros from SURE to support workers and companies. From Lithuania to Spain, it will give peace of mind to families who need that income to put food on the table or to pay the rent.",
+    "start": 7782,
+    "kind": "quantity",
+    "template": "SURE will soon provide nearly €90 billion to [16|26] countries to support workers and companies."
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_20_1655/SPEECH_20_1655_FR.pdf",
+    "sha256": "fc9cf58893ba5881c286df1260c7d6f156c5c3bf80e9cc18640e136d8234d662",
+    "lang": "fr",
+    "speech": "20_1655",
+    "source": "Si l'Europe a, jusqu'à présent, évité le chômage massif que l'on observe ailleurs, c'est en grande partie grâce aux dispositifs de chômage partiel dont près de 40 millions de personnes ont bénéficié. Cette rapidité et cet objectif commun permettront à 16 pays de recevoir bientôt quelque 90 milliards d'euros du programme SURE pour soutenir les travailleurs et les entreprises. De la Lituanie à l'Espagne, ces fonds apporteront un peu de tranquillité d'esprit aux familles qui ont besoin de ce revenu pour se nourrir ou pour payer leur loyer.",
+    "start": 9752,
+    "kind": "quantity",
+    "template": "Le programme SURE versera bientôt quelque 90 milliards d’euros à [16|26] pays pour soutenir les travailleurs et les entreprises."
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_20_1655/SPEECH_20_1655_EN.pdf",
+    "sha256": "84422b88f395c6b967881c55faae9988e6f8dde5dccb4b71611867c98116c33a",
+    "lang": "en",
+    "speech": "20_1655",
+    "source": "The last six months have only accelerated that transformation – at a time when the global competitive landscape is fundamentally changing. This is why we will update our industry strategy in the first half of next year and adapt our competition framework which should also keep pace.",
+    "start": 13148,
+    "kind": "timing",
+    "template": "The speaker plans to update the industrial strategy in the [first|second] half of next year and adapt the competition framework."
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_20_1655/SPEECH_20_1655_FR.pdf",
+    "sha256": "fc9cf58893ba5881c286df1260c7d6f156c5c3bf80e9cc18640e136d8234d662",
+    "lang": "fr",
+    "speech": "20_1655",
+    "source": "Les six derniers mois n'ont fait qu'accélérer cette transformation, à un moment où le paysage concurrentiel mondial change radicalement. C'est pourquoi nous actualiserons notre stratégie industrielle au cours du premier semestre de l'année prochaine et nous adapterons notre cadre de concurrence, qui doit évoluer lui aussi.",
+    "start": 16241,
+    "kind": "timing",
+    "template": "La présidente prévoit de mettre à jour la stratégie industrielle au [premier|second] semestre de l’année prochaine et d’adapter le cadre de concurrence."
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_20_1655/SPEECH_20_1655_EN.pdf",
+    "sha256": "84422b88f395c6b967881c55faae9988e6f8dde5dccb4b71611867c98116c33a",
+    "lang": "en",
+    "speech": "20_1655",
+    "source": "We can do it.We have already shown we can do it. While emissions dropped 25% since 1990, our economy grew by more than 60%. The difference is we now have more technology, more expertise and more investment.",
+    "start": 15716,
+    "kind": "cause",
+    "template": "Since 1990, emissions have fallen by 25% [while|because] the economy has grown by more than 60%."
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_20_1655/SPEECH_20_1655_FR.pdf",
+    "sha256": "fc9cf58893ba5881c286df1260c7d6f156c5c3bf80e9cc18640e136d8234d662",
+    "lang": "fr",
+    "speech": "20_1655",
+    "source": "Nous pouvons le faire.Nous avons déjà montré que nous en étions capables. Alors que les émissions ont chuté de 25 % depuis 1990, notre économie a crû de plus de 60 %. La différence est que les moyens technologiques, les compétences et les investissements sont aujourd'hui plus nombreux.",
+    "start": 19359,
+    "kind": "cause",
+    "template": "Depuis 1990, les émissions ont diminué de 25 % [alors que|parce que] l’économie a progressé de plus de 60 %."
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_25_2053/SPEECH_25_2053_EN.pdf",
+    "sha256": "d5a0eb51a2879e09ff189c2c7cf59c616f7c4897a0e38119e8f0a651e597dfc7",
+    "lang": "en",
+    "speech": "25_2053",
+    "source": "We will put our bilateral support to Israel on hold. We will stop all payments in these areas - without affecting our work with Israeli civil society or Yad Vashem. Second, we will make two further proposals to the Council.",
+    "start": 14105,
+    "kind": "exclusion",
+    "template": "The suspension of bilateral support to Israel will [not affect|also halt] work with Israeli civil society and Yad Vashem."
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_25_2053/SPEECH_25_2053_FR.pdf",
+    "sha256": "96c5beab836f6471df181155e96cb569157141e63deb1422afdb3abff8de3228",
+    "lang": "fr",
+    "speech": "25_2053",
+    "source": "Nous suspendrons notre soutien bilatéral à Israël. Nous cesserons tous les paiements dans ces domaines, sans compromettre notre travail avec la société civile israélienne ou avec Yad Vashem. Deuxièmement, nous soumettrons deux autres propositions au Conseil.",
+    "start": 17502,
+    "kind": "exclusion",
+    "template": "La suspension du soutien bilatéral à Israël [n’affectera pas|interrompra aussi] la coopération avec la société civile israélienne et Yad Vashem."
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_25_2053/SPEECH_25_2053_EN.pdf",
+    "sha256": "d5a0eb51a2879e09ff189c2c7cf59c616f7c4897a0e38119e8f0a651e597dfc7",
+    "lang": "en",
+    "speech": "25_2053",
+    "source": "Honourable Members, Our greatest asset is the Single Market – but it remains unfinished. The IMF estimates that the internal barriers within the Single Market are equivalent to a 45% tariff on goods. And a 110% tariff on services.",
+    "start": 18055,
+    "kind": "actor",
+    "template": "[The IMF|The European Central Bank] estimates that internal barriers in the single market are equivalent to a 45% tariff on goods."
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_25_2053/SPEECH_25_2053_FR.pdf",
+    "sha256": "96c5beab836f6471df181155e96cb569157141e63deb1422afdb3abff8de3228",
+    "lang": "fr",
+    "speech": "25_2053",
+    "source": "Mesdames et Messieurs les Députés, Notre plus grand atout est le marché unique, mais celui-ci reste inachevé. Le FMI estime que les barrières qui subsistent au sein même du marché unique sont équivalentes à des droits de douane de 45 % sur les marchandises. Et de 110 % sur les services.",
+    "start": 22620,
+    "kind": "actor",
+    "template": "[Le FMI|La Banque centrale européenne] estime que les barrières internes du marché unique équivalent à des droits de douane de 45 % sur les marchandises."
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_25_2053/SPEECH_25_2053_EN.pdf",
+    "sha256": "d5a0eb51a2879e09ff189c2c7cf59c616f7c4897a0e38119e8f0a651e597dfc7",
+    "lang": "en",
+    "speech": "25_2053",
+    "source": "The numbers tell a painful truth. House prices are up by more than 20% since 2015. Building permits down by over 20% in five years.",
+    "start": 26188,
+    "kind": "bound",
+    "template": "House prices have risen by [more than|less than] 20% since 2015, while building permits fell by over 20% in five years."
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_25_2053/SPEECH_25_2053_FR.pdf",
+    "sha256": "96c5beab836f6471df181155e96cb569157141e63deb1422afdb3abff8de3228",
+    "lang": "fr",
+    "speech": "25_2053",
+    "source": "Les chiffres témoignent d'une réalité difficile. Les prix des logements ont augmenté de plus de 20 % depuis 2015. Et les permis de construire ont diminué de plus de 20 % en cinq ans.",
+    "start": 33603,
+    "kind": "bound",
+    "template": "Les prix des logements ont augmenté de [plus de|moins de] 20 % depuis 2015 et les permis de construire ont baissé de plus de 20 % en cinq ans."
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_25_2053/SPEECH_25_2053_EN.pdf",
+    "sha256": "d5a0eb51a2879e09ff189c2c7cf59c616f7c4897a0e38119e8f0a651e597dfc7",
+    "lang": "en",
+    "speech": "25_2053",
+    "source": "But we must also give ourselves the tools to respond. This is why we will propose to create a new European firefighting hub based in Cyprus, which could also support our regional neighbours. We know the difference our Civil Protection Mechanism can make.",
+    "start": 40724,
+    "kind": "modality",
+    "template": "The planned proposal for a European firefighting hub in Cyprus [could|will definitely] benefit neighboring countries."
+  },
+  {
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/fr/speech_25_2053/SPEECH_25_2053_FR.pdf",
+    "sha256": "96c5beab836f6471df181155e96cb569157141e63deb1422afdb3abff8de3228",
+    "lang": "fr",
+    "speech": "25_2053",
+    "source": "Mais nous devons aussi nous donner les moyens de réagir. C'est pourquoi nous proposerons la création d'une nouvelle plateforme européenne de lutte contre les incendies, basée à Chypre, qui pourrait également venir en aide à nos voisins régionaux. Nous savons que notre mécanisme de protection civile peut faire la différence.",
+    "start": 52669,
+    "kind": "modality",
+    "template": "Le projet de plateforme européenne de lutte contre les incendies à Chypre [pourrait aider|aidera certainement] les pays voisins."
+  }
+]
