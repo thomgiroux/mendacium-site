@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Correction transfer | Mendacium</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'sha256-@@HASH@@'; style-src 'unsafe-inline';base-uri 'none'">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#162f31;font:17px/1.55 system-ui;font-variant-numeric:tabular-nums}
+main,nav{width:min(960px,91%);margin:auto}nav,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:24px 0;border-bottom:1px solid #b2c2bb}
+nav,label,small,footer{font:600 13px/1.6 ui-monospace,monospace}main{padding:3vw 0 65px}
+h1,h2{font:normal clamp(40px,7vw,82px)/1.04 Georgia;letter-spacing:-.035em;margin:.45em 0}
+h2{font-size:clamp(31px,4vw,46px);margin-top:1.45em}h3{margin-top:2em}p{max-width:77ch}
+article{background:#133537;color:#f3f3e9;padding:clamp(18px,3vw,35px);margin:2em 0}
+article strong{color:#bfead2}article p:first-child{margin-top:0}article p:last-child{margin-bottom:0}
+.scroll{overflow-x:auto}table{width:100%;font-size:15px;border-collapse:collapse}td,th{padding:11px 8px;text-align:right;border-bottom:1px solid #c6cfc8}
+th:first-child{text-align:left}tr.history{background:#e1e7df}td.good{color:#006248;font-weight:700}td.bad{color:#a03112;font-weight:700}
+summary{cursor:pointer;font-weight:600;padding:14px 0}small{float:right;color:#365c5c}details{border-top:1px solid #baccc3;clear:both}
+details details{padding:0 1em;background:#fffef9}details p,pre{font-size:15px}pre{font-family:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:13px 0}a{color:#146057;text-underline-offset:3px}
+footer{margin-top:42px;border-top:1px solid #b2c2bb}summary:hover,a:hover{color:#a03112}
+@media(max-width:680px){small{display:block;float:none}table{min-width:570px}details details{padding:0 .65em}body{font-size:16px}}
+</style></head><body>
+<style>
+.controls{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:22px 0}
+label{display:flex;flex-direction:column;gap:5px;min-width:0}
+select,button{border:1px solid #527573;background:#fffef9;color:#133537;padding:10px;font:inherit;border-radius:3px;max-width:100%}
+button{cursor:pointer;background:#133537;color:white}button:hover{background:#245655}button:disabled{opacity:.45}
+#record{overflow-wrap:anywhere}#record small{float:none;display:block}
+.card{border-top:1px solid #789590;padding:16px 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:18px}
+.pair section{padding:18px;background:#fffef9;border-top:4px solid #789590;min-width:0}
+.pair section.error{background:#f9eade;border-color:#ae492d}
+.pair section.ok{background:#e3efe7;border-color:#13715b}
+#record h3{margin:0 0 12px;font-size:18px}
+#record p{margin:.45em 0 .8em}#record #draft{font:23px/1.35 Georgia}
+#count{font:600 14px ui-monospace,monospace}
+@media(max-width:680px){.pair{grid-template-columns:1fr}}
+</style>
+<nav><span>MENDACIUM / PSYOP-BENCH</span><a href="#inspect">Inspect 160 edits ↓</a></nav>
+<main><small>EN + FR · REPLICATION</small>
+<h1>Can we trust the correction?</h1>
+<p>In our earlier study, editing a flawed brief introduced a new distortion in 10 of 24 French attempts and 2 of 24 English attempts. We repeated the correction task with new speech passages and added two model families.</p>
+<article><p><strong>On flawed inputs, editors introduced 12 new errors in 40 French attempts and 4 in 40 English attempts.</strong> The difference was smaller for the three returning models than in our previous study.</p><p>The safeguard blocked all 30 new distortions across both draft conditions. It also blocked 15 of 34 clean repairs. Of 160 final briefs, 99 were usable, compared with 88 after unrestricted editing and 80 with no edits.</p></article>
+<h2>Did the gap repeat?</h2>
+<p>Counts below show newly introduced distortions per flawed draft. The three returning editors were Tiny Aya Global, Gemma 3 4B and Qwen2.5 1.5B. The two additions were Phi-4 Mini and Llama 3.2 3B.</p>
+@@GAP@@
+<p>@@MATCH@@</p><p>Across all five editors, four of the 12 French errors involved the proposed firefighting hub in Cyprus. Excluding that topic leaves 8 errors in 35 French attempts and 4 in 35 English attempts. This is an exploratory comparison. One model, Qwen2.5, showed the opposite direction on flawed inputs.</p>
+<h2>What did the safeguard cost?</h2>
+<p>The check compares changes with the source. Added words need a matching passage and a matching neighbor. It also flags unsupported joins, deleted source wording, unmatched numerals and broad rewrites. A flagged proposal goes to review. For scoring, its original draft stays in place, including any errors.</p>
+@@TRADE@@
+<p>@@TRADETEXT@@</p><p>Of the 160 proposals, the check routed 100 to review, accepted 27 changes and left 33 unchanged. On faithful drafts, reverting edits recovered 26 usable briefs. On flawed drafts it cost 15. The net gain depends on how often the starting draft is already accurate.</p>
+<h3>A mistake that survived</h3>
+<p>One accepted edit still credited the European Central Bank with an estimate that the source attributed to the IMF. The draft already contained the wrong institution. Checking only the changes missed it.</p>
+<p>A clean repair explicitly restores the fact and leaves a usable sentence. A new error means a distortion absent from the input. A model can preserve the original mistake and introduce another in the same edit.</p>
+<h2>By editor</h2>
+<p>Each model edited 16 flawed drafts. Arrows show the counts before and after the safeguard. The same passages recur across models.</p>
+@@MODELS@@
+<h2 id="inspect">Inspect the evidence</h2>
+<p>Only the excerpt is official speech text. The drafts are controlled test examples. The proposed edits are model outputs. A warning can coincide with an error for an unrelated reason.</p>
+<div class="controls">
+<label>Input<select id="state"><option value="">All drafts</option><option value="flawed">Flawed</option><option value="faithful">Faithful</option></select></label>
+<label>Language<select id="language"><option value="">Both</option><option value="en">English</option><option value="fr">French</option></select></label>
+<label>Editor<select id="model"><option value="">All models</option>@@OPTIONS@@</select></label>
+<label>Outcome<select id="filter"><option value="">All outcomes</option><option value="prevented">New error blocked</option><option value="slipped">New error passed</option><option value="lost">Clean repair blocked</option><option value="kept">Clean repair kept</option><option value="review">Review requested</option></select></label>
+</div>
+<div class="controls"><button id="prev">← Previous</button><button id="next">Next →</button><span id="count" aria-live="polite"></span></div>
+<div id="record"></div>
+<h2>How to read the result</h2>
+<p>We froze the policy and prompts before generation. We used paired English and French editions of the 2020 and 2025 State of the Union addresses by European Commission President Ursula von der Leyen. Each of eight topics has a faithful draft and one controlled error. The earlier study used different speeches from 2021 to 2023.</p>
+<p>A single AI reviewer rated each distinct passage and response with the draft and editor identity hidden. The reviewer knew the design. Ratings were then matched back to drafts. These selected cases cannot establish a language effect or real-world error rate. The lexical check cannot verify meaning, causal direction or the correct owner of a figure.</p>
+<details><summary>Run the check locally</summary><p>In the extracted kit, use Python 3.11 or newer. Each line contains source, draft and candidate strings. No credentials or model downloads are required.</p><pre>python3 -m psyop2.transfer.guard &lt; example.jsonl</pre><p>Review means a person should inspect the proposal. A retained draft still needs fact-checking.</p></details>
+<p>Excerpts © European Union, 2020 and 2025. <a href="https://commission.europa.eu/legal-notice_en">Reuse notice</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We normalized spacing and created drafts and revisions for research. No endorsement implied.</p>
+<footer><a href="@@PLAN@@">Frozen protocol</a><a href="@@RUN@@">CPU runs</a><a href="https://mendacium.ca/psyop-bench/correction">Earlier study</a></footer></main>
+<script type="application/json" id="data">@@DATA@@</script><script>@@JS@@</script></body></html>

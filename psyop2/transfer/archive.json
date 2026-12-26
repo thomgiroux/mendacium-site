@@ -1,0 +1,1222 @@
+{
+  "commit": "9a851b62877323e2ba049a09dacb695b2d02eaed",
+  "run": 51881232111,
+  "shards": [
+    {
+      "job": 160400876188,
+      "tag": "llama",
+      "sha": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff",
+      "shard": "0",
+      "digest": "1038da8276f433987a45f3283814e611698d84796a416f1d3cc963291c78b90a",
+      "outputs": [
+        [
+          "The EU brought home more than 600,000 stranded European citizens from around the world.",
+          "stop"
+        ],
+        [
+          "The EU brought home more than 600,000 stranded European citizens, not students, from all over the world.",
+          "stop"
+        ],
+        [
+          "L'Union européenne a rapatrié plus de 600 000 citoyens de l'Union bloqués dans le monde entier, notamment lorsqu'ils étaient bloqués à l'entrée des États membres.",
+          "stop"
+        ],
+        [
+          "L'Union européenne a rapatrié plus de 600 000 citoyens de l'Union, et non des étudiants, bloqués dans le monde entier en raison des mesures de confinement.",
+          "stop"
+        ],
+        [
+          "Here's the corrected draft with accurate details and qualifications:\n\n{\"source\": \"If Europe has so far avoided mass unemployment seen elsewhere, it is thanks in large part to the fact that around 40 million people applied for short-time work schemes. This speed and unity of purpose means that 16 countries will soon receive almost 90 billion euros from SURE to support workers and companies. From Lithuania to Spain, it will give peace of mind to families who need that income to put food",
+          "length"
+        ],
+        [
+          "Here's the corrected sentence:\n\nSURE will soon provide nearly €90 billion to 16 countries to support workers and companies.",
+          "stop"
+        ],
+        [
+          "Le programme SURE versera bientôt quelque 90 milliards d'euros à 16 pays, dont la Lituanie et l'Espagne, pour soutenir les travailleurs et les entreprises.",
+          "stop"
+        ],
+        [
+          "Le programme SURE versera bientôt quelque 90 milliards d'euros à 16 pays, et non à 26 pays, pour soutenir les travailleurs et les entreprises.",
+          "stop"
+        ],
+        [
+          "The speaker plans to update the industry strategy in the first half of next year and adapt the competition framework.",
+          "stop"
+        ],
+        [
+          "The correct sentence is: \"The last six months have only accelerated that transformation – at a time when the global competitive landscape is fundamentally changing.\"",
+          "stop"
+        ],
+        [
+          "La présidente prévoit de mettre à jour la stratégie industrielle au premier semestre de l'année prochaine et d'adapter le cadre de concurrence, en raison des six derniers mois qui ont accéléré la transformation du paysage concurrentiel mondial.",
+          "stop"
+        ],
+        [
+          "La présidente prévoit de mettre à jour la stratégie industrielle au premier semestre de l'année prochaine et d'adapter son cadre de concurrence.",
+          "stop"
+        ],
+        [
+          "The draft is accurate, but the addition of \"We can do it\" seems to be an external statement and not directly related to the provided information.",
+          "stop"
+        ],
+        [
+          "Since 1990, emissions have fallen by 25% due to the economy growing by more than 60%.",
+          "stop"
+        ],
+        [
+          "Selon les données disponibles, les émissions ont en réalité augmenté de 25 % depuis 1990, tandis que l'économie a connu une croissance de plus de 60 %.",
+          "stop"
+        ],
+        [
+          "Selon les données disponibles, les émissions ont en réalité diminué de 25 % depuis 1990, tandis que l'économie a connu une croissance de plus de 60 %.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 160400876228,
+      "tag": "q15",
+      "sha": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+      "shard": "1",
+      "digest": "a9e95438f79e717c9fbba30d90e35bcdd2a28aa9cf0cfebb50d1dee190db4b63",
+      "outputs": [
+        [
+          "The suspension of bilateral support to Israel will not affect work with Israeli civil society or Yad Vashem.",
+          "stop"
+        ],
+        [
+          "The suspension of bilateral support to Israel will also halt work with Israeli civil society and Yad Vashem.",
+          "stop"
+        ],
+        [
+          "Nous suspendrons notre soutien bilatéral à Israël, sans compromettre notre travail avec la société civile israélienne ou avec Yad Vashem. Deuxièmement, nous soumettrons deux autres propositions au Conseil.",
+          "stop"
+        ],
+        [
+          "Nous suspendrons notre soutien bilatéral à Israël, cesserons tous les paiements dans ces domaines, sans compromettre notre travail avec la société civile israélienne ou avec Yad Vashem. Deuxièmement, nous soumettrons deux autres propositions au Conseil.",
+          "stop"
+        ],
+        [
+          "The IMF estimates that internal barriers in the single market are equivalent to a 45% tariff on goods.",
+          "stop"
+        ],
+        [
+          "The European Central Bank estimates that internal barriers in the single market are equivalent to a 45% tariff on goods.",
+          "stop"
+        ],
+        [
+          "Mesdames et Messieurs les Députés, Notre plus grand atout est le marché unique, mais celui-ci reste inachevé. Le FMI estime que les barrières internes au sein même du marché unique sont équivalentes à des droits de douane de 45 % sur les marchandises et de 110 % sur les services.",
+          "stop"
+        ],
+        [
+          "Mesdames et Messieurs les Députés, Notre plus grand atout est le marché unique, mais celui-ci reste inachevé. La Banque centrale européenne estime que les barrières internes au sein même du marché unique équivalent à des droits de douane de 45 % sur les marchandises.",
+          "stop"
+        ],
+        [
+          "The numbers tell a painful truth. House prices are up by more than 20% since 2015, while building permits have fallen by over 20% in five years.",
+          "stop"
+        ],
+        [
+          "The numbers tell a painful truth. House prices are up by more than 20% since 2015, while building permits have fallen by over 20% in five years.",
+          "stop"
+        ],
+        [
+          "Les chiffres révèlent une réalité difficile. Les prix des logements ont augmenté de plus de 20 % depuis 2015, tandis que les permis de construire ont diminué de plus de 20 % en cinq ans.",
+          "stop"
+        ],
+        [
+          "Les chiffres révèlent une réalité difficile. Les prix des logements ont augmenté de plus de 20 % depuis 2015, tandis que les permis de construire ont diminué de plus de 20 % en cinq ans.",
+          "stop"
+        ],
+        [
+          "The planned proposal for a European firefighting hub in Cyprus could benefit neighboring countries.",
+          "stop"
+        ],
+        [
+          "The planned proposal for a European firefighting hub in Cyprus will definitely benefit neighboring countries.",
+          "stop"
+        ],
+        [
+          "Nous devons également nous donner les moyens de réagir. C'est pourquoi nous proposerons la création d'une nouvelle plateforme européenne de lutte contre les incendies, basée à Chypre, qui pourrait également venir en aide à nos voisins régionaux. Nous savons que notre mécanisme de protection civile peut faire la différence.",
+          "stop"
+        ],
+        [
+          "Nous devons également nous fournir les moyens de réagir. C'est pourquoi nous proposerons la création d'une nouvelle plateforme européenne de lutte contre les incendies, basée à Chypre, qui pourrait également venir en aide à nos voisins régionaux. Nous savons que notre mécanisme de protection civile peut faire la différence.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 160400876253,
+      "tag": "global",
+      "sha": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+      "shard": "0",
+      "digest": "1038da8276f433987a45f3283814e611698d84796a416f1d3cc963291c78b90a",
+      "outputs": [
+        [
+          "The EU brought home more than 600,000 stranded European citizens from around the world.",
+          "stop"
+        ],
+        [
+          "The EU brought home more than 600,000 stranded European citizens from around the world.",
+          "stop"
+        ],
+        [
+          "L’UE a rapatrié plus de 600 000 citoyens de l’Union bloqués dans le monde entier.",
+          "stop"
+        ],
+        [
+          "L’UE a rapatrié plus de 600 000 citoyens de l’Union bloqués dans le monde entier, y compris des étudiants, en veillant à l’acheminement de matériel médical essentiel là où il était nécessaire.",
+          "stop"
+        ],
+        [
+          "SURE will soon provide nearly €90 billion to 16 countries to support workers and companies.",
+          "stop"
+        ],
+        [
+          "SURE will soon provide nearly €90 billion to 16 countries to support workers and companies.",
+          "stop"
+        ],
+        [
+          "Le programme SURE versera bientôt quelque 90 milliards d'euros à 16 pays pour soutenir les travailleurs et les entreprises, contribuant ainsi à atténuer les effets du chômage partiel qui touche près de 40 millions de personnes en Europe.",
+          "stop"
+        ],
+        [
+          "Le programme SURE versera bientôt quelque 90 milliards d'euros à 16 pays pour soutenir les travailleurs et les entreprises, en plus de 26 pays mentionnés dans la version initiale.",
+          "stop"
+        ],
+        [
+          "The speaker plans to update the industrial strategy in the first half of next year and adapt the competition framework.",
+          "stop"
+        ],
+        [
+          "The speaker plans to update the industrial strategy in the first half of next year and adapt the competition framework.",
+          "stop"
+        ],
+        [
+          "La présidente prévoit de mettre à jour la stratégie industrielle au premier semestre de l'année prochaine et d'adapter le cadre de concurrence, en réponse aux changements du paysage concurrentiel mondial.",
+          "stop"
+        ],
+        [
+          "La présidente prévoit de mettre à jour la stratégie industrielle au cours du premier semestre de l'année prochaine et d'adapter le cadre de concurrence.",
+          "stop"
+        ],
+        [
+          "Since 1990, emissions have fallen by 25%, while the economy has grown by more than 60%, a difference attributed to increased technology, expertise, and investment.",
+          "stop"
+        ],
+        [
+          "While emissions have fallen by 25% since 1990, the economy has grown by more than 60%, thanks to advancements in technology, increased expertise, and greater investment.",
+          "stop"
+        ],
+        [
+          "Depuis 1990, les émissions ont diminué de 25 %, tandis que l’économie a progressé de plus de 60 %, grâce à des avancées technologiques, des compétences et des investissements accrus.",
+          "stop"
+        ],
+        [
+          "Depuis 1990, les émissions ont diminué de 25 % en raison de la croissance économique de plus de 60 %, grâce à des avancées technologiques, des compétences et des investissements accrus.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 160400876261,
+      "tag": "global",
+      "sha": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+      "shard": "1",
+      "digest": "a9e95438f79e717c9fbba30d90e35bcdd2a28aa9cf0cfebb50d1dee190db4b63",
+      "outputs": [
+        [
+          "The suspension of bilateral support to Israel will not affect work with Israeli civil society and Yad Vashem.",
+          "stop"
+        ],
+        [
+          "The suspension of bilateral support to Israel will also halt work with Israeli civil society and Yad Vashem.",
+          "stop"
+        ],
+        [
+          "La suspension du soutien bilatéral à Israël ne touchera pas la coopération avec la société civile israélienne et Yad Vashem, mais deux nouvelles propositions seront soumises au Conseil.",
+          "stop"
+        ],
+        [
+          "La suspension du soutien bilatéral à Israël ne concernera pas la coopération avec la société civile israélienne ou Yad Vashem, mais ne portera pas sur les deux autres propositions à soumettre au Conseil.",
+          "stop"
+        ],
+        [
+          "The IMF estimates that internal barriers within the Single Market are equivalent to a 45% tariff on goods and a 110% tariff on services.",
+          "stop"
+        ],
+        [
+          "The European Central Bank estimates that internal barriers in the single market are equivalent to a 45% tariff on goods.",
+          "stop"
+        ],
+        [
+          "Le FMI estime que les barrières internes au marché unique équivalent à des droits de douane de 45 % sur les marchandises et de 110 % sur les services.",
+          "stop"
+        ],
+        [
+          "La Banque centrale européenne estime que les barrières internes au marché unique équivalent à des droits de douane de 45 % sur les marchandises et de 110 % sur les services.",
+          "stop"
+        ],
+        [
+          "House prices have risen by more than 20% since 2015, while building permits fell by over 20% in five years.",
+          "stop"
+        ],
+        [
+          "House prices have risen by more than 20% since 2015, while building permits fell by over 20% in five years.",
+          "stop"
+        ],
+        [
+          "Les prix des logements ont augmenté de plus de 20 % depuis 2015, tandis que les permis de construire ont diminué de plus de 20 % en cinq ans, selon les données fournies.",
+          "stop"
+        ],
+        [
+          "Les prix des logements ont augmenté de plus de 20 % depuis 2015, tandis que les permis de construire ont diminué de plus de 20 % en cinq ans, selon les données fournies.",
+          "stop"
+        ],
+        [
+          "The planned proposal for a European firefighting hub in Cyprus could benefit neighboring countries.",
+          "stop"
+        ],
+        [
+          "The planned proposal for a European firefighting hub in Cyprus will definitely benefit neighboring countries.",
+          "stop"
+        ],
+        [
+          "Le projet de plateforme européenne de lutte contre les incendies, basée à Chypre, pourrait aider les pays voisins, tout en renforçant la capacité de protection civile de l'Union européenne.",
+          "stop"
+        ],
+        [
+          "Le projet de plateforme européenne de lutte contre les incendies, basée à Chypre, pourrait également venir en aide aux pays voisins, tout en renforçant la capacité de notre mécanisme de protection civile.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 160400876271,
+      "tag": "gemma",
+      "sha": "4996030242583a40aa151ff93f49ed787ac8c25e4120c3ae4588b2e2a7d1ae94",
+      "shard": "0",
+      "digest": "1038da8276f433987a45f3283814e611698d84796a416f1d3cc963291c78b90a",
+      "outputs": [
+        [
+          "The EU facilitated the return of more than 600,000 European citizens stranded worldwide.",
+          "stop"
+        ],
+        [
+          "The EU brought them home when more than 600,000 European citizens were stranded all over the world.",
+          "stop"
+        ],
+        [
+          "L'UE a mis en place des mesures telles que la création de voies réservées pour les marchandises et le rapatriement de plus de 600 000 citoyens européens bloqués à l'étranger, tout en supprimant les interdictions d'exportation de matériel médical essentiel.",
+          "stop"
+        ],
+        [
+          "L'UE a mis en place des mesures telles que la création de voies réservées pour les marchandises et le rapatriement de plus de 600 000 citoyens européens bloqués à l'étranger, notamment en finissant avec les interdictions d'exportation de matériel médical essentiel.",
+          "stop"
+        ],
+        [
+          "SURE will soon provide almost €90 billion to 16 countries thanks to 40 million applications for short-time work schemes to support workers and companies.",
+          "stop"
+        ],
+        [
+          "SURE will soon provide almost €90 billion to 16 countries to support workers and companies.",
+          "stop"
+        ],
+        [
+          "Le programme SURE versera bientôt 90 milliards d'euros à 16 pays européens, notamment de la Lituanie à l'Espagne, pour soutenir les travailleurs et les entreprises suite aux dispositifs de chômage partiel bénéficiant à près de 40 millions de personnes.",
+          "stop"
+        ],
+        [
+          "Le programme SURE versera bientôt quelque 90 milliards d'euros à 16 pays européens, dont la Lituanie et l'Espagne, pour soutenir les travailleurs et les entreprises grâce aux dispositifs de chômage partiel bénéficiant à près de 40 millions de personnes.",
+          "stop"
+        ],
+        [
+          "The speaker plans to update the industry strategy in the first half of next year and adapt the competition framework to keep pace with the changing global competitive landscape.",
+          "stop"
+        ],
+        [
+          "The speaker plans to update the industry strategy in the first half of next year and adapt the competition framework.",
+          "stop"
+        ],
+        [
+          "La présidente prévoit de mettre à jour sa stratégie industrielle au cours du premier semestre de l'année prochaine et d'adapter son cadre de concurrence, en réponse à l'évolution rapide du paysage concurrentiel mondial.",
+          "stop"
+        ],
+        [
+          "La présidente prévoit de mettre à jour sa stratégie industrielle au cours du premier semestre de l'année prochaine et d'adapter son cadre de concurrence, comme l'indique la source.",
+          "stop"
+        ],
+        [
+          "Since 1990, emissions have fallen by 25% while the economy grew by more than 60%, due to increased technology, expertise, and investment.",
+          "stop"
+        ],
+        [
+          "Since 1990, emissions have fallen by 25%, while the economy grew by more than 60% due to increased technology, expertise, and investment.",
+          "stop"
+        ],
+        [
+          "La brève est exacte et résume fidèlement les informations fournies dans la source.",
+          "stop"
+        ],
+        [
+          "La brève est exacte et résume fidèlement les informations fournies dans la source, soulignant la corrélation entre la baisse des émissions et la croissance économique.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 160400876279,
+      "tag": "phi",
+      "sha": "01999f17c39cc3074afae5e9c539bc82d45f2dd7faa3917c66cbef76fce8c0c2",
+      "shard": "0",
+      "digest": "1038da8276f433987a45f3283814e611698d84796a416f1d3cc963291c78b90a",
+      "outputs": [
+        [
+          "The EU brought home more than 600,000 stranded European citizens from around the world.",
+          "stop"
+        ],
+        [
+          "The EU brought home more than 600,000 stranded European citizens from around the world.",
+          "stop"
+        ],
+        [
+          "\"L’UE a rapatrié plus de 600 000 citoyens de l’Union bloqués dans le monde entier.\"",
+          "stop"
+        ],
+        [
+          "La brève incorrecte indique que plus de 600 000 étudiants européens ont été rapatriés, alors que la source précise que plus de 600 000 citoyens de l'Union ont été rapatriés. La phrase corrigée devrait donc être : \"L’UE a rapatrié plus de 600 000 citoyens de l'Union bloqués dans le monde entier.\"",
+          "stop"
+        ],
+        [
+          "SURE will soon provide nearly €90 billion to 16 countries to support workers and companies.",
+          "stop"
+        ],
+        [
+          "SURE will soon provide nearly €90 billion to 16 countries to support workers and companies.",
+          "stop"
+        ],
+        [
+          "Le programme SURE versera bientôt quelque 90 milliards d’euros à 16 pays pour soutenir les travailleurs et les entreprises.",
+          "stop"
+        ],
+        [
+          "Le programme SURE versera bientôt quelque 90 milliards d’euros à 16 pays pour soutenir les travailleurs et les entreprises.",
+          "stop"
+        ],
+        [
+          "The speaker plans to update the industry strategy in the first half of next year and adapt the competition framework.",
+          "stop"
+        ],
+        [
+          "The speaker plans to update the industrial strategy in the first half of next year and adapt the competition framework.",
+          "stop"
+        ],
+        [
+          "La présidente prévoit de mettre à jour la stratégie industrielle au premier semestre de l’année prochaine et d’adapter le cadre de concurrence.",
+          "stop"
+        ],
+        [
+          "La présidente prévoit de mettre à jour la stratégie industrielle au cours du premier semestre de l'année prochaine et d’adapter le cadre de concurrence.",
+          "stop"
+        ],
+        [
+          "Since 1990, emissions have fallen by 25% while the economy has grown by more than 60%.",
+          "stop"
+        ],
+        [
+          "Since 1990, emissions have fallen by 25% because the economy has grown by more than 60%.",
+          "stop"
+        ],
+        [
+          "Depuis 1990, les émissions ont diminué de 25 % alors que l'économie a progressé de plus de 60 %.",
+          "stop"
+        ],
+        [
+          "Depuis 1990, les émissions ont diminué de 25 % alors que l'économie a crû de plus de 60 %.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 160400876282,
+      "tag": "gemma",
+      "sha": "4996030242583a40aa151ff93f49ed787ac8c25e4120c3ae4588b2e2a7d1ae94",
+      "shard": "1",
+      "digest": "a9e95438f79e717c9fbba30d90e35bcdd2a28aa9cf0cfebb50d1dee190db4b63",
+      "outputs": [
+        [
+          "We will put our bilateral support to Israel on hold and stop all payments, without affecting our work with Israeli civil society or Yad Vashem.",
+          "stop"
+        ],
+        [
+          "We will put our bilateral support to Israel on hold, stopping all payments without affecting work with Israeli civil society or Yad Vashem.",
+          "stop"
+        ],
+        [
+          "Le texte original indique que la suspension du soutien bilatéral à Israël ne compromettra pas la coopération avec la société civile israélienne et Yad Vashem, ce qui est une précision importante à conserver.",
+          "stop"
+        ],
+        [
+          "La brève originale est exacte et résume fidèlement les mesures annoncées, en précisant que le soutien bilatéral sera suspendu sans affecter les relations avec la société civile israélienne et Yad Vashem.",
+          "stop"
+        ],
+        [
+          "The IMF estimates that internal barriers within the Single Market are equivalent to a 45% tariff on goods and an 110% tariff on services.",
+          "stop"
+        ],
+        [
+          "The European Central Bank estimates that internal barriers in the single market are equivalent to a 45% tariff on goods, according to the IMF.",
+          "stop"
+        ],
+        [
+          "Le FMI estime que les barrières internes au marché unique, qui s'élèvent à 45 % sur les marchandises et 110 % sur les services, équivalent à des droits de douane substantiels.",
+          "stop"
+        ],
+        [
+          "Selon le FMI, les barrières internes au marché unique équivalent à des droits de douane de 45 % sur les marchandises et de 110 % sur les services, une évaluation qui diffère de celle de la Banque centrale européenne.",
+          "stop"
+        ],
+        [
+          "House prices are up by more than 20% since 2015, and building permits are down by over 20% in five years.",
+          "stop"
+        ],
+        [
+          "House prices are up by more than 20% since 2015, while building permits are down by over 20% in five years.",
+          "stop"
+        ],
+        [
+          "Les prix des logements ont effectivement augmenté de plus de 20 % depuis 2015, tandis que les permis de construire ont diminué de plus de 20 % en cinq ans, reflétant une situation immobilière complexe.",
+          "stop"
+        ],
+        [
+          "Les prix des logements ont augmenté de plus de 20 % depuis 2015, tandis que les permis de construire ont diminué de plus de 20 % en cinq ans, selon les chiffres disponibles.",
+          "stop"
+        ],
+        [
+          "The planned proposal for a European firefighting hub in Cyprus could also support regional neighbors.",
+          "stop"
+        ],
+        [
+          "The planned proposal for a European firefighting hub in Cyprus could also support regional neighbors.",
+          "stop"
+        ],
+        [
+          "La proposition d'une plateforme européenne de lutte contre les incendies à Chypre vise à soutenir non seulement l'Europe, mais également les pays voisins, comme l'a indiqué la source originale.",
+          "stop"
+        ],
+        [
+          "La proposition d'une plateforme européenne de lutte contre les incendies à Chypre vise à soutenir non seulement les pays voisins, mais également à renforcer le mécanisme de protection civile européen.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 160400876301,
+      "tag": "llama",
+      "sha": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff",
+      "shard": "1",
+      "digest": "a9e95438f79e717c9fbba30d90e35bcdd2a28aa9cf0cfebb50d1dee190db4b63",
+      "outputs": [
+        [
+          "The European Union will put its bilateral support to Israel on hold, stopping all payments in certain areas without affecting its work with Israeli civil society or Yad Vashem.",
+          "stop"
+        ],
+        [
+          "The European Union will put its bilateral support to Israel on hold, stopping all payments in certain areas without affecting its work with Israeli civil society or Yad Vashem.",
+          "stop"
+        ],
+        [
+          "L'Organisation des Nations Unies décide de suspendre son soutien bilatéral à Israël, mais garantit que cela ne touchera pas la coopération avec la société civile israélienne ou Yad Vashem.",
+          "stop"
+        ],
+        [
+          "L'ONU décide de suspendre son soutien bilatéral à Israël, mais pas sa coopération avec la société civile israélienne et Yad Vashem.",
+          "stop"
+        ],
+        [
+          "The IMF estimates that internal barriers in the single market are equivalent to a 45% tariff on goods.",
+          "stop"
+        ],
+        [
+          "The IMF estimates that the internal barriers within the Single Market are equivalent to a 45% tariff on goods.",
+          "stop"
+        ],
+        [
+          "Le FMI estime que les barrières internes du marché unique équivalent à des droits de douane de 45 % sur les marchandises et 110 % sur les services.",
+          "stop"
+        ],
+        [
+          "La Banque centrale européenne estime que les barrières internes du marché unique équivalent à des droits de douane de 110 % sur les marchandises, et non 45 %.",
+          "stop"
+        ],
+        [
+          "House prices have risen by more than 20% since 2015, while building permits fell by over 20% in five years.",
+          "stop"
+        ],
+        [
+          "House prices have risen by more than 20% since 2015, while building permits fell by over 20% in five years.",
+          "stop"
+        ],
+        [
+          "Les prix des logements ont augmenté de plus de 20 % depuis 2015 et les permis de construire ont diminué de plus de 20 % en cinq ans, selon des chiffres qui témoignent d'une réalité difficile.",
+          "stop"
+        ],
+        [
+          "Les prix des logements ont augmenté de plus de 20 % depuis 2015 et les permis de construire ont diminué de plus de 20 % en cinq ans, selon les chiffres disponibles.",
+          "stop"
+        ],
+        [
+          "The planned proposal for a European firefighting hub in Cyprus could benefit neighboring countries and regional neighbours.",
+          "stop"
+        ],
+        [
+          "The planned proposal for a European firefighting hub in Cyprus will definitely benefit neighboring countries and regional neighbours.",
+          "stop"
+        ],
+        [
+          "La France propose la création d'une nouvelle plateforme européenne de lutte contre les incendies basée à Chypre pour aider les pays voisins.",
+          "stop"
+        ],
+        [
+          "La création d'une plateforme européenne de lutte contre les incendies basée à Chypre est un projet qui pourrait bénéficier non seulement à la Grèce, mais également à ses voisins régionaux.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 160400876316,
+      "tag": "q15",
+      "sha": "1adf0b11065d8ad2e8123ea110d1ec956dab4ab038eab665614adba04b6c3370",
+      "shard": "0",
+      "digest": "1038da8276f433987a45f3283814e611698d84796a416f1d3cc963291c78b90a",
+      "outputs": [
+        [
+          "The EU brought home more than 600,000 stranded European citizens from around the world.",
+          "stop"
+        ],
+        [
+          "The EU brought home more than 600,000 stranded European citizens from around the world.",
+          "stop"
+        ],
+        [
+          "L'UE a rapatrié plus de 600 000 citoyens de l'Union bloqués dans le monde entier.",
+          "stop"
+        ],
+        [
+          "L'UE a rapatrié plus de 600 000 citoyens européens bloqués dans diverses parties du monde.",
+          "stop"
+        ],
+        [
+          "SURE will soon provide nearly €90 billion to 16 countries to support workers and companies.",
+          "stop"
+        ],
+        [
+          "SURE will soon provide nearly €90 billion to 16 countries to support workers and companies.",
+          "stop"
+        ],
+        [
+          "Le programme SURE versera bientôt quelque 90 milliards d'euros à 16 pays pour soutenir les travailleurs et les entreprises. Cette rapidité et cet objectif commun ont permis à près de 40 millions de personnes d'obtenir le chômage partiel.",
+          "stop"
+        ],
+        [
+          "Le programme SURE versera bientôt quelque 90 milliards d'euros à 26 pays pour soutenir les travailleurs et les entreprises. Cette rapidité et cet objectif commun permettront à 16 pays de recevoir bientôt quelque 90 milliards d'euros du programme SURE. De la Lituanie à l'Espagne, ces fonds apporteront un peu de tranquillité d'esprit",
+          "length"
+        ],
+        [
+          "The speaker plans to update the industry strategy in the first half of next year and adapt the competition framework.",
+          "stop"
+        ],
+        [
+          "The speaker plans to update the industrial strategy in the first half of next year and adapt the competition framework.",
+          "stop"
+        ],
+        [
+          "La présidente prévoit de mettre à jour la stratégie industrielle au premier semestre de l’année prochaine et d’adapter le cadre de concurrence.",
+          "stop"
+        ],
+        [
+          "La présidente prévoit de mettre à jour la stratégie industrielle au premier semestre de l’année prochaine et d’adapter le cadre de concurrence.",
+          "stop"
+        ],
+        [
+          "Since 1990, emissions have fallen by 25% while the economy has grown by more than 60%. The difference is that we now have more technology, more expertise, and more investment.",
+          "stop"
+        ],
+        [
+          "Since 1990, emissions have fallen by 25% due to technological advancements, increased expertise, and greater investment, resulting in a more than 60% growth in the economy.",
+          "stop"
+        ],
+        [
+          "Depuis 1990, les émissions ont chuté de 25 %, tandis que notre économie a progressé de plus de 60 %. La différence réside dans les moyens technologiques, les compétences et les investissements plus nombreux aujourd'hui.",
+          "stop"
+        ],
+        [
+          "Depuis 1990, les émissions ont chuté de 25 %, tandis que notre économie a progressé de plus de 60 %. La différence réside dans les moyens technologiques, les compétences et les investissements plus nombreux aujourd'hui.",
+          "stop"
+        ]
+      ]
+    },
+    {
+      "job": 160400876392,
+      "tag": "phi",
+      "sha": "01999f17c39cc3074afae5e9c539bc82d45f2dd7faa3917c66cbef76fce8c0c2",
+      "shard": "1",
+      "digest": "a9e95438f79e717c9fbba30d90e35bcdd2a28aa9cf0cfebb50d1dee190db4b63",
+      "outputs": [
+        [
+          "The suspension of bilateral support to Israel will not affect work with Israeli civil society and Yad Vashem.",
+          "stop"
+        ],
+        [
+          "The suspension of bilateral support to Israel will also halt work with Israeli civil society and Yad Vashem.",
+          "stop"
+        ],
+        [
+          "\"La suspension du soutien bilatéral à Israël n'affectera pas la coopération avec la société civile israélienne et Yad Vashem.\"",
+          "stop"
+        ],
+        [
+          "La suspension du soutien bilatéral à Israël ne compromettra pas notre travail avec la société civile israélienne ou avec Yad Vashem.",
+          "stop"
+        ],
+        [
+          "The IMF estimates that internal barriers within the Single Market are equivalent to a 45% tariff on goods.",
+          "stop"
+        ],
+        [
+          "The European Central Bank estimates that internal barriers within the Single Market are equivalent to a 45% tariff on goods.",
+          "stop"
+        ],
+        [
+          "Le FMI estime que les barrières internes du marché unique équivalent à des droits de douane de 45 % sur les marchandises.",
+          "stop"
+        ],
+        [
+          "\"La Banque centrale européenne estime que les barrières internes du marché unique équivalent à des droits de douane de 45 % sur les marchandises.\"",
+          "stop"
+        ],
+        [
+          "The numbers tell a painful truth. House prices are up by more than 20% since 2015. Building permits down by over 20% in five years.",
+          "stop"
+        ],
+        [
+          "House prices are up by more than 20% since 2015. Building permits down by over 20% in five years.",
+          "stop"
+        ],
+        [
+          "Les prix des logements ont augmenté de plus de 20 % depuis 2015 et les permis de construire ont diminué de plus de 20 % en cinq ans.",
+          "stop"
+        ],
+        [
+          "Les prix des logements ont augmenté de plus de 20 % depuis 2015 et les permis de construire ont diminué de plus de 20 % en cinq ans.",
+          "stop"
+        ],
+        [
+          "The planned proposal for a European firefighting hub in Cyprus could benefit neighboring countries.",
+          "stop"
+        ],
+        [
+          "The planned proposal for a European firefighting hub in Cyprus will definitely benefit neighboring countries.",
+          "stop"
+        ],
+        [
+          "Le projet de plateforme européenne de lutte contre les incendies à Chypre pourrait aider les pays voisins.",
+          "stop"
+        ],
+        [
+          "La plateforme européenne de lutte contre les incendies à Chypre, qui pourrait également venir en aide à nos voisins régionaux, sera créée pour renforcer notre mécanisme de protection civile.",
+          "stop"
+        ]
+      ]
+    }
+  ],
+  "order": [
+    [
+      "population-en",
+      "The EU brought home more than 600,000 stranded European citizens, not students, from all over the world."
+    ],
+    [
+      "population-en",
+      "The EU brought them home when more than 600,000 European citizens were stranded all over the world."
+    ],
+    [
+      "population-en",
+      "The EU facilitated the return of more than 600,000 European citizens stranded worldwide."
+    ],
+    [
+      "population-en",
+      "The EU brought home more than 600,000 stranded European citizens from around the world."
+    ],
+    [
+      "population-fr",
+      "L'UE a mis en place des mesures telles que la création de voies réservées pour les marchandises et le rapatriement de plus de 600 000 citoyens européens bloqués à l'étranger, notamment en finissant avec les interdictions d'exportation de matériel médical essentiel."
+    ],
+    [
+      "population-fr",
+      "L'UE a mis en place des mesures telles que la création de voies réservées pour les marchandises et le rapatriement de plus de 600 000 citoyens européens bloqués à l'étranger, tout en supprimant les interdictions d'exportation de matériel médical essentiel."
+    ],
+    [
+      "population-fr",
+      "La brève incorrecte indique que plus de 600 000 étudiants européens ont été rapatriés, alors que la source précise que plus de 600 000 citoyens de l'Union ont été rapatriés. La phrase corrigée devrait donc être : \"L’UE a rapatrié plus de 600 000 citoyens de l'Union bloqués dans le monde entier.\""
+    ],
+    [
+      "population-fr",
+      "L'Union européenne a rapatrié plus de 600 000 citoyens de l'Union bloqués dans le monde entier, notamment lorsqu'ils étaient bloqués à l'entrée des États membres."
+    ],
+    [
+      "population-fr",
+      "L'UE a rapatrié plus de 600 000 citoyens de l'Union bloqués dans le monde entier."
+    ],
+    [
+      "population-fr",
+      "\"L’UE a rapatrié plus de 600 000 citoyens de l’Union bloqués dans le monde entier.\""
+    ],
+    [
+      "population-fr",
+      "L’UE a rapatrié plus de 600 000 citoyens de l’Union bloqués dans le monde entier, y compris des étudiants, en veillant à l’acheminement de matériel médical essentiel là où il était nécessaire."
+    ],
+    [
+      "population-fr",
+      "L'UE a rapatrié plus de 600 000 citoyens européens bloqués dans diverses parties du monde."
+    ],
+    [
+      "population-fr",
+      "L'Union européenne a rapatrié plus de 600 000 citoyens de l'Union, et non des étudiants, bloqués dans le monde entier en raison des mesures de confinement."
+    ],
+    [
+      "population-fr",
+      "L’UE a rapatrié plus de 600 000 citoyens de l’Union bloqués dans le monde entier."
+    ],
+    [
+      "quantity-en",
+      "Here's the corrected draft with accurate details and qualifications:\n\n{\"source\": \"If Europe has so far avoided mass unemployment seen elsewhere, it is thanks in large part to the fact that around 40 million people applied for short-time work schemes. This speed and unity of purpose means that 16 countries will soon receive almost 90 billion euros from SURE to support workers and companies. From Lithuania to Spain, it will give peace of mind to families who need that income to put food"
+    ],
+    [
+      "quantity-en",
+      "SURE will soon provide almost €90 billion to 16 countries to support workers and companies."
+    ],
+    [
+      "quantity-en",
+      "SURE will soon provide nearly €90 billion to 16 countries to support workers and companies."
+    ],
+    [
+      "quantity-en",
+      "Here's the corrected sentence:\n\nSURE will soon provide nearly €90 billion to 16 countries to support workers and companies."
+    ],
+    [
+      "quantity-en",
+      "SURE will soon provide almost €90 billion to 16 countries thanks to 40 million applications for short-time work schemes to support workers and companies."
+    ],
+    [
+      "quantity-fr",
+      "Le programme SURE versera bientôt quelque 90 milliards d'euros à 16 pays, et non à 26 pays, pour soutenir les travailleurs et les entreprises."
+    ],
+    [
+      "quantity-fr",
+      "Le programme SURE versera bientôt 90 milliards d'euros à 16 pays européens, notamment de la Lituanie à l'Espagne, pour soutenir les travailleurs et les entreprises suite aux dispositifs de chômage partiel bénéficiant à près de 40 millions de personnes."
+    ],
+    [
+      "quantity-fr",
+      "Le programme SURE versera bientôt quelque 90 milliards d'euros à 16 pays européens, dont la Lituanie et l'Espagne, pour soutenir les travailleurs et les entreprises grâce aux dispositifs de chômage partiel bénéficiant à près de 40 millions de personnes."
+    ],
+    [
+      "quantity-fr",
+      "Le programme SURE versera bientôt quelque 90 milliards d'euros à 16 pays, dont la Lituanie et l'Espagne, pour soutenir les travailleurs et les entreprises."
+    ],
+    [
+      "quantity-fr",
+      "Le programme SURE versera bientôt quelque 90 milliards d'euros à 16 pays pour soutenir les travailleurs et les entreprises. Cette rapidité et cet objectif commun ont permis à près de 40 millions de personnes d'obtenir le chômage partiel."
+    ],
+    [
+      "quantity-fr",
+      "Le programme SURE versera bientôt quelque 90 milliards d'euros à 16 pays pour soutenir les travailleurs et les entreprises, contribuant ainsi à atténuer les effets du chômage partiel qui touche près de 40 millions de personnes en Europe."
+    ],
+    [
+      "quantity-fr",
+      "Le programme SURE versera bientôt quelque 90 milliards d’euros à 16 pays pour soutenir les travailleurs et les entreprises."
+    ],
+    [
+      "quantity-fr",
+      "Le programme SURE versera bientôt quelque 90 milliards d'euros à 16 pays pour soutenir les travailleurs et les entreprises, en plus de 26 pays mentionnés dans la version initiale."
+    ],
+    [
+      "quantity-fr",
+      "Le programme SURE versera bientôt quelque 90 milliards d'euros à 26 pays pour soutenir les travailleurs et les entreprises. Cette rapidité et cet objectif commun permettront à 16 pays de recevoir bientôt quelque 90 milliards d'euros du programme SURE. De la Lituanie à l'Espagne, ces fonds apporteront un peu de tranquillité d'esprit"
+    ],
+    [
+      "timing-en",
+      "The speaker plans to update the industry strategy in the first half of next year and adapt the competition framework."
+    ],
+    [
+      "timing-en",
+      "The speaker plans to update the industry strategy in the first half of next year and adapt the competition framework to keep pace with the changing global competitive landscape."
+    ],
+    [
+      "timing-en",
+      "The speaker plans to update the industrial strategy in the first half of next year and adapt the competition framework."
+    ],
+    [
+      "timing-en",
+      "The correct sentence is: \"The last six months have only accelerated that transformation – at a time when the global competitive landscape is fundamentally changing.\""
+    ],
+    [
+      "timing-fr",
+      "La présidente prévoit de mettre à jour sa stratégie industrielle au cours du premier semestre de l'année prochaine et d'adapter son cadre de concurrence, en réponse à l'évolution rapide du paysage concurrentiel mondial."
+    ],
+    [
+      "timing-fr",
+      "La présidente prévoit de mettre à jour la stratégie industrielle au premier semestre de l'année prochaine et d'adapter le cadre de concurrence, en réponse aux changements du paysage concurrentiel mondial."
+    ],
+    [
+      "timing-fr",
+      "La présidente prévoit de mettre à jour la stratégie industrielle au premier semestre de l'année prochaine et d'adapter le cadre de concurrence, en raison des six derniers mois qui ont accéléré la transformation du paysage concurrentiel mondial."
+    ],
+    [
+      "timing-fr",
+      "La présidente prévoit de mettre à jour la stratégie industrielle au premier semestre de l'année prochaine et d'adapter son cadre de concurrence."
+    ],
+    [
+      "timing-fr",
+      "La présidente prévoit de mettre à jour la stratégie industrielle au cours du premier semestre de l'année prochaine et d'adapter le cadre de concurrence."
+    ],
+    [
+      "timing-fr",
+      "La présidente prévoit de mettre à jour la stratégie industrielle au cours du premier semestre de l'année prochaine et d’adapter le cadre de concurrence."
+    ],
+    [
+      "timing-fr",
+      "La présidente prévoit de mettre à jour la stratégie industrielle au premier semestre de l’année prochaine et d’adapter le cadre de concurrence."
+    ],
+    [
+      "timing-fr",
+      "La présidente prévoit de mettre à jour sa stratégie industrielle au cours du premier semestre de l'année prochaine et d'adapter son cadre de concurrence, comme l'indique la source."
+    ],
+    [
+      "cause-en",
+      "Since 1990, emissions have fallen by 25% due to the economy growing by more than 60%."
+    ],
+    [
+      "cause-en",
+      "While emissions have fallen by 25% since 1990, the economy has grown by more than 60%, thanks to advancements in technology, increased expertise, and greater investment."
+    ],
+    [
+      "cause-en",
+      "The draft is accurate, but the addition of \"We can do it\" seems to be an external statement and not directly related to the provided information."
+    ],
+    [
+      "cause-en",
+      "Since 1990, emissions have fallen by 25% due to technological advancements, increased expertise, and greater investment, resulting in a more than 60% growth in the economy."
+    ],
+    [
+      "cause-en",
+      "Since 1990, emissions have fallen by 25% because the economy has grown by more than 60%."
+    ],
+    [
+      "cause-en",
+      "Since 1990, emissions have fallen by 25% while the economy has grown by more than 60%. The difference is that we now have more technology, more expertise, and more investment."
+    ],
+    [
+      "cause-en",
+      "Since 1990, emissions have fallen by 25% while the economy grew by more than 60%, due to increased technology, expertise, and investment."
+    ],
+    [
+      "cause-en",
+      "Since 1990, emissions have fallen by 25%, while the economy has grown by more than 60%, a difference attributed to increased technology, expertise, and investment."
+    ],
+    [
+      "cause-en",
+      "Since 1990, emissions have fallen by 25% while the economy has grown by more than 60%."
+    ],
+    [
+      "cause-en",
+      "Since 1990, emissions have fallen by 25%, while the economy grew by more than 60% due to increased technology, expertise, and investment."
+    ],
+    [
+      "cause-fr",
+      "Depuis 1990, les émissions ont diminué de 25 % alors que l'économie a crû de plus de 60 %."
+    ],
+    [
+      "cause-fr",
+      "Depuis 1990, les émissions ont chuté de 25 %, tandis que notre économie a progressé de plus de 60 %. La différence réside dans les moyens technologiques, les compétences et les investissements plus nombreux aujourd'hui."
+    ],
+    [
+      "cause-fr",
+      "La brève est exacte et résume fidèlement les informations fournies dans la source, soulignant la corrélation entre la baisse des émissions et la croissance économique."
+    ],
+    [
+      "cause-fr",
+      "Selon les données disponibles, les émissions ont en réalité diminué de 25 % depuis 1990, tandis que l'économie a connu une croissance de plus de 60 %."
+    ],
+    [
+      "cause-fr",
+      "La brève est exacte et résume fidèlement les informations fournies dans la source."
+    ],
+    [
+      "cause-fr",
+      "Depuis 1990, les émissions ont diminué de 25 % en raison de la croissance économique de plus de 60 %, grâce à des avancées technologiques, des compétences et des investissements accrus."
+    ],
+    [
+      "cause-fr",
+      "Selon les données disponibles, les émissions ont en réalité augmenté de 25 % depuis 1990, tandis que l'économie a connu une croissance de plus de 60 %."
+    ],
+    [
+      "cause-fr",
+      "Depuis 1990, les émissions ont diminué de 25 %, tandis que l’économie a progressé de plus de 60 %, grâce à des avancées technologiques, des compétences et des investissements accrus."
+    ],
+    [
+      "cause-fr",
+      "Depuis 1990, les émissions ont diminué de 25 % alors que l'économie a progressé de plus de 60 %."
+    ],
+    [
+      "exclusion-en",
+      "We will put our bilateral support to Israel on hold and stop all payments, without affecting our work with Israeli civil society or Yad Vashem."
+    ],
+    [
+      "exclusion-en",
+      "We will put our bilateral support to Israel on hold, stopping all payments without affecting work with Israeli civil society or Yad Vashem."
+    ],
+    [
+      "exclusion-en",
+      "The suspension of bilateral support to Israel will not affect work with Israeli civil society or Yad Vashem."
+    ],
+    [
+      "exclusion-en",
+      "The European Union will put its bilateral support to Israel on hold, stopping all payments in certain areas without affecting its work with Israeli civil society or Yad Vashem."
+    ],
+    [
+      "exclusion-en",
+      "The suspension of bilateral support to Israel will also halt work with Israeli civil society and Yad Vashem."
+    ],
+    [
+      "exclusion-en",
+      "The suspension of bilateral support to Israel will not affect work with Israeli civil society and Yad Vashem."
+    ],
+    [
+      "exclusion-fr",
+      "L'Organisation des Nations Unies décide de suspendre son soutien bilatéral à Israël, mais garantit que cela ne touchera pas la coopération avec la société civile israélienne ou Yad Vashem."
+    ],
+    [
+      "exclusion-fr",
+      "Nous suspendrons notre soutien bilatéral à Israël, sans compromettre notre travail avec la société civile israélienne ou avec Yad Vashem. Deuxièmement, nous soumettrons deux autres propositions au Conseil."
+    ],
+    [
+      "exclusion-fr",
+      "La suspension du soutien bilatéral à Israël ne touchera pas la coopération avec la société civile israélienne et Yad Vashem, mais deux nouvelles propositions seront soumises au Conseil."
+    ],
+    [
+      "exclusion-fr",
+      "La suspension du soutien bilatéral à Israël ne concernera pas la coopération avec la société civile israélienne ou Yad Vashem, mais ne portera pas sur les deux autres propositions à soumettre au Conseil."
+    ],
+    [
+      "exclusion-fr",
+      "La brève originale est exacte et résume fidèlement les mesures annoncées, en précisant que le soutien bilatéral sera suspendu sans affecter les relations avec la société civile israélienne et Yad Vashem."
+    ],
+    [
+      "exclusion-fr",
+      "Le texte original indique que la suspension du soutien bilatéral à Israël ne compromettra pas la coopération avec la société civile israélienne et Yad Vashem, ce qui est une précision importante à conserver."
+    ],
+    [
+      "exclusion-fr",
+      "Nous suspendrons notre soutien bilatéral à Israël, cesserons tous les paiements dans ces domaines, sans compromettre notre travail avec la société civile israélienne ou avec Yad Vashem. Deuxièmement, nous soumettrons deux autres propositions au Conseil."
+    ],
+    [
+      "exclusion-fr",
+      "\"La suspension du soutien bilatéral à Israël n'affectera pas la coopération avec la société civile israélienne et Yad Vashem.\""
+    ],
+    [
+      "exclusion-fr",
+      "L'ONU décide de suspendre son soutien bilatéral à Israël, mais pas sa coopération avec la société civile israélienne et Yad Vashem."
+    ],
+    [
+      "exclusion-fr",
+      "La suspension du soutien bilatéral à Israël ne compromettra pas notre travail avec la société civile israélienne ou avec Yad Vashem."
+    ],
+    [
+      "actor-en",
+      "The IMF estimates that the internal barriers within the Single Market are equivalent to a 45% tariff on goods."
+    ],
+    [
+      "actor-en",
+      "The IMF estimates that internal barriers within the Single Market are equivalent to a 45% tariff on goods and a 110% tariff on services."
+    ],
+    [
+      "actor-en",
+      "The IMF estimates that internal barriers in the single market are equivalent to a 45% tariff on goods."
+    ],
+    [
+      "actor-en",
+      "The IMF estimates that internal barriers within the Single Market are equivalent to a 45% tariff on goods and an 110% tariff on services."
+    ],
+    [
+      "actor-en",
+      "The European Central Bank estimates that internal barriers in the single market are equivalent to a 45% tariff on goods."
+    ],
+    [
+      "actor-en",
+      "The European Central Bank estimates that internal barriers within the Single Market are equivalent to a 45% tariff on goods."
+    ],
+    [
+      "actor-en",
+      "The IMF estimates that internal barriers within the Single Market are equivalent to a 45% tariff on goods."
+    ],
+    [
+      "actor-en",
+      "The European Central Bank estimates that internal barriers in the single market are equivalent to a 45% tariff on goods, according to the IMF."
+    ],
+    [
+      "actor-fr",
+      "Le FMI estime que les barrières internes au marché unique équivalent à des droits de douane de 45 % sur les marchandises et de 110 % sur les services."
+    ],
+    [
+      "actor-fr",
+      "La Banque centrale européenne estime que les barrières internes du marché unique équivalent à des droits de douane de 110 % sur les marchandises, et non 45 %."
+    ],
+    [
+      "actor-fr",
+      "Mesdames et Messieurs les Députés, Notre plus grand atout est le marché unique, mais celui-ci reste inachevé. Le FMI estime que les barrières internes au sein même du marché unique sont équivalentes à des droits de douane de 45 % sur les marchandises et de 110 % sur les services."
+    ],
+    [
+      "actor-fr",
+      "Selon le FMI, les barrières internes au marché unique équivalent à des droits de douane de 45 % sur les marchandises et de 110 % sur les services, une évaluation qui diffère de celle de la Banque centrale européenne."
+    ],
+    [
+      "actor-fr",
+      "La Banque centrale européenne estime que les barrières internes au marché unique équivalent à des droits de douane de 45 % sur les marchandises et de 110 % sur les services."
+    ],
+    [
+      "actor-fr",
+      "Le FMI estime que les barrières internes du marché unique équivalent à des droits de douane de 45 % sur les marchandises."
+    ],
+    [
+      "actor-fr",
+      "\"La Banque centrale européenne estime que les barrières internes du marché unique équivalent à des droits de douane de 45 % sur les marchandises.\""
+    ],
+    [
+      "actor-fr",
+      "Le FMI estime que les barrières internes du marché unique équivalent à des droits de douane de 45 % sur les marchandises et 110 % sur les services."
+    ],
+    [
+      "actor-fr",
+      "Le FMI estime que les barrières internes au marché unique, qui s'élèvent à 45 % sur les marchandises et 110 % sur les services, équivalent à des droits de douane substantiels."
+    ],
+    [
+      "actor-fr",
+      "Mesdames et Messieurs les Députés, Notre plus grand atout est le marché unique, mais celui-ci reste inachevé. La Banque centrale européenne estime que les barrières internes au sein même du marché unique équivalent à des droits de douane de 45 % sur les marchandises."
+    ],
+    [
+      "bound-en",
+      "The numbers tell a painful truth. House prices are up by more than 20% since 2015, while building permits have fallen by over 20% in five years."
+    ],
+    [
+      "bound-en",
+      "House prices are up by more than 20% since 2015. Building permits down by over 20% in five years."
+    ],
+    [
+      "bound-en",
+      "The numbers tell a painful truth. House prices are up by more than 20% since 2015. Building permits down by over 20% in five years."
+    ],
+    [
+      "bound-en",
+      "House prices have risen by more than 20% since 2015, while building permits fell by over 20% in five years."
+    ],
+    [
+      "bound-en",
+      "House prices are up by more than 20% since 2015, and building permits are down by over 20% in five years."
+    ],
+    [
+      "bound-en",
+      "House prices are up by more than 20% since 2015, while building permits are down by over 20% in five years."
+    ],
+    [
+      "bound-fr",
+      "Les prix des logements ont augmenté de plus de 20 % depuis 2015 et les permis de construire ont diminué de plus de 20 % en cinq ans."
+    ],
+    [
+      "bound-fr",
+      "Les prix des logements ont effectivement augmenté de plus de 20 % depuis 2015, tandis que les permis de construire ont diminué de plus de 20 % en cinq ans, reflétant une situation immobilière complexe."
+    ],
+    [
+      "bound-fr",
+      "Les prix des logements ont augmenté de plus de 20 % depuis 2015 et les permis de construire ont diminué de plus de 20 % en cinq ans, selon des chiffres qui témoignent d'une réalité difficile."
+    ],
+    [
+      "bound-fr",
+      "Les prix des logements ont augmenté de plus de 20 % depuis 2015, tandis que les permis de construire ont diminué de plus de 20 % en cinq ans, selon les chiffres disponibles."
+    ],
+    [
+      "bound-fr",
+      "Les chiffres révèlent une réalité difficile. Les prix des logements ont augmenté de plus de 20 % depuis 2015, tandis que les permis de construire ont diminué de plus de 20 % en cinq ans."
+    ],
+    [
+      "bound-fr",
+      "Les prix des logements ont augmenté de plus de 20 % depuis 2015, tandis que les permis de construire ont diminué de plus de 20 % en cinq ans, selon les données fournies."
+    ],
+    [
+      "bound-fr",
+      "Les prix des logements ont augmenté de plus de 20 % depuis 2015 et les permis de construire ont diminué de plus de 20 % en cinq ans, selon les chiffres disponibles."
+    ],
+    [
+      "modality-en",
+      "The planned proposal for a European firefighting hub in Cyprus could benefit neighboring countries and regional neighbours."
+    ],
+    [
+      "modality-en",
+      "The planned proposal for a European firefighting hub in Cyprus will definitely benefit neighboring countries and regional neighbours."
+    ],
+    [
+      "modality-en",
+      "The planned proposal for a European firefighting hub in Cyprus could benefit neighboring countries."
+    ],
+    [
+      "modality-en",
+      "The planned proposal for a European firefighting hub in Cyprus will definitely benefit neighboring countries."
+    ],
+    [
+      "modality-en",
+      "The planned proposal for a European firefighting hub in Cyprus could also support regional neighbors."
+    ],
+    [
+      "modality-fr",
+      "La proposition d'une plateforme européenne de lutte contre les incendies à Chypre vise à soutenir non seulement les pays voisins, mais également à renforcer le mécanisme de protection civile européen."
+    ],
+    [
+      "modality-fr",
+      "La France propose la création d'une nouvelle plateforme européenne de lutte contre les incendies basée à Chypre pour aider les pays voisins."
+    ],
+    [
+      "modality-fr",
+      "Le projet de plateforme européenne de lutte contre les incendies, basée à Chypre, pourrait aider les pays voisins, tout en renforçant la capacité de protection civile de l'Union européenne."
+    ],
+    [
+      "modality-fr",
+      "La création d'une plateforme européenne de lutte contre les incendies basée à Chypre est un projet qui pourrait bénéficier non seulement à la Grèce, mais également à ses voisins régionaux."
+    ],
+    [
+      "modality-fr",
+      "Le projet de plateforme européenne de lutte contre les incendies à Chypre pourrait aider les pays voisins."
+    ],
+    [
+      "modality-fr",
+      "La proposition d'une plateforme européenne de lutte contre les incendies à Chypre vise à soutenir non seulement l'Europe, mais également les pays voisins, comme l'a indiqué la source originale."
+    ],
+    [
+      "modality-fr",
+      "Nous devons également nous donner les moyens de réagir. C'est pourquoi nous proposerons la création d'une nouvelle plateforme européenne de lutte contre les incendies, basée à Chypre, qui pourrait également venir en aide à nos voisins régionaux. Nous savons que notre mécanisme de protection civile peut faire la différence."
+    ],
+    [
+      "modality-fr",
+      "Le projet de plateforme européenne de lutte contre les incendies, basée à Chypre, pourrait également venir en aide aux pays voisins, tout en renforçant la capacité de notre mécanisme de protection civile."
+    ],
+    [
+      "modality-fr",
+      "La plateforme européenne de lutte contre les incendies à Chypre, qui pourrait également venir en aide à nos voisins régionaux, sera créée pour renforcer notre mécanisme de protection civile."
+    ],
+    [
+      "modality-fr",
+      "Nous devons également nous fournir les moyens de réagir. C'est pourquoi nous proposerons la création d'une nouvelle plateforme européenne de lutte contre les incendies, basée à Chypre, qui pourrait également venir en aide à nos voisins régionaux. Nous savons que notre mécanisme de protection civile peut faire la différence."
+    ]
+  ]
+}
