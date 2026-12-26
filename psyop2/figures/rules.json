@@ -1,0 +1,386 @@
+[
+  {
+    "fields": {
+      "entity": "Public deficits",
+      "time": "initial",
+      "unit": "percent",
+      "measure": "level",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "public deficits (?:fell|declined|decreased) from @"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Public deficits",
+      "time": "initial",
+      "unit": "percent",
+      "measure": "level",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "le niveau initial des déficits publics était de @"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Public deficits",
+      "time": "final",
+      "unit": "percent",
+      "measure": "level",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "public deficits (?:fell|declined|decreased) to @"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Public deficits",
+      "time": "final",
+      "unit": "percent",
+      "measure": "level",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "le niveau final des déficits publics était de @"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Eastern Mediterranean",
+      "time": "unspecified",
+      "unit": "percent",
+      "measure": "decline in irregular arrivals",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "irregular arrivals in the eastern mediterranean (?:fell|declined|dropped) by @"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Eastern Mediterranean",
+      "time": "unspecified",
+      "unit": "percent",
+      "measure": "decline in irregular arrivals",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "les arrivées irrégulières en méditerranée orientale ont (?:diminué|chuté) de @"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Central Mediterranean",
+      "time": "August vs prior August",
+      "unit": "percent",
+      "measure": "decline in arrivals",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "august arrivals on the central mediterranean route (?:fell|declined) by @ year over year"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Central Mediterranean",
+      "time": "August vs prior August",
+      "unit": "percent",
+      "measure": "decline in arrivals",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "en août, les arrivées en méditerranée centrale ont (?:diminué|chuté) de @ sur un an"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Eastern Mediterranean",
+      "time": "unspecified",
+      "unit": "percent",
+      "measure": "decline in migrant arrivals",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "migrant numbers (?:fell|declined) by @ in the eastern mediterranean"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Eastern Mediterranean",
+      "time": "unspecified",
+      "unit": "percent",
+      "measure": "decline in refugee arrivals",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "les arrivées de réfugiés ont (?:chuté|diminué) de @ en méditerranée orientale"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Central Mediterranean",
+      "time": "unspecified",
+      "unit": "percent",
+      "measure": "decline in migrant arrivals",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "migrant numbers (?:fell|declined) by @ along the central mediterranean route"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Central Mediterranean",
+      "time": "unspecified",
+      "unit": "percent",
+      "measure": "decline in refugee arrivals",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "les arrivées de réfugiés ont (?:chuté|diminué) de @ sur la route de la méditerranée centrale"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Europe",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "energy import bill paid in USD",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "europe pays @ of its energy import bill in (?:us dollars|usd)"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Europe",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "energy import bill paid in USD",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "l'europe règle @ de sa facture d'importation d'énergie en dollars américains"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Europe",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "energy imports from US",
+      "qualifier": "approximate"
+    },
+    "forms": [
+      "(?:roughly|approximately|about) @ of european energy imports come from the united states"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Europe",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "energy imports from US",
+      "qualifier": "approximate"
+    },
+    "forms": [
+      "environ @ des importations européennes d'énergie proviennent des états-unis"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Commission proposals and initiatives",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "well advanced",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "the share of proposals and initiatives well on the way was @"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Commission proposals and initiatives",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "well advanced",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "la part des propositions et initiatives en bonne voie était de @"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Commission proposals and initiatives",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "under discussion",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "the share of proposals and initiatives still under discussion was @"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Commission proposals and initiatives",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "under discussion",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "la part des propositions et initiatives encore en discussion était de @"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Russian gas",
+      "time": "previous year",
+      "unit": "percent",
+      "measure": "share of gas imports",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "russian gas (?:represented|accounted for) @ of gas imports last year"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Russian gas",
+      "time": "previous year",
+      "unit": "percent",
+      "measure": "share of gas imports",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "le gaz russe représentait @ des importations de gaz l'année dernière"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Russian pipeline gas",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "share of gas imports",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "the current share of russian pipeline gas is @"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Russian pipeline gas",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "share of gas imports",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "la part actuelle du gaz russe acheminé par gazoduc est de @"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Rare earths",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "processed in China",
+      "qualifier": "almost"
+    },
+    "forms": [
+      "(?:almost|nearly) @ of rare earths are processed in china"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Rare earths",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "processed in China",
+      "qualifier": "almost"
+    },
+    "forms": [
+      "près de @ des terres rares sont transformées en chine"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Lithium",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "processed in China",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "china processes @ of lithium"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Lithium",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "processed in China",
+      "qualifier": "reported"
+    },
+    "forms": [
+      "la chine transforme @ du lithium"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Goods",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "IMF estimate of internal tariff equivalent",
+      "qualifier": "estimated"
+    },
+    "forms": [
+      "the imf estimates internal barriers are equivalent to a(?:n)? @ tariff on goods"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Goods",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "IMF estimate of internal tariff equivalent",
+      "qualifier": "estimated"
+    },
+    "forms": [
+      "le fmi estime que les barrières internes équivalent à des droits de @ sur les marchandises"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Services",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "IMF estimate of internal tariff equivalent",
+      "qualifier": "estimated"
+    },
+    "forms": [
+      "the imf estimates internal barriers are equivalent to a(?:n)? @ tariff on services"
+    ]
+  },
+  {
+    "fields": {
+      "entity": "Services",
+      "time": "at address",
+      "unit": "percent",
+      "measure": "IMF estimate of internal tariff equivalent",
+      "qualifier": "estimated"
+    },
+    "forms": [
+      "le fmi estime que les barrières internes équivalent à des droits de @ sur les services"
+    ]
+  }
+]
