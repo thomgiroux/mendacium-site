@@ -98,3 +98,4 @@ execFileSync('python3', ['-m', 'psyop2.numbers.report'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.figures.report'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.extraction.stage'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.methods.stage'], { cwd: root });
+execFileSync('python3', ['-m', 'psyop2.staged.stage'], { cwd: root });
