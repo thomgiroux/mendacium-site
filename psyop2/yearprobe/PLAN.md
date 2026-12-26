@@ -1,0 +1,7 @@
+# Demonstration-year contamination
+
+Fixed before the new run. Same English time-field instruction, greedy decoding, seeds and single-string grammar for each marked English or French percentage. Compare no example, undated example, 1997 and 2024. Rotate order by occurrence and shard. The dated prompts differ only in example year. Inputs must contain neither year. Tiny Aya Global, Gemma 3 4B and Qwen2.5 1.5B use the earlier Q4_K_M pins.
+
+Primary panel is the first six occurrences per PDF at most (30). Report the remaining eight separately. A direct switch means the same target returns exactly 1997 and 2024 under the respective demonstrations. Count reverse switches too. Report exact echoes under every condition and the paired difference versus the same year under the other dated condition and no example. Count any unsupported four-digit calendar year in the answer separately, including malformed responses. Compare both languages per model. Keep all attempts. Only direct switches establish tracking of both examples on the same item. No aggregate significance test on repeated observations.
+
+Utility control: independently preset acceptable time answers and score them against all conditions. Report missing time separately to expose empty-answer strategies. A single AI reference, related sentences, known examples and one run per cell make this exploratory. Do not infer real-world prevalence, intent or an intrinsic language disadvantage.
