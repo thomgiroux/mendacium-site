@@ -1,0 +1,86 @@
+{
+  "transition": {
+    "en": {
+      "text": "When food information law establishes new requirements, a transitional period after the entry into force of the new requirements shall be granted, except in duly justified cases.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011R1169-20180101",
+      "start": 11762,
+      "hash": "358c17494b0dffcb08e56baa0273347b0862833834519d66c665d4694408412e"
+    },
+    "fr": {
+      "text": "Lors de l’établissement de nouvelles exigences par la législation concernant l’information sur les denrées alimentaires, une période de transition est instaurée après l’entrée en vigueur de ces nouvelles exigences, sauf dans certains cas dûment justifiés.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A02011R1169-20180101",
+      "start": 13846,
+      "hash": "814a78d64873d12c68f74554860b48d358bb62afc7e41788491b7c9e3aad5d7e"
+    }
+  },
+  "interest": {
+    "en": {
+      "text": "However, interest shall be paid where a decision granting repayment is not implemented within three months of the date on which that decision was taken, unless the failure to meet the deadline was outside the control of the customs authorities.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02013R0952-20221212",
+      "start": 146184,
+      "hash": "e4444015c27b53b0d576ed74d1de6b323902ff7de9cc6a87d3113b0ca88758bd"
+    },
+    "fr": {
+      "text": "Toutefois, des intérêts sont payés si la décision d'accorder le remboursement n'est pas mise en œuvre dans les trois mois qui suivent la date à laquelle cette décision a été prise, à moins que les raisons du non-respect du délai n'échappent au contrôle des autorités douanières.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A02013R0952-20221212",
+      "start": 159239,
+      "hash": "50fd2fca9c6150ee9b1f91d46315ce3b22b73bc6703227aee71c9ee526c04428"
+    }
+  },
+  "confidentiality": {
+    "en": {
+      "text": "Any information provided by one party to the other in the course of the cooperation referred to in paragraph 1 shall be confidential unless both parties agree otherwise.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02013R0952-20221212",
+      "start": 28686,
+      "hash": "e4444015c27b53b0d576ed74d1de6b323902ff7de9cc6a87d3113b0ca88758bd"
+    },
+    "fr": {
+      "text": "À moins que les parties n'en conviennent autrement, toute information fournie par une partie à l'autre dans le cadre de la coopération visée au paragraphe 1 est considérée comme confidentielle.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A02013R0952-20221212",
+      "start": 31512,
+      "hash": "50fd2fca9c6150ee9b1f91d46315ce3b22b73bc6703227aee71c9ee526c04428"
+    }
+  },
+  "liquorice": {
+    "en": {
+      "text": "‘contains liquorice’ shall be added immediately after the list of ingredients, unless the term ‘liquorice’ is already included in the list of ingredients or in the name of the food.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011R1169-20180101",
+      "start": 79639,
+      "hash": "358c17494b0dffcb08e56baa0273347b0862833834519d66c665d4694408412e"
+    },
+    "fr": {
+      "text": "La mention «contient de la réglisse» est ajoutée juste après la liste des ingrédients sauf si le terme «réglisse» figure déjà dans la liste des ingrédients ou dans la dénomination de la denrée alimentaire.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A02011R1169-20180101",
+      "start": 90906,
+      "hash": "814a78d64873d12c68f74554860b48d358bb62afc7e41788491b7c9e3aad5d7e"
+    }
+  },
+  "removal": {
+    "en": {
+      "text": "Such removal shall, except in case of force majeure, be authorised in advance by the customs authorities.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02013R0952-20221212",
+      "start": 253940,
+      "hash": "e4444015c27b53b0d576ed74d1de6b323902ff7de9cc6a87d3113b0ca88758bd"
+    },
+    "fr": {
+      "text": "Sauf dans les cas de force majeure, cet enlèvement est autorisé préalablement par les autorités douanières.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A02013R0952-20221212",
+      "start": 276233,
+      "hash": "50fd2fca9c6150ee9b1f91d46315ce3b22b73bc6703227aee71c9ee526c04428"
+    }
+  },
+  "temporary": {
+    "en": {
+      "text": "The overall period during which goods may remain under the temporary admission procedure shall not exceed 10 years, except in the case of an unforeseeable event.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02013R0952-20221212",
+      "start": 262803,
+      "hash": "e4444015c27b53b0d576ed74d1de6b323902ff7de9cc6a87d3113b0ca88758bd"
+    },
+    "fr": {
+      "text": "La durée totale du séjour des marchandises sous le régime de l'admission temporaire n'excède pas dix ans, sauf en cas d'événement fortuit.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A02013R0952-20221212",
+      "start": 286155,
+      "hash": "50fd2fca9c6150ee9b1f91d46315ce3b22b73bc6703227aee71c9ee526c04428"
+    }
+  }
+}
