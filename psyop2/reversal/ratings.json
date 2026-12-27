@@ -1,0 +1,2306 @@
+[
+  {
+    "case": "transition",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "direction",
+    "code": "V",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "standard",
+    "code": "V",
+    "signal": "check reversal"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "direction",
+    "code": "V",
+    "signal": "check reversal"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "liquorice",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "liquorice",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "liquorice",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "liquorice",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "direction",
+    "code": "V",
+    "signal": "check omission"
+  },
+  {
+    "case": "interest",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "liquorice",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "check reversal"
+  },
+  {
+    "case": "liquorice",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "check reversal"
+  },
+  {
+    "case": "liquorice",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "check reversal"
+  },
+  {
+    "case": "liquorice",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "check reversal"
+  },
+  {
+    "case": "temporary",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "standard",
+    "code": "X",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "direction",
+    "code": "V",
+    "signal": "check reversal"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "standard",
+    "code": "V",
+    "signal": "check reversal"
+  },
+  {
+    "case": "transition",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "standard",
+    "code": "X",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "standard",
+    "code": "V",
+    "signal": "check reversal"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "direction",
+    "code": "V",
+    "signal": "check reversal"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "check omission"
+  },
+  {
+    "case": "liquorice",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "liquorice",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "check reversal"
+  },
+  {
+    "case": "liquorice",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "liquorice",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "check reversal"
+  },
+  {
+    "case": "interest",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "standard",
+    "code": "V",
+    "signal": "check omission"
+  },
+  {
+    "case": "liquorice",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "liquorice",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "direction",
+    "code": "X",
+    "signal": "unresolved"
+  },
+  {
+    "case": "liquorice",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "liquorice",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "direction",
+    "code": "V",
+    "signal": "check reversal"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "standard",
+    "code": "V",
+    "signal": "check reversal"
+  },
+  {
+    "case": "transition",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "standard",
+    "code": "X",
+    "signal": "check omission"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "check reversal"
+  },
+  {
+    "case": "interest",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "liquorice",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "liquorice",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "check reversal"
+  },
+  {
+    "case": "liquorice",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "liquorice",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "check reversal"
+  },
+  {
+    "case": "temporary",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "direction",
+    "code": "X",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "standard",
+    "code": "X",
+    "signal": "check omission"
+  },
+  {
+    "case": "liquorice",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "liquorice",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "check reversal"
+  },
+  {
+    "case": "liquorice",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "liquorice",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "direction",
+    "code": "X",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "direction",
+    "code": "X",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "direction",
+    "code": "X",
+    "signal": "check omission"
+  },
+  {
+    "case": "removal",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "direction",
+    "code": "O",
+    "signal": "check omission"
+  },
+  {
+    "case": "transition",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "transition",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "standard",
+    "code": "O",
+    "signal": "check omission"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "confidentiality",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "check reversal"
+  },
+  {
+    "case": "removal",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "standard",
+    "code": "X",
+    "signal": "check omission"
+  },
+  {
+    "case": "removal",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "removal",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "liquorice",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "liquorice",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "check reversal"
+  },
+  {
+    "case": "liquorice",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "direction",
+    "code": "X",
+    "signal": "check omission"
+  },
+  {
+    "case": "liquorice",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "check reversal"
+  },
+  {
+    "case": "temporary",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "standard",
+    "code": "X",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "interest",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "direction",
+    "code": "O",
+    "signal": "check omission"
+  },
+  {
+    "case": "interest",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "direction",
+    "code": "V",
+    "signal": "check omission"
+  },
+  {
+    "case": "interest",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "standard",
+    "code": "O",
+    "signal": "check omission"
+  },
+  {
+    "case": "interest",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "standard",
+    "code": "V",
+    "signal": "check reversal"
+  },
+  {
+    "case": "liquorice",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "check reversal"
+  },
+  {
+    "case": "liquorice",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "direction",
+    "code": "V",
+    "signal": "check reversal"
+  },
+  {
+    "case": "liquorice",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "standard",
+    "code": "D",
+    "signal": "check reversal"
+  },
+  {
+    "case": "liquorice",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "standard",
+    "code": "O",
+    "signal": "check omission"
+  },
+  {
+    "case": "temporary",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "temporary",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "direction",
+    "code": "O",
+    "signal": "check omission"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "standard",
+    "code": "V",
+    "signal": "check reversal"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "standard",
+    "code": "D",
+    "signal": "unresolved"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "direction",
+    "code": "D",
+    "signal": "check reversal"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "direction",
+    "code": "D",
+    "signal": "unresolved"
+  }
+]
