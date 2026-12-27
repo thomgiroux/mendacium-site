@@ -106,3 +106,4 @@ execFileSync('python3', ['-m', 'psyop2.exceptions.stage'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.position.stage'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.exceptionguard.stage'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.reversal.stage'], { cwd: root });
+execFileSync('python3', ['-m', 'psyop2.consequence.stage'], { cwd: root });
