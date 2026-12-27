@@ -1,0 +1,9 @@
+# Does exception placement change a summary?
+
+Paired follow-up to PR 60. For each source sentence, rotate the exception and main clause with one comma and one final period. Preserve internal punctuation, capitalization apart from initial letters and every word. The generated variants are editorial experiments. Hold the instruction in the source language, model and 160-token budget fixed. Alternate generation order. No explicit exception reminder. Four pinned Q4_K_M models, greedy decoding, one answer per condition.
+
+Primary analysis covers eight provisions. Keep processing instructions and reimbursement separate because pronoun resolution or scope could change. Analyze again without the two provisions that motivated this test (collection and delivery). Compare complete omissions in matched pairs with usable answers on both sides. Sensitivity includes partial or changed exceptions. Swap the position labels jointly for each provision across all languages and models in a two-sided sign-flip check. Show model and language breakdowns as descriptive only.
+
+Rate shuffled unique case and answer combinations without model or position identifiers using the previous study's targets. R retains the operative exception, P partially retains or changes it, O drops it, U is unusable. Incorrect main rules are outside the endpoint. A normal stop does not imply accurate meaning. The official sentences and policy text are historical examples, not legal guidance.
+
+Source credit © European Union. Consolidated versions of Regulation 2016/679 (2016) and Directive 2011/83/EU (2022), English and French. Normalized spacing and reordered clauses. [Reuse notice](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the source panel in psyop2/exceptions.
