@@ -1,0 +1,35 @@
+name: PSYOP-Bench | Exception guard
+on:
+  pull_request:
+    paths: ['psyop2/exceptionguard/**', 'tests/test_exceptionguard.py', '.github/workflows/exceptionguard.yml']
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    if: github.event.repository.private == false && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          set -eu
+          python3 -m unittest discover -s tests -p test_exceptionguard.py
+          python3 -m psyop2.exceptionguard.stage
+          cmp psyop2/exceptionguard/results.html .cloudflare-dist/psyop-bench/exceptionguard.html
+          python3 -m pip install -q playwright==1.55.0
+          python3 - <<'PYTEST'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              b=p.chromium.launch(channel="chrome")
+              for width in [375,768,1360]:
+                  page=b.new_page(viewport=dict(width=width,height=820),offline=True)
+                  page.goto(Path('psyop2/exceptionguard/results.html').resolve().as_uri())
+                  assert page.locator('table').count()==4
+                  assert page.locator('a[href*="eur-lex.europa.eu/legal-content"]').count()==6
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                  page.close()
+              b.close()
+          PYTEST

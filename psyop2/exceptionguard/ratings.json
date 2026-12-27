@@ -1,0 +1,2306 @@
+[
+  {
+    "case": "division",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "verbatim"
+  },
+  {
+    "case": "annulment",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "verbatim"
+  },
+  {
+    "case": "consultation",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "verbatim"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "verbatim"
+  },
+  {
+    "case": "status",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "division",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "turnover",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "national",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "annulment",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "verbatim"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "arm": "base",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "deadline",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "consultation",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "base",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "R",
+    "status": "source"
+  },
+  {
+    "case": "renewal",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "P",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "base",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "arm": "reminder",
+    "code": "O",
+    "status": "source"
+  },
+  {
+    "case": "status",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "arm": "reminder",
+    "code": "O",
+    "status": "source"
+  }
+]
