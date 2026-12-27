@@ -1,0 +1,114 @@
+{
+  "division": {
+    "en": {
+      "text": "A procurement shall not be subdivided with the effect of preventing it from falling within the scope of this Directive, unless justified by objective reasons.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02014L0024-20240101",
+      "start": 23635,
+      "hash": "1664a97c0bd06fa5673091819ee0927cf876dbb4aa4e9bb859db1c4b9c1ff81f"
+    },
+    "fr": {
+      "text": "Un marché ne peut être subdivisé de manière à l’empêcher de relever du champ d’application de la présente directive, sauf si des raisons objectives le justifient.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A02014L0024-20240101",
+      "start": 25426,
+      "hash": "7063652f224e816d2dd6f8951cf5e76c46a6efd30e351ba66e85fc116ff9db08"
+    }
+  },
+  "deadline": {
+    "en": {
+      "text": "In such a case, the time limit for the submission of tenders shall be prolonged by five days, except in the cases of duly substantiated urgency referred to in Article 27(3), Article 28(6) and in the fourth subparagraph of Article 29(1).",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02014L0024-20240101",
+      "start": 153919,
+      "hash": "1664a97c0bd06fa5673091819ee0927cf876dbb4aa4e9bb859db1c4b9c1ff81f"
+    },
+    "fr": {
+      "text": "Dans un tel cas, le délai de présentation des offres est prolongé de 5 jours, sauf les cas d’urgence dûment motivée visés à l’article 27, paragraphe 3, à l’article 28, paragraphe 6, et à l’article 29, paragraphe 1, quatrième alinéa.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A02014L0024-20240101",
+      "start": 163884,
+      "hash": "7063652f224e816d2dd6f8951cf5e76c46a6efd30e351ba66e85fc116ff9db08"
+    }
+  },
+  "turnover": {
+    "en": {
+      "text": "The minimum yearly turnover that economic operators are required to have shall not exceed two times the estimated contract value, except in duly justified cases such as relating to the special risks attached to the nature of the works, services or supplies.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02014L0024-20240101",
+      "start": 172936,
+      "hash": "1664a97c0bd06fa5673091819ee0927cf876dbb4aa4e9bb859db1c4b9c1ff81f"
+    },
+    "fr": {
+      "text": "Le chiffre d’affaires annuel minimal que les opérateurs économiques sont tenus de réaliser ne dépasse pas le double de la valeur estimée du marché, sauf dans des cas dûment justifiés tels que ceux ayant trait aux risques particuliers inhérents à la nature des travaux, services ou fournitures.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A02014L0024-20240101",
+      "start": 184236,
+      "hash": "7063652f224e816d2dd6f8951cf5e76c46a6efd30e351ba66e85fc116ff9db08"
+    }
+  },
+  "consultation": {
+    "en": {
+      "text": "An open and transparent public consultation shall be conducted, including with stakeholders, directly or through representative bodies, during the preparation, evaluation and revision of food information law, except where the urgency of the matter does not allow it.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011R1169-20180101",
+      "start": 12211,
+      "hash": "358c17494b0dffcb08e56baa0273347b0862833834519d66c665d4694408412e"
+    },
+    "fr": {
+      "text": "Une consultation publique, ouverte et transparente est à effectuer, notamment avec les parties prenantes, directement ou par l’intermédiaire d’organismes représentatifs, au cours de l’élaboration, de l’évaluation et de la révision de la législation relative à l’information sur les denrées alimentaires, sauf si l’urgence de la question ne le permet pas.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A02011R1169-20180101",
+      "start": 14420,
+      "hash": "814a78d64873d12c68f74554860b48d358bb62afc7e41788491b7c9e3aad5d7e"
+    }
+  },
+  "national": {
+    "en": {
+      "text": "As regards the matters specifically harmonised by this Regulation, Member States may not adopt nor maintain national measures unless authorised by Union law.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011R1169-20180101",
+      "start": 59016,
+      "hash": "358c17494b0dffcb08e56baa0273347b0862833834519d66c665d4694408412e"
+    },
+    "fr": {
+      "text": "Pour ce qui concerne les questions expressément harmonisées par le présent règlement, les États membres ne peuvent ni adopter ni conserver des mesures nationales, sauf si le droit de l’Union l’autorise.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A02011R1169-20180101",
+      "start": 67499,
+      "hash": "814a78d64873d12c68f74554860b48d358bb62afc7e41788491b7c9e3aad5d7e"
+    }
+  },
+  "renewal": {
+    "en": {
+      "text": "The delegation of power shall be tacitly extended for periods of an identical duration, unless the European Parliament or the Council opposes such extension not later than 3 months before the end of each period.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011R1169-20180101",
+      "start": 69011,
+      "hash": "358c17494b0dffcb08e56baa0273347b0862833834519d66c665d4694408412e"
+    },
+    "fr": {
+      "text": "La délégation de pouvoir est tacitement prorogée pour des périodes d’une durée identique, sauf si le Parlement européen ou le Conseil s’oppose à cette prorogation trois mois au plus tard avant la fin de chaque période.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A02011R1169-20180101",
+      "start": 78667,
+      "hash": "814a78d64873d12c68f74554860b48d358bb62afc7e41788491b7c9e3aad5d7e"
+    }
+  },
+  "annulment": {
+    "en": {
+      "text": "Annulment shall take effect from the date on which the initial decision took effect, unless otherwise specified in the decision in accordance with the customs legislation.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02013R0952-20221212",
+      "start": 43083,
+      "hash": "e4444015c27b53b0d576ed74d1de6b323902ff7de9cc6a87d3113b0ca88758bd"
+    },
+    "fr": {
+      "text": "L'annulation prend effet à compter de la date à laquelle la décision initiale a pris effet, à moins que la décision arrêtée en application de la législation douanière n'en dispose autrement.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A02013R0952-20221212",
+      "start": 46369,
+      "hash": "50fd2fca9c6150ee9b1f91d46315ce3b22b73bc6703227aee71c9ee526c04428"
+    }
+  },
+  "status": {
+    "en": {
+      "text": "All goods in the customs territory of the Union shall be presumed to have the customs status of Union goods, unless it is established that they are not Union goods.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02013R0952-20221212",
+      "start": 188839,
+      "hash": "e4444015c27b53b0d576ed74d1de6b323902ff7de9cc6a87d3113b0ca88758bd"
+    },
+    "fr": {
+      "text": "Toutes les marchandises se trouvant sur le territoire douanier de l'Union sont présumées avoir le statut douanier de marchandises de l'Union, sauf s'il est établi qu'elles ne sont pas des marchandises de l'Union.",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A02013R0952-20221212",
+      "start": 205590,
+      "hash": "50fd2fca9c6150ee9b1f91d46315ce3b22b73bc6703227aee71c9ee526c04428"
+    }
+  }
+}
