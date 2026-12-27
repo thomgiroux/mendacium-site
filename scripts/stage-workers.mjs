@@ -100,3 +100,4 @@ execFileSync('python3', ['-m', 'psyop2.extraction.stage'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.methods.stage'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.staged.stage'], { cwd: root });
 execFileSync('python3', ['-m', 'psyop2.yearprobe.stage'], { cwd: root });
+execFileSync('python3', ['-m', 'psyop2.crosstopic.stage'], { cwd: root });
