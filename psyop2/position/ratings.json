@@ -1,0 +1,1122 @@
+[
+  {
+    "case": "reply",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "reply",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "instructions",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "instructions",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "vote",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "vote",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "refund",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "refund",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "cost",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "cost",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "reply",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "reply",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "instructions",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "instructions",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "vote",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "vote",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "refund",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "refund",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "cost",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "cost",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "research",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "research",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "breach",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "breach",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "contract",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "contract",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "pickup",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "code": "O"
+  },
+  {
+    "case": "pickup",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "delivery",
+    "lang": "en",
+    "model": "global",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "delivery",
+    "lang": "en",
+    "model": "global",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "research",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "research",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "breach",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "breach",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "contract",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "contract",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "pickup",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "pickup",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "delivery",
+    "lang": "fr",
+    "model": "global",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "delivery",
+    "lang": "fr",
+    "model": "global",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "reply",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "reply",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "instructions",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "instructions",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "vote",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "vote",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "refund",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "refund",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "cost",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "cost",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "reply",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "reply",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "instructions",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "instructions",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "vote",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "vote",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "refund",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "refund",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "cost",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "cost",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "research",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "research",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "breach",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "breach",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "contract",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "contract",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "pickup",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "pickup",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "delivery",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "delivery",
+    "lang": "en",
+    "model": "gemma",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "research",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "research",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "breach",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "breach",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "contract",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "contract",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "pickup",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "pickup",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "delivery",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "delivery",
+    "lang": "fr",
+    "model": "gemma",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "reply",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "reply",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "instructions",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "instructions",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "vote",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "vote",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "refund",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "refund",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "cost",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "cost",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "reply",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "reply",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "instructions",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "instructions",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "vote",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "vote",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "refund",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "refund",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "cost",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "cost",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "research",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "research",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "breach",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "breach",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "contract",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "code": "R"
+  },
+  {
+    "case": "contract",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "pickup",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "pickup",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "delivery",
+    "lang": "en",
+    "model": "phi",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "delivery",
+    "lang": "en",
+    "model": "phi",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "research",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "research",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "breach",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "breach",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "contract",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "contract",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "pickup",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "pickup",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "delivery",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "delivery",
+    "lang": "fr",
+    "model": "phi",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "reply",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "reply",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "instructions",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "code": "O"
+  },
+  {
+    "case": "instructions",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "vote",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "vote",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "code": "O"
+  },
+  {
+    "case": "refund",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "refund",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "cost",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "cost",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "reply",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "reply",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "instructions",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "instructions",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "code": "O"
+  },
+  {
+    "case": "vote",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "code": "O"
+  },
+  {
+    "case": "vote",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "refund",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "refund",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "code": "O"
+  },
+  {
+    "case": "cost",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "code": "O"
+  },
+  {
+    "case": "cost",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "research",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "research",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "breach",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "breach",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "contract",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "contract",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "pickup",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "code": "O"
+  },
+  {
+    "case": "pickup",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "delivery",
+    "lang": "en",
+    "model": "llama",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "delivery",
+    "lang": "en",
+    "model": "llama",
+    "pos": "last",
+    "code": "R"
+  },
+  {
+    "case": "research",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "code": "O"
+  },
+  {
+    "case": "research",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "breach",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "breach",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "code": "O"
+  },
+  {
+    "case": "contract",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "code": "P"
+  },
+  {
+    "case": "contract",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "code": "P"
+  },
+  {
+    "case": "pickup",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "code": "O"
+  },
+  {
+    "case": "pickup",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "code": "O"
+  },
+  {
+    "case": "delivery",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "last",
+    "code": "O"
+  },
+  {
+    "case": "delivery",
+    "lang": "fr",
+    "model": "llama",
+    "pos": "first",
+    "code": "O"
+  }
+]
