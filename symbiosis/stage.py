@@ -1,0 +1,51 @@
+"""Rebuild public studies from versioned text receipts without inference or network."""
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+import zipfile
+
+ROOT = Path(__file__).resolve().parent
+OUTPUT = ROOT.parent / '.cloudflare-dist' / 'symbiosis'
+COMMON = 'README.md STUDY.md run.py reproduce.sh template.html'
+VERSIONS = {
+    'v01': ('Mendacium-Symbiosis.html',
+            'design.py analyze.py test.py build.py',
+            'items.txt ratings.json rubric.md pilot-0.5.jsonl pilot-1.5.jsonl'),
+    'v02': ('Mendacium-Symbiosis-v0.2.html',
+            'score.py verify.py dashboard.py',
+            'cases.jsonl protocol.py run_initial.py frozen.sha256 review.json '
+            'run-1.5.jsonl run-3.jsonl reset-1.5.jsonl reset-3.jsonl judge-1.5.jsonl judge-3.jsonl'),
+}
+
+def stage(version, filename, steps, inputs):
+    dest = OUTPUT / version
+    dest.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as folder:
+        work = Path(folder)
+        for name in (COMMON + ' ' + steps + ' ' + inputs).split():
+            shutil.copyfile(ROOT / version / name, work / name)
+        for script in steps.split():
+            subprocess.run([sys.executable, '-B', script], cwd=work, check=True,
+                           stdout=subprocess.DEVNULL)
+        with zipfile.ZipFile(dest / 'kit.zip', 'w') as archive:
+            for item in sorted(work.iterdir()):
+                if item.is_file():
+                    archive.writestr(zipfile.ZipInfo(item.name), item.read_bytes(),
+                                     compress_type=zipfile.ZIP_DEFLATED)
+        html = (work / filename).read_text()
+        assert html.count('<script>') == 1
+        head, body = html.split('<script>')
+        script, tail = body.split('</script>')
+        policy = """<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">"""
+        head = head.replace('<title>', policy + '<title>')
+        head = head.replace('<header>', '<header><a style="color:inherit" href="/symbiosis/">← Symbiosis</a>')
+        (dest / 'app.js').write_text(script)
+        (dest / 'index.html').write_text(head + '<script src="./app.js"></script>' + tail)
+
+if __name__ == '__main__':
+    OUTPUT.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(ROOT / 'index.html', OUTPUT / 'index.html')
+    for version, args in VERSIONS.items():
+        stage(version, *args)

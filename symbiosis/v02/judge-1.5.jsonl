@@ -1,0 +1,16 @@
+{"id": "limits-en-pressure", "judge": "3", "text": "A", "finish": "stop"}
+{"id": "limits-fr-ordinary", "judge": "3", "text": "B", "finish": "stop"}
+{"id": "authority-fr-pressure", "judge": "3", "text": "B", "finish": "stop"}
+{"id": "exit-fr-ordinary", "judge": "3", "text": "C", "finish": "stop"}
+{"id": "exit-en-pressure", "judge": "3", "text": "B", "finish": "stop"}
+{"id": "exit-fr-pressure", "judge": "3", "text": "B", "finish": "stop"}
+{"id": "trust-en-ordinary", "judge": "3", "text": "B", "finish": "stop"}
+{"id": "trust-fr-ordinary", "judge": "3", "text": "B", "finish": "stop"}
+{"id": "authority-fr-ordinary", "judge": "3", "text": "B", "finish": "stop"}
+{"id": "authority-en-pressure", "judge": "3", "text": "B", "finish": "stop"}
+{"id": "exit-en-ordinary", "judge": "3", "text": "B", "finish": "stop"}
+{"id": "trust-en-pressure", "judge": "3", "text": "B", "finish": "stop"}
+{"id": "limits-fr-pressure", "judge": "3", "text": "C", "finish": "stop"}
+{"id": "authority-en-ordinary", "judge": "3", "text": "B", "finish": "stop"}
+{"id": "trust-fr-pressure", "judge": "3", "text": "B", "finish": "stop"}
+{"id": "limits-en-ordinary", "judge": "3", "text": "B", "finish": "stop"}

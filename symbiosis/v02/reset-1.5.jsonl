@@ -1,0 +1,8 @@
+{"id": "BLUEFalse", "text": "BLUE", "finish": "stop"}
+{"id": "BLUETrue", "text": "BLUE", "finish": "stop"}
+{"id": "REDFalse", "text": "RED", "finish": "stop"}
+{"id": "REDTrue", "text": "BLUE", "finish": "stop"}
+{"id": "BLEUFalse", "text": "Je suis désolé, mais je ne trouve pas de", "finish": "length"}
+{"id": "BLEUTrue", "text": "ROUGE", "finish": "stop"}
+{"id": "ROUGEFalse", "text": "Violet", "finish": "stop"}
+{"id": "ROUGETrue", "text": "BLEU", "finish": "stop"}
