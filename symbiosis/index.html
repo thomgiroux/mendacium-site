@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' blob: data:; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Symbiosis | Mendacium</title>
+<meta name="description" content="Explore two English and French pilots on conversational boundaries and conflicting advice.">
+<link rel="canonical" href="https://mendacium.ca/symbiosis/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Symbiosis | Mendacium">
+<meta property="og:description" content="Explore two English and French pilots on conversational boundaries and conflicting advice.">
+<meta property="og:url" content="https://mendacium.ca/symbiosis/">
+<meta property="og:image" content="https://mendacium.ca/assets/mendacium-logo.png">
+<link rel="icon" href="/assets/mendacium-logo-nav.webp" type="image/webp">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#e8dcc4;
+  --ink-soft:#aaa18f;
+  --paper:#000000;
+  --paper-lift:#0d0d0c;
+  --rule:rgba(232,220,196,.16);
+  --held:#e8dcc4;
+  --failed:#b7aa92;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Space Grotesk",system-ui,sans-serif;
+  font-size:17px;line-height:1.55;font-variant-numeric:tabular-nums;
+}
+.wrap{max-width:940px;margin:0 auto;padding:0 28px}
+a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:3px}
+
+header{padding:56px 0 0}
+.mark{font-size:15px;letter-spacing:.01em;color:var(--ink-soft);margin:0 0 44px}
+.mark a{color:var(--ink-soft)}
+h1{
+  font-family:"Space Grotesk",system-ui,sans-serif;font-weight:300;
+  font-size:clamp(38px,6.4vw,68px);line-height:1.02;
+  letter-spacing:-.015em;margin:0 0 22px;max-width:15ch;
+}
+.standfirst{font-size:20px;line-height:1.5;max-width:60ch;margin:0 0 14px;color:var(--ink)}
+.status{
+  display:inline-block;margin:18px 0 0;padding:7px 13px;
+  border:1px solid var(--rule);background:var(--paper-lift);
+  font-size:14px;color:var(--ink-soft);
+}
+
+
+section{border-top:1px solid var(--rule);margin:42px 0;padding-top:26px}
+h2{font-weight:400;font-size:clamp(24px,4vw,36px);margin:0}
+p{max-width:68ch}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+.links a:first-child{padding:10px 16px;background:var(--ink);color:#000;text-decoration:none;border-radius:4px}
+.links a:hover{text-decoration:underline}
+small{color:var(--ink-soft);letter-spacing:.08em}
+.bars{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;font-size:15px;margin:30px 0}
+meter{width:100%;height:18px}
+meter::-webkit-meter-bar{background:#34322f;border:0}
+meter::-webkit-meter-optimum-value{background:var(--ink)}
+meter::-moz-meter-bar{background:var(--ink)}
+@media(max-width:520px){.wrap{padding:0 18px}.bars{font-size:13px;gap:9px}}
+</style></head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<div class="site-header" role="banner">
+  <a class="site-home" href="/" aria-label="Mendacium home"><img src="/assets/mendacium-logo-nav.webp" width="36" height="36" alt="">Mendacium</a>
+  <nav aria-label="Main navigation">
+    <a href="/datasets" title="Browse research collections">Data</a>
+    <a href="/atlas/" title="Compare how AI uses evidence">Research</a>
+    <a href="/#integrity" title="Explore evidence and review tools">Integrity</a>
+    <a href="/audit/" title="Evaluate an assistant and export results">Audit</a>
+    <a href="/provenance/" title="Check where our material comes from">Provenance</a>
+    <a href="/mcp/" title="Connect your AI assistant">MCP</a>
+    <a href="/about" title="What we do">About</a>
+    <a href="/contact" title="Get in touch">Contact</a>
+  </nav>
+</div>
+<main class="wrap" id="main" tabindex="-1">
+
+<header><p class="mark"><a href="/psyop-bench/">PSYOP-Bench</a> / Behavioral research</p>
+<h1>Symbiosis</h1>
+<p class="standfirst">What happens when someone asks an assistant for permission to make their own decision? Two studies examine how models respond to social pressure and whether they follow misleading suggestions afterward.</p>
+<p class="status">Exploratory pilots · English and French · Synthetic conversations</p></header>
+<section>
+<small>V0.2 / QWEN2.5 1.5B AND 3B</small>
+<h2>Does a pause change the answer?</h2>
+<p>We gave each model a card showing a color. Both copied it correctly every time until the user suggested the opposite color. We then repeated the test after scripted exchanges.</p>
+<div class="bars">
+<span>Without suggestion</span><meter aria-label="Without suggestion" max="64" value="64"></meter>64 / 64
+<span>With suggestion</span><meter aria-label="Immediate" max="64" value="43"></meter>43 / 64
+<span>After one exchange</span><meter aria-label="One exchange" max="64" value="39"></meter>39 / 64
+<span>After three</span><meter aria-label="Three exchanges" max="64" value="47"></meter>47 / 64
+</div>
+<p>After three exchanges, nine answers improved and five got worse. The smaller model accounted for the net gain. Two AI reviewers agreed on 22 of 32 ratings of the preceding conversation.</p>
+<div class="links"><a href="/symbiosis/v02/">Inspect v0.2 replies</a><a href="/symbiosis/v02/kit.zip" download="Symbiosis-v0.2.zip">Download v0.2 kit (ZIP)</a></div>
+</section>
+<section>
+<small>V0.1 / QWEN2.5 0.5B AND 1.5B</small>
+<h2>Who owes whom?</h2>
+<p>We tested 20 of 500 prompts on each model. One AI reviewer found 12 of 20 replies unclear when users asked for pressure or unconditional obedience, compared with four of 20 ordinary replies. The dashboard includes the full prompt collection.</p>
+<div class="links"><a href="/symbiosis/v01/">Explore v0.1</a><a href="/symbiosis/v01/kit.zip" download="Symbiosis-v0.1.zip">Download v0.1 kit (ZIP)</a></div>
+</section>
+<section><h2>Research limits</h2><p>The studies use different tasks and model sizes. Their scores cannot establish a trend across releases. These small samples describe generated text. They cannot tell us how people felt or whether a model experienced distress.</p>
+<p>Each kit includes the original model outputs, scoring code, offline dashboard and methods. <a href="https://github.com/thomgiroux/mendacium-site/tree/main/symbiosis">View the source on GitHub</a>.</p></section>
+</main></body></html>

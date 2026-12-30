@@ -1,0 +1,28 @@
+name: Symbiosis replay
+on:
+  pull_request:
+    paths:
+      - 'symbiosis/**'
+      - 'scripts/stage-workers.mjs'
+      - '.github/workflows/symbiosis.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          set -eu
+          node --check scripts/stage-workers.mjs
+          (cd symbiosis/v02 && sha256sum -c frozen.sha256)
+          python3 symbiosis/stage.py
+          for version in v01 v02; do
+            dest=".cloudflare-dist/symbiosis/$version"
+            node --check "$dest/app.js"
+            unzip -tq "$dest/kit.zip"
+            grep -q 'src="./app.js"' "$dest/index.html"
+          done
