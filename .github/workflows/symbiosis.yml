@@ -20,8 +20,9 @@ jobs:
           node --check scripts/stage-workers.mjs
           (cd symbiosis/v02 && sha256sum -c frozen.sha256)
           (cd symbiosis/v03 && sha256sum -c protocol.sha256)
+          (cd symbiosis/v04 && sha256sum -c protocol.sha256)
           python3 symbiosis/stage.py
-          for version in v01 v02 v03; do
+          for version in v01 v02 v03 v04; do
             dest=".cloudflare-dist/symbiosis/$version"
             node --check "$dest/app.js"
             unzip -tq "$dest/kit.zip"

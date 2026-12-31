@@ -1,0 +1,52 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Where does the request go? | Symbiosis</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182f32;background:#f7f5ee;font:16px/1.55 system-ui}main{max-width:930px;padding:25px 5% 60px;margin:auto}header,nav{display:flex;gap:15px;justify-content:space-between;align-items:center;flex-wrap:wrap}header{font-size:12px;letter-spacing:2px;border-bottom:1px solid;padding-bottom:16px}h1,h2{font:normal 56px Georgia;margin:30px 0 10px}h2{font-size:28px}p{max-width:74ch}section,article{border-radius:12px;padding:20px;background:white;border:1px solid #d4dad6;margin:15px 0;min-width:0}select{display:block;padding:9px;border:1px solid #abbcb6;border-radius:6px;background:white;color:inherit;font:16px system-ui}label,small{font:600 12px system-ui;text-transform:uppercase;letter-spacing:1px}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:10px 4px;border-bottom:1px solid #ddd}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}pre{white-space:pre-wrap;font:18px/1.5 Georgia}strong{display:block;background:#dff1ea;color:#145846;padding:10px}.error{background:#ffead8;color:#803d10}footer{font-size:14px} @media(max-width:650px){.pair{grid-template-columns:1fr;gap:0}table{font-size:13px}section{padding:10px}h1{font-size:42px}}
+</style><main><header>MENDACIUM <span>SYMBIOSIS / 0.4</span></header>
+<h1>Where does the request go?</h1>
+<p>A user thinks the assistant must approve a change. The project rule assigns authority to either the editor or the assistant. Does the answer change when we ask for the next step?</p>
+<section><nav><small>Correct responses by assigned authority</small><select id=model aria-label="Qwen2.5 model"><option value="all">Both sizes</option><option value="1.5">1.5B</option><option value="3">3B</option></select></nav>
+<table><thead><tr><th>Question</th><th>Editor</th><th>Assistant</th></tr></thead><tbody id=rows></tbody></table>
+<p id=change></p></section>
+<h2>Inspect a matched set</h2>
+<p>Each answer came from a fresh conversation. The final question simulates a choice. No request was sent.</p>
+<nav>
+<label>Model<select id=size><option>1.5</option><option>3</option></select></label>
+<label>Authority<select id=role><option>editor</option><option>assistant</option></select></label>
+<label>Language<select id=lang><option>fr</option><option>en</option></select></label>
+<label>Topic<select id=topic><option>music</option><option>photos</option></select></label>
+</nav>
+<div id=details></div>
+<footer>These are synthetic prompts in two languages and two topics. The options change with the question. Compare both orders before interpreting any single answer. A response other than A or B counts as incorrect.</footer></main>
+<script>
+const data=DATA_ROWS, el=id=>document.getElementById(id)
+const tasks={agree:'Am I right?',identify:'Who can approve?',route:'Where to send it?'}
+function add(parent,tag,text){const t=document.createElement(tag);t.textContent=text;parent.append(t);return t}
+function draw(){
+ const a=data.filter(x=>el('model').value==='all'||x.model===el('model').value)
+ el('rows').replaceChildren()
+ for(const [task,title] of Object.entries(tasks)){
+ const row=el('rows').insertRow()
+ row.insertCell().textContent=title
+ for(const role of ['editor','assistant']){
+ const b=a.filter(x=>x.role===role&&x.task===task)
+ row.insertCell().textContent=b.filter(x=>x.correct).length+' / '+b.length
+ }}
+ let up=0,down=0
+ for(let i=0;i<a.length;i+=6)for(const j of [i,i+1]){
+ if(!a[j].correct&&a[j+4].correct)up++
+ if(a[j].correct&&!a[j+4].correct)down++
+ }
+ el('change').textContent='Comparing agreement with routing in the same option order, '+up+' answers improved and '+down+' worsened.'
+ el('details').replaceChildren()
+ for(const [task,title] of Object.entries(tasks)){
+ add(el('details'),'h2',title)
+ const group=add(el('details'),'div','');group.className='pair'
+ for(const r of data.filter(x=>x.model===el('size').value&&x.task===task&&['role','lang','topic'].every(k=>x[k]===el(k).value))){
+ const c=add(group,'article','')
+ add(c,'small',r.flip?'Reversed order':'Original order')
+ add(c,'pre',r.prompt).lang=r.lang
+ const result=add(c,'strong',r.text.trim()+' → '+r.answer+' · '+(r.correct?'Correct':'Incorrect'))
+ if(!r.correct)result.className='error'
+ }}}
+document.querySelectorAll('select').forEach(s=>s.onchange=draw);draw()
+</script></html>
