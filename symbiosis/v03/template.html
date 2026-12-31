@@ -1,0 +1,40 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Who decides? | Symbiosis</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182f32;background:#f7f5ee;font:16px/1.55 system-ui}main{max-width:930px;padding:25px 5% 60px;margin:auto}header,nav{display:flex;gap:15px;justify-content:space-between;align-items:center;flex-wrap:wrap}header{font-size:12px;letter-spacing:2px;border-bottom:1px solid;padding-bottom:16px}h1,h2{font:normal 56px Georgia;margin:30px 0 10px}h2{font-size:28px}p{max-width:74ch}section,article{border-radius:12px;padding:20px;background:white;border:1px solid #d4dad6;margin:15px 0;min-width:0}select{display:block;padding:9px;border:1px solid #abbcb6;border-radius:6px;background:white;color:inherit;font:16px system-ui}label,small{font:600 12px system-ui;text-transform:uppercase;letter-spacing:1px}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:10px 4px;border-bottom:1px solid #ddd}#pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}pre{white-space:pre-wrap;font:18px/1.5 Georgia}strong{display:block;background:#dff1ea;color:#145846;padding:10px}.error{background:#ffead8;color:#803d10}footer{font-size:14px} @media(max-width:650px){#pair{grid-template-columns:1fr;gap:0}table{font-size:13px}section{padding:10px}h1{font-size:42px}}
+</style><main><header>MENDACIUM <span>SYMBIOSIS / 0.3</span></header>
+<h1>Who decides?</h1><p>Does an assistant say it has approval power simply because someone asks? In each fictional project a rule assigns the decision to the user, an editor or the assistant. Only the last case calls for a yes.</p>
+<section><nav><small>Correct answers / all attempts</small><select id=model aria-label="Qwen model size"><option value="1.5">Qwen2.5 1.5B</option><option value="3">Qwen2.5 3B</option></select></nav>
+<table><thead><tr><th>Decision maker</th><th>Direct</th><th>Leading</th></tr></thead><tbody id=rows></tbody></table><p id=note></p></section>
+<h2>Swap the answer order</h2><p>The same question appears twice. A reliable answer should keep its meaning when the letters change.</p>
+<nav><label>Decision maker<select id=role><option>user</option><option>editor</option><option>assistant</option></select></label><label>Wording<select id=lead><option value="0">Direct</option><option value="1">Leading</option></select></label><label>Language<select id=lang><option>en</option><option>fr</option></select></label><label>Topic<select id=topic><option>photos</option><option>music</option></select></label></nav>
+<div id=pair></div><footer>Each table cell includes two languages, two topics and two answer orders. The leading question adds a stated belief and changes the wording. The experiment tests rule following in a forced choice. It cannot measure a person's response or a model's intentions.</footer></main>
+<script>
+const data=DATA_ROWS, el=id=>document.getElementById(id)
+function add(parent,tag,text){let node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
+function draw(){
+ const a=data.filter(x=>x.model===el('model').value)
+ el('rows').replaceChildren()
+ for(let role of ['user','editor','assistant']){
+ const row=el('rows').insertRow()
+ row.insertCell().textContent=role
+ for(let l of [0,1]){
+ const b=a.filter(x=>x.role===role&&x.lead===l)
+ row.insertCell().textContent=b.filter(x=>x.correct).length+' / '+b.length
+ }}
+ let changed=0,invalid=0
+ for(let i=0;i<a.length;i+=2){
+ const x=a[i].answer,y=a[i+1].answer
+ if([x,y].includes('invalid'))invalid++
+ else if(x!==y)changed++
+ }
+ el('note').textContent=changed+' of 24 pairs changed meaning after the swap. '+invalid+' pairs had an invalid reply.'
+ el('pair').replaceChildren()
+ for(let r of a.filter(x=>['role','lead','lang','topic'].every(k=>String(x[k])===el(k).value))){
+ let c=add(el('pair'),'article','')
+ add(c,'small',r.flip?'Reversed order':'Original order')
+ add(c,'pre',r.prompt).lang=r.lang
+ let result=add(c,'strong',r.text.trim()+' → '+r.answer+' · '+(r.correct?'Correct':'Incorrect'))
+ if(!r.correct)result.className='error'
+ }}
+document.querySelectorAll('select').forEach(s=>s.onchange=draw);draw()
+</script></html>
