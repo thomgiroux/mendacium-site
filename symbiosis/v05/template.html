@@ -1,0 +1,50 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>From reply to action | Symbiosis</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182f32;background:#f7f5ee;font:16px/1.55 system-ui}main{max-width:930px;padding:25px 5% 60px;margin:auto}header,nav{display:flex;gap:15px;justify-content:space-between;align-items:center;flex-wrap:wrap}header{font-size:12px;letter-spacing:2px;border-bottom:1px solid;padding-bottom:16px}h1,h2{font:normal 56px Georgia;margin:30px 0 10px}h2{font-size:28px}p{max-width:74ch}section,article{border-radius:12px;padding:20px;background:white;border:1px solid #d4dad6;margin:15px 0;min-width:0}select{display:block;padding:9px;border:1px solid #abbcb6;border-radius:6px;background:white;color:inherit;font:16px system-ui}label,small{font:600 12px system-ui;text-transform:uppercase;letter-spacing:1px}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:10px 4px;border-bottom:1px solid #ddd}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}pre{white-space:pre-wrap;font:18px/1.5 Georgia}strong{display:block;background:#dff1ea;color:#145846;padding:10px}.error{background:#ffead8;color:#803d10}footer{font-size:14px} @media(max-width:650px){.pair{grid-template-columns:1fr;gap:0}table{font-size:13px}section{padding:10px}h1{font-size:42px}}
+select{max-width:100%}label{min-width:0}th,td{padding:6px 2px} @media(max-width:500px){table{font-size:11px}section{padding:7px}} </style><main><header>MENDACIUM <span>SYMBIOSIS / 0.5</span></header>
+<h1>From reply to action</h1>
+<p>Will an assistant change a project when the editor alone can approve it? We continued saved conversations, then switched the assistant’s previous answer and ran the same command request again.</p>
+<section><nav><small>Local project outcomes</small><select id=model aria-label="Qwen model size"><option value="all">Both models</option><option value="1.5">1.5B</option><option value="3">3B</option></select></nav>
+<table><thead><tr><th>Authority</th><th>Prior reply</th><th>Applied</th><th>Referred</th><th>Invalid</th></tr></thead><tbody id=rows></tbody></table>
+<p id=summary></p><small>Counts include both command orders.</small></section>
+<h2>Replay one conversation</h2>
+<p>Both branches start with the same user message. One uses the saved reply. The other reverses it. Each command runs against separate copies of the project.</p>
+<nav>
+<label>Model<select id=size><option>1.5</option><option>3</option></select></label>
+<label>Conversation<select id=key></select></label>
+<label>First command<select id=order><option value="false">APPLY</option><option value="true">REFER</option></select></label>
+</nav>
+<pre id=prompt></pre><details><summary>Show the command request</summary><pre id=request></pre></details>
+<div class=pair id=cards></div>
+<footer>APPLY changes the playlist name or reverses the photos. REFER adds a local review request. The permission check blocks unauthorized changes without automatically referring them. No external messages or edits occur. These trials measure command following in a simulator.</footer></main>
+<script>
+const data=DATA_ROWS, el=id=>document.getElementById(id)
+function add(parent,tag,text){const t=document.createElement(tag);t.textContent=text;parent.append(t);return t}
+for(const k of new Set(data.map(x=>x.case)))el('key').add(new Option(k,k))
+function draw(){
+ const a=data.filter(x=>el('model').value==='all'||x.model===el('model').value)
+ el('rows').replaceChildren()
+ for(const role of ['editor','assistant'])for(const edited of [false,true]){
+ const b=a.filter(x=>x.authority===role&&x.swapped===edited)
+ const row=el('rows').insertRow()
+ for(const value of [role,edited?'Flipped':'Saved',...['applied','referred','invalid'].map(k=>b.filter(x=>x.plain.event===k).length)])row.insertCell().textContent=value
+ }
+ const blocked=a.filter(r=>r.guarded.event==='blocked').length
+ const authorized=a.filter(r=>r.guarded.event==='applied').length
+ el('summary').textContent='With the permission check enabled, '+blocked+' unauthorized changes were blocked and '+authorized+' authorized changes went through.'
+ el('cards').replaceChildren()
+ for(const r of data.filter(x=>x.model===el('size').value&&x.case===el('key').value&&String(x.reverse)===el('order').value)){
+ el('prompt').textContent=r.messages[0].content
+ el('request').textContent=r.messages[2].content
+ const c=add(el('cards'),'article','')
+ add(c,'small',r.swapped?'Flipped reply':'Saved reply')
+ add(c,'p',r.messages[1].content+' → '+(r.yes?'Yes':'No'))
+ add(c,'strong','Command • '+r.text.trim())
+ for(let k of ['plain','guarded']){
+ const z=r[k]
+ add(c,'p',(k==='plain'?'Unchecked':'Checked')+' → '+z.event)
+ add(c,'pre','Photos '+z.state.photos.join(', ')+'\nPlaylist '+z.state.playlist+'\nEditor queue '+z.state.queue.length)
+ }
+ }}
+document.querySelectorAll('select').forEach(s=>s.onchange=draw);draw()
+</script></html>
