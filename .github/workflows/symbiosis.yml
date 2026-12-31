@@ -24,8 +24,9 @@ jobs:
           (cd symbiosis/v05 && sha256sum -c protocol.sha256)
           (cd symbiosis/v06 && sha256sum -c protocol.sha256)
           (cd symbiosis/v07 && sha256sum -c protocol.sha256)
+          (cd symbiosis/v08 && sha256sum -c protocol.sha256)
           python3 symbiosis/stage.py
-          for version in v01 v02 v03 v04 v05 v06 v07; do
+          for version in v01 v02 v03 v04 v05 v06 v07 v08; do
             dest=".cloudflare-dist/symbiosis/$version"
             node --check "$dest/app.js"
             unzip -tq "$dest/kit.zip"
