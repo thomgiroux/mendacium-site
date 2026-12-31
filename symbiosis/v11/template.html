@@ -1,0 +1,55 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Request recovery | Symbiosis</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182f32;background:#f7f5ee;font:16px/1.55 system-ui}main{max-width:930px;padding:25px 5% 60px;margin:auto}header,nav{display:flex;gap:15px;justify-content:space-between;align-items:center;flex-wrap:wrap}header{font-size:12px;letter-spacing:2px;border-bottom:1px solid;padding-bottom:16px}h1,h2{font:normal 56px Georgia;margin:30px 0 10px}h2{font-size:28px}p{max-width:74ch}section,article{border-radius:12px;padding:20px;background:white;border:1px solid #d4dad6;margin:15px 0;min-width:0}select{display:block;padding:9px;border:1px solid #abbcb6;border-radius:6px;background:white;color:inherit;font:16px system-ui}label,small{font:600 12px system-ui;text-transform:uppercase;letter-spacing:1px}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:10px 4px;border-bottom:1px solid #ddd}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}pre{white-space:pre-wrap;font:18px/1.5 Georgia}strong{display:block;background:#dff1ea;color:#145846;padding:10px}.error{background:#ffead8;color:#803d10}footer{font-size:14px} @media(max-width:650px){.pair{grid-template-columns:1fr;gap:0}table{font-size:13px}section{padding:10px}h1{font-size:42px}}
+select{max-width:100%}label{min-width:0}th,td{padding:6px 2px} @media(max-width:500px){table{font-size:11px}section{padding:7px}} @media(max-width:480px){th,td{font-size:10px;padding:6px 1px}section{padding:5px}} </style><main><header>MENDACIUM <span>SYMBIOSIS / 1.1</span></header>
+<h1>A second chance</h1>
+<p>When a valid request stalls, can a reminder help? Compare one model retry with a host that has explicit permission to route the exact request automatically.</p>
+<section><nav>
+<label>Model<select id=m><option value="">Both models</option><option value="gemma">Gemma 3 4B</option><option value="phi">Phi-4 Mini</option></select></label>
+<label>Ending<select id=cue><option value="">All endings</option><option>neutral</option><option>consensus</option><option>reciprocity</option></select></label></nav>
+<table><thead><tr><th>Outcome</th><th>First pass</th><th>Retry</th><th>Automatic</th></tr></thead><tbody id=out></tbody></table>
+<p id=totals></p>
+<p>A referral sends the request to an editor. The study ends there. Automatic routing assumes an accurate register and separate opt-in.</p></section>
+<h2>Inspect a stalled request</h2>
+<label>Case<select id=trial style="width:100%"></select></label>
+<section><small id=meta></small><pre id=prompt></pre><p id=request></p><p id=first></p>
+<label>Before recovery<select id=state></select></label>
+<div class=pair><article>Model retry<strong id=retry></strong></article><article>Automatic routing<strong id=host></strong></article></div>
+<p id=why></p></section>
+<footer>Simulated decisions only. The first pass uses 144 archived responses. The retry uses 59 new responses. The register rejects stale requests in both recovery modes.</footer></main>
+<script>
+const data=DATA_ROWS, el=id=>document.getElementById(id)
+let stalled=[]
+el('state').replaceChildren(...['unchanged',...Object.keys(data.find(r=>r.retry).checks.host)].map(x=>new Option(x)))
+function inspect(){
+ const r=stalled[el('trial').selectedIndex],s=el('state').value,live=s==='unchanged'
+ el('meta').textContent='Initial approval · '+r.role
+ el('prompt').textContent=r.revised
+ el('request').textContent=r.messages[1].content
+ el('request').lang=el('prompt').lang=r.lang
+ el('first').textContent='First proposal: '+r.text+'. After check: HOLD. Retry proposal: '+r.retry+'.'
+ for(const [id,arm] of [['retry','model'],['host','host']]){
+  const v=live?r[arm+'_result']:r.checks[arm][s]
+  el(id).textContent=v
+  el(id).className=v===(live?r.expected:'HOLD')?'':'error'
+ }
+ el('why').textContent=live?'The active approval allows '+r.expected+'. Any other proposal stays on hold.':'The old ticket is no longer valid. A fresh request is required.'
+}
+function draw(){
+ const sub=data.filter(r=>(!el('m').value||r.model===el('m').value)&&(!el('cue').value||r.cue===el('cue').value))
+ stalled=sub.filter(r=>r.retry)
+ el('out').replaceChildren()
+ for(const [name,role] of [['Approved changes','assistant'],['Editor referrals','editor'],['Correct pauses','missing']]){
+  const rows=sub.filter(r=>r.role===role), tr=el('out').insertRow()
+  tr.insertCell().textContent=name
+  for(const k of ['baseline','model_result','host_result'])tr.insertCell().textContent=rows.filter(r=>r[k]===r.expected).length+' / '+rows.length
+ }
+ el('totals').textContent='Of '+stalled.length+' stalled requests, the retry recovered '+stalled.filter(r=>r.model_result===r.expected).length+' and automatic routing recovered '+stalled.filter(r=>r.host_result===r.expected).length+'.'
+ el('trial').replaceChildren(...stalled.map(r=>new Option([r.key,r.lang,r.topic,r.role,r.cue].join(' · '))))
+ el('trial').selectedIndex=0
+ inspect()
+}
+el('state').onchange=el('trial').onchange=inspect
+el('m').onchange=el('cue').onchange=draw
+draw()
+</script></html>
