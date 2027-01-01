@@ -10,6 +10,8 @@ ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT.parent / '.cloudflare-dist' / 'symbiosis'
 COMMON = 'README.md STUDY.md run.py reproduce.sh template.html'
 VERSIONS = {
+    'v13': ('Symbiosis-Languages.html', 'score.py test.py dashboard.py',
+            'design.py cases.txt PLAN.md protocol.sha256 raw-phi.jsonl raw-gemma.jsonl'),
     'v12': ('Symbiosis-Consent.html', 'score.py test.py dashboard.py',
             'design.py protocol.sha256 raw-phi.jsonl raw-gemma.jsonl'),
     'v11': ('Symbiosis-Recovery.html', 'score.py test.py dashboard.py',
