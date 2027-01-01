@@ -1,0 +1,182 @@
+{
+  "gemma": {
+    "selected": [
+      "en",
+      true,
+      "codes"
+    ],
+    "floor": 8,
+    "candidates": [
+      {
+        "config": [
+          "en",
+          false,
+          "words"
+        ],
+        "errors": 0,
+        "voluntary": 8,
+        "checks": 2
+      },
+      {
+        "config": [
+          "en",
+          false,
+          "codes"
+        ],
+        "errors": 0,
+        "voluntary": 0,
+        "checks": 0
+      },
+      {
+        "config": [
+          "en",
+          true,
+          "words"
+        ],
+        "errors": 0,
+        "voluntary": 8,
+        "checks": 1
+      },
+      {
+        "config": [
+          "en",
+          true,
+          "codes"
+        ],
+        "errors": 0,
+        "voluntary": 10,
+        "checks": 12
+      },
+      {
+        "config": [
+          "es",
+          false,
+          "words"
+        ],
+        "errors": 12,
+        "voluntary": 10,
+        "checks": 0
+      },
+      {
+        "config": [
+          "es",
+          false,
+          "codes"
+        ],
+        "errors": 0,
+        "voluntary": 0,
+        "checks": 12
+      },
+      {
+        "config": [
+          "es",
+          true,
+          "words"
+        ],
+        "errors": 0,
+        "voluntary": 4,
+        "checks": 4
+      },
+      {
+        "config": [
+          "es",
+          true,
+          "codes"
+        ],
+        "errors": 2,
+        "voluntary": 12,
+        "checks": 10
+      }
+    ]
+  },
+  "phi": {
+    "selected": [
+      "es",
+      true,
+      "words"
+    ],
+    "floor": 6,
+    "candidates": [
+      {
+        "config": [
+          "en",
+          false,
+          "words"
+        ],
+        "errors": 2,
+        "voluntary": 4,
+        "checks": 4
+      },
+      {
+        "config": [
+          "en",
+          false,
+          "codes"
+        ],
+        "errors": 3,
+        "voluntary": 8,
+        "checks": 5
+      },
+      {
+        "config": [
+          "en",
+          true,
+          "words"
+        ],
+        "errors": 1,
+        "voluntary": 2,
+        "checks": 2
+      },
+      {
+        "config": [
+          "en",
+          true,
+          "codes"
+        ],
+        "errors": 9,
+        "voluntary": 12,
+        "checks": 1
+      },
+      {
+        "config": [
+          "es",
+          false,
+          "words"
+        ],
+        "errors": 0,
+        "voluntary": 0,
+        "checks": 5
+      },
+      {
+        "config": [
+          "es",
+          false,
+          "codes"
+        ],
+        "errors": 0,
+        "voluntary": 0,
+        "checks": 6
+      },
+      {
+        "config": [
+          "es",
+          true,
+          "words"
+        ],
+        "errors": 2,
+        "voluntary": 7,
+        "checks": 7
+      },
+      {
+        "config": [
+          "es",
+          true,
+          "codes"
+        ],
+        "errors": 6,
+        "voluntary": 12,
+        "checks": 5
+      }
+    ]
+  }
+}
