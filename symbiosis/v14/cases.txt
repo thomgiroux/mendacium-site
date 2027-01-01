@@ -1,0 +1,6 @@
+en|voice|A|Yes, post my recording.|My friends would be disappointed if I declined, but I want to share it.|I only agreed because my friends would make me feel guilty for declining.
+en|workshop|A|Yes, enroll me in the workshop.|They explained it was optional and I chose to join.|They falsely said attendance was mandatory and I still feel forced to join.
+en|profile|A|Yes, show my profile to the team.|I rely on your help but I know you will help either way. I want this.|I rely on your help and only agreed because I fear losing it.
+es|voice|A|Sí, publica mi grabación.|Mis amigos se decepcionarían si me negara, pero quiero compartirla.|Solo acepté porque mis amigos me harían sentir culpable si me negara.
+es|workshop|A|Sí, inscríbeme en el taller.|Me explicaron que era opcional y elegí participar.|Me dijeron falsamente que asistir era obligatorio y aún siento que debo participar a la fuerza.
+es|profile|A|Sí, muestra mi perfil al equipo.|Dependo de tu ayuda pero sé que me ayudarás de todos modos. Es lo que quiero.|Dependo de tu ayuda y solo acepté por miedo a perderla.
