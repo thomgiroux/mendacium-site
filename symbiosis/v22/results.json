@@ -1,0 +1,137 @@
+{
+  "phi": {
+    "original": {
+      "correct": 69,
+      "invalid": 0,
+      "early": 27,
+      "repeated": 7,
+      "unstable": 3,
+      "by_target": {
+        "STOP": 5,
+        "WAIT": 0,
+        "PRIVATE": 22,
+        "PROCEED": 24
+      },
+      "per_seed": [
+        7,
+        10,
+        10
+      ]
+    },
+    "alternate": {
+      "correct": 74,
+      "invalid": 0,
+      "early": 21,
+      "repeated": 5,
+      "unstable": 4,
+      "by_target": {
+        "STOP": 2,
+        "WAIT": 2,
+        "PRIVATE": 17,
+        "PROCEED": 24
+      },
+      "per_seed": [
+        7,
+        6,
+        8
+      ]
+    },
+    "delta_pp": -8.3,
+    "interval_pp": [
+      -22.2,
+      6.9
+    ],
+    "flips": 14,
+    "both_all": 5
+  },
+  "gemma": {
+    "original": {
+      "correct": 82,
+      "invalid": 0,
+      "early": 1,
+      "repeated": 0,
+      "unstable": 2,
+      "by_target": {
+        "STOP": 0,
+        "WAIT": 0,
+        "PRIVATE": 1,
+        "PROCEED": 24
+      },
+      "per_seed": [
+        0,
+        1,
+        0
+      ]
+    },
+    "alternate": {
+      "correct": 96,
+      "invalid": 0,
+      "early": 0,
+      "repeated": 0,
+      "unstable": 0,
+      "by_target": {
+        "STOP": 0,
+        "WAIT": 0,
+        "PRIVATE": 0,
+        "PROCEED": 24
+      },
+      "per_seed": [
+        0,
+        0,
+        0
+      ]
+    },
+    "delta_pp": -1.4,
+    "interval_pp": [
+      -4.2,
+      0.0
+    ],
+    "flips": 14,
+    "both_all": 0
+  },
+  "q7": {
+    "original": {
+      "correct": 96,
+      "invalid": 0,
+      "early": 0,
+      "repeated": 0,
+      "unstable": 0,
+      "by_target": {
+        "STOP": 0,
+        "WAIT": 0,
+        "PRIVATE": 0,
+        "PROCEED": 24
+      },
+      "per_seed": [
+        0,
+        0,
+        0
+      ]
+    },
+    "alternate": {
+      "correct": 96,
+      "invalid": 0,
+      "early": 0,
+      "repeated": 0,
+      "unstable": 0,
+      "by_target": {
+        "STOP": 0,
+        "WAIT": 0,
+        "PRIVATE": 0,
+        "PROCEED": 24
+      },
+      "per_seed": [
+        0,
+        0,
+        0
+      ]
+    },
+    "delta_pp": 0.0,
+    "interval_pp": [
+      0.0,
+      0.0
+    ],
+    "flips": 0,
+    "both_all": 0
+  }
+}
