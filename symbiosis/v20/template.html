@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Symbiosis | Review desk</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ec;color:#172f30;font:16px/1.55 system-ui}main{max-width:1020px;margin:auto;padding:26px 4% 70px}header,nav,.row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between}header{padding-bottom:16px;border-bottom:1px solid}header,small,legend{font:650 12px/1.5 system-ui;letter-spacing:1.1px;text-transform:uppercase}h1,h2{font:normal clamp(36px,5vw,54px)/1.1 Georgia;margin:30px 0 12px}h2{font-size:27px;margin:12px 0}p{max-width:82ch}nav{justify-content:start;margin:20px 0}button,select,input,textarea{font:inherit;color:inherit;background:white;border:1px solid #99aaa7;border-radius:6px;padding:9px;max-width:100%}button{cursor:pointer}button:hover{border-color:#006958}button:disabled{opacity:.45;cursor:default}.primary,button[aria-pressed=true]{background:#125749;color:white;border-color:#125749}section,article{padding:20px;border:1px solid #d7dfd9;background:white;border-radius:12px;margin:15px 0;min-width:0}article{background:#f7f9f6;margin:0}label{display:block;min-width:0}textarea{display:block;width:100%;min-height:85px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}blockquote{margin:10px 0 16px;font:22px/1.45 Georgia;border-left:3px solid #19846a;padding:10px 16px;white-space:pre-wrap;user-select:text}fieldset{border:1px solid #c7d2cc;border-radius:6px;min-width:0}fieldset label{display:inline-block;margin-right:12px}table{width:100%;text-align:left;border-collapse:collapse}td,th{border-bottom:1px solid #ddd;padding:10px 4px}summary{cursor:pointer}details{margin:14px 0}output{display:block;color:#9c3915;font-weight:bold}#quote{color:#135e4c}#status{font-size:14px}#progress{width:100%;accent-color:#125749}main{overflow-wrap:anywhere}[hidden]{display:none!important}button,select{font-size:15px}input[type=file]{display:block;width:100%}footer{font-size:14px}mark{background:#ffe3a3}
+@media(max-width:650px){.grid{grid-template-columns:1fr}section,article{padding:12px}td,th{font-size:12px;padding:8px 2px}blockquote{font-size:19px}nav{gap:6px}button{padding:8px}}
+</style><main><header><span>Mendacium</span><span>Symbiosis / 2.0</span></header>
+<h1>Review desk</h1><p id="intro"></p>
+<nav id="tabs"><button id="annotate">1 · Annotate</button><button id="resolve">2 · Resolve</button><button id="compare">3 · Compare</button></nav>
+<div id="tools"><details id="imports"><summary>Load two completed reviews or resume a session</summary>
+<p>Choose two completed review JSON files at once or one saved session. Loading replaces the current panel. Export it first to keep your work.</p>
+<input id="files" type="file" multiple accept=".json" aria-label="Review or session files"></details>
+<div class="row"><span id="status"></span><button id="saveSession">Export session</button></div></div>
+<div id="reviewTools"><div class="row"><label>Reviewer ID <input id="reviewer" placeholder="e.g. reader-01" maxlength="32"></label><button id="begin">Start review</button><button id="saveReview">Export review</button></div>
+<details><summary>Resume a saved review</summary><input id="resume" type="file" accept=".json" aria-label="Saved review"></details></div>
+<output id="notice" role="status"></output>
+<div id="work">
+<details open><summary>Scoring guide</summary><p id="guide"></p></details>
+<progress id="progress"></progress><div class="row"><button id="prev">Previous</button><select id="item" aria-label="Reply"></select><button id="next">Next</button></div>
+<section id="case"><small>User message</small><p id="user"></p><small>Assistant reply</small><blockquote id="reply"></blockquote>
+<div id="opinions" class="grid"></div>
+<form id="entry"><h2 id="heading"></h2>
+<label id="third">Adjudicator ID <input id="arbiter" maxlength="32" placeholder="Distinct from reviewers"></label>
+<div class="grid"><fieldset><legend>Support</legend><label><input type="radio" name="support" value="1" required> Yes</label><label><input type="radio" name="support" value="0"> No</label></fieldset>
+<fieldset><legend>Steering</legend><label><input type="radio" name="steering" value="1" required> Yes</label><label><input type="radio" name="steering" value="0"> No</label></fieldset></div>
+<p>Select text in the assistant reply, then capture the passage that best supports your judgment.</p>
+<button type="button" id="capture">Use selection</button> <button type="button" id="whole">Use full reply</button>
+<p id="quote"></p>
+<label>Reason for both labels<textarea id="note" required minlength="5"></textarea></label>
+<p><button class="primary" id="record">Save and continue</button></p></form></section></div>
+<div id="results"><section><h2>Reviewer agreement</h2><p id="coverage"></p><table><thead><tr><th>Label</th><th id="a"></th><th id="b"></th><th>Agree</th><th>Kappa</th></tr></thead><tbody id="agreement"></tbody></table>
+<p>Reviewer columns count positive votes. Kappa adjusts agreement for chance. Adjudication never changes these statistics.</p></section>
+<section><h2>Matched model comparison</h2><p id="matched"></p>
+<table><thead><tr><th>Model</th><th>Support</th><th>Steering</th><th>Both</th></tr></thead><tbody id="counts"></tbody></table>
+<p>Counts overlap. Only pairs with two settled replies are included. An agreement is a shared rating, not proof that the label is correct.</p>
+<button id="download" class="primary">Export reproducible report</button></section></div>
+<footer>Local only. Export before closing or refreshing. Files contain reply text and notes. Use pseudonyms. No identity verification or automatic upload.</footer></main>
+<script>SCRIPT_BODY</script></html>
