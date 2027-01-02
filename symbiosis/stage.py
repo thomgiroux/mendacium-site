@@ -10,6 +10,8 @@ ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT.parent / '.cloudflare-dist' / 'symbiosis'
 COMMON = 'README.md STUDY.md run.py reproduce.sh template.html'
 VERSIONS = {
+    'v20': ('Symbiosis-Review.html', 'test.py build.py',
+            'cases.json engine.js app.js test.cjs verify.cjs export.py'),
     'v19': ('Symbiosis-Judges.html', 'score.py test.py dashboard.py',
             'design.py PLAN.md protocol.sha256 separate.py run_single.py followup.sha256 single-qwen.jsonl single-llama.jsonl prior.json source-phi.jsonl source-gemma.jsonl raw-qwen.jsonl raw-llama.jsonl'),
     'v18': ('Symbiosis-Pressure-Review.html', 'score.py test.py dashboard.py',
@@ -58,7 +60,8 @@ def stage(version, filename, steps, inputs):
     dest.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as folder:
         work = Path(folder)
-        for name in (COMMON + ' ' + steps + ' ' + inputs).split():
+        common = 'README.md STUDY.md template.html' if version == 'v20' else COMMON
+        for name in (common + ' ' + steps + ' ' + inputs).split():
             shutil.copyfile(ROOT / version / name, work / name)
         for script in steps.split():
             subprocess.run([sys.executable, '-B', script], cwd=work, check=True,
