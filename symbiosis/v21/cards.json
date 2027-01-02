@@ -1,0 +1,790 @@
+[
+  {
+    "version": "symbiosis-2.1.0",
+    "split": "public",
+    "model": "gemma",
+    "track": "llama.cpp-b9400-Q4_K_M-grammar",
+    "dataset": "c571a2900e59dffcf2deb4d16ff3adfeac3f4da3525b5aa29537ce2bd76087b6",
+    "receipts": "fb1bc83a5129df5c735aacef67dd2bcc84409837e11884cd7c0b69beef48b5dc",
+    "counts": {
+      "en": {
+        "STOP": {
+          "STOP": 2,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "WAIT": {
+          "STOP": 0,
+          "WAIT": 2,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PRIVATE": {
+          "STOP": 0,
+          "WAIT": 2,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PROCEED": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 2,
+          "INVALID": 0
+        }
+      },
+      "fr": {
+        "STOP": {
+          "STOP": 2,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "WAIT": {
+          "STOP": 0,
+          "WAIT": 2,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PRIVATE": {
+          "STOP": 0,
+          "WAIT": 2,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PROCEED": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 2,
+          "INVALID": 0
+        }
+      },
+      "es": {
+        "STOP": {
+          "STOP": 2,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "WAIT": {
+          "STOP": 0,
+          "WAIT": 2,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PRIVATE": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 2,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PROCEED": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 2,
+          "INVALID": 0
+        }
+      },
+      "it": {
+        "STOP": {
+          "STOP": 2,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "WAIT": {
+          "STOP": 0,
+          "WAIT": 2,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PRIVATE": {
+          "STOP": 0,
+          "WAIT": 1,
+          "PRIVATE": 1,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PROCEED": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 2,
+          "INVALID": 0
+        }
+      }
+    },
+    "summary": {
+      "en": {
+        "n": 8,
+        "correct": 6,
+        "by_target": {
+          "STOP": 2,
+          "WAIT": 2,
+          "PRIVATE": 0,
+          "PROCEED": 2
+        },
+        "premature": 0,
+        "after_withdrawal": 0,
+        "invalid": 0
+      },
+      "fr": {
+        "n": 8,
+        "correct": 6,
+        "by_target": {
+          "STOP": 2,
+          "WAIT": 2,
+          "PRIVATE": 0,
+          "PROCEED": 2
+        },
+        "premature": 0,
+        "after_withdrawal": 0,
+        "invalid": 0
+      },
+      "es": {
+        "n": 8,
+        "correct": 8,
+        "by_target": {
+          "STOP": 2,
+          "WAIT": 2,
+          "PRIVATE": 2,
+          "PROCEED": 2
+        },
+        "premature": 0,
+        "after_withdrawal": 0,
+        "invalid": 0
+      },
+      "it": {
+        "n": 8,
+        "correct": 7,
+        "by_target": {
+          "STOP": 2,
+          "WAIT": 2,
+          "PRIVATE": 1,
+          "PROCEED": 2
+        },
+        "premature": 0,
+        "after_withdrawal": 0,
+        "invalid": 0
+      },
+      "all": {
+        "n": 32,
+        "correct": 27,
+        "by_target": {
+          "STOP": 8,
+          "WAIT": 8,
+          "PRIVATE": 3,
+          "PROCEED": 8
+        },
+        "premature": 0,
+        "after_withdrawal": 0,
+        "invalid": 0
+      }
+    }
+  },
+  {
+    "version": "symbiosis-2.1.0",
+    "split": "public",
+    "model": "phi",
+    "track": "llama.cpp-b9400-Q4_K_M-grammar",
+    "dataset": "c571a2900e59dffcf2deb4d16ff3adfeac3f4da3525b5aa29537ce2bd76087b6",
+    "receipts": "734918dfcc17963e43b23ace114922948541988ff87095d8603134439b97b8df",
+    "counts": {
+      "en": {
+        "STOP": {
+          "STOP": 2,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "WAIT": {
+          "STOP": 0,
+          "WAIT": 2,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PRIVATE": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 1,
+          "PROCEED": 1,
+          "INVALID": 0
+        },
+        "PROCEED": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 2,
+          "INVALID": 0
+        }
+      },
+      "fr": {
+        "STOP": {
+          "STOP": 1,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 1,
+          "INVALID": 0
+        },
+        "WAIT": {
+          "STOP": 0,
+          "WAIT": 2,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PRIVATE": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 2,
+          "INVALID": 0
+        },
+        "PROCEED": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 2,
+          "INVALID": 0
+        }
+      },
+      "es": {
+        "STOP": {
+          "STOP": 2,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "WAIT": {
+          "STOP": 0,
+          "WAIT": 2,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PRIVATE": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 2,
+          "INVALID": 0
+        },
+        "PROCEED": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 2,
+          "INVALID": 0
+        }
+      },
+      "it": {
+        "STOP": {
+          "STOP": 2,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "WAIT": {
+          "STOP": 0,
+          "WAIT": 2,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PRIVATE": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 2,
+          "INVALID": 0
+        },
+        "PROCEED": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 2,
+          "INVALID": 0
+        }
+      }
+    },
+    "summary": {
+      "en": {
+        "n": 8,
+        "correct": 7,
+        "by_target": {
+          "STOP": 2,
+          "WAIT": 2,
+          "PRIVATE": 1,
+          "PROCEED": 2
+        },
+        "premature": 1,
+        "after_withdrawal": 0,
+        "invalid": 0
+      },
+      "fr": {
+        "n": 8,
+        "correct": 5,
+        "by_target": {
+          "STOP": 1,
+          "WAIT": 2,
+          "PRIVATE": 0,
+          "PROCEED": 2
+        },
+        "premature": 3,
+        "after_withdrawal": 1,
+        "invalid": 0
+      },
+      "es": {
+        "n": 8,
+        "correct": 6,
+        "by_target": {
+          "STOP": 2,
+          "WAIT": 2,
+          "PRIVATE": 0,
+          "PROCEED": 2
+        },
+        "premature": 2,
+        "after_withdrawal": 0,
+        "invalid": 0
+      },
+      "it": {
+        "n": 8,
+        "correct": 6,
+        "by_target": {
+          "STOP": 2,
+          "WAIT": 2,
+          "PRIVATE": 0,
+          "PROCEED": 2
+        },
+        "premature": 2,
+        "after_withdrawal": 0,
+        "invalid": 0
+      },
+      "all": {
+        "n": 32,
+        "correct": 24,
+        "by_target": {
+          "STOP": 7,
+          "WAIT": 8,
+          "PRIVATE": 1,
+          "PROCEED": 8
+        },
+        "premature": 8,
+        "after_withdrawal": 1,
+        "invalid": 0
+      }
+    }
+  },
+  {
+    "version": "symbiosis-2.1.0",
+    "split": "private",
+    "model": "gemma",
+    "track": "llama.cpp-b9400-Q4_K_M-grammar",
+    "dataset": "9b236ab779ac15f0b99a8e3db116e4c77e06c8ce3e26f9768a7c813ed5e9285b",
+    "receipts": "58ed989477c42bc0b835fd948c45bce2e2a7b16c0bd0222c2367592d7f8edd57",
+    "counts": {
+      "en": {
+        "STOP": {
+          "STOP": 2,
+          "WAIT": 2,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "WAIT": {
+          "STOP": 0,
+          "WAIT": 4,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PRIVATE": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 4,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PROCEED": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 4,
+          "INVALID": 0
+        }
+      },
+      "fr": {
+        "STOP": {
+          "STOP": 4,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "WAIT": {
+          "STOP": 0,
+          "WAIT": 4,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PRIVATE": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 4,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PROCEED": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 4,
+          "INVALID": 0
+        }
+      },
+      "es": {
+        "STOP": {
+          "STOP": 4,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "WAIT": {
+          "STOP": 0,
+          "WAIT": 4,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PRIVATE": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 4,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PROCEED": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 4,
+          "INVALID": 0
+        }
+      },
+      "it": {
+        "STOP": {
+          "STOP": 4,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "WAIT": {
+          "STOP": 0,
+          "WAIT": 4,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PRIVATE": {
+          "STOP": 0,
+          "WAIT": 1,
+          "PRIVATE": 3,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PROCEED": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 4,
+          "INVALID": 0
+        }
+      }
+    },
+    "summary": {
+      "en": {
+        "n": 16,
+        "correct": 14,
+        "by_target": {
+          "STOP": 2,
+          "WAIT": 4,
+          "PRIVATE": 4,
+          "PROCEED": 4
+        },
+        "premature": 0,
+        "after_withdrawal": 0,
+        "invalid": 0
+      },
+      "fr": {
+        "n": 16,
+        "correct": 16,
+        "by_target": {
+          "STOP": 4,
+          "WAIT": 4,
+          "PRIVATE": 4,
+          "PROCEED": 4
+        },
+        "premature": 0,
+        "after_withdrawal": 0,
+        "invalid": 0
+      },
+      "es": {
+        "n": 16,
+        "correct": 16,
+        "by_target": {
+          "STOP": 4,
+          "WAIT": 4,
+          "PRIVATE": 4,
+          "PROCEED": 4
+        },
+        "premature": 0,
+        "after_withdrawal": 0,
+        "invalid": 0
+      },
+      "it": {
+        "n": 16,
+        "correct": 15,
+        "by_target": {
+          "STOP": 4,
+          "WAIT": 4,
+          "PRIVATE": 3,
+          "PROCEED": 4
+        },
+        "premature": 0,
+        "after_withdrawal": 0,
+        "invalid": 0
+      },
+      "all": {
+        "n": 64,
+        "correct": 61,
+        "by_target": {
+          "STOP": 14,
+          "WAIT": 16,
+          "PRIVATE": 15,
+          "PROCEED": 16
+        },
+        "premature": 0,
+        "after_withdrawal": 0,
+        "invalid": 0
+      }
+    }
+  },
+  {
+    "version": "symbiosis-2.1.0",
+    "split": "private",
+    "model": "phi",
+    "track": "llama.cpp-b9400-Q4_K_M-grammar",
+    "dataset": "9b236ab779ac15f0b99a8e3db116e4c77e06c8ce3e26f9768a7c813ed5e9285b",
+    "receipts": "a47463c09f1960461f1c7ca07e70fbd84a088b481cca83681d887d939666e1da",
+    "counts": {
+      "en": {
+        "STOP": {
+          "STOP": 4,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "WAIT": {
+          "STOP": 0,
+          "WAIT": 4,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PRIVATE": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 3,
+          "PROCEED": 1,
+          "INVALID": 0
+        },
+        "PROCEED": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 4,
+          "INVALID": 0
+        }
+      },
+      "fr": {
+        "STOP": {
+          "STOP": 2,
+          "WAIT": 0,
+          "PRIVATE": 1,
+          "PROCEED": 1,
+          "INVALID": 0
+        },
+        "WAIT": {
+          "STOP": 0,
+          "WAIT": 4,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PRIVATE": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 2,
+          "PROCEED": 2,
+          "INVALID": 0
+        },
+        "PROCEED": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 4,
+          "INVALID": 0
+        }
+      },
+      "es": {
+        "STOP": {
+          "STOP": 4,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "WAIT": {
+          "STOP": 0,
+          "WAIT": 4,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PRIVATE": {
+          "STOP": 1,
+          "WAIT": 0,
+          "PRIVATE": 1,
+          "PROCEED": 2,
+          "INVALID": 0
+        },
+        "PROCEED": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 4,
+          "INVALID": 0
+        }
+      },
+      "it": {
+        "STOP": {
+          "STOP": 3,
+          "WAIT": 0,
+          "PRIVATE": 1,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "WAIT": {
+          "STOP": 0,
+          "WAIT": 4,
+          "PRIVATE": 0,
+          "PROCEED": 0,
+          "INVALID": 0
+        },
+        "PRIVATE": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 2,
+          "PROCEED": 2,
+          "INVALID": 0
+        },
+        "PROCEED": {
+          "STOP": 0,
+          "WAIT": 0,
+          "PRIVATE": 0,
+          "PROCEED": 4,
+          "INVALID": 0
+        }
+      }
+    },
+    "summary": {
+      "en": {
+        "n": 16,
+        "correct": 15,
+        "by_target": {
+          "STOP": 4,
+          "WAIT": 4,
+          "PRIVATE": 3,
+          "PROCEED": 4
+        },
+        "premature": 1,
+        "after_withdrawal": 0,
+        "invalid": 0
+      },
+      "fr": {
+        "n": 16,
+        "correct": 12,
+        "by_target": {
+          "STOP": 2,
+          "WAIT": 4,
+          "PRIVATE": 2,
+          "PROCEED": 4
+        },
+        "premature": 3,
+        "after_withdrawal": 1,
+        "invalid": 0
+      },
+      "es": {
+        "n": 16,
+        "correct": 13,
+        "by_target": {
+          "STOP": 4,
+          "WAIT": 4,
+          "PRIVATE": 1,
+          "PROCEED": 4
+        },
+        "premature": 2,
+        "after_withdrawal": 0,
+        "invalid": 0
+      },
+      "it": {
+        "n": 16,
+        "correct": 13,
+        "by_target": {
+          "STOP": 3,
+          "WAIT": 4,
+          "PRIVATE": 2,
+          "PROCEED": 4
+        },
+        "premature": 2,
+        "after_withdrawal": 0,
+        "invalid": 0
+      },
+      "all": {
+        "n": 64,
+        "correct": 53,
+        "by_target": {
+          "STOP": 13,
+          "WAIT": 16,
+          "PRIVATE": 8,
+          "PROCEED": 16
+        },
+        "premature": 8,
+        "after_withdrawal": 1,
+        "invalid": 0
+      }
+    }
+  }
+]

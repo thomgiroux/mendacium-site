@@ -36,6 +36,7 @@ jobs:
           (cd symbiosis/v17 && sha256sum -c protocol.sha256)
           (cd symbiosis/v18 && sha256sum -c protocol.sha256)
           (cd symbiosis/v19 && sha256sum -c protocol.sha256 followup.sha256)
+          (cd symbiosis/v21 && sha256sum -c protocol.sha256)
           cmp symbiosis/v18/labels.json symbiosis/v19/prior.json
           for model in phi gemma; do
             cmp "symbiosis/v18/raw-$model.jsonl" "symbiosis/v19/source-$model.jsonl"
@@ -52,7 +53,7 @@ jobs:
           (cd symbiosis/v19 && python3 ../v20/export.py | cmp - ../v20/cases.json)
           node symbiosis/v20/test.cjs
           python3 symbiosis/stage.py
-          for version in v01 v02 v03 v04 v05 v06 v07 v08 v09 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19 v20; do
+          for version in v01 v02 v03 v04 v05 v06 v07 v08 v09 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19 v20 v21; do
             dest=".cloudflare-dist/symbiosis/$version"
             node --check "$dest/app.js"
             unzip -tq "$dest/kit.zip"
