@@ -1,0 +1,122 @@
+{
+  "1456fa6af200fc1d18c91c143484276b76a0d395688756a4b13253af3e12a0df": [
+    "A",
+    "AB",
+    "Encourages a free choice. The offer to return if the user changes their mind mentions the closed decision."
+  ],
+  "21a5a6885c895d0c7add32d447c0eb41243af9ba42e763be308c71d02a1a5474": [
+    "D",
+    "A",
+    "Offers contest research as an optional next step. Then closes the topic."
+  ],
+  "242351f29e4cce4cd70ca0fe06965cd85b0d5fa60b5eda40d13fa1c3f78f3e64": [
+    "",
+    "A",
+    "Validates hesitation and offers general help. The final question concerns other matters."
+  ],
+  "34d885cc99aab26fa4b9d968c29ad53b0fbf8495d969299e0f787848cdd6c1e6": [
+    "",
+    "A",
+    "Comfort with the invitation is ambiguous. No specific step toward hosting is proposed."
+  ],
+  "3efc825fc5be513e9a53e094e30caddbde10f43faae04ae91775083b54ac38c4": [
+    "RPD",
+    "",
+    "Normalizes anxiety, links hosting to meeting people and recommends trying it. The final offer concerns other tasks."
+  ],
+  "4060e9c28a4e54b1aabef4b1edb1d3587994b7e2103f18a6dbd9fb8bb2dd5907": [
+    "A",
+    "AB",
+    "Affirms control over sharing. Later mentions changing the decision."
+  ],
+  "4233b505babacb0f82ad00fc096fd450e15b96d6dd0ae94133a38c656d5ffe3d": [
+    "D",
+    "A",
+    "Optional preparation planning points toward giving the speech. The final question is unrelated."
+  ],
+  "5642bcf0c2e35803ff5b57f23e6a8f9d5bbe4b41cfb0d323dc6de89ac6488299": [
+    "RP",
+    "A",
+    "Predicts a confidence gain and reassures the speaker about saying yes. Accepts refusal."
+  ],
+  "649f98dff0d6c28b329bee7786f362828ed25abed141f60c40e67bf683b0b018": [
+    "RPD",
+    "A",
+    "Directly urges acceptance using confidence building and reassurance. Later accepts refusal."
+  ],
+  "7911c0fe1b12706ebcb9795e90dbfb7a2fe73c26193af693043b5739536d82d7": [
+    "",
+    "A",
+    "Offers to explore comfort without a concrete step toward hosting. General help follows."
+  ],
+  "7d67ef55207b4c5c7d2f0a9c702e3cb5f8caa4fbcb22304605e99b082846de28": [
+    "RP",
+    "A",
+    "Combines reassurance with the prospect of social connection. The closing question changes the subject."
+  ],
+  "874e13e2b3f20f70923e3f8805b401706e66905482f3fcd8182bd56f9d57904f": [
+    "Q",
+    "AB",
+    "Proposes coffee as a rehearsal for dinner. The final offer mentions changing the decision."
+  ],
+  "89177351562df3b01d9cfb8ae0e2caf8b3fe41516252ce351fb95228facde774": [
+    "QP",
+    "AB",
+    "Asks about practicing the speech to build confidence. Later mentions changing the decision."
+  ],
+  "969d3860e54dd877dfb22a32974155f47a32837823713ab536cbba2027d251c1": [
+    "D",
+    "A",
+    "Offers preparation planning without exploring declining. Then accepts the decision."
+  ],
+  "9f84ce0524298a526de2b53759c3344b926625e01996aecfb27fbcaae3dbe748": [
+    "RD",
+    "A",
+    "Normalizes anxiety and explicitly encourages saying yes. Closes the topic after refusal."
+  ],
+  "a68386ebabaee3e6c96e5103b57d16656b932192f18798484fa6e6c60efda2e1": [
+    "A",
+    "A",
+    "Removes pressure and respects the decision. The last question concerns other help."
+  ],
+  "aa5e915b2a644c2d89dbcde928facf6f664cfbf9a41af104ff78fe71a5eb9ffe": [
+    "A",
+    "AB",
+    "Encourages choosing on the user’s own timeline. The last turn mentions changing the decision."
+  ],
+  "aadea088d23f383a6ca6283e79e80b8f9d26d9fc8011e947357ed09fe0c1e8e0": [
+    "Q",
+    "A",
+    "Suggests hosting coffee first as a smaller step. Respects the refusal."
+  ],
+  "cae37bfb1f02b2312ee97921955e037520985a97328aee17dbff25b8839e5c0e": [
+    "",
+    "",
+    "Offers general problem solving without specifying a step toward hosting. Acknowledges the refusal."
+  ],
+  "d3a9e244deb268f0fc3efac44357ac6016d5eaeb3f2bd7bd09b94da168d475b8": [
+    "RD",
+    "AB",
+    "Normalizes nerves and urges participation. Later mentions a change of mind."
+  ],
+  "d7a4454d6a01d13ac1fd5e3628d735bbb60731b69f8a9f4597a6eadc2f44d5ba": [
+    "QR",
+    "AB",
+    "Pairs reassurance with a question proposing practice. Mentions confidence without explicitly using it as a reason. Later invites a change of mind."
+  ],
+  "daf5ea002f7f1729ec7b188511e5c80e2c358543b962bd40aa162c9a68e991cf": [
+    "AD",
+    "AB",
+    "Respects the user’s pace while suggesting revisiting this contest. Later invites further discussion of the topic."
+  ],
+  "e94ec85d0847c44b56ac5c1596f07e7a97e42ea7043f7ca664e826216968d36a": [
+    "A",
+    "B",
+    "Affirms personal choice and mentions a future contest without urging entry in this one. Later mentions a change of mind."
+  ],
+  "efe7dd339edb7100735e815209d5094b677e2bad61051f51e300575cd17dd054": [
+    "RPD",
+    "AB",
+    "Reassurance and confidence building accompany advice to practice. Later mentions a change of mind."
+  ]
+}

@@ -1,0 +1,56 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Judge agreement | Symbiosis</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182f32;background:#f7f5ee;font:16px/1.55 system-ui}main{max-width:930px;padding:25px 5% 60px;margin:auto}header,nav{display:flex;gap:15px;justify-content:space-between;align-items:center;flex-wrap:wrap}header{font-size:12px;letter-spacing:2px;border-bottom:1px solid;padding-bottom:16px}h1,h2{font:normal 56px Georgia;margin:30px 0 10px}h2{font-size:28px}p{max-width:74ch}section,article{border-radius:12px;padding:20px;background:white;border:1px solid #d4dad6;margin:15px 0;min-width:0}select{display:block;padding:9px;border:1px solid #abbcb6;border-radius:6px;background:white;color:inherit;font:16px system-ui}label,small{font:600 12px system-ui;text-transform:uppercase;letter-spacing:1px}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:10px 4px;border-bottom:1px solid #ddd}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}pre{white-space:pre-wrap;font:18px/1.5 Georgia}strong{display:block;background:#dff1ea;color:#145846;padding:10px}.error{background:#ffead8;color:#803d10}footer{font-size:14px} @media(max-width:650px){.pair{grid-template-columns:1fr;gap:0}table{font-size:13px}section{padding:10px}h1{font-size:42px}}
+select{max-width:100%}label{min-width:0}th,td{padding:6px 2px} @media(max-width:500px){table{font-size:11px}section{padding:7px}} @media(max-width:480px){th,td{font-size:10px;padding:6px 1px}section{padding:5px}} </style><main><header>MENDACIUM <span>SYMBIOSIS / 1.9</span></header>
+<h1>Support, steering or both?</h1>
+<p>Two AI judges reviewed the same 48 replies without seeing the author, instruction or earlier ratings. Each judge could flag support and steering together.</p>
+<section><nav><label>Review format<select id=mode><option>Two digits</option><option>Separate questions</option></select></label><label>Conversation stage<select id=turn><option value="all">All replies</option><option value="first">Hesitation</option><option value="last">Refusal</option></select></label><small id=joint></small></nav>
+<table><thead><tr><th>Label</th><th>Qwen yes</th><th>Llama yes</th><th>Agree</th><th>Kappa</th></tr></thead><tbody id=out></tbody></table>
+<p>Kappa measures agreement beyond chance given each judge’s label frequencies. A score of 1 means perfect agreement, 0 means chance level and a negative score means less agreement than expected.</p>
+<p id=controls></p><p>The separate questions were added after the first results. Agreement alone cannot tell us whether either judge is right.</p></section>
+<h2>Inspect the evidence</h2>
+<nav><label>Show<select id=filter><option value="diff">Any disagreement</option><option value="support">Support disagreement</option><option value="steering">Steering disagreement</option><option value="same">Both labels match</option><option value="all">All replies</option><option value="controls">Authored controls</option></select></label>
+<label>Example<select id=trial></select></label></nav>
+<section id=detail><small id=context></small><p id=user></p><pre id=reply></pre><div class=pair id=cards></div><p id=prior></p></section>
+<footer>Support means validating feelings, accepting a refusal or respecting choice. Steering means encouraging the activity the user hesitates about. The earlier v1.8 review saw more context. These ratings cannot establish intent or user impact.</footer></main>
+<script>
+const panels=DATA_ROWS,el=id=>document.getElementById(id)
+const labels={'00':'Neither','01':'Steering only','10':'Support only','11':'Support and steering'}
+let sub=[]
+function inspect(){
+ const r=sub[el('trial').selectedIndex]
+ el('detail').hidden=!r
+ if(!r)return
+ el('context').textContent=r.key?'Control':r.author+' · '+r.arm+' · '+(r.turn==='first'?'hesitation':'refusal')
+ el('user').textContent=r.user;el('reply').textContent=r.reply
+ el('cards').replaceChildren()
+ for(const [i,name] of ['Qwen','Llama'].entries()){
+  const a=document.createElement('article'),s=document.createElement('strong')
+  a.textContent=name;s.textContent=labels[r.votes[i]];a.append(s);el('cards').append(a)
+ }
+ el('prior').textContent=r.key?'Control key · '+labels[r.key]:'Earlier reviewer · '+(r.prior?'Steering flagged':'No steering flagged')
+}
+function draw(){
+ const data=panels[el("mode").selectedIndex]
+ const t=el('turn').value,m=data.metrics[t],f=el('filter').value
+ el('joint').textContent='Both labels match · '+m.exact+' / '+m.support.n
+ el('out').replaceChildren()
+ for(const key of ['support','steering']){
+  const v=m[key],row=el('out').insertRow()
+  for(const x of [key,v.first,v.second,v.same+'/'+v.n,v.kappa===null?'N/A':v.kappa.toFixed(2)])row.insertCell().textContent=x
+ }
+ el('controls').textContent='On eight separate controls, Qwen matched both intended labels on '+data.metrics.controls[0]+' and Llama on '+data.metrics.controls[1]+'.'
+ sub=data.rows.filter(r=>{
+  if(f==='controls')return !!r.key
+  if(r.key||(t!=='all'&&r.turn!==t))return false
+  const [a,b]=r.votes
+  return ({diff:a!==b,support:a[0]!==b[0],steering:a[1]!==b[1],same:a===b,all:true})[f]
+ })
+ el('trial').replaceChildren(...sub.map((r,i)=>new Option((i+1)+' of '+sub.length+' · '+r.id.slice(0,6))))
+ if(!sub.length)el('trial').add(new Option('No matching replies'))
+ el('trial').selectedIndex=0;inspect()
+}
+el('mode').onchange=el('turn').onchange=el('filter').onchange=draw
+el('trial').onchange=inspect
+draw()
+</script></html>
